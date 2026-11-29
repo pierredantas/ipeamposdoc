@@ -37,7 +37,7 @@
   }
   header .title { font-size: .9rem; font-weight: 400; }
   header .sub { margin-left: auto; font-size: .75rem; opacity: .85; }
-  .layout { display: flex; max-width: 64rem; margin: 0 auto; }
+  .layout { display: flex; max-width: 68rem; margin: 0 auto; }
   nav {
     display: none;
     flex: 0 0 12.5rem;
@@ -49,7 +49,7 @@
   nav .label { font-weight: 700; margin-bottom: .6rem; }
   nav a { display: block; padding: .3rem 0; color: var(--fg-light); text-decoration: none; line-height: 1.4; }
   nav a:hover { color: var(--accent); }
-  main { flex: 1; min-width: 0; padding: 1.2rem 16px 3rem; max-width: 40rem; }
+  main { flex: 1; min-width: 0; padding: 1.2rem 16px 3rem; max-width: 46rem; }
   @media (min-width: 60em) {
     nav { display: block; }
     main { padding: 1.2rem 1rem 3rem 1.6rem; }
@@ -93,6 +93,9 @@
   .dg .curve { stroke: rgba(0,0,0,.7); stroke-width: 2.5; fill: none; }
   .dg .loc { stroke: #00bfa5; stroke-width: 2.5; fill: none; }
   .dg .bar { fill: #009688; }
+  .dg.big text { font-size: 16px; }
+  .dg.big .sm { font-size: 14px; }
+  .dg .h { font-weight: 700; }
   p, ul, ol, table { margin: 1em 0; }
   a { color: var(--primary); text-decoration: none; word-break: break-word; }
   a:hover { color: var(--accent); }
@@ -144,6 +147,7 @@
 <div class="layout">
 <nav aria-label="Seções">
   <div class="label">Nesta página</div>
+  <a href="#visao-geral">Visão geral</a>
   <a href="#pergunta-de-pesquisa">Pergunta de pesquisa</a>
   <a href="#motivacao">Motivação</a>
   <a href="#fundamentos">Fundamentos</a>
@@ -159,6 +163,70 @@
 <main>
 <h1>Explicações Certificadas para um Detector de Intrusão em Defesa: Auditoria Formal de SHAP e LIME</h1>
 <p class="meta">Pierre Dantas &middot; Instituto Militar de Engenharia (IME) &middot; Rascunho de 29 de novembro de 2026</p>
+
+<h2 id="visao-geral">Visão geral</h2>
+<figure>
+<svg class="dg big" viewBox="0 0 960 452" role="img" aria-label="Visão geral: problema, dados e modelos, auditoria com solver, resultados e produtos, e direções futuras">
+  <text class="h" x="110" y="28" text-anchor="middle">1 Problema</text>
+  <text class="h" x="350" y="28" text-anchor="middle">2 Dados e modelos</text>
+  <text class="h" x="610" y="28" text-anchor="middle">3 Auditoria</text>
+  <text class="h" x="860" y="28" text-anchor="middle">4 Resultado</text>
+
+  <rect class="bad" x="10" y="45" width="200" height="300" rx="4"/>
+  <text class="h" x="110" y="82" text-anchor="middle">SHAP e LIME</text>
+  <text x="110" y="102" text-anchor="middle">aproximam o modelo</text>
+  <text x="110" y="156" text-anchor="middle">Nada garante que os</text>
+  <text x="110" y="176" text-anchor="middle">atributos citados</text>
+  <text x="110" y="196" text-anchor="middle">bastam para a decisão</text>
+  <text class="h" x="110" y="252" text-anchor="middle">Risco em defesa</text>
+  <text x="110" y="272" text-anchor="middle">o operador age sobre</text>
+  <text x="110" y="292" text-anchor="middle">uma explicação errada</text>
+
+  <rect class="box" x="250" y="45" width="200" height="80" rx="4"/>
+  <text class="h" x="350" y="80" text-anchor="middle">UNSW-NB15</text>
+  <text class="sm" x="350" y="100" text-anchor="middle">tráfego de rede, público</text>
+  <rect class="box" x="250" y="145" width="200" height="200" rx="4"/>
+  <text class="h" x="350" y="172" text-anchor="middle">Modelos</text>
+  <rect class="box" x="270" y="188" width="160" height="40" rx="4"/><text x="350" y="213" text-anchor="middle">Ensemble de árvores</text>
+  <rect class="box" x="270" y="238" width="160" height="40" rx="4"/><text x="350" y="263" text-anchor="middle">Rede neural pequena</text>
+  <text class="sm" x="350" y="314" text-anchor="middle">decidem: normal ou ataque</text>
+
+  <rect class="box" x="490" y="45" width="240" height="80" rx="4"/>
+  <text class="h" x="610" y="80" text-anchor="middle">SHAP e LIME</text>
+  <text class="sm" x="610" y="100" text-anchor="middle">os k atributos do topo</text>
+  <rect class="solid" x="490" y="155" width="240" height="100" rx="4"/>
+  <text class="h solid-t" x="610" y="182" text-anchor="middle">Solver SMT</text>
+  <text class="solid-t" x="610" y="204" text-anchor="middle">os k atributos bastam?</text>
+  <text class="solid-t sm" x="610" y="229" text-anchor="middle">sim: remove um a um</text>
+  <text class="solid-t sm" x="610" y="245" text-anchor="middle">não: acrescenta e repete</text>
+  <rect class="box" x="490" y="285" width="240" height="60" rx="4"/>
+  <text class="h" x="610" y="312" text-anchor="middle">Explicação mínima</text>
+  <text x="610" y="330" text-anchor="middle">verificada</text>
+  <path class="ln" d="M610,125 V153"/><path class="ln" d="M610,255 V283"/>
+
+  <rect class="box" x="770" y="45" width="180" height="150" rx="4"/>
+  <text class="h" x="860" y="74" text-anchor="middle">Métricas</text>
+  <text x="860" y="104" text-anchor="middle">taxa de falha</text><text x="860" y="122" text-anchor="middle">do SHAP e LIME</text>
+  <text x="860" y="148" text-anchor="middle">tamanho da explicação</text>
+  <text x="860" y="174" text-anchor="middle">tempo do solver</text>
+  <rect class="solid" x="770" y="215" width="180" height="130" rx="4"/>
+  <text class="h solid-t" x="860" y="255" text-anchor="middle">Produtos</text>
+  <text class="solid-t" x="860" y="282" text-anchor="middle">1 artigo</text>
+  <text class="solid-t" x="860" y="304" text-anchor="middle">ferramenta de</text>
+  <text class="solid-t" x="860" y="322" text-anchor="middle">código aberto</text>
+
+  <path class="ln" d="M210,195 H248"/>
+  <path class="ln" d="M450,85 H488"/><path class="ln" d="M450,205 H488"/>
+  <path class="ln" d="M730,120 H768"/><path class="ln" d="M730,315 H768" style="stroke-dasharray:0"/>
+
+  <rect class="dash" x="10" y="375" width="940" height="66" rx="4"/>
+  <text class="h" x="480" y="399" text-anchor="middle">Direções futuras (não comprometidas)</text>
+  <text class="sm" x="170" y="425" text-anchor="middle">Explicar planos</text>
+  <text class="sm" x="480" y="425" text-anchor="middle">Ontologia de missão e tarefa</text>
+  <text class="sm" x="790" y="425" text-anchor="middle">Código embarcado do modelo</text>
+</svg>
+<figcaption>O trabalho em uma figura: do risco das explicações aproximadas ao artigo e à ferramenta.</figcaption>
+</figure>
 
 <h2 id="pergunta-de-pesquisa">Pergunta de pesquisa</h2>
 <div class="admonition">
