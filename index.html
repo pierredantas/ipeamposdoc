@@ -155,82 +155,46 @@
 <p>Um solver resolve a questão para um modelo dado. Fixam-se os atributos que a explicação cita, deixam-se os demais variar dentro de seus intervalos válidos, e pergunta-se se a decisão pode mudar. Se pode, a explicação não é suficiente. Se não pode, ela é uma razão suficiente, e a remoção de atributos um a um produz uma razão mínima.</p>
 
 <h2 id="fundamentos">Fundamentos</h2>
-<p>Esta seção explica, sem pressupor conhecimento prévio de explicabilidade, os métodos que a pesquisa audita e a ideia formal que serve de régua. Um exemplo pequeno acompanha o texto do início ao fim, para que cada conceito tenha números que o leitor possa conferir à mão.</p>
+<p>Um classificador recebe atributos (taxa de conexões, bytes, serviço) e decide: normal ou ataque. Explicar é mostrar quais atributos levaram a essa decisão. SHAP e LIME explicam uma decisão por vez e só consultam as respostas do modelo.</p>
 
-<h3 id="fund-explicar">O que significa explicar uma decisão</h3>
-<p>Um classificador recebe um vetor de atributos, como a taxa de conexões, o volume de bytes e o serviço usado, e devolve uma decisão: tráfego normal ou ataque. Redes neurais e ensembles de árvores acertam bem, mas não mostram o caminho que levou à resposta. Um método de explicabilidade tenta mostrar esse caminho de forma que uma pessoa o leia.</p>
-<p>Duas distinções organizam o campo. Uma explicação <strong>local</strong> trata de uma decisão específica ("por que este fluxo foi marcado como ataque?"), enquanto uma explicação <strong>global</strong> descreve o comportamento do modelo inteiro. Um método <strong>agnóstico ao modelo</strong> só consulta as respostas do classificador, sem olhar seu interior. SHAP e LIME são locais e agnósticos, e é isso que os torna fáceis de aplicar a qualquer modelo.</p>
-
-<h3 id="fund-exemplo">Um exemplo mínimo para acompanhar</h3>
-<p>Imagine um detector com três atributos binários: <em>a</em> (muitas conexões por segundo), <em>b</em> (porta incomum) e <em>c</em> (horário noturno). O modelo dispara o alerta somente quando <em>a</em> e <em>b</em> ocorrem juntos, e ignora <em>c</em>.</p>
-<div class="formula">f(a, b, c) = 1  se  a = 1  e  b = 1;   caso contrário, f = 0</div>
-<p>Vamos explicar a decisão para o fluxo <em>x</em> com <em>a = 1, b = 1, c = 1</em>, em que <em>f(x) = 1</em>. Qualquer pessoa vê que <em>a</em> e <em>b</em> causam o alerta e que <em>c</em> não importa. Em modelos reais ninguém vê isso a olho nu, e cabe ao método de explicação reconstruir essa leitura. O exemplo permite checar o que cada método responde.</p>
+<h3 id="fund-exemplo">Exemplo mínimo</h3>
+<p>Três atributos binários: <em>a</em> (muitas conexões), <em>b</em> (porta incomum), <em>c</em> (horário noturno). O alerta dispara só se <em>a</em> e <em>b</em> ocorrem juntos. Explicamos o fluxo <em>a = b = c = 1</em>.</p>
+<div class="formula">f(a, b, c) = 1  se  a = 1 e b = 1;  senão f = 0</div>
 
 <h3 id="fund-shap">SHAP</h3>
-<p>SHAP vem da teoria dos jogos cooperativos. Os atributos são jogadores de um time, e a decisão do modelo é o prêmio. A pergunta é como dividir o prêmio de forma justa entre os jogadores. Lloyd Shapley propôs uma regra para isso, e SHAP a aplica aos atributos: a contribuição de um atributo é a média, sobre todas as ordens possíveis de entrada no time, de quanto ele muda o resultado ao entrar.</p>
-<p>Para medir o "resultado de um time", define-se <em>v(S)</em> como a saída esperada do modelo quando os atributos do conjunto <em>S</em> ficam fixos nos valores de <em>x</em> e os demais variam segundo os dados. A contribuição do atributo <em>i</em> é então:</p>
-<div class="formula">φ<sub>i</sub> = soma, sobre os conjuntos S que não contêm i, de
-       peso(S) × [ v(S ∪ {i}) − v(S) ]</div>
-<p>O peso depende só do tamanho de <em>S</em> e faz cada ordem de entrada valer o mesmo. A soma de todas as contribuições é igual a <em>f(x)</em> menos a saída média do modelo. Essa propriedade, chamada eficiência, faz o SHAP "fechar a conta".</p>
-<p>No exemplo, com os atributos uniformes e independentes, a saída média é 1/4. Fixar só <em>a</em> leva a saída esperada a 1/2, fixar só <em>b</em> também, e fixar os dois leva a 1. O cálculo resulta em φ<sub>a</sub> = 3/8, φ<sub>b</sub> = 3/8 e φ<sub>c</sub> = 0. A soma é 3/4, que é exatamente 1 menos 1/4.</p>
-<p>O resultado é um <strong>placar de importância</strong>, não uma lista de atributos que bastam. SHAP diz que <em>a</em> e <em>b</em> pesam igual e que <em>c</em> não pesa. Ele não diz quantos atributos do topo são necessários para garantir o alerta.</p>
+<p>Trata os atributos como jogadores e divide o "prêmio" (a saída do modelo) entre eles, pela regra de Shapley: a contribuição de um atributo é a média do quanto ele muda a saída ao entrar, sobre todas as ordens possíveis. As contribuições somam a saída menos a média do modelo.</p>
+<p>No exemplo: φ<sub>a</sub> = 3/8, φ<sub>b</sub> = 3/8, φ<sub>c</sub> = 0. O resultado é um <strong>placar</strong>, não um conjunto que basta.</p>
 
 <h3 id="fund-lime">LIME</h3>
-<p>LIME segue outra intuição: mesmo que o modelo seja complicado no todo, perto de um ponto ele costuma se comportar de forma quase linear. O método cria muitas variações do fluxo <em>x</em>, alterando alguns atributos, e pergunta ao modelo a resposta de cada uma. Variações mais próximas de <em>x</em> recebem mais peso. Em seguida, ajusta um modelo linear simples a esses pares, e os coeficientes do modelo simples viram a explicação.</p>
-<p>Há três consequências práticas. Primeira, o resultado depende de sorteios, e duas execuções podem dar coeficientes ligeiramente diferentes. Segunda, o resultado depende de escolhas do usuário, como o tamanho da vizinhança e a forma de perturbar os atributos. Terceira, o modelo linear é um substituto, e a explicação descreve o substituto, não o classificador original. Ninguém garante que os dois concordem em todos os pontos da vizinhança.</p>
-<p>No exemplo, LIME tende a atribuir coeficientes positivos a <em>a</em> e a <em>b</em> e um coeficiente próximo de zero a <em>c</em>. A conclusão qualitativa coincide com a do SHAP, mas os números exatos mudam a cada execução e com a configuração.</p>
+<p>Perturba o fluxo, consulta o modelo, e ajusta uma reta (modelo linear) perto do ponto. Os coeficientes são a explicação. Ela descreve o substituto linear, varia com sorteios e depende da configuração.</p>
 
-<h3 id="fund-outros">Comparando e situando outros métodos</h3>
+<h3 id="fund-outros">Comparação</h3>
 <table>
-  <tr><th>Método</th><th>Ideia</th><th>Saída</th><th>Garantia sobre o modelo</th></tr>
-  <tr><td>SHAP</td><td>Divisão justa do prêmio entre atributos</td><td>Pontuação por atributo</td><td>Soma das pontuações fecha com a saída; nenhuma sobre suficiência</td></tr>
-  <tr><td>LIME</td><td>Modelo linear local como substituto</td><td>Coeficiente por atributo</td><td>Nenhuma; depende de sorteio e de configuração</td></tr>
-  <tr><td>Anchors</td><td>Regra "se... então" que quase sempre mantém a decisão</td><td>Conjunto de condições</td><td>Probabilística, estimada por amostragem</td></tr>
-  <tr><td>Contrafactuais</td><td>Menor mudança que inverte a decisão</td><td>Um exemplo alterado</td><td>Mostra uma inversão possível, não todas</td></tr>
-  <tr><td>Gradientes (redes neurais)</td><td>Sensibilidade da saída a cada entrada</td><td>Mapa de relevância</td><td>Local e sensível a ruído</td></tr>
+  <tr><th>Método</th><th>Saída</th><th>Garantia sobre o modelo</th></tr>
+  <tr><td>SHAP</td><td>Pontuação por atributo</td><td>Soma fecha com a saída; nenhuma sobre suficiência</td></tr>
+  <tr><td>LIME</td><td>Coeficiente por atributo</td><td>Nenhuma</td></tr>
+  <tr><td>Anchors</td><td>Regra "se... então"</td><td>Probabilística</td></tr>
+  <tr><td>Contrafactual</td><td>Exemplo alterado que inverte a decisão</td><td>Mostra uma inversão, não todas</td></tr>
 </table>
-<p>A coluna da direita é a que importa para esta pesquisa. Os métodos populares produzem pontuações ou regras estimadas por amostragem, e a garantia sobre o modelo é parcial ou ausente.</p>
 
-<h3 id="fund-erros">Por que uma explicação pode estar errada</h3>
-<p>Quatro mecanismos aparecem na literatura e valem como hipóteses a testar na auditoria.</p>
+<h3 id="fund-erros">Por que podem errar</h3>
 <ul>
-  <li><strong>Pontuação não é suficiência.</strong> SHAP ordena atributos, mas o leitor precisa decidir onde cortar. No exemplo, o atributo do topo sozinho (<em>a</em>) não basta, porque com <em>b = 0</em> o alerta some.</li>
-  <li><strong>Perturbações irreais.</strong> LIME e SHAP consultam o modelo em pontos que podem nunca ocorrer em tráfego real, como um fluxo com zero bytes e mil conexões. O modelo pode reagir de forma arbitrária nessas regiões.</li>
-  <li><strong>Hipóteses sobre os dados.</strong> Calcular <em>v(S)</em> exige tratar atributos como independentes ou estimar suas dependências. Atributos correlacionados, comuns em rede, distorcem a divisão do prêmio.</li>
-  <li><strong>Instabilidade.</strong> Sorteios e parâmetros mudam o resultado, e uma explicação que muda a cada execução não serve como evidência.</li>
+  <li><strong>Pontuação não é suficiência:</strong> no exemplo, o top-1 (<em>a</em>) não basta, pois com <em>b = 0</em> o alerta some.</li>
+  <li><strong>Perturbações irreais:</strong> o modelo é consultado em fluxos que nunca ocorrem.</li>
+  <li><strong>Atributos correlacionados</strong> distorcem a divisão do prêmio.</li>
+  <li><strong>Instabilidade:</strong> o resultado muda entre execuções.</li>
 </ul>
 
-<h3 id="fund-formal">Explicação formal: a razão suficiente</h3>
-<p>A régua da pesquisa vem da verificação formal. Uma <strong>razão suficiente</strong> (também chamada explicação abdutiva) para a decisão de <em>x</em> é um conjunto <em>S</em> de atributos com esta propriedade: qualquer outro fluxo que coincida com <em>x</em> nos atributos de <em>S</em> recebe a mesma decisão, não importa o valor dos demais.</p>
-<div class="formula">S é suficiente  se  para todo x' com x'<sub>S</sub> = x<sub>S</sub>:  f(x') = f(x)</div>
-<p>A razão suficiente é <strong>mínima</strong> quando nenhum subconjunto próprio dela ainda é suficiente. Na prática, parte-se de todos os atributos e remove-se um por vez enquanto a suficiência se mantém. Esse procedimento garante minimalidade por inclusão, e não o menor conjunto possível, que é um problema mais difícil.</p>
+<h3 id="fund-formal">Razão suficiente e verificação</h3>
+<p>Um conjunto <em>S</em> de atributos é <strong>suficiente</strong> se, fixando-os, nenhum valor dos demais muda a decisão. É <strong>mínimo</strong> se nenhum subconjunto próprio é suficiente.</p>
+<div class="formula">para todo x' com x'<sub>S</sub> = x<sub>S</sub>:  f(x') = f(x)</div>
 <table>
-  <tr><th>Conjunto fixado</th><th>É suficiente?</th><th>Motivo</th></tr>
-  <tr><td>{ }</td><td>Não</td><td>Com <em>a = 0</em> a decisão muda</td></tr>
-  <tr><td>{ a }</td><td>Não</td><td>Com <em>b = 0</em> a decisão muda</td></tr>
-  <tr><td>{ c }</td><td>Não</td><td><em>c</em> não influencia nada</td></tr>
-  <tr><td>{ a, b }</td><td>Sim</td><td>Com <em>a = 1</em> e <em>b = 1</em>, qualquer <em>c</em> mantém o alerta</td></tr>
+  <tr><th>Fixado</th><th>Suficiente?</th><th>Motivo</th></tr>
+  <tr><td>{ a }</td><td>Não</td><td>com <em>b = 0</em> a decisão muda</td></tr>
+  <tr><td>{ a, b }</td><td>Sim</td><td>qualquer <em>c</em> mantém o alerta</td></tr>
 </table>
-<p>O conjunto { a, b } é a razão suficiente mínima. O top-1 do SHAP, { a }, falha; o top-2, { a, b }, acerta. A auditoria mede com que frequência esse tipo de falha ocorre em um classificador real, onde o corte entre "bastam" e "não bastam" deixa de ser óbvio.</p>
-
-<h3 id="fund-solver">Como um solver verifica a suficiência</h3>
-<p>Verificar a suficiência exige olhar todos os fluxos possíveis, o que é inviável por teste. Um <strong>solver SMT</strong> resolve isso em forma de pergunta lógica: existe algum fluxo <em>x'</em> que coincide com <em>x</em> nos atributos de <em>S</em> e tem decisão diferente? O modelo entra na pergunta como uma fórmula, ou como um programa em C analisado por verificação de modelos limitada (BMC), técnica da família de ferramentas como o ESBMC.</p>
-<div class="formula">existe x' tal que  x'<sub>S</sub> = x<sub>S</sub>  e  f(x') ≠ f(x) ?</div>
-<p>Se o solver responde "sim", ele devolve um <strong>contraexemplo</strong>: um fluxo concreto que mostra por que o conjunto não basta. No exemplo, para <em>S = { a }</em>, o contraexemplo é <em>b = 0</em>. Se responde "não", a suficiência está provada para todos os fluxos dentro do domínio válido. Por isso o domínio de entrada, com suas restrições, faz parte da definição do problema e não pode ficar implícito.</p>
-
-<h3 id="fund-glossario">Glossário rápido</h3>
-<table>
-  <tr><th>Termo</th><th>Significado</th></tr>
-  <tr><td>Atributo (feature)</td><td>Uma entrada do modelo, como a taxa de conexões</td></tr>
-  <tr><td>Explicação local</td><td>Explica uma decisão específica, não o modelo todo</td></tr>
-  <tr><td>Agnóstico ao modelo</td><td>Usa apenas as respostas do modelo, sem acessar seu interior</td></tr>
-  <tr><td>Fidelidade</td><td>Quanto a explicação reflete o que o modelo de fato faz</td></tr>
-  <tr><td>Razão suficiente</td><td>Conjunto de atributos que, fixados, forçam a decisão</td></tr>
-  <tr><td>Contraexemplo</td><td>Entrada concreta que refuta uma afirmação, devolvida pelo solver</td></tr>
-  <tr><td>SMT</td><td>Satisfatibilidade módulo teorias: resolve fórmulas lógicas com aritmética</td></tr>
-  <tr><td>BMC</td><td>Verificação de modelos limitada: examina todas as execuções até um limite</td></tr>
-</table>
-<p>As referências bibliográficas desta seção entram depois de verificadas contra as fontes originais.</p>
+<p>Um solver SMT testa a suficiência perguntando se existe <em>x'</em> que coincide com <em>x</em> em <em>S</em> e muda a decisão. Se existe, devolve um contraexemplo (aqui, <em>b = 0</em>). Se não existe, a suficiência está provada.</p>
+<p>Referências entram depois de verificadas.</p>
 
 <h2 id="escopo">Escopo</h2>
 <table>
