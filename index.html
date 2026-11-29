@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditoria de Explicações Certificadas</title>
+<meta name="description" content="Proposta de pesquisa: auditoria formal de explicações SHAP e LIME em um detector de intrusão para defesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+<style>
+  :root {
+    --primary: #009688;
+    --accent: #00bfa5;
+    --fg: rgba(0, 0, 0, .87);
+    --fg-light: rgba(0, 0, 0, .54);
+    --rule: rgba(0, 0, 0, .07);
+    --bg: #fff;
+    --code-bg: rgba(0, 0, 0, .04);
+    --font: "Roboto", -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 125%; -webkit-text-size-adjust: none; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 400 .9rem/1.65 var(--font);
+  }
+  header {
+    position: sticky; top: 0; z-index: 4;
+    background: var(--primary);
+    color: #fff;
+    height: 2.4rem;
+    display: flex; align-items: center;
+    padding: 0 16px;
+    box-shadow: 0 0 .2rem rgba(0,0,0,.1), 0 .2rem .4rem rgba(0,0,0,.2);
+  }
+  header .title { font-size: .9rem; font-weight: 400; }
+  header .sub { margin-left: auto; font-size: .75rem; opacity: .85; }
+  .layout { display: flex; max-width: 64rem; margin: 0 auto; }
+  nav {
+    display: none;
+    flex: 0 0 12.5rem;
+    padding: 1.2rem 0 1.2rem .6rem;
+    font-size: .75rem;
+    position: sticky; top: 2.4rem; align-self: flex-start;
+    max-height: calc(100vh - 2.4rem); overflow-y: auto;
+  }
+  nav .label { font-weight: 700; margin-bottom: .6rem; }
+  nav a { display: block; padding: .3rem 0; color: var(--fg-light); text-decoration: none; line-height: 1.4; }
+  nav a:hover { color: var(--accent); }
+  main { flex: 1; min-width: 0; padding: 1.2rem 16px 3rem; max-width: 40rem; }
+  @media (min-width: 60em) {
+    nav { display: block; }
+    main { padding: 1.2rem 1rem 3rem 1.6rem; }
+  }
+  h1 {
+    margin: 0 0 .8em;
+    color: var(--fg-light);
+    font-weight: 300; font-size: 1.9rem; line-height: 1.3;
+    letter-spacing: -.01em;
+  }
+  h2 {
+    margin: 1.8em 0 .6em;
+    font-weight: 300; font-size: 1.4rem; line-height: 1.35;
+    letter-spacing: -.01em;
+    color: var(--fg);
+  }
+  p, ul, ol, table { margin: 1em 0; }
+  a { color: var(--primary); text-decoration: none; word-break: break-word; }
+  a:hover { color: var(--accent); }
+  strong { font-weight: 700; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: .5em 0; }
+  .meta { color: var(--fg-light); font-size: .8rem; }
+  .admonition {
+    margin: 1.5em 0;
+    padding: 0 .8rem .8rem;
+    border-left: .2rem solid var(--primary);
+    border-radius: .1rem;
+    background: rgba(0, 150, 136, .06);
+    box-shadow: 0 .2rem .5rem rgba(0,0,0,.05), 0 0 .05rem rgba(0,0,0,.1);
+    font-size: .9rem;
+  }
+  .admonition .ad-title {
+    margin: 0 -.8rem .6rem; padding: .5rem .8rem;
+    background: rgba(0, 150, 136, .1);
+    font-weight: 700;
+  }
+  .admonition p { margin: .4em 0 0; }
+  table {
+    display: block; overflow-x: auto;
+    font-size: .8rem;
+    border: .05rem solid var(--rule);
+    border-radius: .1rem;
+    border-collapse: collapse;
+    box-shadow: 0 .2rem .5rem rgba(0,0,0,.05), 0 0 .05rem rgba(0,0,0,.1);
+  }
+  th { background: var(--code-bg); font-weight: 700; text-align: left; }
+  th, td { padding: .75em 1em; vertical-align: top; border-top: .05rem solid var(--rule); }
+  thead th, tr:first-child th { border-top: 0; }
+  hr { border: 0; border-top: .05rem solid var(--rule); margin: 2.4rem 0 1rem; }
+  footer { font-size: .75rem; color: var(--fg-light); }
+  footer a { color: inherit; text-decoration: underline; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 8px; top: 8px; background: #fff; color: var(--primary); padding: 4px 8px; z-index: 10; }
+</style>
+</head>
+<body>
+<a class="skip" href="#pergunta-de-pesquisa">Pular para conteúdo</a>
+<header>
+  <span class="title">Auditoria de Explicações Certificadas</span>
+  <span class="sub">Proposta de pesquisa</span>
+</header>
+
+<div class="layout">
+<nav aria-label="Seções">
+  <div class="label">Nesta página</div>
+  <a href="#pergunta-de-pesquisa">Pergunta de pesquisa</a>
+  <a href="#motivacao">Motivação</a>
+  <a href="#escopo">Escopo</a>
+  <a href="#metodo">Método</a>
+  <a href="#metricas">Métricas</a>
+  <a href="#plano-do-ano-1">Plano do ano 1</a>
+  <a href="#por-que-qualquer-resultado-e-publicavel">Por que qualquer resultado é publicável</a>
+  <a href="#riscos">Riscos</a>
+  <a href="#direcoes-futuras">Direções futuras</a>
+</nav>
+
+<main>
+<h1>Explicações Certificadas para um Detector de Intrusão em Defesa: Auditoria Formal de SHAP e LIME</h1>
+<p class="meta">Pierre Dantas &middot; Instituto Militar de Engenharia (IME) &middot; Rascunho de 29 de novembro de 2026</p>
+
+<h2 id="pergunta-de-pesquisa">Pergunta de pesquisa</h2>
+<div class="admonition">
+  <p class="ad-title">Pergunta</p>
+  <p>Com que frequência uma explicação SHAP ou LIME de um classificador pequeno para defesa não é suficiente para a decisão que explica, e qual o tamanho das explicações mínimas verificadas em comparação?</p>
+</div>
+
+<h2 id="motivacao">Motivação</h2>
+<p>SHAP e LIME informam quais atributos mais influenciaram uma decisão. Os dois métodos aproximam o modelo, e nenhum deles garante que os atributos citados bastem para produzir a decisão. Em um detector de intrusão para uma rede militar ou de infraestrutura crítica, um operador que confia em uma explicação errada pode descartar um alerta real ou agir sobre um falso.</p>
+<p>Um solver resolve a questão para um modelo dado. Fixam-se os atributos que a explicação cita, deixam-se os demais variar dentro de seus intervalos válidos, e pergunta-se se a decisão pode mudar. Se pode, a explicação não é suficiente. Se não pode, ela é uma razão suficiente, e a remoção de atributos um a um produz uma razão mínima.</p>
+
+<h2 id="escopo">Escopo</h2>
+<table>
+  <tr><th>Item</th><th>Escolha</th></tr>
+  <tr><td>Conjunto de dados</td><td>UNSW-NB15, conjunto público de intrusão em redes</td></tr>
+  <tr><td>Modelos</td><td>Um ensemble de árvores e uma rede neural pequena</td></tr>
+  <tr><td>Explicadores auditados</td><td>SHAP e LIME, convertidos em subconjuntos de atributos por uma regra top-k</td></tr>
+  <tr><td>Verificação</td><td>Um oráculo SMT ou de verificação de modelos limitada (BMC) para o teste de suficiência</td></tr>
+  <tr><td>Produto</td><td>Um pipeline de código aberto e um artigo</td></tr>
+</table>
+
+<h2 id="metodo">Método</h2>
+<ol>
+  <li><strong>Treinar</strong> os dois modelos no UNSW-NB15 e registrar a acurácia, para que a auditoria incida sobre modelos que funcionam.</li>
+  <li><strong>Explicar</strong> uma amostra de decisões de teste com SHAP e LIME, mantendo os k atributos principais como explicação, para vários valores de k.</li>
+  <li><strong>Verificar a suficiência.</strong> Para cada explicação, perguntar ao solver se alguma atribuição dos atributos restantes, dentro dos intervalos válidos, inverte a decisão.</li>
+  <li><strong>Minimizar.</strong> Quando a explicação é suficiente, remover atributos um a um enquanto ela continuar suficiente. Quando não é, acrescentar atributos até que seja. Os dois caminhos geram uma explicação mínima verificada.</li>
+  <li><strong>Comparar</strong> os dois explicadores com as explicações verificadas.</li>
+</ol>
+<p>Duas escolhas de projeto exigem justificativa escrita no artigo. A primeira é a regra top-k, porque SHAP e LIME produzem pontuações e não subconjuntos. A segunda é o domínio de entrada válido: restrições sobre atributos categóricos e correlacionados impedem que o solver use combinações que nunca ocorrem em tráfego de rede.</p>
+
+<h2 id="metricas">Métricas</h2>
+<ul>
+  <li><strong>Taxa de falha:</strong> a fração das explicações SHAP e LIME que não são suficientes, por modelo e por k.</li>
+  <li><strong>Tamanho:</strong> o número de atributos na explicação mínima verificada, contra o conjunto top-k.</li>
+  <li><strong>Tempo:</strong> segundos de solver por decisão, com o estouro de tempo reportado como resultado separado.</li>
+</ul>
+
+<h2 id="plano-do-ano-1">Plano do ano 1</h2>
+<table>
+  <tr><th>Trimestre</th><th>Atividade</th></tr>
+  <tr><td>1</td><td>Revisão da literatura sobre explicações formais para ensembles de árvores e redes neurais; preparação dos dados e modelos de referência</td></tr>
+  <tr><td>2</td><td>Codificação dos modelos e oráculo de suficiência; primeira auditoria no ensemble de árvores</td></tr>
+  <tr><td>3</td><td>Codificação da rede neural; auditoria completa com resultados de tempo</td></tr>
+  <tr><td>4</td><td>Redação do artigo, publicação da ferramenta e um parágrafo sobre as direções seguintes</td></tr>
+</table>
+
+<h2 id="por-que-qualquer-resultado-e-publicavel">Por que qualquer resultado é publicável</h2>
+<p>Se SHAP e LIME falham com frequência, o artigo informa quanto, em quais atributos e com que k. Se raramente falham, o artigo informa isso, junto com o custo da verificação. Os dois resultados são inéditos para um conjunto de dados de defesa, e os dois servem a quem precisa decidir se confia em uma explicação.</p>
+
+<h2 id="riscos">Riscos</h2>
+<ul>
+  <li><strong>Trabalhos anteriores.</strong> Explicações formais de razão suficiente para ensembles de árvores e redes neurais já existem. A contribuição aqui é a auditoria de SHAP e LIME em um conjunto de dados de defesa, não um novo método de explicação. A revisão da literatura do trimestre 1 confirma ou restringe essa afirmação.</li>
+  <li><strong>Escala.</strong> O tempo do solver cresce com o tamanho do modelo. O plano mantém os modelos pequenos e reporta os estouros de tempo.</li>
+  <li><strong>Definição de falha.</strong> Um revisor pode contestar a regra top-k. O artigo reporta resultados para vários valores de k e indica quais conclusões dependem da regra.</li>
+</ul>
+
+<h2 id="direcoes-futuras">Direções futuras</h2>
+<p>O pipeline nasce preparado para crescer sem recomeçar. Duas direções ficam abertas, sem compromisso. Uma explica elementos de planos, como o motivo de uma tarefa constar em um plano elaborado para uma missão. A outra formula as explicações nos conceitos de uma ontologia de missão e tarefa, de modo que o operador as leia em termos doutrinários. Uma terceira opção verifica se uma explicação certificada em um modelo idealizado continua válida na implementação embarcada.</p>
+
+<hr>
+<footer>
+  <p>Proposta em rascunho. Ainda sem resultados. Atualizado em 29 de novembro de 2026. <a href="#pergunta-de-pesquisa">Voltar para o topo</a></p>
+</footer>
+</main>
+</div>
+</body>
+</html>
