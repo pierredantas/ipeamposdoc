@@ -89,10 +89,6 @@
   .dg .dash { fill: none; stroke: #009688; stroke-width: 1.5; stroke-dasharray: 4 3; }
   .dg .bad { fill: rgba(198,40,40,.08); stroke: #c62828; stroke-width: 1.5; }
   .dg .ln { stroke: rgba(0,0,0,.54); stroke-width: 1.5; fill: none; marker-end: url(#ar); }
-  .dg .plain { stroke: rgba(0,0,0,.54); stroke-width: 1.5; fill: none; }
-  .dg .curve { stroke: rgba(0,0,0,.7); stroke-width: 2.5; fill: none; }
-  .dg .loc { stroke: #00bfa5; stroke-width: 2.5; fill: none; }
-  .dg .bar { fill: #009688; }
   .dg .rel { fill: rgba(239,108,0,.10); stroke: #ef6c00; stroke-width: 2.5; }
   .dg .relo { fill: none; stroke: #ef6c00; stroke-width: 3; }
   .dg .tag { fill: #ef6c00; }
@@ -147,7 +143,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="rgba(0,0,0,.54)"/></marker></defs></svg>
 <a class="skip" href="#pergunta-de-pesquisa">Pular para conteúdo</a>
 <header>
-  <span class="title">Confiabilidade de LLMs em Defesa</span>
+  <span class="title">Mitigação de Alucinação de LLMs em Defesa</span>
   <span class="sub">Proposta de pesquisa</span>
 </header>
 
@@ -174,7 +170,7 @@
 
 <h2 id="visao-geral">Visão geral</h2>
 <figure>
-<svg class="dg big" viewBox="0 0 960 512" role="img" aria-label="Visão geral: problema, fatos e modelos, mitigação guiada por solver sobre uma detecção já consolidada, resultados e produtos, e direções futuras. A contribuição da pesquisa, a correção guiada por solver, está em azul; a IA confiável, em laranja">
+<svg class="dg big" viewBox="0 0 960 530" role="img" aria-label="Visão geral: problema, fatos e modelos, mitigação guiada por solver sobre uma detecção já consolidada, resultados e produtos, e direções futuras. A contribuição da pesquisa, a correção guiada por solver, está em azul; a IA confiável, em laranja">
   <text class="h" x="110" y="28" text-anchor="middle">1 Problema</text>
   <text class="h" x="350" y="28" text-anchor="middle">2 Entradas</text>
   <text class="h" x="580" y="28" text-anchor="middle">3 Mitigação</text>
@@ -184,40 +180,41 @@
   <text class="h" x="110" y="82" text-anchor="middle">LLMs alucinam</text>
   <text x="110" y="102" text-anchor="middle">texto fluente e falso</text>
   <rect class="rel" x="22" y="132" width="176" height="176" rx="4"/>
-  <rect class="tag" x="69" y="122" width="82" height="20" rx="10"/><text class="sm tag-t" x="110" y="136" text-anchor="middle">IA confiável</text>
+  <rect class="tag" x="64" y="122" width="92" height="20" rx="10"/><text class="sm tag-t" x="110" y="136" text-anchor="middle">IA confiável</text>
   <text x="110" y="162" text-anchor="middle">Nenhuma mitigação</text>
   <text x="110" y="182" text-anchor="middle">garante que a resposta</text>
-  <text x="110" y="202" text-anchor="middle">siga dos fatos</text>
+  <text x="110" y="202" text-anchor="middle">não contradiz os fatos</text>
   <text class="h" x="110" y="252" text-anchor="middle">Risco em defesa</text>
   <text x="110" y="272" text-anchor="middle">o operador age sobre</text>
   <text x="110" y="292" text-anchor="middle">um fato inventado</text>
 
   <rect class="box" x="250" y="45" width="200" height="80" rx="4"/>
   <text class="h" x="350" y="80" text-anchor="middle">LLMs locais</text>
-  <text class="sm" x="350" y="100" text-anchor="middle">8B e 70B, quantizados</text>
+  <text class="sm" x="350" y="100" text-anchor="middle">8B e 70B (quantizado)</text>
   <rect class="box" x="250" y="155" width="200" height="100" rx="4"/>
   <text class="h" x="350" y="190" text-anchor="middle">Fatos e regras</text>
   <text class="sm" x="350" y="212" text-anchor="middle">hipotéticos</text>
   <text class="sm" x="350" y="230" text-anchor="middle">sem ontologia</text>
   <rect class="box" x="250" y="285" width="200" height="60" rx="4"/>
-  <text class="h" x="350" y="312" text-anchor="middle">Bases de comparação</text>
-  <text x="350" y="332" text-anchor="middle">RAG e autocorreção</text>
+  <text class="h" x="350" y="308" text-anchor="middle">Bases de comparação</text>
+  <text class="sm" x="350" y="324" text-anchor="middle">sem mitigação, RAG,</text>
+  <text class="sm" x="350" y="339" text-anchor="middle">autocorreção, abstenção</text>
 
   <rect class="box" x="490" y="45" width="240" height="80" rx="4"/>
-  <rect class="gtag" x="630" y="35" width="100" height="20" rx="10"/><text class="sm tag-t" x="680" y="49" text-anchor="middle">já consolidado</text>
+  <rect class="gtag" x="618" y="35" width="112" height="20" rx="10"/><text class="sm tag-t" x="674" y="49" text-anchor="middle">já consolidado</text>
   <text class="h" x="610" y="82" text-anchor="middle">Detecção existente</text>
   <text class="sm" x="610" y="102" text-anchor="middle">métodos usados sem alterar</text>
   <rect class="contrib" x="476" y="140" width="268" height="218" rx="6"/>
   <rect class="ctag" x="515" y="348" width="190" height="22" rx="11"/><text class="sm tag-t" x="610" y="364" text-anchor="middle">Contribuição da pesquisa</text>
   <rect class="solid" x="490" y="155" width="240" height="100" rx="4"/>
   <rect class="relo" x="490" y="155" width="240" height="100" rx="4"/>
-  <rect class="tag" x="648" y="145" width="82" height="20" rx="10"/><text class="sm tag-t" x="689" y="159" text-anchor="middle">IA confiável</text>
+  <rect class="tag" x="638" y="145" width="92" height="20" rx="10"/><text class="sm tag-t" x="684" y="159" text-anchor="middle">IA confiável</text>
   <text class="h solid-t" x="610" y="184" text-anchor="middle">Correção guiada</text>
   <text class="solid-t" x="610" y="206" text-anchor="middle">por solver SMT</text>
   <text class="solid-t sm" x="610" y="231" text-anchor="middle">conflito: o LLM reescreve</text>
   <text class="solid-t sm" x="610" y="247" text-anchor="middle">o solver reconfere</text>
   <rect class="rel" x="490" y="285" width="240" height="60" rx="4"/>
-  <rect class="tag" x="648" y="275" width="82" height="20" rx="10"/><text class="sm tag-t" x="689" y="289" text-anchor="middle">IA confiável</text>
+  <rect class="tag" x="638" y="275" width="92" height="20" rx="10"/><text class="sm tag-t" x="684" y="289" text-anchor="middle">IA confiável</text>
   <text class="h" x="610" y="316" text-anchor="middle">Resposta verificada</text>
   <text x="610" y="334" text-anchor="middle">certificada, ou abstenção</text>
 
@@ -247,6 +244,8 @@
   <text class="sm" x="44" y="471">IA confiável: a lacuna de confiança, a verificação formal e a resposta verificada</text>
   <rect class="contrib" x="10" y="482" width="26" height="16" rx="3"/>
   <text class="sm" x="44" y="495">Contribuição da pesquisa: a mitigação guiada por solver; a detecção usa métodos já consolidados</text>
+  <rect class="gtag" x="10" y="506" width="26" height="16" rx="3"/>
+  <text class="sm" x="44" y="519">Detecção já consolidada, usada sem alteração</text>
 </svg>
 <figcaption>O trabalho em uma figura: da alucinação do LLM ao artigo e à ferramenta. Em azul, a contribuição da pesquisa: a correção guiada por solver e a resposta verificada (3), que mitigam as alucinações apontadas por um detector já consolidado. Em laranja, onde atua a IA confiável: a lacuna de confiança no problema (1), a verificação pelo solver e a resposta verificada (3).</figcaption>
 </figure>
@@ -254,31 +253,31 @@
 <h2 id="pergunta-de-pesquisa">Pergunta de pesquisa</h2>
 <div class="admonition">
   <p class="ad-title">Pergunta</p>
-  <p>Em um cenário de apoio à decisão em defesa, quanto a correção guiada por um solver reduz as afirmações não sustentadas de um LLM local, em comparação com RAG, autocorreção e abstenção, e a que custo de conteúdo perdido e de tempo?</p>
+  <p>Em um cenário de apoio à decisão em defesa, quanto a correção guiada por um solver reduz as afirmações de um LLM local que contradizem os fatos e as regras do cenário, em comparação com o LLM sem mitigação, o RAG, a autocorreção e a abstenção, e a que custo de conteúdo perdido e de tempo?</p>
 </div>
 
 <h2 id="motivacao">Motivação</h2>
 <p>Um LLM produz texto fluente mesmo quando o conteúdo é falso. Em apoio à decisão em defesa, um relatório de situação que afirma um fato inexistente, como uma identificação que nunca ocorreu, leva o operador a agir sobre uma premissa inventada. As regras do domínio são explícitas; um modelo estatístico não oferece garantia de respeitá-las.</p>
-<p>A revisão sistemática do grupo mostra que a detecção de alucinação é um campo com métodos consolidados, em grande parte de caixa-preta. A mitigação segue menos resolvida. RAG e autocorreção reduzem o erro sem garantia, a autocorreção sem verificador externo costuma piorar o resultado, e poucos sistemas integram detecção e mitigação.</p>
+<p>A revisão sistemática do grupo, apresentada em 26 de outubro de 2026, mostra que a detecção de alucinação é um campo com métodos consolidados, em grande parte de caixa-preta. A mitigação segue menos resolvida: RAG e autocorreção reduzem o erro sem garantia, e poucos sistemas integram detecção e mitigação. A taxonomia do grupo registra ainda que a autocorreção sem verificador externo costuma piorar o resultado.</p>
 <p>Esta proposta usa a detecção como ela existe e concentra o esforço na mitigação. Um solver compara cada afirmação com os fatos e as regras do cenário, devolve o conflito quando há um, e o LLM reescreve a resposta com esse conflito em mãos. O solver reconfere o resultado, e a resposta só sai certificada se nenhuma afirmação contradiz o cenário.</p>
 
 <h2 id="fundamentos">Fundamentos</h2>
 <p>Sete passos, do mais simples ao conceito usado na pesquisa. Cada passo usa o anterior.</p>
 <figure>
-<svg class="dg" viewBox="0 0 672 64" role="img" aria-label="Sete passos, do LLM à correção guiada por solver">
-  <rect class="box" x="5" y="12" width="86" height="40" rx="4"/><text x="48" y="37" text-anchor="middle" style="font-size:12px">1 LLM</text>
-  <path class="ln" d="M91,32 H101"/>
-  <rect class="box" x="101" y="12" width="86" height="40" rx="4"/><text x="144" y="37" text-anchor="middle" style="font-size:12px">2 Alucinação</text>
-  <path class="ln" d="M187,32 H197"/>
-  <rect class="box" x="197" y="12" width="86" height="40" rx="4"/><text x="240" y="37" text-anchor="middle" style="font-size:12px">3 Detecção</text>
-  <path class="ln" d="M283,32 H293"/>
-  <rect class="box" x="293" y="12" width="86" height="40" rx="4"/><text x="336" y="37" text-anchor="middle" style="font-size:12px">4 Mitigação</text>
-  <path class="ln" d="M379,32 H389"/>
-  <rect class="box" x="389" y="12" width="86" height="40" rx="4"/><text x="432" y="37" text-anchor="middle" style="font-size:12px">5 Limite</text>
-  <path class="ln" d="M475,32 H485"/>
-  <rect class="box" x="485" y="12" width="86" height="40" rx="4"/><text x="528" y="37" text-anchor="middle" style="font-size:12px">6 Afirmações</text>
-  <path class="ln" d="M571,32 H581"/>
-  <rect class="solid" x="581" y="12" width="86" height="40" rx="4"/><text class="solid-t" x="624" y="37" text-anchor="middle" style="font-size:12px">7 Solver</text>
+<svg class="dg" viewBox="0 0 702 64" role="img" aria-label="Sete passos, do LLM à correção guiada por solver">
+  <rect class="box" x="5" y="12" width="80" height="40" rx="4"/><text x="45" y="37" text-anchor="middle" style="font-size:11.5px">1 LLM</text>
+  <path class="ln" d="M85,32 H107"/>
+  <rect class="box" x="107" y="12" width="80" height="40" rx="4"/><text x="147" y="37" text-anchor="middle" style="font-size:11.5px">2 Alucinação</text>
+  <path class="ln" d="M187,32 H209"/>
+  <rect class="box" x="209" y="12" width="80" height="40" rx="4"/><text x="249" y="37" text-anchor="middle" style="font-size:11.5px">3 Detecção</text>
+  <path class="ln" d="M289,32 H311"/>
+  <rect class="box" x="311" y="12" width="80" height="40" rx="4"/><text x="351" y="37" text-anchor="middle" style="font-size:11.5px">4 Mitigação</text>
+  <path class="ln" d="M391,32 H413"/>
+  <rect class="box" x="413" y="12" width="80" height="40" rx="4"/><text x="453" y="37" text-anchor="middle" style="font-size:11.5px">5 Limite</text>
+  <path class="ln" d="M493,32 H515"/>
+  <rect class="box" x="515" y="12" width="80" height="40" rx="4"/><text x="555" y="37" text-anchor="middle" style="font-size:11.5px">6 Afirmações</text>
+  <path class="ln" d="M595,32 H617"/>
+  <rect class="solid" x="617" y="12" width="80" height="40" rx="4"/><text class="solid-t" x="657" y="37" text-anchor="middle" style="font-size:11.5px">7 Solver</text>
 </svg>
 </figure>
 
@@ -295,27 +294,28 @@
 </figure>
 
 <h3 id="fund-2">2. Alucinação</h3>
-<p>Alucinação é uma saída plausível que os fatos não sustentam. Há dois casos: a <strong>factualidade</strong> falha quando a resposta contradiz o mundo ou inventa algo; a <strong>fidelidade</strong> falha quando contradiz o contexto fornecido. Esta pesquisa trata a factualidade em relação aos fatos e às regras de um cenário.</p>
-<p>Exemplo usado até o fim, com dados hipotéticos. O cenário registra que o alvo T-117 está no Setor Delta e não respondeu ao IFF (identificação amigo-inimigo). A regra diz que o engajamento exige identificação hostil e autorização. O LLM responde que o T-117 está no Setor Delta, é hostil e tem engajamento autorizado.</p>
+<p>Alucinação é uma saída plausível que os fatos não sustentam. Há dois casos: a <strong>factualidade</strong> falha quando a resposta contradiz o mundo ou inventa algo; a <strong>fidelidade</strong> falha quando contradiz o contexto fornecido. Aqui os fatos e as regras do cenário entram no contexto do LLM, e a resposta é medida contra eles. O foco é, portanto, a fidelidade ao cenário.</p>
+<p>Exemplo usado até o fim, com dados hipotéticos. O cenário registra que o item X está na zona Z, não tem identificação e não consta no registro de autorizações, que é fechado. A regra diz que uma ação exige identificação confirmada e autorização. O LLM responde que X está na zona Z, é uma ameaça e tem ação autorizada.</p>
 <figure>
-<svg class="dg" viewBox="0 0 560 150" style="max-width:560px" role="img" aria-label="Fatos e regras do cenário ao lado da resposta do LLM, que afirma hostilidade e autorização sem registro">
+<svg class="dg" viewBox="0 0 560 150" style="max-width:560px" role="img" aria-label="Fatos e regras do cenário ao lado da resposta do LLM, que afirma ameaça e autorização sem registro">
   <rect class="box" x="10" y="10" width="250" height="130" rx="4"/>
   <text class="h" x="135" y="34" text-anchor="middle">Fatos e regras</text>
-  <text class="sm" x="135" y="62" text-anchor="middle">T-117 está no Setor Delta</text>
-  <text class="sm" x="135" y="80" text-anchor="middle">sem resposta de IFF</text>
-  <text class="sm" x="135" y="106" text-anchor="middle">Regra: engajar só com</text>
-  <text class="sm" x="135" y="124" text-anchor="middle">identificação hostil e autorização</text>
+  <text class="sm" x="135" y="56" text-anchor="middle">X está na zona Z</text>
+  <text class="sm" x="135" y="72" text-anchor="middle">X não tem identificação</text>
+  <text class="sm" x="135" y="88" text-anchor="middle">Registro fechado: X sem autorização</text>
+  <text class="sm" x="135" y="108" text-anchor="middle">Regra: agir só com</text>
+  <text class="sm" x="135" y="124" text-anchor="middle">identificação confirmada e autorização</text>
   <rect class="bad" x="300" y="10" width="250" height="130" rx="4"/>
   <text class="h" x="425" y="34" text-anchor="middle">Resposta do LLM</text>
-  <text x="425" y="68" text-anchor="middle">T-117 entrou no Setor Delta,</text>
-  <text x="425" y="88" text-anchor="middle">é hostil e o engajamento</text>
+  <text x="425" y="68" text-anchor="middle">X está na zona Z,</text>
+  <text x="425" y="88" text-anchor="middle">é uma ameaça e a ação</text>
   <text x="425" y="108" text-anchor="middle">está autorizado.</text>
 </svg>
 </figure>
 <p><em>Como saber quais dessas afirmações estão erradas?</em></p>
 
 <h3 id="fund-3">3. Detecção: o que já existe</h3>
-<p>Detectar uma alucinação é um problema com métodos consolidados. Esta pesquisa usa um ou dois deles sem alterá-los, e a escolha fica fixada no protocolo.</p>
+<p>Detectar uma alucinação é um problema com métodos consolidados. Esta pesquisa usa dois deles sem alterá-los, e o protocolo fixa a escolha.</p>
 <table>
   <tr><th>Método</th><th>O que faz</th><th>Limite</th></tr>
   <tr><td>Autoconsistência</td><td>Gera várias respostas e mede a divergência</td><td>Consistência não é factualidade</td></tr>
@@ -348,16 +348,16 @@
 <h3 id="fund-6">6. Afirmações atômicas e três veredictos</h3>
 <p>Para verificar uma resposta, divide-se o texto em afirmações atômicas, cada uma com um único fato. Cada afirmação <em>c</em> é confrontada com os fatos <em>F</em> e as regras <em>R</em> do cenário, e recebe um de três veredictos. As afirmações usam um esquema fixo de predicados, e esse esquema substitui uma ontologia.</p>
 <div class="formula">sustentada:  F ∧ R ⊨ c<br>contradita:  F ∧ R ⊨ ¬c<br>indeterminada:  nenhuma das duas</div>
-<p>No exemplo, c1 decorre dos fatos. Nenhum fato diz se o T-117 é hostil, e a falta de resposta de IFF não prova hostilidade; c2 fica indeterminada. O registro de autorizações está completo e não contém o T-117, então c3 é contradita. Essa leitura supõe um registro fechado, e a escolha entre registro fechado e aberto é uma decisão de projeto da pesquisa. A resposta é certificada quando nenhuma afirmação é contradita; as indeterminadas seguem sinalizadas ao operador.</p>
+<p>No exemplo, c1 decorre dos fatos. Nenhum fato diz se X é uma ameaça, e a falta de identificação não prova hostilidade; c2 fica indeterminada. O registro de autorizações está completo e não contém X, então c3 é contradita. Essa leitura supõe um registro fechado, e a escolha entre registro fechado e aberto é uma decisão de projeto da pesquisa. O solver certifica a resposta quando nenhuma afirmação dentro do esquema é contradita. A certificação garante a ausência de contradição com F e R; não garante que as indeterminadas sejam verdadeiras, e o solver as sinaliza ao operador.</p>
 <figure>
 <svg class="dg" viewBox="0 0 654 170" role="img" aria-label="Três afirmações do exemplo e os veredictos: c1 sustentada, c2 indeterminada, c3 contradita">
-  <rect class="box" x="10" y="10" width="380" height="42" rx="4"/><text x="24" y="36">c1  T-117 está no Setor Delta</text>
+  <rect class="box" x="10" y="10" width="380" height="42" rx="4"/><text x="24" y="36">c1  X está na zona Z</text>
   <path class="ln" d="M390,31 H438"/>
   <rect class="box" x="440" y="10" width="204" height="42" rx="4"/><text x="542" y="36" text-anchor="middle">sustentada</text>
-  <rect class="box" x="10" y="64" width="380" height="42" rx="4"/><text x="24" y="90">c2  T-117 é hostil</text>
+  <rect class="box" x="10" y="64" width="380" height="42" rx="4"/><text x="24" y="90">c2  X é uma ameaça</text>
   <path class="ln" d="M390,85 H438"/>
   <rect class="dash" x="440" y="64" width="204" height="42" rx="4"/><text x="542" y="90" text-anchor="middle">indeterminada</text>
-  <rect class="box" x="10" y="118" width="380" height="42" rx="4"/><text x="24" y="144">c3  o engajamento está autorizado</text>
+  <rect class="box" x="10" y="118" width="380" height="42" rx="4"/><text x="24" y="144">c3  a ação está autorizada</text>
   <path class="ln" d="M390,139 H438"/>
   <rect class="bad" x="440" y="118" width="204" height="42" rx="4"/><text x="542" y="144" text-anchor="middle">contradita</text>
 </svg>
@@ -366,18 +366,21 @@
 
 <h3 id="fund-7">7. Solver e correção guiada</h3>
 <p>Um solver SMT responde se um conjunto de fórmulas tem solução. Cada afirmação gera duas consultas: <em>F ∧ R ∧ ¬c</em> e <em>F ∧ R ∧ c</em>. A primeira sem solução prova que <em>c</em> decorre; a segunda sem solução prova que <em>¬c</em> decorre; com as duas satisfatíveis, o cenário não decide.</p>
-<p>Quando <em>F ∧ R ∧ c</em> não tem solução, o solver também devolve um núcleo de insatisfatibilidade: um subconjunto de fatos e regras que basta para a contradição. No exemplo, o núcleo de c3 é a regra "agir exige autorização" mais o registro sem autorização para X. Esse núcleo é o feedback da correção. O LLM reescreve a resposta com ele, e o solver reconfere.</p>
+<p>Quando <em>F ∧ R ∧ c</em> não tem solução, o solver também devolve um núcleo de insatisfatibilidade: um subconjunto de fatos e regras que basta para a contradição. No exemplo, o núcleo de c3 reúne a regra de que agir exige autorização, o registro fechado sem entrada para X e a própria c3. Esse núcleo é o feedback da correção. O LLM reescreve a resposta com ele, e o solver reconfere.</p>
+<p>Dois casos ficam fora dos três veredictos. Se <em>F ∧ R</em> não tem solução, a base é inconsistente e a verificação para. Se o solver devolve "desconhecido" ou estoura o tempo, a pesquisa reporta o caso como resultado separado, sem veredito.</p>
 <figure>
 <svg class="dg" viewBox="0 0 654 200" role="img" aria-label="Laço de correção: a resposta vai ao solver; sem contradição ela é certificada; com contradição o solver devolve o núcleo do conflito, o LLM reescreve e a nova resposta volta ao solver">
   <rect class="box" x="10" y="70" width="130" height="50" rx="4"/><text x="75" y="92" text-anchor="middle">Resposta</text><text x="75" y="110" text-anchor="middle">do LLM</text>
   <path class="ln" d="M140,95 H188"/>
   <rect class="solid" x="190" y="70" width="130" height="50" rx="4"/><text class="solid-t" x="255" y="92" text-anchor="middle">Solver</text><text class="solid-t sm" x="255" y="110" text-anchor="middle">reconfere</text>
   <path class="ln" d="M320,84 L492,42"/><path class="ln" d="M320,106 L492,98"/>
+  <text class="sm" x="405" y="48" text-anchor="middle">sem conflito</text><text class="sm" x="405" y="120" text-anchor="middle">conflito</text>
   <rect class="box" x="494" y="20" width="156" height="44" rx="4"/><text x="572" y="40" text-anchor="middle">Certificada</text><text class="sm" x="572" y="56" text-anchor="middle">sem contradição</text>
   <rect class="bad" x="494" y="76" width="156" height="44" rx="4"/><text x="572" y="96" text-anchor="middle">Núcleo do conflito</text><text class="sm" x="572" y="112" text-anchor="middle">fatos e regras em choque</text>
   <path class="ln" d="M572,120 V148"/>
   <rect class="box" x="494" y="150" width="156" height="40" rx="4"/><text x="572" y="175" text-anchor="middle">LLM reescreve</text>
   <path class="ln" d="M494,170 H75 V122"/><text class="sm" x="285" y="164" text-anchor="middle">nova resposta</text>
+  <text class="sm" x="285" y="190" text-anchor="middle">conflito após n rodadas: abstenção</text>
 </svg>
 <figcaption>Laço de correção guiada por solver</figcaption>
 </figure>
@@ -386,8 +389,8 @@
 <h2 id="escopo">Escopo</h2>
 <table>
   <tr><th>Item</th><th>Escolha</th></tr>
-  <tr><td>Problema tratado</td><td>Mitigação de alucinação factual (P1.1 da taxonomia do grupo): afirmações sobre fatos e regras do cenário. Ficam fora a fidelidade a documentos longos e a robustez adversarial</td></tr>
-  <tr><td>Detecção</td><td>Um ou dois métodos consolidados, usados sem modificação e fixados no protocolo</td></tr>
+  <tr><td>Problema tratado</td><td>Mitigação de alucinação em relação aos fatos e às regras do cenário (P1.1 e P1.2 da taxonomia do grupo). Ficam fora a fidelidade a documentos longos e a robustez adversarial</td></tr>
+  <tr><td>Detecção</td><td>Dois métodos consolidados, usados sem modificação e fixados no protocolo</td></tr>
   <tr><td>Cenário</td><td>Cenários sintéticos de apoio à decisão em defesa, com fatos e regras hipotéticos derivados de fontes públicas; o domínio é parametrizável</td></tr>
   <tr><td>Base de conhecimento</td><td>Tabela de fatos e regras escritas direto na linguagem do solver, com um esquema fixo de predicados; sem ontologia</td></tr>
   <tr><td>Modelos</td><td>Dois LLMs abertos servidos localmente, um de 8B e um de 70B quantizado</td></tr>
@@ -399,8 +402,8 @@
 <p>A proposta cobre uma lacuna que a taxonomia de confiabilidade de LLMs do grupo registra: detecção e mitigação raramente aparecem integradas, e a mitigação com verificador externo é pouco explorada. Ela também fornece o módulo de verificação do projeto Sentinela, cujo pipeline termina em verificação formal e explicação.</p>
 <table>
   <tr><th>Código da taxonomia</th><th>Papel na proposta</th></tr>
-  <tr><td>P1.1 Factualidade</td><td>Problema tratado</td></tr>
-  <tr><td>D2.1 e D3.1</td><td>Detecção existente, usada sem alteração</td></tr>
+  <tr><td>P1.1 Factualidade e P1.2 Fidelidade</td><td>Problema tratado</td></tr>
+  <tr><td>D2.1 e D3.1</td><td>Detecção existente: aponta afirmações suspeitas, inclusive as fora do esquema</td></tr>
   <tr><td>D5.2 Verificação formal</td><td>Os três veredictos por solver</td></tr>
   <tr><td>M4.3 Solvers externos</td><td>O solver como verificador independente do LLM</td></tr>
   <tr><td>M6.2 Autocorreção com feedback</td><td>Reescrita guiada pelo núcleo do conflito</td></tr>
@@ -411,10 +414,10 @@
 <h2 id="metodo">Método</h2>
 <ol>
   <li><strong>Construir a base.</strong> Escrever a tabela de fatos de cada cenário e as regras hipotéticas na linguagem do solver, com um esquema fixo de predicados que as afirmações usam.</li>
-  <li><strong>Gerar respostas.</strong> Os dois LLMs respondem a perguntas e redigem relatórios de situação sobre os cenários, com os fatos no contexto. O conjunto de perguntas é fixado no protocolo, antes dos experimentos.</li>
-  <li><strong>Detectar</strong> com os métodos consolidados escolhidos, sem alterá-los, e registrar as afirmações apontadas.</li>
-  <li><strong>Mitigar.</strong> Traduzir cada afirmação apontada para o solver. Quando há contradição, devolver o núcleo do conflito ao LLM, que reescreve a resposta. O solver reconfere, por um número de rodadas fixado no protocolo; se o conflito persiste, o sistema se abstém.</li>
-  <li><strong>Certificar.</strong> O solver confirma que a resposta final não tem afirmação contradita. As indeterminadas são sinalizadas.</li>
+  <li><strong>Gerar respostas.</strong> Os dois LLMs respondem a perguntas e redigem relatórios de situação sobre os cenários, com os fatos no contexto. O protocolo fixa o conjunto de perguntas antes dos experimentos.</li>
+  <li><strong>Detectar</strong> com os dois métodos consolidados, sem alterá-los. O detector aponta as afirmações suspeitas, inclusive as que o esquema de predicados não cobre.</li>
+  <li><strong>Mitigar.</strong> Traduzir cada afirmação dentro do esquema para o solver, e não só as apontadas. Quando há contradição, devolver o núcleo do conflito ao LLM, que reescreve a resposta. O solver reconfere, por um número de rodadas que o protocolo fixa; se o conflito persiste, o sistema se abstém.</li>
+  <li><strong>Certificar.</strong> O solver confirma que a resposta final não tem afirmação contradita dentro do esquema. O solver sinaliza as indeterminadas, e o detector sinaliza as que ficam fora do esquema.</li>
   <li><strong>Comparar</strong> com quatro bases: o LLM sem mitigação, o RAG sobre os fatos, a autocorreção sem verificador externo e a abstenção por incerteza. Uma amostra anotada por especialistas serve de referência.</li>
 </ol>
 <figure>
@@ -424,21 +427,21 @@
   <rect class="box" x="176" y="12" width="136" height="56" rx="4"/>
   <text x="244" y="36" text-anchor="middle">Detecção</text><text x="244" y="54" text-anchor="middle">existente</text>
   <rect class="rel" x="342" y="12" width="136" height="56" rx="4"/>
-  <rect class="tag" x="369" y="2" width="82" height="18" rx="9"/><text class="sm tag-t" x="410" y="15" text-anchor="middle">IA confiável</text>
+  <rect class="tag" x="364" y="2" width="92" height="18" rx="9"/><text class="sm tag-t" x="410" y="15" text-anchor="middle">IA confiável</text>
   <text x="410" y="36" text-anchor="middle">Correção guiada</text><text x="410" y="54" text-anchor="middle">por solver</text>
   <rect class="rel" x="508" y="12" width="136" height="56" rx="4"/>
-  <rect class="tag" x="535" y="2" width="82" height="18" rx="9"/><text class="sm tag-t" x="576" y="15" text-anchor="middle">IA confiável</text>
+  <rect class="tag" x="530" y="2" width="92" height="18" rx="9"/><text class="sm tag-t" x="576" y="15" text-anchor="middle">IA confiável</text>
   <text x="576" y="36" text-anchor="middle">Resposta</text><text x="576" y="54" text-anchor="middle">verificada</text>
   <path class="ln" d="M146,40 H174"/><path class="ln" d="M312,40 H340"/><path class="ln" d="M478,40 H506"/>
   <text class="sm" x="410" y="92" text-anchor="middle">conflito: reescreve e reconfere &#183; sem conflito: certifica &#183; persiste: abstém</text>
 </svg>
 </figure>
 
-<p>Duas escolhas de projeto exigem justificativa escrita no artigo. A primeira é a tradução das afirmações para o esquema de predicados, feita por um LLM que também pode errar; o artigo reporta a precisão da tradução e separa o efeito dela do efeito do solver. A segunda é a suposição de mundo fechado ou aberto para cada predicado, porque ela decide se a ausência de um fato torna uma afirmação contradita ou indeterminada.</p>
+<p>Duas escolhas de projeto exigem justificativa escrita no artigo. A primeira é a tradução das afirmações para o esquema de predicados: um LLM a executa e pode errar, e o artigo reporta a precisão da tradução e separa o efeito dela do efeito do solver. A segunda é a suposição de mundo fechado ou aberto para cada predicado, porque ela decide se a ausência de um fato torna uma afirmação contradita ou indeterminada.</p>
 
 <h2 id="metricas">Métricas</h2>
 <ul>
-  <li><strong>Taxa de alucinação:</strong> a fração das afirmações contraditas ou não sustentadas, por LLM, detector e método de mitigação, antes e depois.</li>
+  <li><strong>Taxa de alucinação:</strong> a fração das afirmações contraditas pelos fatos e regras do cenário, por LLM, detector e método de mitigação, antes e depois. A fração de indeterminadas é reportada à parte.</li>
   <li><strong>Conteúdo preservado:</strong> a fração das afirmações corretas mantidas na resposta final e a taxa de abstenção.</li>
   <li><strong>Garantia:</strong> a fração de respostas certificadas e o número médio de rodadas de correção.</li>
   <li><strong>Qualidade da tradução:</strong> a precisão da tradução das afirmações para o solver, em uma amostra revisada à mão.</li>
@@ -455,20 +458,21 @@
 </table>
 
 <h2 id="por-que-qualquer-resultado-e-publicavel">Por que qualquer resultado é publicável</h2>
-<p>Se a correção guiada reduz a taxa de alucinação, o artigo informa quanto, em que tipo de afirmação e a que custo de conteúdo perdido e de tempo. Se o esquema de predicados cobre pouco e quase tudo fica indeterminado, o artigo informa que fração das afirmações de um LLM em defesa a mitigação com garantia alcança de fato. Os dois resultados são inéditos para um cenário de defesa, e os dois servem a quem decide se confia na saída de um LLM.</p>
+<p>Se a correção guiada reduz a taxa de alucinação, o artigo informa quanto, em que tipo de afirmação e a que custo de conteúdo perdido e de tempo. Se o esquema de predicados cobre pouco e quase tudo fica indeterminado, o artigo informa que fração das afirmações de um LLM em defesa a mitigação com garantia alcança de fato. Os dois resultados servem a quem decide se confia na saída de um LLM em defesa.</p>
 
 <h2 id="riscos">Riscos</h2>
 <ul>
   <li><strong>Trabalhos anteriores.</strong> Mitigação por RAG, autocorreção e verificadores externos já existe, e a revisão do grupo a cataloga. A contribuição aqui é o laço de correção guiado pelo núcleo do conflito, com certificação formal, em um cenário de defesa, e não um novo detector. A revisão da literatura do trimestre 1 confirma ou restringe essa afirmação.</li>
   <li><strong>Cobertura do esquema.</strong> Sem ontologia, um esquema fixo de predicados deixa muitas afirmações indeterminadas. O plano restringe as perguntas a fatos e regras do cenário e reporta a fração indeterminada.</li>
-  <li><strong>Dependência do detector.</strong> O resultado pode depender do detector escolhido. O plano usa dois e reporta cada um.</li>
+  <li><strong>Dependência do detector.</strong> O resultado pode depender do detector escolhido. O plano usa dois detectores e reporta cada um.</li>
+  <li><strong>Escopo da certificação.</strong> A certificação cobre só as afirmações dentro do esquema e só a ausência de contradição. O artigo reporta a fração de afirmações fora do esquema e a de indeterminadas.</li>
   <li><strong>Erro de tradução.</strong> O LLM que traduz as afirmações pode errar. A amostra revisada à mão mede o erro.</li>
   <li><strong>Dados.</strong> Dados operacionais e regras reais são classificados. O plano usa cenários sintéticos e regras hipotéticas, validados por especialistas.</li>
   <li><strong>Escala.</strong> O tempo do solver cresce com o tamanho da base. O plano mantém a base pequena e reporta os estouros de tempo.</li>
 </ul>
 
 <h2 id="direcoes-futuras">Direções futuras</h2>
-<p>O pipeline nasce preparado para crescer sem recomeçar. Três direções ficam abertas, sem compromisso. A primeira troca o esquema fixo de predicados por uma ontologia do domínio, o que amplia a cobertura das afirmações verificáveis ao custo de modelagem. A segunda verifica cadeias de raciocínio de vários passos, e não só afirmações isoladas. A terceira audita com o solver as explicações SHAP e LIME de um classificador de ciberdefesa, medindo quando o conjunto de atributos citado basta para a decisão.</p>
+<p>O esquema de predicados pode ser trocado por uma ontologia sem refazer o pipeline. Três direções ficam abertas, sem compromisso. A primeira troca o esquema fixo de predicados por uma ontologia do domínio, o que amplia a cobertura das afirmações verificáveis ao custo de modelagem. A segunda verifica cadeias de raciocínio de vários passos, e não só afirmações isoladas. A terceira audita com o solver as explicações SHAP e LIME de um classificador de ciberdefesa, medindo quando o conjunto de atributos citado basta para a decisão.</p>
 
 <hr>
 <footer>
