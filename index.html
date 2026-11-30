@@ -231,7 +231,7 @@
 
   <path class="ln" d="M210,195 H248"/>
   <path class="ln" d="M450,85 H488"/><path class="ln" d="M450,205 H488"/>
-  <path class="ln" d="M610,125 V153"/><path class="ln" d="M610,255 V283"/>
+  <path class="ln" d="M450,112 H466 V178 H488"/><path class="ln" d="M610,125 V153"/><path class="ln" d="M610,255 V283"/>
   <path class="ln" d="M730,300 H750 V170 H768"/><path class="ln" d="M730,315 H768" style="stroke-dasharray:0"/>
 
   <rect class="dash" x="10" y="375" width="940" height="66" rx="4"/>
@@ -247,7 +247,7 @@
   <rect class="gtag" x="10" y="506" width="26" height="16" rx="3"/>
   <text class="sm" x="44" y="519">Detecção já consolidada, usada sem alteração</text>
 </svg>
-<figcaption>O trabalho em uma figura: da alucinação do LLM ao artigo e à ferramenta. Em azul, a contribuição da pesquisa: a correção guiada por solver e a resposta verificada (3), que mitigam as alucinações apontadas por um detector já consolidado. Em laranja, onde atua a IA confiável: a lacuna de confiança no problema (1), a verificação pelo solver e a resposta verificada (3).</figcaption>
+<figcaption>O trabalho em uma figura: da alucinação do LLM ao artigo e à ferramenta. Em azul, a contribuição da pesquisa: a correção guiada por solver e a resposta verificada (3). O solver confere todas as afirmações dentro do esquema, e o detector já consolidado aponta as suspeitas, inclusive as fora do esquema. Em laranja, onde atua a IA confiável: a lacuna de confiança no problema (1), a verificação pelo solver e a resposta verificada (3).</figcaption>
 </figure>
 
 <h2 id="pergunta-de-pesquisa">Pergunta de pesquisa</h2>
@@ -258,8 +258,8 @@
 
 <h2 id="motivacao">Motivação</h2>
 <p>Um LLM produz texto fluente mesmo quando o conteúdo é falso. Em apoio à decisão em defesa, um relatório de situação que afirma um fato inexistente, como uma identificação que nunca ocorreu, leva o operador a agir sobre uma premissa inventada. As regras do domínio são explícitas; um modelo estatístico não oferece garantia de respeitá-las.</p>
-<p>A revisão sistemática do grupo, apresentada em 26 de outubro de 2026, mostra que a detecção de alucinação é um campo com métodos consolidados, em grande parte de caixa-preta. A mitigação segue menos resolvida: RAG e autocorreção reduzem o erro sem garantia, e poucos sistemas integram detecção e mitigação. A taxonomia do grupo registra ainda que a autocorreção sem verificador externo costuma piorar o resultado.</p>
-<p>Esta proposta usa a detecção como ela existe e concentra o esforço na mitigação. Um solver compara cada afirmação com os fatos e as regras do cenário, devolve o conflito quando há um, e o LLM reescreve a resposta com esse conflito em mãos. O solver reconfere o resultado, e a resposta só sai certificada se nenhuma afirmação contradiz o cenário.</p>
+<p>A revisão sistemática do grupo, apresentada em 26 de outubro de 2026, mostra que a detecção de alucinação é um campo com métodos consolidados, em grande parte de caixa-preta. A mitigação segue menos resolvida: RAG e autocorreção reduzem o erro sem garantia, e poucos sistemas integram detecção e mitigação. A taxonomia do grupo registra ainda que a autocorreção sem verificador externo pode piorar o resultado.</p>
+<p>Esta proposta usa a detecção como ela existe e concentra o esforço na mitigação. Um solver compara cada afirmação com os fatos e as regras do cenário, devolve o conflito quando há um, e o LLM reescreve a resposta com esse conflito em mãos. O solver reconfere o resultado, e a resposta só sai certificada se nenhuma afirmação dentro do esquema contradiz o cenário.</p>
 
 <h2 id="fundamentos">Fundamentos</h2>
 <p>Sete passos, do mais simples ao conceito usado na pesquisa. Cada passo usa o anterior.</p>
@@ -294,7 +294,7 @@
 </figure>
 
 <h3 id="fund-2">2. Alucinação</h3>
-<p>Alucinação é uma saída plausível que os fatos não sustentam. Há dois casos: a <strong>factualidade</strong> falha quando a resposta contradiz o mundo ou inventa algo; a <strong>fidelidade</strong> falha quando contradiz o contexto fornecido. Aqui os fatos e as regras do cenário entram no contexto do LLM, e a resposta é medida contra eles. O foco é, portanto, a fidelidade ao cenário.</p>
+<p>Alucinação é uma saída plausível que os fatos não sustentam. Há dois casos: a <strong>factualidade</strong> falha quando a resposta contradiz o mundo ou inventa algo; a <strong>fidelidade</strong> falha quando contradiz o contexto fornecido. Aqui os fatos e as regras do cenário entram no contexto do LLM, e a pesquisa mede a resposta contra eles. O foco é, portanto, a fidelidade ao cenário.</p>
 <p>Exemplo usado até o fim, com dados hipotéticos. O cenário registra que o item X está na zona Z, não tem identificação e não consta no registro de autorizações, que é fechado. A regra diz que uma ação exige identificação confirmada e autorização. O LLM responde que X está na zona Z, é uma ameaça e tem ação autorizada.</p>
 <figure>
 <svg class="dg" viewBox="0 0 560 150" style="max-width:560px" role="img" aria-label="Fatos e regras do cenário ao lado da resposta do LLM, que afirma ameaça e autorização sem registro">
@@ -309,7 +309,7 @@
   <text class="h" x="425" y="34" text-anchor="middle">Resposta do LLM</text>
   <text x="425" y="68" text-anchor="middle">X está na zona Z,</text>
   <text x="425" y="88" text-anchor="middle">é uma ameaça e a ação</text>
-  <text x="425" y="108" text-anchor="middle">está autorizado.</text>
+  <text x="425" y="108" text-anchor="middle">está autorizada.</text>
 </svg>
 </figure>
 <p><em>Como saber quais dessas afirmações estão erradas?</em></p>
@@ -331,7 +331,7 @@
   <tr><th>Família</th><th>O que faz</th><th>Limite</th></tr>
   <tr><td>RAG</td><td>Condiciona a geração a documentos recuperados</td><td>Recuperação ruidosa ou desatualizada</td></tr>
   <tr><td>Prompt e raciocínio estruturado</td><td>Instruções e cadeia de raciocínio</td><td>Sem garantia</td></tr>
-  <tr><td>Autocorreção</td><td>O LLM revisa a própria resposta</td><td>Sem verificador externo, costuma piorar</td></tr>
+  <tr><td>Autocorreção</td><td>O LLM revisa a própria resposta</td><td>Sem verificador externo, pode piorar</td></tr>
   <tr><td>Abstenção</td><td>Recusa responder quando a confiança é baixa</td><td>Troca o erro por silêncio</td></tr>
   <tr><td>Ajuste fino</td><td>Treina o modelo para factualidade</td><td>Custo e dados</td></tr>
 </table>
@@ -348,7 +348,7 @@
 <h3 id="fund-6">6. Afirmações atômicas e três veredictos</h3>
 <p>Para verificar uma resposta, divide-se o texto em afirmações atômicas, cada uma com um único fato. Cada afirmação <em>c</em> é confrontada com os fatos <em>F</em> e as regras <em>R</em> do cenário, e recebe um de três veredictos. As afirmações usam um esquema fixo de predicados, e esse esquema substitui uma ontologia.</p>
 <div class="formula">sustentada:  F ∧ R ⊨ c<br>contradita:  F ∧ R ⊨ ¬c<br>indeterminada:  nenhuma das duas</div>
-<p>No exemplo, c1 decorre dos fatos. Nenhum fato diz se X é uma ameaça, e a falta de identificação não prova hostilidade; c2 fica indeterminada. O registro de autorizações está completo e não contém X, então c3 é contradita. Essa leitura supõe um registro fechado, e a escolha entre registro fechado e aberto é uma decisão de projeto da pesquisa. O solver certifica a resposta quando nenhuma afirmação dentro do esquema é contradita. A certificação garante a ausência de contradição com F e R; não garante que as indeterminadas sejam verdadeiras, e o solver as sinaliza ao operador.</p>
+<p>No exemplo, c1 decorre dos fatos. Nenhum fato diz se X é uma ameaça, e a falta de identificação não prova que X seja uma ameaça; c2 fica indeterminada. O registro de autorizações está completo e não contém X, então c3 é contradita. Essa leitura supõe um registro fechado, e a escolha entre registro fechado e aberto é uma decisão de projeto da pesquisa. O solver certifica a resposta quando nenhuma afirmação dentro do esquema é contradita. A certificação garante a ausência de contradição com F e R; não garante que as indeterminadas sejam verdadeiras, e o solver as sinaliza ao operador.</p>
 <figure>
 <svg class="dg" viewBox="0 0 654 170" role="img" aria-label="Três afirmações do exemplo e os veredictos: c1 sustentada, c2 indeterminada, c3 contradita">
   <rect class="box" x="10" y="10" width="380" height="42" rx="4"/><text x="24" y="36">c1  X está na zona Z</text>
@@ -366,7 +366,7 @@
 
 <h3 id="fund-7">7. Solver e correção guiada</h3>
 <p>Um solver SMT responde se um conjunto de fórmulas tem solução. Cada afirmação gera duas consultas: <em>F ∧ R ∧ ¬c</em> e <em>F ∧ R ∧ c</em>. A primeira sem solução prova que <em>c</em> decorre; a segunda sem solução prova que <em>¬c</em> decorre; com as duas satisfatíveis, o cenário não decide.</p>
-<p>Quando <em>F ∧ R ∧ c</em> não tem solução, o solver também devolve um núcleo de insatisfatibilidade: um subconjunto de fatos e regras que basta para a contradição. No exemplo, o núcleo de c3 reúne a regra de que agir exige autorização, o registro fechado sem entrada para X e a própria c3. Esse núcleo é o feedback da correção. O LLM reescreve a resposta com ele, e o solver reconfere.</p>
+<p>Quando <em>F ∧ R ∧ c</em> não tem solução, o solver também devolve um núcleo de insatisfatibilidade: um subconjunto de fatos, regras e da própria afirmação que basta para a contradição. No exemplo, o núcleo de c3 reúne a regra de que agir exige autorização, o registro fechado sem entrada para X e a própria c3. Esse núcleo é o feedback da correção. O LLM reescreve a resposta com ele, e o solver reconfere.</p>
 <p>Dois casos ficam fora dos três veredictos. Se <em>F ∧ R</em> não tem solução, a base é inconsistente e a verificação para. Se o solver devolve "desconhecido" ou estoura o tempo, a pesquisa reporta o caso como resultado separado, sem veredito.</p>
 <figure>
 <svg class="dg" viewBox="0 0 654 200" role="img" aria-label="Laço de correção: a resposta vai ao solver; sem contradição ela é certificada; com contradição o solver devolve o núcleo do conflito, o LLM reescreve e a nova resposta volta ao solver">
@@ -384,7 +384,7 @@
 </svg>
 <figcaption>Laço de correção guiada por solver</figcaption>
 </figure>
-<p>A pesquisa varia o detector do passo 3 e compara a correção guiada com as mitigações do passo 4.</p>
+<p>A pesquisa compara a correção guiada com as quatro bases do método. O detector do passo 3 muda só a cobertura das afirmações fora do esquema.</p>
 
 <h2 id="escopo">Escopo</h2>
 <table>
@@ -414,14 +414,14 @@
 <h2 id="metodo">Método</h2>
 <ol>
   <li><strong>Construir a base.</strong> Escrever a tabela de fatos de cada cenário e as regras hipotéticas na linguagem do solver, com um esquema fixo de predicados que as afirmações usam.</li>
-  <li><strong>Gerar respostas.</strong> Os dois LLMs respondem a perguntas e redigem relatórios de situação sobre os cenários, com os fatos no contexto. O protocolo fixa o conjunto de perguntas antes dos experimentos.</li>
+  <li><strong>Gerar respostas.</strong> Os dois LLMs respondem a perguntas e redigem relatórios de situação sobre os cenários, com os fatos e as regras no contexto. O protocolo fixa o conjunto de perguntas antes dos experimentos.</li>
   <li><strong>Detectar</strong> com os dois métodos consolidados, sem alterá-los. O detector aponta as afirmações suspeitas, inclusive as que o esquema de predicados não cobre.</li>
   <li><strong>Mitigar.</strong> Traduzir cada afirmação dentro do esquema para o solver, e não só as apontadas. Quando há contradição, devolver o núcleo do conflito ao LLM, que reescreve a resposta. O solver reconfere, por um número de rodadas que o protocolo fixa; se o conflito persiste, o sistema se abstém.</li>
   <li><strong>Certificar.</strong> O solver confirma que a resposta final não tem afirmação contradita dentro do esquema. O solver sinaliza as indeterminadas, e o detector sinaliza as que ficam fora do esquema.</li>
-  <li><strong>Comparar</strong> com quatro bases: o LLM sem mitigação, o RAG sobre os fatos, a autocorreção sem verificador externo e a abstenção por incerteza. Uma amostra anotada por especialistas serve de referência.</li>
+  <li><strong>Comparar</strong> com quatro bases: o LLM sem mitigação, o RAG, que recupera os fatos relevantes de uma base maior que o contexto do LLM, a autocorreção sem verificador externo e a abstenção por incerteza. Uma amostra anotada por especialistas serve de referência para medir os erros do próprio solver.</li>
 </ol>
 <figure>
-<svg class="dg" viewBox="0 0 654 112" role="img" aria-label="Fluxo: LLM e pergunta, detecção existente, correção guiada por solver, resposta verificada">
+<svg class="dg" viewBox="0 0 654 124" role="img" aria-label="Fluxo: LLM e pergunta, detecção existente, correção guiada por solver, resposta verificada">
   <rect class="box" x="10" y="12" width="136" height="56" rx="4"/>
   <text x="78" y="36" text-anchor="middle">LLM local</text><text x="78" y="54" text-anchor="middle">+ uma pergunta</text>
   <rect class="box" x="176" y="12" width="136" height="56" rx="4"/>
@@ -433,7 +433,8 @@
   <rect class="tag" x="530" y="2" width="92" height="18" rx="9"/><text class="sm tag-t" x="576" y="15" text-anchor="middle">IA confiável</text>
   <text x="576" y="36" text-anchor="middle">Resposta</text><text x="576" y="54" text-anchor="middle">verificada</text>
   <path class="ln" d="M146,40 H174"/><path class="ln" d="M312,40 H340"/><path class="ln" d="M478,40 H506"/>
-  <text class="sm" x="410" y="92" text-anchor="middle">conflito: reescreve e reconfere &#183; sem conflito: certifica &#183; persiste: abstém</text>
+  <text class="sm" x="410" y="90" text-anchor="middle">conflito: reescreve e reconfere &#183; sem conflito: certifica &#183; persiste: abstém</text>
+  <text class="sm" x="410" y="108" text-anchor="middle">o solver checa as afirmações do esquema; o detector aponta as demais</text>
 </svg>
 </figure>
 
@@ -441,9 +442,11 @@
 
 <h2 id="metricas">Métricas</h2>
 <ul>
-  <li><strong>Taxa de alucinação:</strong> a fração das afirmações contraditas pelos fatos e regras do cenário, por LLM, detector e método de mitigação, antes e depois. A fração de indeterminadas é reportada à parte.</li>
+  <li><strong>Taxa de alucinação:</strong> a fração das afirmações contraditas pelos fatos e regras do cenário, por LLM e método de mitigação, antes e depois. A pesquisa reporta à parte a fração de indeterminadas. Como o solver decide os vereditos, a taxa dentro do esquema cai por construção, e por isso ela vem acompanhada da métrica seguinte.</li>
+  <li><strong>Concordância com especialistas:</strong> na amostra anotada, a taxa de falsa certificação (resposta certificada que contém afirmação falsa) e a de falsa contradição (afirmação correta marcada como contradita). Mede os erros do solver e da tradução em conjunto.</li>
   <li><strong>Conteúdo preservado:</strong> a fração das afirmações corretas mantidas na resposta final e a taxa de abstenção.</li>
   <li><strong>Garantia:</strong> a fração de respostas certificadas e o número médio de rodadas de correção.</li>
+  <li><strong>Cobertura fora do esquema:</strong> a fração das afirmações fora do esquema que cada um dos dois detectores aponta.</li>
   <li><strong>Qualidade da tradução:</strong> a precisão da tradução das afirmações para o solver, em uma amostra revisada à mão.</li>
   <li><strong>Tempo:</strong> segundos de solver e de geração por resposta, com o estouro de tempo reportado como resultado separado.</li>
 </ul>
@@ -463,11 +466,11 @@
 <h2 id="riscos">Riscos</h2>
 <ul>
   <li><strong>Trabalhos anteriores.</strong> Mitigação por RAG, autocorreção e verificadores externos já existe, e a revisão do grupo a cataloga. A contribuição aqui é o laço de correção guiado pelo núcleo do conflito, com certificação formal, em um cenário de defesa, e não um novo detector. A revisão da literatura do trimestre 1 confirma ou restringe essa afirmação.</li>
-  <li><strong>Cobertura do esquema.</strong> Sem ontologia, um esquema fixo de predicados deixa muitas afirmações indeterminadas. O plano restringe as perguntas a fatos e regras do cenário e reporta a fração indeterminada.</li>
-  <li><strong>Dependência do detector.</strong> O resultado pode depender do detector escolhido. O plano usa dois detectores e reporta cada um.</li>
+  <li><strong>Cobertura do esquema.</strong> Sem ontologia, um esquema fixo de predicados deixa indeterminada uma fração das afirmações. O plano restringe as perguntas a fatos e regras do cenário e reporta a fração indeterminada.</li>
+  <li><strong>Cobertura fora do esquema.</strong> Dentro do esquema o resultado não depende do detector; fora dele, depende. O plano usa dois detectores e reporta cada um.</li>
   <li><strong>Escopo da certificação.</strong> A certificação cobre só as afirmações dentro do esquema e só a ausência de contradição. O artigo reporta a fração de afirmações fora do esquema e a de indeterminadas.</li>
   <li><strong>Erro de tradução.</strong> O LLM que traduz as afirmações pode errar. A amostra revisada à mão mede o erro.</li>
-  <li><strong>Dados.</strong> Dados operacionais e regras reais são classificados. O plano usa cenários sintéticos e regras hipotéticas, validados por especialistas.</li>
+  <li><strong>Dados.</strong> Dados operacionais e regras reais têm acesso restrito. O plano usa cenários sintéticos e regras hipotéticas, que especialistas validam.</li>
   <li><strong>Escala.</strong> O tempo do solver cresce com o tamanho da base. O plano mantém a base pequena e reporta os estouros de tempo.</li>
 </ul>
 
