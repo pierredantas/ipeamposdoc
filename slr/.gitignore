@@ -3,3 +3,9 @@
 *.log
 *.out
 *.pdf
+
+# exports from databases whose terms forbid redistribution (protocol item 27); hashes stay in ledger.jsonl
+exports/scopus_*
+exports/wos_*
+exports/ieee_*
+exports/acm_*
