@@ -46,14 +46,20 @@ def main(write):
     for r in rows:
         counter[r["query_id"]] += 1
         r["id"] = f"{r['query_id']}-{counter[r['query_id']]:05d}"
-    gone = {x["id"] for x in csv.DictReader(open("screening.csv", encoding="utf-8")) if x["stage"] in ("dup", "auto")}
+    log = list(csv.DictReader(open("screening.csv", encoding="utf-8")))
+    gone = {x["id"] for x in log if x["stage"] in ("dup", "auto")}
+    anchors = {x["kept_id"] for x in log if x["stage"] == "dup"}
+    decided = {x["id"] for x in log if x["stage"] == "ta"}
     pending = [r for r in rows if r["id"] not in gone]
+    kept_for_screening = anchors | decided
     out, reasons = [], collections.Counter()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for r in pending:
         text = f"{r['title']} {r['abstract']} {r['kw']}"
         missing = [n for n, pat in (("A", A), ("B", B)) if not pat.search(text)]
-        if missing:
+        if missing and r["id"] in kept_for_screening:
+            reasons["not removed: anchor of a duplicate or already screened"] += 1
+        elif missing:
             reasons["+".join(missing)] += 1
             out.append([r["id"], "auto", "remove", "", "claude", "ai", L.MODEL, "prefilter_v1", now, "", "", "", "",
                         f"tool: scripts/prefilter.py; no block {' or '.join(missing)} term in title, abstract, or author keywords"])
