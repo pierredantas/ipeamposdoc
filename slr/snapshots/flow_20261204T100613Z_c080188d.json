@@ -1,0 +1,80 @@
+{
+  "generated_utc": "2026-12-04T10:06:13+00:00",
+  "counts": {
+    "db": {
+      "identified": 35430,
+      "duplicate": 14477,
+      "auto": 6,
+      "other_removed": 0,
+      "screened": 20947,
+      "ta_excluded": 0,
+      "ta_excluded_human": 0,
+      "ta_excluded_ai": 0,
+      "sought": 0,
+      "not_retrieved": 0,
+      "assessed": 0,
+      "ft_excluded": 0,
+      "included": 0,
+      "pending": 20947,
+      "screening_stage": true
+    },
+    "other": {
+      "identified": 0,
+      "duplicate": 0,
+      "auto": 0,
+      "other_removed": 0,
+      "screened": null,
+      "ta_excluded": 0,
+      "ta_excluded_human": 0,
+      "ta_excluded_ai": 0,
+      "sought": 0,
+      "not_retrieved": 0,
+      "assessed": 0,
+      "ft_excluded": 0,
+      "included": 0,
+      "pending": 0,
+      "screening_stage": false
+    }
+  },
+  "reports_included": 0,
+  "studies_included": 0,
+  "pending_records": 20947,
+  "screeners": [
+    "claude"
+  ],
+  "actor_types": {
+    "ai": 14483
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "dual_screening": {
+    "ta": {
+      "records_rated": 0,
+      "records_with_two_or_more_screeners": 0,
+      "records_with_two_or_more_independent_screeners": 0
+    },
+    "ft": {
+      "records_rated": 0,
+      "records_with_two_or_more_screeners": 0,
+      "records_with_two_or_more_independent_screeners": 0
+    }
+  },
+  "agreement_full": {},
+  "agreement_pilot": {},
+  "deviations": [],
+  "previous_review": null,
+  "blocking_warnings": [],
+  "final_overrides_of_unanimous_screeners": [],
+  "studies_with_excluded_and_included_reports": [],
+  "warnings": [
+    "20947 records pending; the flow is provisional"
+  ],
+  "input_sha256": {
+    "records.csv": "422f1827b1f6e9d78ebd573aa49536157ead1048b107ba9da9a2bb5e050f37ff",
+    "screening.csv": "d1deba12925f9d1210a7c16fe5351abed474b4abd786f55c84510d46e623bdf7",
+    "searches.csv": "ab27748876fb015a990077ea4bc2f77978d35897eb5a0d5d508439bfa26c25ce",
+    "reasons.csv": "45daddbdcfb23a282ae9ba31cc0a393c24cec9445e3213c7e811edacaa8af618",
+    "team.csv": "7365f4c71f7f5dffc23b26963cf540943732c947abef3a4e765d008e5d459307"
+  }
+}
