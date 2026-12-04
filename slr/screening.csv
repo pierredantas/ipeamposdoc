@@ -21908,3 +21908,410 @@ Q9-01174,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v3,2026-12-04T11:18
 Q9-01245,ta,include,,claude,ai,claude-sonnet-5-5,screening_v3,2026-12-04T11:18:46Z,,,,,"uncertain: criterion 3, hallucination detection is a secondary component"
 Q9-01250,ta,include,,claude,ai,claude-sonnet-5-5,screening_v3,2026-12-04T11:18:46Z,,,,,
 Q9-01280,ta,exclude,R3,claude,ai,claude-sonnet-5-5,screening_v3,2026-12-04T11:18:46Z,,,,,
+Q2-00012,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q2-00016,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00018,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00021,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00030,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00351,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00352,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00471,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q2-00488,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q2-00570,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-00591,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q2-01032,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q2-02125,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q2-02196,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-00229,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-00558,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-00609,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-00637,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-00763,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-00868,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-00912,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-00955,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-00956,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-01296,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-01312,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-01889,ta,exclude,R1,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-01970,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-01973,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02016,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02062,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02064,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02122,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02139,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02166,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02233,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02258,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02351,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02385,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02494,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02535,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02561,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02576,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02624,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02639,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02652,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02667,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02685,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-02743,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02758,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02803,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-02810,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-03037,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-03055,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-03117,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-03141,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-03282,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-03397,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-03479,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-03601,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-03723,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-03854,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-03900,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-04157,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-04249,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-04486,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-04673,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-04759,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-04802,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-04817,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-04855,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-04872,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05010,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05080,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05125,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05172,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05255,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05312,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05488,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05594,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05605,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05639,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05670,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05678,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05695,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05846,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05847,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-05889,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-05923,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-06013,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-06014,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-06039,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-06059,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-06206,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-06375,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-06481,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-06907,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-06958,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-06990,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-07163,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-07201,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-07256,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-07327,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-07342,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-07845,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-07900,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-08030,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-08096,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-08205,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-08279,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-08498,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-08519,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-08785,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-08880,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-08893,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-08907,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09055,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09115,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09122,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-09186,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09264,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09436,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09590,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09602,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09743,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09744,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09949,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09975,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-09990,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-10042,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q3-10098,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q3-10105,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-00017,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00076,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00195,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00202,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00217,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00246,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00249,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00262,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00298,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00334,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00345,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00407,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00471,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00494,ta,exclude,R6,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00514,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00548,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-00594,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00614,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00666,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00719,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00812,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00851,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-00941,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-00973,ta,exclude,R4,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-01240,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-01294,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-01647,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-01722,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-01758,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-01917,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02018,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02510,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02587,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02655,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02742,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02935,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-02968,ta,exclude,R5,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-03008,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-03098,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: hallucination reduction is a secondary method component
+Q4-03443,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-03466,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-03480,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-03532,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-03866,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-03874,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-03903,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04239,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04262,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04413,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04445,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04542,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04588,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04632,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04635,ta,exclude,R4,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04641,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04643,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04687,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04692,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04945,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-04949,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04964,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-04983,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-05243,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-05245,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-05325,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-05408,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-05434,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-05491,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-05564,ta,exclude,R4,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-05725,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-05783,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-05804,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-06180,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-06446,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: hallucination reduction is a secondary method component
+Q4-06612,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-06698,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-06839,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-06887,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07036,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07056,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07061,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07137,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07175,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-07232,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07274,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07389,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07479,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-07481,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07550,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07679,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-07680,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07762,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-07955,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08087,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-08117,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-08173,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08230,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08316,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08328,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08386,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08558,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08571,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-08759,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08771,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-08844,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-08855,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08902,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-08955,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-09089,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-09139,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-09473,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-09568,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-09721,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-09796,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-10035,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10045,ta,exclude,R5,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10112,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10183,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10207,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-10310,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q4-10353,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10372,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10410,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10746,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10789,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10790,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10847,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q4-10899,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q5-00023,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q5-00467,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q5-03056,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q5-04586,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q6-00006,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00012,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q6-00022,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q6-00033,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00052,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q6-00135,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00136,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00142,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00152,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00162,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00178,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00180,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q6-00210,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00007,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00041,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00090,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00327,ta,exclude,R4,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00414,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00418,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00482,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00491,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00517,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00529,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00581,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00648,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00742,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00743,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00876,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-00933,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-00986,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01020,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01111,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01206,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-01231,ta,exclude,R4,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01344,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01501,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-01561,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01562,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01563,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01591,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01652,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-01730,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01844,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-01988,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02019,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02145,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02175,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02225,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02231,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02353,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02372,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02385,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02386,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02456,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02499,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02532,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02781,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02835,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q7-02841,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q7-02946,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q8-00066,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q8-00075,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q8-00107,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q8-00135,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q8-00347,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00100,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00105,ta,exclude,R2,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00109,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00140,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00146,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00154,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00220,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00241,ta,exclude,R3,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00363,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00505,ta,exclude,R5,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00528,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00534,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00552,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00606,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00609,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00647,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00832,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00857,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-00871,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00878,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00899,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,uncertain: multimodal model (criterion 1)
+Q9-00941,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q9-01059,ta,include,,pierre,human,,,2026-12-04T15:33:52Z,,,,,
+Q2-00012,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q2-00471,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-02064,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q3-02385,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-02624,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-02810,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-03723,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-04673,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q3-04872,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-06958,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q3-10098,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00017,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00076,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00195,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00202,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00217,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00246,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00249,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00262,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00298,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00334,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00407,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00471,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00494,ta,exclude,R6,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00514,ta,exclude,R2,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-00812,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-00973,ta,exclude,R4,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-01294,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-01647,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-02587,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-02742,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-03480,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-03874,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-03903,ta,exclude,R2,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-04239,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-04445,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-04542,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-04635,ta,exclude,R4,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-05564,ta,exclude,R4,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-05804,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-06698,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-07137,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q4-07274,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-08087,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-08955,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-09089,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q4-09721,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q7-01231,ta,exclude,R4,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q7-01344,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q8-00066,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q8-00135,ta,exclude,R2,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q9-00100,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q9-00241,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q9-00528,ta,include,,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,human check of stratum T disagreement resolved by Pierre; same as his independent decision
+Q9-00606,ta,exclude,R5,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
+Q9-00941,ta,exclude,R3,final:pierre,human,,,2026-12-04T15:33:52Z,,,,,"human check of stratum T; Pierre changed this from include to exclude after ruling that surveys, position papers, and benchmark-only papers are out at title and abstract (his independent row stays include)"
