@@ -14682,3 +14682,261 @@ Q9-00850,ta,exclude,R2,pierre,human,,,2026-12-04T10:20:15Z,,,,y,
 Q9-00947,ta,exclude,R2,pierre,human,,,2026-12-04T10:20:15Z,,,,y,
 Q9-00954,ta,include,,pierre,human,,,2026-12-04T10:20:15Z,,,,y,
 Q9-01069,ta,include,,pierre,human,,,2026-12-04T10:20:15Z,,,,y,
+Q2-00117,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; grounding is the stated remedy for hallucination in RAG
+Q2-00562,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,ECG representation learning
+Q2-00936,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,role-playing evaluation
+Q2-01017,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q2-01708,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,thesis research summary
+Q3-00047,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,prompt generation for knowledge probing
+Q3-00185,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,memorization mechanism
+Q3-00537,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 3; RAG benchmark with negative rejection
+Q3-00936,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; hallucination is named among limitations the method addresses
+Q3-01334,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,factual recall mechanism
+Q3-01711,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; evaluation protocol for attribution in fact-checking explanations
+Q3-02263,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; generation constrained to reduce hallucinations
+Q3-02485,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 3; hallucination priming measured after knowledge injection
+Q3-02802,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q3-03052,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,image captioning
+Q3-03136,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,copywriting; factual accuracy only maintained
+Q3-03159,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; reports grounding without hallucination as a result
+Q3-03435,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,citation generation; no hallucination measure
+Q3-03477,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,legal judgment prediction
+Q3-03597,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q3-03896,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q3-04285,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,spoken dialogue alignment
+Q3-05142,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,remote sensing captioning
+Q3-05155,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,conversational recommendation
+Q3-05411,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,user perception study
+Q3-05991,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q3-06272,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,spatial reasoning benchmark
+Q3-06338,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,emotion reasoning
+Q3-07235,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; hallucination propensity of small models is a stated finding
+Q3-07392,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,triplet retrieval for RAG; hallucination only as background
+Q3-07470,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,legal domain model report
+Q3-07539,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,technology adoption study
+Q3-07558,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,AI governance
+Q3-07840,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; factual correctness gain reported
+Q3-08221,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,review
+Q3-08261,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,engineering design framework
+Q3-08793,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 3; benchmark that reports a hallucination rate
+Q3-08927,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,radar agent
+Q3-09170,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,pathology benchmark; hallucination is one observed limitation
+Q3-09504,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,distillation method
+Q3-09726,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,memory-augmented language modeling
+Q4-00176,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; factual consistency is a reported result
+Q4-00587,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q4-00844,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,governance position paper
+Q4-00908,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,scientometrics
+Q4-01191,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,review
+Q4-02632,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,architecture; hallucination only as motivation
+Q4-02701,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,fact verification debate; hallucination only as motivation
+Q4-03134,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q4-03148,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; vision-language models
+Q4-03690,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; multimodal models
+Q4-03822,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; speech language models and factuality
+Q4-04117,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; multimodal models
+Q4-04696,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,doctoral research summary
+Q4-05490,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,evidence retrieval
+Q4-05950,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,translation support visualization
+Q4-06405,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q4-06505,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,tutorial
+Q4-06862,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,survey
+Q4-07186,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 3; evaluation of a model with a reported hallucination rate
+Q4-07202,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,review
+Q4-07209,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 4; Prolog design claims to avoid hallucination
+Q4-07885,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; hallucination reduction is a reported result
+Q4-08560,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,proceedings front matter
+Q4-08849,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q4-08866,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,perspective
+Q4-09100,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; multimodal models
+Q4-09323,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,book chapter on wealth management
+Q4-09644,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q4-10154,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q4-10429,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,consistency analysis; no hallucination measure stated
+Q4-10809,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; hallucination is one of the human evaluation axes
+Q4-11093,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,intent classification
+Q5-05398,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 4; prototype with a stated hallucination reduction
+Q6-00188,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q6-00222,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q7-00039,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; abstract truncated and hallucination is named among the problems addressed
+Q7-00228,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,book chapter overview
+Q7-00306,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 4; architecture against factual hallucination
+Q7-00469,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q7-00534,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; vision-language models
+Q7-00546,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; multimodal models
+Q7-00670,ta,exclude,R5,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,tutorial
+Q7-00918,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,RTL code decoding
+Q7-01516,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; abstract truncated and factual consistency is the stated difficulty
+Q7-01656,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q7-01977,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 1; multimodal models
+Q7-02063,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q7-02222,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,data governance architecture
+Q7-02292,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,penetration testing
+Q7-02849,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; hallucination rate is a reported result
+Q9-00121,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,tool use training
+Q9-00202,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,user perception of refusals
+Q9-00226,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q9-00540,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,technique extraction
+Q9-00563,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; self-correction for faithful reasoning
+Q9-00801,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,serving system
+Q9-00908,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,uncertain: criterion 2; hallucination presence is one of the rated measures
+Q9-00959,ta,include,,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,
+Q9-00981,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v2,2026-12-04T10:26:21Z,,,,y,video understanding
+Q2-00117,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q2-00562,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination filtering auxiliary only
+Q2-00936,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q2-01017,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q2-01708,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: research statement/thesis summary
+Q3-00047,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-00185,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-00537,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: benchmark-only RAG evaluation
+Q3-00936,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination not separately measured
+Q3-01334,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-01711,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-02263,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination reduction incidental to norm-base construction
+Q3-02485,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-02802,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03052,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03136,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03159,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03435,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03477,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03597,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-03896,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-04285,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-05142,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-05155,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-05411,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-05991,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-06272,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: benchmark-only spatial reasoning
+Q3-06338,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination mitigation not main contribution
+Q3-07235,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination not directly measured
+Q3-07392,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-07470,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: domain model not hallucination method
+Q3-07539,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-07558,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-07840,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination not main topic but grounding evaluated
+Q3-08221,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-08261,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: validation framework not hallucination metric
+Q3-08793,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: benchmark-only RCA evaluation
+Q3-08927,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-09170,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: benchmark-only report generation
+Q3-09504,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q3-09726,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-00176,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-00587,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-00844,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: conceptual governance perspective
+Q4-00908,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: framework overview
+Q4-01191,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-02632,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: no standard hallucination benchmark
+Q4-02701,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: fact verification task not hallucination-specific
+Q4-03134,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-03148,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-03690,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-03822,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-04117,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-04696,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: research statement/position
+Q4-05490,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-05950,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: HCI support tool not hallucination method
+Q4-06405,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: evaluation-item generation not metric validation
+Q4-06505,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-06862,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-07186,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-07202,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-07209,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: legal system avoids hallucination but not hallucination contribution
+Q4-07885,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination not separately measured
+Q4-08560,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-08849,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-08866,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: perspective with empirical component
+Q4-09100,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-09323,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-09644,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-10154,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-10429,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q4-10809,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination evaluation secondary
+Q4-11093,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q5-05398,ta,exclude,R4,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: no evaluation reported
+Q6-00188,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q6-00222,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00039,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00228,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: book chapter summary
+Q7-00306,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00469,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00534,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00546,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00670,ta,exclude,R5,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-00918,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-01516,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-01656,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-01977,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-02063,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q7-02222,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination not separately measured
+Q7-02292,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination mitigation via validation not main topic
+Q7-02849,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q9-00121,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q9-00202,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q9-00226,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q9-00540,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination mitigation via RAG not separately measured
+Q9-00563,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q9-00801,ta,exclude,R3,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: RAG serving system not hallucination method
+Q9-00908,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,uncertain: hallucination evaluation secondary
+Q9-00959,ta,include,,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q9-00981,ta,exclude,R2,pierre,human,,,2026-12-04T10:32:49Z,,,,y,
+Q2-00505,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q2-01134,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-02726,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-06218,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-07044,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-07258,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-00393,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-00697,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-00806,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-00832,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-02138,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-03340,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-04639,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-05430,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-06656,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-07043,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-10502,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-01058,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02273,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02397,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02451,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02746,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02748,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02791,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02857,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q9-00502,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q9-01069,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-00537,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-02263,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-03159,ta,exclude,R2,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-07392,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-08793,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-00176,ta,exclude,R2,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-02632,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-02701,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-03822,ta,exclude,R2,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q4-07209,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q5-05398,ta,exclude,R4,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-00918,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-01516,ta,exclude,R2,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02222,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q7-02292,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q9-00121,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q9-00540,ta,include,,final:pierre,human,,,2026-12-04T10:32:49Z,,,,y,pilot disagreement resolved by Pierre; same as his independent decision
+Q3-04646,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-05209,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-06826,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q4-05445,ta,exclude,R5,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q7-01383,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q2-00562,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-06272,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-06338,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-07470,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-08261,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q3-09170,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q4-00908,ta,exclude,R5,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q4-05950,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
+Q9-00801,ta,exclude,R3,final:pierre,human,,,2026-12-04T10:34:05Z,,,,y,pilot disagreement on the reason code resolved by Pierre; same as his independent decision
