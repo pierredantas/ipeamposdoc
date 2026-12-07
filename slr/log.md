@@ -74,3 +74,5 @@ Approved by pierre before the protocol freeze. Citations checked against arXiv a
 2026-12-07 claude: Imported stratum Ab batches 049 to 063 (1500 records, screening_v6, claude-sonnet-5-5): uncertain notes on 134 (9%, against 19% in batches 034 to 048). Ab now holds 6300 of 13779 records (batches 001 to 063).
 
 2026-12-07 claude: Removed 239 rows added in the import of csample6, tsample2, v5flips and r6redo. The rows had an empty decision, so the sheets held no screening decisions. Pierre has not yet decided these records.
+
+2026-12-07 claude: Imported stratum Ab batches 064 to 078 (1500 records, screening_v6, claude-sonnet-5-5): 699 include, 801 exclude (R2 321, R5 280, R3 122, R4 51, R1 27), uncertain notes on 250 (17%). Ab now holds 7800 of 13779 records (batches 001 to 078). Batches 079 to 138 remain.
