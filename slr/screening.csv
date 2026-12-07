@@ -51425,3 +51425,153 @@ Q4-08256,ta,include,,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-07T18:59:3
 Q4-08258,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-07T18:59:36Z,,,,,
 Q4-08260,ta,include,,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-07T18:59:36Z,,,,,
 Q4-08261,ta,include,,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-07T18:59:36Z,,,,,
+Q4-09896,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02731,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,uncertain
+Q4-10027,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02661,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-09502,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey
+Q4-09265,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey/review
+Q5-01081,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey/review
+Q7-01178,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination is reported as one observed error category among misinterpretations and spatial failures, with no dedicated metric or mitigation."
+Q4-11003,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q9-00980,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline R2/R3. Hallucination is collected only as one telemetry metric within a general-purpose benchmarking harness; no hallucination-specific metric is proposed or validated, and no mitigation is proposed."
+Q4-10794,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q9-01026,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-09030,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Explicit protocol for a scoping review, with no results yet."
+Q7-00270,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey/review
+Q7-00721,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10013,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Hallucination is named as the motivating problem and the method (RAG with user-centric agents) is a retrieval/grounding mitigation.
+Q4-08800,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"The main contribution is a retrieval/grounding mitigation (reranking/filtering to suppress irrelevant/misleading retrieved content), which is squarely in an allowed mitigation family."
+Q5-03297,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,RAG is explicitly introduced to mitigate hallucination in program repair — a clean retrieval/grounding mitigation with empirical results.
+Q7-02568,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Hallucination is motivating, but the method explicitly describes grounding (""grounded in those results"") and controlled prompting/rule-guided generation as the mechanism"
+Q7-02018,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"RAG mitigation explicitly aimed at reducing hallucination, with empirical case-study results."
+Q4-10714,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit tutorial.
+Q7-00115,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit editorial
+Q4-09395,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Include, with a caveat. The abstract does not use the word ""hallucination,"" so criterion 2 rests on the factuality measurement (98.2%) and the knowledge-augmented grounding method."
+Q4-08976,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The ""factual correctness"" metric and the mention that untargeted unlearning ""may involve hallucinations"" are the only hooks. But hallucination is not the topic and the method does not aim to measure/reduce it"
+Q9-00809,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. RAG/SKG are described as tools that ""help detect and mitigate hallucinations,"" but that is background framing, not this paper's contribution. The method targets property-extraction consistency for SKGs."
+Q4-09376,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"The abstract uses ""faithful/faithfulness"" rather than ""hallucination,"" which criterion 2 explicitly covers (""unfaithfulness or unsupported output is the stated topic... the study measures, detects or reduces it"")."
+Q9-00061,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. RAG's hallucination-reduction aim is mentioned, and the failure points may touch on hallucination, but the abstract does not state that the paper measures or mitigates hallucination"
+Q9-01291,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination mitigation (self-reflection) is mentioned, but as a secondary safeguard inside a bug-detection system, with no hallucination measurement or result reported"
+Q7-00710,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Hallucination from limited factual knowledge is explicitly named, and evidence retrieval/refinement is the grounding mechanism to mitigate it"
+Q9-01234,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit position/conceptual paper.
+Q7-02759,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Include. Hallucination reduction is explicitly reported as a result of fine-tuning, and the training family (QLoRA fine-tuning, structured prompting) is a named mitigation family, with evaluation on a public benchmark. "
+Q4-10523,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"This is a proceedings front-matter record listing 121 papers, not an individual paper"
+Q4-11106,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Hallucination (creating semantics not in the LF) is explicitly the failure being prevented, and reranking is a verification-style mitigation, with empirical evaluation across three datasets."
+Q7-02286,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it is a multimodal/video VLM (rule (a)). Substantively it meets criteria 2–4: confabulation mitigation via regulation-grounded multimodal RAG, with empirical evaluation on 374 clips."
+Q5-04036,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline include. Hallucination is mentioned as the motivating limitation RAG addresses, and the paper's contribution is a robustness evaluation framework for RAG (a factuality/grounding pipeline), with a very large empirical study."
+Q7-00372,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Book-level survey/overview.
+Q9-00438,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it is multimodal (rule (a)). Substantively it meets all criteria: explicit hallucination reduction via retrieval-based grounding, with a large empirical validation (7,300+ reports) reporting comparative hallucination results."
+Q7-02016,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline discussion/critique paper. Hallucination is only listed as a threat; no measurement, treatment, or empirical evaluation."
+Q9-00706,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The CoVe verification step and ""reduce hallucination risks"" language are the only hooks toward include. But the paper's contribution is a literature-review methodology and education-domain mapping"
+Q9-00649,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit systematic review.
+Q5-04122,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it is multimodal (rule (a)). Substantively it meets all criteria: knowledge hallucination is explicitly named and grounded via a retrieval-and-fusion pipeline, with evaluation on two public benchmarks"
+Q9-00889,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination vulnerability motivates the neuro-symbolic design, and RAG is mentioned as an application area, but the contribution targets timestamp accuracy"
+Q4-09503,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The LLM is used to ""validate predictions,"" which could look like a verification component, but its purpose is validating knowledge-graph edges for biology, not hallucination"
+Q4-10041,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. ""Factuality"" is measured and hallucination is mentioned as something the method minimizes, which nudges toward include. But the paper's stated purpose is alignment of instruction data; hallucination is a side benefit, and the factuality result is one of several alignment metrics."
+Q7-02389,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Hallucination is explicitly named as the vulnerability being addressed, the method improves clinical grounding via label anchoring (training + grounding families), and the paper proposes the IDI metric plus reports empirical comparisons. "
+Q5-05053,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01733,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. ""Reduces hallucinations"" is stated as a finding, which is the strongest include hook"
+Q9-01333,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Hallucination avoidance is explicitly stated as a purpose of the retrieval/grounding layer, which satisfies criterion 2's method arm."
+Q7-01197,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey
+Q7-00180,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination is named among motivating LLM issues, but the contribution is efficiency/latency optimization for distributed inference, and no hallucination measurement or mitigation is reported"
+Q7-00357,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Book-level survey/overview, near-identical to record Q7-00372"
+Q4-11078,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. ""Factuality requirements"" and LLM-generated perturbations are the only tangential hooks; the study targets contrast consistency of retrieval/QA models, not hallucination."
+Q7-00455,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"""Control of hallucinations"" is stated as an outcome, the strongest include hook, but it is a pedagogical observation with no measurement or method contribution."
+Q4-11196,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"The strongest hook is the factuality/factual-consistency evaluation dimension, which is an allowed metric group and the standard operationalization of unfaithfulness/hallucination in summarization. "
+Q7-02963,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline framework paper. Hallucination is listed as a risk, and provenance/robustness monitoring could be argued as hallucination-adjacent, but the framework targets trustworthiness generally (robustness, explainability, governance), with no hallucination measurement or dedicated mitigation."
+Q4-09248,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,," SemTech4STLD 2025 - 3rd International Workshop on Semantic Technologies and Deep Learning Models for Scientific, Technical and Legal Data, co-located with Extended Semantic Web Conference 2025, ESWC 2025 2025 | CEUR Workshop Proceedings | Q4-09248 The proceedings contain 7 papers. The topics discussed include: evaluating LLMs for named entity recognition in scientific domain with fine tuning and few-shot learning; taming hallucinations: a semantic matching evaluation framework for LLM generated ontologies; benchmarking large language models for sustainable development goals classification: evaluating in-context learning and fine-tuning strategies; biomedical entity linking with triple-aware pre-training; enabling natural language access to BIM models with ai and knowledge graphs; context-aware explanations: leveraging knowledge graphs for adaptive explainability in dynamic environments; and leveraging knowledge graphs and generative ai for augmented research paper retrieval."
+Q4-09352,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The ""KG underpins RAG to reduce hallucination"" sentence is a grounding-mitigation hook, but it is a downstream motivation, not the contribution, and no hallucination result is reported"
+Q4-11071,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Borderline on two axes. (1) Multimodal → u per rule (a). (2) The paper analyzes decoding and discourse structure; ""unfaithful to the reference texts"" is the only faithfulness hook, and it is not framed as hallucination measurement or mitigation, nor is a hallucination metric/method contributed"
+Q7-01393,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q9-00249,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination is named as a risk that evaluation mitigates, which is the include hook, but the contribution targets clinical-capability evaluation (pathway adherence), not hallucination measurement or mitigation"
+Q4-08883,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 27 papers, not an individual paper"
+Q4-08825,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-09627,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit review.
+Q5-05550,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Factual consistency is explicitly measured (60% acceptable), which could satisfy criterion 2's ""measures"" arm and criterion 3's factuality metric group if read generously."
+Q7-02555,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Self-correction via environment feedback and knowledge-graph augmentation are grounding-adjacent, but the abstract frames the goal as vulnerability validation accuracy, with hallucination as one motivating weakness of baselines."
+Q4-10508,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 35 papers, not an individual paper."
+Q4-09072,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01024,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q9-00677,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit review
+Q7-01859,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline conceptual paper. The RAG mitigation framing is the include hook, but the paper does not contribute a hallucination metric or mitigation method and reports no empirical evaluation"
+Q4-08324,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01737,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination mitigation via RAG grounding + validation kernel is a genuine method contribution, satisfying criteria 2–3."
+Q7-02612,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The qualitative finding that CoT hallucinates absent information is the include hook, but it is an incidental observation in a classification-performance study with no hallucination measurement or mitigation"
+Q4-09133,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 27 papers, not an individual paper"
+Q5-00441,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01925,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02716,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The hallucination-vs-filter-failure distinction is the strongest include hook, and if your team treats it as proposing a hallucination metric (a categorization scheme for hallucination in financial extraction), this flips to include"
+Q4-09080,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. ""Accuracy"" is rated subjectively, and hallucination is named as a limitation — the include hooks"
+Q7-00371,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Book-level survey/overview 
+Q7-00668,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01342,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. One could argue RL-based feasibility checking ""grounds"" the LLM and thus mitigates hallucination, which is the include hook"
+Q5-00073,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit scoping review
+Q4-11096,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-09313,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10459,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q9-01252,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it is multimodal (rule (a)). Substantively it meets all criteria: perceptual hallucination is named, grounding via SynTraj and Chain-of-Adjudication is the mechanism (retrieval/grounding + verification families), and empirical evaluation reports accuracy improvements."
+Q9-00007,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-00322,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10327,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10408,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 15 papers, not an individual paper"
+Q4-10752,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline, and a terminological trap. ""Faithfulness"" here means semantic faithfulness of representations/inference (causal use of input content), not faithfulness-to-source or factual consistency as used in the hallucination literature"
+Q4-10643,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-09933,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"wo issues. (1) R7 risk: the title is bilingual and the abstract is a translation from Chinese; if the full text is in Chinese, the correct code is 7 (R7), which precedes R5."
+Q7-00856,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit position paper.
+Q4-11032,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01072,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Hallucination resistance and factual reliability comparisons are the include hooks, but no hallucination measurement, metric, or mitigation method is contributed, and the claimed comparison reports no concrete results (which would also support R4)"
+Q9-00095,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit position paper
+Q9-01244,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"alk abstract / position-style piece with a research agenda, no results."
+Q4-08516,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02836,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-00122,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey.
+Q5-00474,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02582,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. One could argue that improving RAG retrieval for code (grounding) is indirectly a hallucination mitigation, and ""improves the accuracy and credibility"" is the hook."
+Q7-00262,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit tutorial and survey
+Q4-10354,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-08751,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-00913,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10684,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Borderline on two axes. (1) Multimodal → u per rule (a). (2) Hallucination reduction is mentioned as a benefit of the grounding step (external expert-verified knowledge databases), which is a retrieval/grounding mitigation component — the include hook — but it is secondary to the ECG classification contribution, and no hallucination measurement is reported"
+Q7-02001,ta,exclude,R4,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline R4, clean on criteria 1–3. The paper contributes a grounding/verification/abstention architecture and proposes evaluation dimensions"
+Q4-10718,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 57 papers, not an individual paper"
+Q7-01884,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it is multimodal (rule (a)). Substantively it meets criteria 2–4: RAG-based grounding for hallucination reduction, with reported empirical results (context precision, answer similarity, latency)."
+Q4-10215,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Adversarial safety evaluation is adjacent to hallucination testing, and the paper uses a safety benchmark"
+Q4-11195,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-00592,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The RAG-enhanced verification ""to reduce hallucinations"" is a stated mitigation purpose, which is the include hook"
+Q7-01957,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10029,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02573,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-02913,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Survey-style overview of evaluation practices, no empirical evaluation or contributed metric."
+Q4-10126,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it evaluates multimodal LVLMs (rule (a)). Substantively this is a strong include: hallucination is the topic, and the paper proposes and validates a hallucination metric (generalized CHAIR with faithfulness and coverage) on a human-annotated benchmark across 10 models"
+Q7-01522,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"The phrase ""hallucination mitigation"" is the include hook, and the rules say a method stating it aims to reduce hallucination counts even without measurement. But here the abstract gives no mechanism"
+Q4-11185,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Interview/editorial format, not a research study."
+Q4-10542,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Two issues. (1) R7 risk: Sistemi Intelligenti is an Italian journal; if the full text is in Italian, the correct code is 7, which precedes R2. The abstract provided is English, but R7 concerns the full text — please verify. (2) If the full text is English, the study is about AI perceptions/education with hallucination only listed as a limitation"
+Q5-03619,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u solely because it is multimodal (rule (a)). Substantively it meets all criteria: unsupported hallucinations are explicitly named, pixel-aligned evidence grounding plus consistency auditing is the mechanism"
+Q7-00849,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline conceptual paper. Hallucination is listed as one observed tendency, with no measurement, treatment, or empirical evaluation. Exclude as 2 (R2), with R3 and R4 as secondary applicable codes"
+Q7-01337,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-00877,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. RAG's hallucination-mitigation role is mentioned as background motivation, but the paper's contribution is privacy-preserving RAG, not hallucination"
+Q9-01103,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-11122,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-00298,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,uncertain Borderline on two axes. (1) Audio/multimodal → u per rule (a). (2) Hallucination is reported as an observed failure of baseline audio-LLMs
+Q4-09257,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u because VLMs are explicitly in scope (rule (a)), even though the reported experiments emphasize hallucination detection and selective generation for LLMs"
+Q7-02483,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q7-01446,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Borderline. One could argue better retrieval supports grounding and thus indirectly mitigates hallucination
+Q4-09791,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit commentary/position piece
+Q7-01328,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Flagged u because it is multimodal (rule (a)). The hallucination angle is secondary: the paper's contribution is a step-level CoT reward model plus benchmark, with hallucination reduction as one reported benefit"
+Q7-00385,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Book-level survey/overview
+Q4-08913,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"uncertain Borderline on two axes. (1) Multimodal → u per rule (a). (2) Criterion 4 risk (R4): the abstract describes a practical demonstration, with no dataset, benchmark, or quantified result — this is the R4 profile"
+Q4-08668,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Handbook chapter discussing challenges and research opportunities, no contributed metric/method and no empirical evaluation"
+Q7-02080,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-11229,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 1,075 papers, not an individual paper."
+Q4-08988,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
+Q4-10762,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. The ""minimal hallucinations"" phrase is a background characterization of KGs, and real-time KG context retrieval could be argued as grounding"
+Q4-11090,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Proceedings container record listing 1,249 papers, not an individual paper"
+Q4-10779,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Borderline. Factuality and KG grounding are the include hooks
+Q4-09715,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Explicit survey/review
+Q7-00354,ta,exclude,R5,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Book-level survey/overview
+Q7-02803,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. RoadTones-Eval measures factual consistency, which is the include hook (factuality metric group), but it is one dimension of a tone-controllability evaluation, and hallucination is neither the topic nor measured as such."
+Q4-10766,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,Borderline. The include argument is that the paper studies RAG (a grounding mitigation) with factuality framing and lists faithfulness-type failures
+Q4-10690,ta,exclude,R3,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. Factuality is mentioned as a user-appreciated outcome, which is the include hook, but it is a general quality observation in a summarization-pipeline paper, with no hallucination measurement or mitigation contributed"
+Q7-00221,ta,exclude,R2,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,"Borderline. ""Suppressing model hallucinations"" is the include hook, but it is a case-study claim in a channel-prediction framework, with no hallucination mechanism or measurement reported, and the framework's mechanisms target latency"
+Q4-08509,ta,include,,pierre,human,,screening_v6,2026-12-07T22:54:37Z,,,,,
