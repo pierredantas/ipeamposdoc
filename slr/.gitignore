@@ -1,0 +1,25 @@
+.DS_Store
+*.aux
+*.log
+*.out
+*.pdf
+
+# exports from databases whose terms forbid redistribution (protocol item 27); hashes stay in ledger.jsonl
+exports/scopus_*
+exports/wos_*
+exports/ieee_*
+exports/acm_*
+screening_input.csv
+pilot_set.csv
+pilot2_set.csv
+tsample_set.csv
+tsample2_set.csv
+r6redo_set.csv
+abpilot_set.csv
+v5flips_set.csv
+exports/openalex_*
+citation_new.csv
+csample_set.csv
+citation_input.csv
+csample6_set.csv
+handoff/
