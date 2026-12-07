@@ -70,3 +70,5 @@ Approved by pierre before the protocol freeze. Citations checked against arXiv a
 2026-12-07 claude: Started the stratum Ab screen with screening_v6 (13779 records, 138 batches of 100). Batches 001 to 033 (3300 records) are imported into screening.csv: 1695 include, 1605 exclude, 569 with an uncertain note (17%, above the multimodal and truncated-abstract cases the prompt lists, so the 10% uncertain draw will be large). Two waves hit the usage limit; the cut-off batches were rerun and no partial output was imported. import_screening.py takes a batch-number width.
 
 2026-12-07 claude: Imported stratum Ab batches 034 to 048 (1500 records, screening_v6, claude-sonnet-5-5): uncertain notes on 292 (19%). Ab now holds 4800 of 13779 records (batches 001 to 048). Four Pierre sheets (csample6, tsample2, v5flips, r6redo) came back from another session; they are not imported until Pierre states who made the decisions.
+
+2026-12-07 claude: Imported stratum Ab batches 049 to 063 (1500 records, screening_v6, claude-sonnet-5-5): uncertain notes on 134 (9%, against 19% in batches 034 to 048). Ab now holds 6300 of 13779 records (batches 001 to 063).
