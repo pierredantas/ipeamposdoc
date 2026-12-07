@@ -1,0 +1,105 @@
+{
+  "generated_utc": "2026-12-04T17:31:55+00:00",
+  "counts": {
+    "db": {
+      "identified": 35430,
+      "duplicate": 14477,
+      "auto": 2455,
+      "other_removed": 0,
+      "screened": 18498,
+      "ta_excluded": 1130,
+      "ta_excluded_human": 70,
+      "ta_excluded_ai": 1060,
+      "sought": 3589,
+      "not_retrieved": 0,
+      "assessed": 0,
+      "ft_excluded": 0,
+      "included": 0,
+      "pending": 17368,
+      "screening_stage": true
+    },
+    "other": {
+      "identified": 20310,
+      "duplicate": 5186,
+      "auto": 13598,
+      "other_removed": 0,
+      "screened": null,
+      "ta_excluded": 0,
+      "ta_excluded_human": 0,
+      "ta_excluded_ai": 0,
+      "sought": 1526,
+      "not_retrieved": 0,
+      "assessed": 0,
+      "ft_excluded": 0,
+      "included": 0,
+      "pending": 1526,
+      "screening_stage": false
+    }
+  },
+  "reports_included": 0,
+  "studies_included": 0,
+  "pending_records": 18894,
+  "screeners": [
+    "claude",
+    "final:pierre",
+    "pierre"
+  ],
+  "actor_types": {
+    "ai": 40435,
+    "human": 665
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "dual_screening": {
+    "ta": {
+      "records_rated": 4719,
+      "records_with_two_or_more_screeners": 551,
+      "records_with_two_or_more_independent_screeners": 551
+    },
+    "ft": {
+      "records_rated": 0,
+      "records_with_two_or_more_screeners": 0,
+      "records_with_two_or_more_independent_screeners": 0
+    }
+  },
+  "agreement_full": {
+    "ta": {
+      "screeners": [
+        "claude",
+        "pierre"
+      ],
+      "n_shared": 551,
+      "kappa": 0.56,
+      "observed_agreement": 0.828
+    }
+  },
+  "agreement_pilot": {
+    "ta": {
+      "screeners": [
+        "claude",
+        "pierre"
+      ],
+      "n_shared": 200,
+      "kappa": 0.567,
+      "observed_agreement": 0.78
+    }
+  },
+  "deviations": [
+    "the other-methods stream has ['auto', 'dup'] decisions; the official PRISMA 2020 template draws none for it"
+  ],
+  "previous_review": null,
+  "blocking_warnings": [],
+  "final_overrides_of_unanimous_screeners": [],
+  "studies_with_excluded_and_included_reports": [],
+  "warnings": [
+    "18894 records pending; the flow is provisional"
+  ],
+  "input_sha256": {
+    "records.csv": "5772ddfa479685fcaeef86ce2253ccd143e5878bdadb29842c5652fea45f37a4",
+    "screening.csv": "ff2bc6a5d3008a00fcb76450407a3113950ecbaa658e60eacc1a588f8a1a146d",
+    "searches.csv": "176576cad9618ac8b3157de538687cb9d99cdb20d0402893fe62b91e8b603761",
+    "reasons.csv": "45daddbdcfb23a282ae9ba31cc0a393c24cec9445e3213c7e811edacaa8af618",
+    "team.csv": "7365f4c71f7f5dffc23b26963cf540943732c947abef3a4e765d008e5d459307"
+  }
+}
