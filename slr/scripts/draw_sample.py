@@ -1,6 +1,6 @@
 """Draw Pierre's human check for one stratum (protocol v5, item 8).
 
-Usage from slr/: python3 scripts/draw_sample.py <stratum> <seed> <file_prefix>
+Usage from slr/: python3 scripts/draw_sample.py <stratum> <seed> <file_prefix> [prompt_id] [input_file]
 Writes <prefix>_ids.csv (ids and draw type, tracked), <prefix>_set.csv (abstracts, ignored), and a blank <prefix>_pierre.csv.
 """
 import csv
@@ -8,10 +8,12 @@ import random
 import sys
 
 stratum, seed, prefix = sys.argv[1], int(sys.argv[2]), sys.argv[3]
-inp = [r for r in csv.DictReader(open("screening_input.csv", encoding="utf-8")) if r["stratum"] == stratum]
+prompt = sys.argv[4] if len(sys.argv) > 4 else "screening_v3"
+source = sys.argv[5] if len(sys.argv) > 5 else "screening_input.csv"
+inp = [r for r in csv.DictReader(open(source, encoding="utf-8")) if r["stratum"] == stratum]
 claude = {}
 for x in csv.DictReader(open("screening.csv", encoding="utf-8")):
-    if x["stage"] == "ta" and x["screener"] == "claude" and x["prompt_id"] == "screening_v3":
+    if x["stage"] == "ta" and x["screener"] == "claude" and x["prompt_id"] == prompt:
         claude[x["id"]] = x
 ids = sorted(r["id"] for r in inp)
 assert all(i in claude for i in ids)
