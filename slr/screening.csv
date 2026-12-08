@@ -56554,3 +56554,144 @@ Q9-01329,ta,include,,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-08T06:50:5
 Q9-01331,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-08T06:50:53Z,,,,,
 Q9-01333,ta,include,,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-08T06:50:53Z,,,,,
 Q9-01334,ta,exclude,R2,claude,ai,claude-sonnet-5-5,screening_v6,2026-12-08T06:50:53Z,,,,,
+Q7-01092,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,uncertain Multimodal (VLM). RAG pipeline to mitigate hallucination in autonomous driving; empirical eval on NuScenes.
+Q4-09829,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations noted incidentally in GPT-4 exam performance; not measured or mitigated.
+Q7-02786,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,RAG system explicitly reporting reduced model hallucinations; deployment study with results.
+Q4-08607,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Aviation agent pilot; hallucinations a noted failure mode of an audio LLM; not measured/mitigated as a contribution.
+Q7-01262,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Position/advocacy paper.
+Q7-02802,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit survey of GenAI in healthcare.
+Q5-05863,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Benchmarks GenAI models with hallucination rate as a measured dimension; results reported.
+Q4-11198,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record. False positive: 'hallucinative topological memory' is vision.
+Q4-09453,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Iterative RAG plus causal-model grounding for hallucination in causal QA; pilot eval with results.
+Q7-02423,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Confidence-gated propagation and schema-constrained outputs to minimize hallucinations; results reported.
+Q7-00409,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,RAG-based task decomposition motivated by hallucination; supervised and zero-shot results.
+Q4-10543,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Multi-path voting addressing factual errors and illusion generation; benchmarks with accuracy results.
+Q7-02228,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Factual consistency is one reward term; not a hallucination metric or mitigation method.
+Q7-01150,ta,exclude,R4,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Research proposal/protocol; no empirical results reported.
+Q7-01200,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations listed among general LLM concerns in psychotherapy evaluation; not measured/mitigated.
+Q7-02215,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit survey.
+Q7-02659,ta,exclude,R4,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proposes a metrics framework; no empirical evaluation reported in the abstract.
+Q7-02450,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit tutorial.
+Q4-10773,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,AI hallucinations discussed as a risk in industrial deployment; not measured/mitigated.
+Q7-01687,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Workshop description/call for papers.
+Q7-00376,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Book chapter survey/overview.
+Q7-02153,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,LLM grounded to a simulator with guardrails withholding unsupported claims; reproducible case study with results.
+Q7-02536,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Persona-guided adaptation to avoid RAG hallucination/validation burden; expert and LLM-judge evaluation.
+Q7-00138,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination acknowledged but robustness shown; not measured/mitigated as a hallucination contribution.
+Q5-06041,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit systematic literature review.
+Q4-09015,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Grammar-constrained decoding to enforce syntax given hallucination/unreliability; experiments with results.
+Q4-08919,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Context traceback framework; hallucination reduction is background motivation only.
+Q7-01148,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,RAG grounded in community history/external news to counter hallucination; scenarios with >10% gains.
+Q7-00820,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,RAG and rule-based validation to mitigate hallucination in cloud forensics; compared against ML models with results.
+Q4-09536,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,External domain knowledge grounding to minimize hallucination; proof-of-concept case study with results.
+Q9-00074,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Talk abstract/keynote.
+Q5-00594,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations treated as a risk to guardrail against; not measured/mitigated as a contribution.
+Q4-09207,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,uncertain Multimodal (LVLM). MM-RAG with verifiable reward to improve factuality; benchmarks with results.
+Q7-02901,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,uncertain Multimodal (MLLM). Web fact verification to address spatial hallucinations; latency results reported.
+Q4-09052,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,AI hallucinations mentioned as a challenge; not measured/mitigated.
+Q7-00397,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Factuality transfer is a design element; not a hallucination metric or mitigation.
+Q9-00516,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Workshop description/call for papers.
+Q4-11205,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Element-aware test sets exposing factual hallucination; SumCoT method with ROUGE results.
+Q9-00028,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Workshop description/call for papers.
+Q7-02667,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Factual errors reported as an observation about open-weight models; not a metric or mitigation.
+Q4-09747,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit survey.
+Q4-08910,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Coreference resolution improves RAG factual consistency/reduces hallucinations; QA analysis with results.
+Q4-09878,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit survey.
+Q4-08596,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination among influencing factors; no hallucination metric proposed or validated.
+Q4-09860,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Review of cybersecurity in GenAI.
+Q5-02302,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Calibration to address over-confident hallucinations in distillation; experiments with results.
+Q4-10358,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination observed as a limitation; not measured/mitigated as a contribution.
+Q9-00229,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit tutorial.
+Q4-09728,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Measured hallucination rate (4%) and expert comparison; detection/measurement contribution. Verify language for R7.
+Q4-09988,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Thesis summary.
+Q4-09182,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record.
+Q4-09846,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination a motivating limitation; not measured/mitigated as a contribution.
+Q4-08603,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Book chapter overview.
+Q4-10704,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations noted as a challenge; not measured/mitigated as a contribution.
+Q4-10642,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinatory responses noted as a challenge; not a hallucination metric/mitigation.
+Q4-08339,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit systematic review.
+Q4-10868,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination mentioned as a reliability concern; no metric proposed/validated.
+Q7-02643,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,uncertain Multimodal (MLLM). SFT to reduce hallucination in defect detection; industrial benchmarks.
+Q4-11246,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record.
+Q7-00255,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination patterns documented; not measured/mitigated as a contribution.
+Q5-00258,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinated object placements noted as a limitation; not a metric or mitigation.
+Q4-11092,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination risk acknowledged; not measured/mitigated.
+Q7-00908,ta,exclude,R4,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Conceptual framework; hallucination rate only in proposed future roadmap.
+Q4-09659,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Review-style overview.
+Q5-06426,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination noted as a limitation; not measured/mitigated as a contribution.
+Q4-10954,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Factual errors corrected manually; not a hallucination metric/mitigation.
+Q9-00312,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Satire detection dataset; no hallucination metric/mitigation.
+Q9-00242,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Stance classification tool; not hallucination measurement/mitigation.
+Q4-08958,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,KG-RAG routing mitigating hallucination; reported routing effectiveness and runtime results.
+Q7-02426,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Agentic RAG to counter domain-knowledge hallucination; recall and accuracy results reported.
+Q4-08504,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations mentioned as a model limitation; not measured/mitigated as a contribution.
+Q9-00175,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Workshop description.
+Q4-10706,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit systematic literature review.
+Q4-10187,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record.
+Q4-09092,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations reported as concerning but not measured as a metric or mitigated.
+Q9-00136,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit survey.
+Q4-09819,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations mentioned as a general LLM problem; not measured/mitigated.
+Q9-00384,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination awareness is one evaluation dimension; not a metric/mitigation.
+Q7-00284,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Unfaithfulness mitigated via RLVR is a causal-reasoning finding; not a hallucination metric/mitigation.
+Q4-10866,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicitly observed no hallucinations; no measurement/mitigation contributed.
+Q4-09531,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Tutorial summaries container record.
+Q7-00328,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Framework addresses model hallucination in code review; large reported gains.
+Q7-01764,ta,exclude,R4,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,"Conceptual framework; only a proposed evaluation methodology,  no results."
+Q9-00704,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicitly does not guarantee factual accuracy; no hallucination metric/mitigation.
+Q9-00292,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Factual consistency is one of seven dimensions; not a hallucination metric/mitigation.
+Q4-10421,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Knowledge conflicts in RAG; includes an automated metric validated at F-score 0.8.
+Q4-09954,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination mentioned only as a possible extension.
+Q7-01935,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit survey.
+Q5-03625,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Reports LLMs frequently hallucinating; qualitative evaluation framework with reported findings.
+Q5-05597,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit systematic review.
+Q4-09668,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Commentary.
+Q7-00463,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Book chapter overview.
+Q7-02071,ta,exclude,R4,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Conceptual/architectural validation only; no empirical evaluation.
+Q7-01011,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination risk is the framing and an error-correction mitigation is evaluated on BioASQ.
+Q9-00267,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination reduction is background; not a metric/mitigation contribution.
+Q9-00309,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations noted as a challenge; not measured/mitigated.
+Q7-00964,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucination mentioned as a failure mode; not measured/mitigated.
+Q7-02069,ta,exclude,R4,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,"Work-in-progress; planned pilot,  no results yet."
+Q7-01729,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,uncertain Multimodal (3D avatar/speech). RAG grounding to mitigate hallucination; feasibility demonstration.
+Q4-11037,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Factuality recommended as an evaluation facet; not a hallucination metric.
+Q9-00481,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Explicit review.
+Q4-08464,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations listed among degradation symptoms; not measured/mitigated.
+Q7-01169,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Tool-augmented LLM retrieval improves factual consistency/verifiability in biomedical tasks; benchmarks with results.
+Q7-02670,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations noted as an ethical challenge; not measured/mitigated as a contribution.
+Q7-01547,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Multi-agent framework for trustworthy AI; hallucinations a motivating risk; not a hallucination metric/mitigation.
+Q9-00672,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,LLM + formal verifiers to discover optimizations and counter hallucinations; evaluated on LLVM.
+Q4-09653,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record.
+Q7-02824,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Multi-agent RAG architecture for tutoring; hallucinations a motivating limitation; no empirical results.
+Q4-09563,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Hallucinations reported as a type of error in drug info extraction; not measured as a metric or mitigated.
+Q4-09602,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,CulturaX dataset; hallucination mentioned as a reason for data transparency; not a hallucination metric/mitigation.
+Q9-00365,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Cross-lingual factual knowledge transfer; hallucination not mentioned as a topic or metric.
+Q4-10389,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,ChatGPT data labeling; hallucination noted as a general disadvantage; not measured/mitigated.
+Q4-09224,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,FuncFetch extraction workflow; hallucinations identified as extraction errors needing manual curation; not measured/mitigated as a contribution.
+Q4-08286,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Psychosocial coding with LLM; hallucination noted as a qualitative theme in summaries; not measured as a metric.
+Q4-09512,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Review of LLMs in ophthalmic care.
+Q7-00075,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Book.
+Q5-00214,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Scoping review of trustworthiness evaluation.
+Q4-08946,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Collaborative reasoning framework for KGQA addressing LLM hallucination; evaluated on four benchmark datasets.
+Q5-06160,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Commentary.
+Q4-08544,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Model editing to address LLM hallucination from outdated knowledge; evaluated on three LLMs across four tasks.
+Q9-00581,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Enterprise GenAI architecture; hallucinated output mentioned as an adoption obstacle; no metric/mitigation.
+Q4-10521,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Geoscience GenAI; RAG systems mentioned as mitigating risks of AI hallucinations; no empirical evaluation of hallucination.
+Q4-09097,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Legal reasoning benchmark; factual consistency is one screening stage; not a hallucination metric/mitigation.
+Q7-01402,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,TCM QA model trained to address LLM hallucinations; evaluated with BLEU/ROUGE/METEOR on TCM tasks.
+Q4-11007,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Analyzes evaluation methods for OpenQA; explicitly demonstrates automated models struggle to detect hallucinations
+Q4-11224,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record. 'Hallucinative topological memory' is a vision term.
+Q4-09459,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Proceedings container record.
+Q4-09757,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Systematic literature review.
+Q4-09434,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,DeepReview framework addresses hallucinated reasoning in paper reviews; evaluated on a curated dataset.
+Q4-09962,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Shared task description/call.
+Q5-05034,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Translation-CoT framework explicitly reduces hallucinations in multilingual translation; human eval and MQM metrics.
+Q7-00236,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Review/XAI discussion paper.
+Q7-01125,ta,exclude,R3,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,MetaSynth metadata generation; hallucinates attributes is a stated problem; RAG/exemplars used; no specific hallucination metric/mitigation evaluated.
+Q4-08357,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Benchmarks hallucination frequency in compressed mobile LLMs; evaluates hallucination as a measured outcome.
+Q7-00623,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Systematic literature review.
+Q9-00695,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,LLM as CS tutor; hallucinations noted as a general issue; not measured/mitigated as a contribution.
+Q4-10145,ta,exclude,R2,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,ChatGPT disaster triage; hallucination noted as a general LLM error; not measured/mitigated as a contribution.
+Q5-00440,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Systematic literature review.
+Q9-00550,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,EG-RAG constructs evidence graphs to prevent hallucination propagation in RAG; evaluated across public benchmarks.
+Q7-02226,ta,include,,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,LLM agent with RAG and guard mechanism in 2D editor; reports a 2% hallucinated-tool rate and empirical results.
+Q4-09074,ta,exclude,R5,pierre,human,,screening_v6,2026-12-08T14:11:27Z,,,,,Review/overview of ChatGPT in medicine.
