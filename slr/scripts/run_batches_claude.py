@@ -1,7 +1,7 @@
 """Screen handoff batches with the Anthropic API and write handoff/in/Ab_out_NNN.csv.
 
 Usage from slr/: python3 scripts/run_batches_claude.py <first> <last> [model]
-Reads the key from the environment variable ANTHROPIC_API_KEY. Batches whose output already validates are skipped.
+Reads the key from ANTHROPIC_API_KEY. SLR_THINKING=on leaves the default thinking on (larger token limit). Batches whose output already validates are skipped.
 Import afterwards with: python3 scripts/import_screening.py screening_v6 handoff/in Ab <first> <last> 3
 """
 import csv
@@ -17,29 +17,50 @@ from run_batches_gemini import FIELDS, parse
 
 URL = "https://api.anthropic.com/v1/messages"
 RETRY_CODES = {429, 500, 502, 503, 529}
+THINKING = os.environ.get("SLR_THINKING") == "on"
 
 
 def call(model, system, text, key):
     body = {
         "model": model,
-        "max_tokens": 12000,
-        "temperature": 0,
+        "max_tokens": 24000 if THINKING else 12000,
         "system": system,
         "messages": [{"role": "user", "content": "Screen these records. Return only the CSV rows, with the header line.\n\n" + text}],
     }
+    if not THINKING:
+        body["thinking"] = {"type": "between_tools"}
     headers = {"Content-Type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01"}
     req = urllib.request.Request(URL, json.dumps(body).encode(), headers)
     with urllib.request.urlopen(req, timeout=600) as r:
-        return json.load(r)["content"][0]["text"]
+        reply = json.load(r)
+    text = "".join(b.get("text", "") for b in reply["content"] if b.get("type") == "text")
+    if not text:
+        print("empty reply: stop_reason", reply.get("stop_reason"), "block types", [b.get("type") for b in reply["content"]], "usage", reply.get("usage"))
+    print("  tokens in", reply["usage"]["input_tokens"], "out", reply["usage"]["output_tokens"])
+    return text
+
+
+def diagnose(reply, ids):
+    lines = [x for x in reply.strip().splitlines() if not x.strip().startswith("```")]
+    try:
+        rows = list(csv.DictReader(io.StringIO("\n".join(lines))))
+    except csv.Error:
+        return "unreadable CSV"
+    got = [r.get("id") for r in rows]
+    bad = sum(1 for r in rows if not ((r.get("decision") == "include" and not r.get("reason_code")) or (r.get("decision") == "exclude" and r.get("reason_code"))))
+    return f"{len(rows)} rows for {len(ids)} ids, missing {len(set(ids) - set(got))}, extra {len(set(got) - set(ids))}, duplicates {len(got) - len(set(got))}, bad decisions {bad}"
 
 
 def screen(model, system, text, ids, key, n):
     for attempt in (1, 2, 3):
         try:
-            rows = parse(call(model, system, text, key), ids)
+            reply = call(model, system, text, key)
+            rows = parse(reply, ids)
             if rows:
                 return rows
-            print(n, "attempt", attempt, "reply failed validation")
+            keep = f"handoff/out/invalid_{n:03d}_attempt{attempt}.txt"
+            open(keep, "w", encoding="utf-8").write(reply)
+            print(n, "attempt", attempt, "reply failed validation;", diagnose(reply, ids), "saved to", keep)
         except urllib.error.HTTPError as e:
             print(n, "attempt", attempt, "HTTP", e.code, e.read().decode()[:300])
             if e.code not in RETRY_CODES:
