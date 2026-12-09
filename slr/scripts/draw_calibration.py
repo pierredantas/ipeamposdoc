@@ -24,9 +24,12 @@ text = {}
 for path in ("screening_input.csv", "citation_input.csv"):
     for r in csv.DictReader(open(path, encoding="utf-8")):
         text.setdefault(r["id"], r)
+by_id = {r["id"]: r for r in records}
 missing = [i for i in chosen if i not in text]
+for i in missing:
+    text[i] = {**by_id[i], "abstract": "[no abstract]"}
 if missing:
-    sys.exit(f"no abstract for {missing}")
+    print(f"{len(missing)} records are absent from the screening inputs; they keep title, year and venue with abstract '[no abstract]'")
 with open(f"{prefix}_ids.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(["id"])
