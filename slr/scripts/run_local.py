@@ -1,12 +1,13 @@
 """Screen records one per call with a local OpenAI-compatible server (LM Studio) and write a decisions CSV.
 
 Usage from slr/: python3 scripts/run_local.py <batch_csv> <out_csv> [model] [base_url]
-Defaults: the first model the server lists, http://localhost:1234/v1. Records already in <out_csv> are skipped, so a
+Set REASONING_EFFORT=none to switch off thinking on models that support it. Defaults: the first model the server lists, http://localhost:1234/v1. Records already in <out_csv> are skipped, so a
 stopped run resumes. Replies that fail validation are retried at temperatures 0.3 and 0.6, then left out and listed at the end.
 """
 import csv
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -68,6 +69,8 @@ def main():
         for temp in (0, 0.3, 0.6):
             body = {"model": model, "temperature": temp, "max_tokens": 3000,
                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+            if os.environ.get("REASONING_EFFORT"):
+                body["reasoning_effort"] = os.environ["REASONING_EFFORT"]
             row = parse_row(post(base + "/chat/completions", body)["choices"][0]["message"]["content"], rec["id"])
             if row:
                 break
