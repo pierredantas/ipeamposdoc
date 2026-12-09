@@ -1,3 +1,4 @@
 name,role,actor_type,model
 pierre,lead reviewer and approver,human,
 claude,screener and extractor,ai,claude-sonnet-5-5
+gemma,local classifier and second title and abstract screener,ai,google/gemma-4-26b-a4b-qat
