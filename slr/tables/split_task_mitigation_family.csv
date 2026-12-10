@@ -1,0 +1,8 @@
+value,summarization,question_answering,open_generation,dialogue,data_to_text,other,unclear,not_reported
+retrieval_grounding,184,1793,88,379,119,2416,0,334
+verification_correction,167,645,80,128,118,2156,0,221
+training_decoding,201,804,110,172,156,2134,0,322
+abstention_refusal,10,205,16,28,11,136,0,43
+other,96,244,36,84,66,1148,0,103
+unclear,0,0,0,0,0,0,0,0
+not_reported,239,576,73,115,49,1136,0,658

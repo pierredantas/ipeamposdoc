@@ -119,6 +119,10 @@ for f in ("contribution_type", "mitigation_family", "metric_group", "task_type")
     types_rows = [[v] + [sum(1 for e in classified.values() if v in e[f] and e["_type"] == t) for t in types] for v in FIELDS[f]]
     write(f"split_type_{f}", ["value", *types], types_rows)
 
+for f in ("contribution_type", "mitigation_family"):
+    tasks = list(MULTI["task_type"])
+    write(f"split_task_{f}", ["value", *tasks], [[v] + [sum(1 for e in classified.values() if v in e[f] and t in e["task_type"]) for t in tasks] for v in FIELDS[f]])
+
 n = len(classified)
 src = Counter(s for e in classified.values() for s in e["_source"])
 write("reporting_coverage", ["measure", "studies", "share"],
