@@ -1,7 +1,7 @@
 """Screen records one per call with a local OpenAI-compatible server (LM Studio) and write a decisions CSV.
 
 Usage from slr/: python3 scripts/run_local.py <batch_csv> <out_csv> [model] [base_url]
-Set REASONING_EFFORT=none to switch off thinking on models that support it. Defaults: the first model the server lists, http://localhost:1234/v1. Records already in <out_csv> are skipped, so a
+Set SCREEN_PROMPT to another prompt file (default prompts/screening_v7.md). Set REASONING_EFFORT=none to switch off thinking on models that support it. Defaults: the first model the server lists, http://localhost:1234/v1. Records already in <out_csv> are skipped, so a
 stopped run resumes. Replies that fail validation are retried at temperatures 0.3 and 0.6, then left out and listed at the end.
 """
 import csv
@@ -46,7 +46,7 @@ def main():
     base = sys.argv[4] if len(sys.argv) > 4 else "http://localhost:1234/v1"
     model = sys.argv[3] if len(sys.argv) > 3 else post(base + "/models")["data"][0]["id"]
     print("model:", model)
-    system = open("prompts/screening_v6.md", encoding="utf-8").read() + (
+    system = open(os.environ.get("SCREEN_PROMPT", "prompts/screening_v7.md"), encoding="utf-8").read() + (
         "\n\nOUTPUT FORMAT FOR THIS RUN. You receive ONE record. Ignore the CSV instructions above. Reply with a single JSON"
         ' object and nothing else: {"decision": "include" or "exclude", "reason_code": "" for include or one of R1 to R7 for'
         ' exclude, "evidence": "", "near_miss": "", "note": ""}. Leave note empty unless a rule above asks for one.'
