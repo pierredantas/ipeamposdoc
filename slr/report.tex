@@ -33,7 +33,7 @@
 % item:A8
 \textbf{Results.} Of the classified studies, \shr{contributiontype}{mitigation}{all} propose or evaluate a mitigation method only, \shr{contributiontype}{metric}{all} a metric only, and \shr{contributiontype}{both}{all} both. Retrieval and grounding is the most frequent mitigation family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies). Annual counts rise from \yr{2022}{studies} in 2022 to \yr{2025}{studies} in 2025. Certainty of evidence was not assessed.\\
 % item:A9
-\textbf{Limitations of evidence.} Classification rests on abstracts. Agreement between the classifier and the calibration reference stayed below 0.60 for contribution type, metric group, and evaluation level. The calibration reference is mostly labels drafted by an AI helper, and no human verified the 13,005 classifications.\\
+\textbf{Limitations of evidence.} Classification rests on abstracts. Agreement between the classifier and the calibration reference stayed below 0.60 for contribution type, metric group, and evaluation level. The calibration reference is mostly labels drafted by an AI helper, and no human verified the 13,005 classifications. In a 30-report full-text check, 28 reports differed from the abstract-level classification in at least one field.\\
 % item:A10
 \textbf{Interpretation.} The counts describe what abstracts say, not how well methods work. In the 3,215 studies where a hallucination term appears in the title or keywords, metric papers are a larger share than in the whole map.\\
 % item:A11
@@ -90,7 +90,7 @@ We repeated the counts in three variants: without the 1,480 records of amendment
 % item:14
 Selective reporting of results does not apply, since no results were extracted. Two coverage checks replace it: the share of studies that exist only as preprints, and the share per source database, both counted from \texttt{records.csv}. Searching arXiv and the ACL Anthology reduces the loss of unpublished work.
 % item:15
-Certainty of evidence was not assessed, because the map holds no effect estimates. We report instead the agreement of the classifier with the calibration reference (Table~\ref{tab:kappa}). The planned check of 30 random records against open full texts was not run, and no human check of the 13,005 classifications exists beyond the calibration sample.
+Certainty of evidence was not assessed, because the map holds no effect estimates. We report instead the agreement of the classifier with the calibration reference (Table~\ref{tab:kappa}). For 30 random included reports with an open PDF (arXiv or the ACL Anthology, seed 20261211), Gemma classified the full text with the same codebook, cut at 90,000 characters, and we compared it with the abstract-level classification. Amendment 14 replaced Claude with Gemma for this check. A record whose reply failed validation twice was replaced by the next record of the same draw, which happened for three records (Q3-05113, Q3-08273, Q3-07115). Pierre did not verify the records that differ, and no human check of the 13,005 classifications exists beyond the calibration sample.
 
 \begin{table}[ht]\centering\small
 \caption{Agreement of Gemma 4 26B with the 100-record calibration reference, per field. The reference is DeepSeek's draft labels, of which Pierre confirmed 93 unchanged and edited 5 (2 further records were labeled by hand). Kappa is Cohen's kappa; for multi-valued fields it is the mean over values that the reference assigns at least 10 times. Fields marked $^{*}$ are below the 0.60 gate and are not validated.}
@@ -138,7 +138,22 @@ Dropping the 1,480 records leaves \nvar{contributiontype}{without1480} studies, 
 % item:21
 Preprints are 26\% of the classified studies (3,240 of 12,262). Scopus supplies 39\% of studies, arXiv 26\%, IEEE Xplore 23\%, the ACM Digital Library 7\%, OpenAlex 5\%, the ACL Anthology 4\%, and Web of Science 2\%. A study found by several sources counts under each source, so the shares sum to more than 100\%.
 % item:22
-Certainty of evidence was not assessed for any outcome, because the map holds no effect estimates; item 15 of the methods gives the reason and names the agreement figures that stand in for it.
+Certainty of evidence was not assessed for any outcome, because the map holds no effect estimates; item 15 of the methods gives the reason and names the agreement figures that stand in for it. The full-text check is the only measure of confidence in the abstract-level map. Of the 30 reports, 28 differ in at least one field between the abstract-level and the full-text classification (Table~\ref{tab:fulltext}). The abstract names no model family in 21 reports where the full text names one. For the other fields the two classifications name different values: metric group in 15 reports, evaluation level in 21, mitigation family in 9, task type in 9, contribution type in 7, and modality in 1. Gemma produced the full-text classification, and nobody has validated it, so the check shows how much the abstract level leaves out and not which level is right.
+
+\begin{table}[ht]\centering\small
+\caption{Full-text check: reports (of 30) whose classification from the full text differs from the abstract-level classification, per field. Only 2 reports are identical in all seven fields. Both classifications come from Gemma 4 26B.}
+\label{tab:fulltext}
+\begin{tabular}{lr}\toprule
+Field & Reports that differ \\ \midrule
+Model family & 24 \\
+Evaluation level & 22 \\
+Metric group & 16 \\
+Mitigation family & 13 \\
+Task type & 12 \\
+Contribution type & 7 \\
+Modality & 1 \\ \bottomrule
+\end{tabular}
+\end{table}
 
 \input{report_floats.tex}
 
@@ -148,7 +163,7 @@ The surveys we used as seeds \cite{ji2023,huang2025,alansari2025,li2025} organiz
 % item:23b
 The map describes what abstracts state. An abstract rarely names the metric a method was scored on, so the pairing of mitigation families with metric groups (RQ3) understates the real overlap and, for the metric-group field, is also inflated by classifier error. The included set mixes studies where hallucination is the topic (stratum T) with studies that treat it as one component of a larger system (stratum Ab). The counts say nothing about how well any method works.
 % item:23c
-Claude screened 20,024 records alone at title and abstract. Pierre checked samples, and 1,480 records entered the map because no human decided their exclusion. Gemma screened those 1,480 records and Pierre did not check its exclusions. Gemma classified all 13,005 reports, and no human verified them. The calibration reference is mostly DeepSeek's draft labels, so the kappa values measure agreement with an AI helper that Pierre mostly confirmed. Three fields stayed below the planned 0.60 gate and are reported as not validated. The planned 30-paper full-text check was not run. 36 reports were never classified.
+Claude screened 20,024 records alone at title and abstract. Pierre checked samples, and 1,480 records entered the map because no human decided their exclusion. Gemma screened those 1,480 records and Pierre did not check its exclusions. Gemma classified all 13,005 reports, and no human verified them. The calibration reference is mostly DeepSeek's draft labels, so the kappa values measure agreement with an AI helper that Pierre mostly confirmed. Three fields stayed below the planned 0.60 gate and are reported as not validated. The full-text check used Gemma and was not verified by a human. 36 reports were never classified.
 % item:23d
 For practice, the matrix shows where the evidence base is thick (retrieval and grounding with factuality metrics) and where it is thin (abstention and refusal, \cnt{mitigationfamily}{abstentionrefusal}{all} studies). For research, a validated extraction of the metric each mitigation study used requires full texts; about 7,700 of the 13,005 records are paywalled or carry no DOI, which limits that work. For the solver-guided correction proposal that motivated the review, the map supplies the field's distribution of metrics and mitigation families, not a ranking of metrics by validity.
 
@@ -159,7 +174,7 @@ The protocol was registered in the Open Science Framework Registries on December
 % item:24b
 The protocol is \texttt{slr/protocol\_v1.md} in the project's git repository, with each later version as a new file; the commit history timestamps the freeze. The repository becomes public when the review is complete, and the protocol is available on request until then.
 % item:24c
-Thirteen amendments changed the protocol; \texttt{amendments.md} gives each with its date and reason. Four of them shaped this report. Amendments 9 and 10 sent 1,480 unchecked exclusions on as includes and introduced the prompt ``screening\_v7''. Amendment 11 turned the review into an abstract-level mapping study with a second AI model. Amendment 12 started the classification without the kappa gate and reduced Pierre's checks to what time allowed. Amendment 13 set the flow tool to count records at abstract level.
+Fourteen amendments changed the protocol; \texttt{amendments.md} gives each with its date and reason. Four of them shaped this report. Amendments 9 and 10 sent 1,480 unchecked exclusions on as includes and introduced the prompt ``screening\_v7''. Amendment 11 turned the review into an abstract-level mapping study with a second AI model. Amendment 12 started the classification without the kappa gate and reduced Pierre's checks to what time allowed. Amendment 13 set the flow tool to count records at abstract level. Amendment 14 let Gemma, not Claude, classify the 30 full-text check papers.
 % item:25
 Pierre holds a postdoctoral fellowship at IME. The funder had no role in the design, conduct, or reporting of the review. No other financial or non-financial support applies. AI tools did part of the work and are described in item 8 and item 9.
 % item:26
