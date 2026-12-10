@@ -24,3 +24,6 @@ citation_input.csv
 csample6_set.csv
 handoff/
 handoff_*.zip
+
+# downloaded full texts (publisher and preprint terms); hashes are in fulltext_manifest.csv
+fulltext/
