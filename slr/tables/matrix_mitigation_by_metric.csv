@@ -1,0 +1,8 @@
+mitigation_family,factuality,faithfulness,informativeness_specificity,uncertainty_abstention,other,unclear,not_reported
+retrieval_grounding,3368,1525,348,309,463,0,147
+verification_correction,1666,1037,138,327,817,0,66
+training_decoding,1457,1305,151,379,779,0,103
+abstention_refusal,179,111,15,306,22,0,2
+other,534,297,97,125,756,0,90
+unclear,0,0,0,0,0,0,0
+not_reported,1056,695,139,344,538,0,407
