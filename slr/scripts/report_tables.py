@@ -95,4 +95,9 @@ body.append("\n".join([r"\begin{table}[ht]\centering\footnotesize", r"\caption{S
                        *lines2, r"\bottomrule\end{tabular}", r"\end{table}"]))
 open("report_macros.tex", "w", encoding="utf-8").write("\n".join(out) + "\n")
 open("report_floats.tex", "w", encoding="utf-8").write("\n\n".join(body) + "\n")
+import re  # noqa: E402
+os.makedirs("floats", exist_ok=True)
+for block in body:
+    label = re.search(r"\\label\{([^}]+)\}", block).group(1)
+    open(f"floats/{label.replace(':', '-')}.tex", "w", encoding="utf-8").write(block + "\n")
 print(len(out), "macros,", len(body), "floats")
