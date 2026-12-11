@@ -31,7 +31,7 @@
 
 \noindent\textbf{Results.} The searches returned \num{55740} records. The map holds \num{\flowStudies} studies in \num{\flowReports} reports. Of the classified studies, \shr{contributiontype}{mitigation}{all} propose or evaluate a mitigation method only, \shr{contributiontype}{metric}{all} a metric only, and \shr{contributiontype}{both}{all} both. Retrieval and grounding is the most frequent mitigation family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies) and pairs most often with factuality metrics (3,368 studies). Annual counts rise from \yr{2022}{studies} in 2022 to \yr{2025}{studies} in 2025, a compound growth of 256\% a year, and reach \yr{2026}{studies} in 2026 (+60\% on 2025, with the year incomplete).
 
-\noindent\textbf{Conclusions.} Mitigation work outnumbers metric work by about three to one, except among the \num{3215} studies that carry a hallucination term in the title or keywords, where the two are near parity. Agreement between the classifier and the calibration reference stayed below 0.60 for three of seven fields, and a full-text check of 30 reports changed at least one field in 28. The counts describe what abstracts say, not how well methods work.
+\noindent\textbf{Conclusions.} Mitigation work outnumbers metric work by about three to one, except among the \num{3215} studies that carry a hallucination term in the title or keywords, where the ratio falls to 1.2 to 1. Agreement between the classifier and the calibration reference stayed below 0.60 for three of seven fields, and a full-text check of 30 reports changed at least one field in 28. The counts describe what abstracts say, not how well methods work.
 
 \noindent\textbf{Keywords:} hallucination; language models; evaluation metrics; mitigation; systematic mapping study; PRISMA 2020.
 \end{abstract}
@@ -220,7 +220,7 @@ The searches returned 55,740 records. Deduplication removed 19,663 and the keywo
 \label{fig:flow}
 \end{figure}
 
-Claude's decision stands for \num{18204} of the \num{20024} screened records. The 1,480 records of amendments 9 and 10 entered as includes, and the author's own decisions settle the other 340. The map covers \num{12291} studies, of which \num{3215} are stratum T.
+Claude's decision stands for \num{18204} of the \num{20024} screened records. The 1,480 records of amendments 9 and 10 entered as includes, and the author's own decisions settle the other 340. The map covers \num{12291} studies. Of the \num{12262} classified studies, \num{3215} are stratum T.
 
 \input{../floats/tab-years.tex}
 
@@ -233,7 +233,7 @@ Of \nvar{contributiontype}{all} classified studies, \cnt{contributiontype}{mitig
 
 \input{../floats/fig-rq1.tex}
 
-These metric counts overstate metric use. In the calibration sample the reference marked 43 of 100 records as naming no metric, and Gemma marked about 6\%. We therefore read the counts as an upper bound on how often a metric group appears, and we draw no ranking from them.
+These metric counts overstate metric use. In the calibration sample the reference marked 45 of 100 records as naming no metric, Gemma marked 9 of 99, and it marks 6\% of all classified studies. We therefore read the counts as an upper bound on how often a metric group appears, and we draw no ranking from them.
 
 \subsection{RQ2: mitigation, tasks, and models}
 \label{sec:rq2}
@@ -322,7 +322,7 @@ For model family the cause is plain: the abstract names no model in 21 reports w
 \subsection{What the map shows}
 \label{sec:map-shows}
 
-Mitigation work outnumbers metric work by about three to one in the whole map (\cnt{contributiontype}{mitigation}{all} mitigation-only studies against \cnt{contributiontype}{metric}{all} metric-only), and the ratio narrows to near parity in stratum T (\cnt{contributiontype}{mitigation}{stratumT} against \cnt{contributiontype}{metric}{stratumT}). Two readings fit. Studies that treat hallucination as one component of a larger system report a mitigation and use an existing metric, which pulls the whole map toward mitigation. Work built around hallucination spends more effort on measuring it. We favor the second reading but did not test it, and the contribution-type field it rests on is one of the three that fell below the gate.
+Mitigation work outnumbers metric work by about three to one in the whole map (\cnt{contributiontype}{mitigation}{all} mitigation-only studies against \cnt{contributiontype}{metric}{all} metric-only), and the ratio narrows to 1.2 to 1 in stratum T (\cnt{contributiontype}{mitigation}{stratumT} against \cnt{contributiontype}{metric}{stratumT}). Two readings fit. Studies that treat hallucination as one component of a larger system report a mitigation and use an existing metric, which pulls the whole map toward mitigation. Work built around hallucination spends more effort on measuring it. We favor the second reading but did not test it, and the contribution-type field it rests on is one of the three that fell below the gate.
 
 The shift toward retrieval and grounding after 2022 fits the spread of RAG~\cite{lewis2020} into applied work. The shift is also a statement about what abstracts mention: a paper that adds a retrieval step will name it, while a paper that tunes a loss may describe itself as ``training''.
 
@@ -387,7 +387,7 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 \section{Conclusion}
 \label{sec:conclusion}
 
-We mapped \num{\flowStudies} studies on hallucination metrics and mitigation methods. Mitigation papers outnumber metric papers three to one in the whole set and reach near parity among studies built around hallucination. Retrieval and grounding is the largest mitigation family and pairs most often with factuality metrics. Annual counts grew from 82 studies in 2022 to \num{3685} in 2025 (256\% a year) and to \num{5884} in 2026 (+60\%), although the yearly rate fell from 490\% in 2023 to 102\% in 2025.
+We mapped \num{\flowStudies} studies on hallucination metrics and mitigation methods. Mitigation papers outnumber metric papers three to one in the whole set and fall to 1.2 to 1 among studies built around hallucination. Retrieval and grounding is the largest mitigation family and pairs most often with factuality metrics. Annual counts grew from 82 studies in 2022 to \num{3685} in 2025 (256\% a year) and to \num{5884} in 2026 (+60\%), although the yearly rate fell from 490\% in 2023 to 102\% in 2025.
 
 The map describes abstracts. Three of seven classified fields fell below the agreement gate, no person verified the classification, and a full-text check changed at least one field for 28 of 30 reports. The next step is a human-labeled sample of full texts that tests which metric groups and mitigation families the abstract level gets right, and a pairing analysis of which metric each mitigation study reports.
 
