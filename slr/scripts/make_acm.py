@@ -49,9 +49,16 @@ head = r"""\documentclass[acmsmall]{acmart}
 
 """ + title + r"""
 \author{Pierre Dantas}
+\email{pierre.dantas@gmail.com}
 \affiliation{%
   \institution{Instituto Militar de Engenharia (IME)}
   \department{Reliable AI group}
+  \city{Rio de Janeiro}
+  \country{Brazil}}
+\author{Ronaldo Ribeiro Goldschmidt}
+\orcid{0000-0003-1688-0586}
+\affiliation{%
+  \institution{Instituto Militar de Engenharia (IME)}
   \city{Rio de Janeiro}
   \country{Brazil}}
 

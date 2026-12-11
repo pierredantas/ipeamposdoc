@@ -2,7 +2,7 @@ December 11, 2026
 
 Dear Editor,
 
-I submit "Measuring and reducing hallucination in language models: a systematic map of metrics and mitigation methods" for consideration as a survey article in ACM Computing Surveys.
+We submit "Measuring and reducing hallucination in language models: a systematic map of metrics and mitigation methods" for consideration as a survey article in ACM Computing Surveys.
 
 Language models produce fluent text that the input or the world does not support. Studies of this failure grew from 82 in 2022 to 5,884 in 2026 in our data, and two kinds of work make up that growth: metrics that score hallucination, and methods that reduce it. Existing surveys organize the field by taxonomy. None reports a replicable search, a screening record, or the number of studies behind each category.
 
@@ -14,10 +14,10 @@ The paper states its limits. A local model (Gemma 4 26B) classified the studies 
 
 We registered the protocol in the Open Science Framework (DOI 10.17605/OSF.IO/UFP6Q) before searching. We later changed the design from a review with extracted results to a mapping study, and the Method section names that change as a deviation. We will release the search strings, screening decisions, codebook, classifications, prompts, and scripts. Claude screened titles and abstracts and Gemma classified the included reports; the declarations section describes both uses.
 
-needs: confirm the statement that the manuscript is not under consideration elsewhere and has not been published before.
+The manuscript is not under consideration elsewhere and has not been published before.
 
 Sincerely,
 
-Pierre Dantas
-Instituto Militar de Engenharia (IME), Reliable AI group
-Rio de Janeiro, Brazil
+Pierre Dantas (corresponding author, pierre.dantas@gmail.com)
+Ronaldo Ribeiro Goldschmidt (ORCID 0000-0003-1688-0586)
+Instituto Militar de Engenharia (IME), Rio de Janeiro, Brazil
