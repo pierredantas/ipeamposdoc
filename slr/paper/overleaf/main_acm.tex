@@ -130,7 +130,7 @@ Section~\ref{sec:directions} turns the counts into directions for six kinds of r
 
 The map assigns each study the groups of every hallucination metric or detector that the abstract proposes or uses. A passing mention of a metric the study does not use does not count. When one metric scores agreement with both a given source and world knowledge, the study takes both groups. Table~\ref{tab:def-metrics} defines the five groups and the three levels at which a metric scores.
 
-\begin{table}[ht]\centering\small
+\begin{table}[!htbp]\centering\small
 \caption{Metric groups and evaluation levels of the codebook. A study takes every value that its abstract supports.}
 \label{tab:def-metrics}
 \renewcommand{\arraystretch}{1.1}
@@ -156,7 +156,7 @@ A field can also hold ``not reported'', when the abstract names no metric, or ``
 
 A study takes every family that its abstract names as a way to reduce hallucination, so a method that combines two families counts once in each. Table~\ref{tab:def-mitigation} gives the four families and the residual group.
 
-\begin{table}[ht]\centering\small
+\begin{table}[!htbp]\centering\small
 \caption{Mitigation families of the codebook.}
 \label{tab:def-mitigation}
 \renewcommand{\arraystretch}{1.1}
@@ -197,7 +197,7 @@ We did not update the \gls{osf} registration, which still describes the first de
 
 A study is eligible when it meets all six criteria of Table~\ref{tab:eligibility}. Each failed criterion has an exclusion code, and Section~\ref{sec:selection} reports the records lost under each code. Peer-reviewed papers and preprints both qualify, and a preprint and its published version count as one study. Surveys, position papers, tutorials, editorials, and theses are excluded (code R5), and we searched their reference lists.
 
-\begin{table}[ht]\centering\small
+\begin{table}[!htbp]\centering\small
 \caption{Eligibility criteria and the exclusion code assigned when a record fails each. We judged every criterion on the title and abstract.}
 \label{tab:eligibility}
 \begin{tabular}{@{}clp{9.60cm}l@{}}\toprule
@@ -255,7 +255,7 @@ The synthesis is descriptive: counts and proportions per category, no significan
 The searches returned 55,740 records. Deduplication removed 19,663 and the keyword prefilter removed 16,053, leaving \num{20024} records for title and abstract screening. Screening excluded \num{7019} records under seven codes (Table~\ref{tab:eligibility}): R2 for 3,284, R5 for 1,920, R3 for 1,153, R4 for 313, R1 for 295, R7 for 40, and R6 for 14. The remaining \num{\flowReports} reports belong to \num{\flowStudies} studies; \num{12262} of those studies are classified. Figure~\ref{fig:flow} shows the flow.
 
 \begin{figure}[p]\centering
-\resizebox{!}{0.62\textheight}{\input{acm_floats/fig-flow.tex}}
+\resizebox{\textwidth}{!}{\input{acm_floats/fig-flow.tex}}
 \caption{\glsentryshort{prisma} 2020 flow diagram, generated from the review files. The review has no retrieval or full-text stage.}
 \label{fig:flow}
 \end{figure}
@@ -314,7 +314,7 @@ Dropping the 1,480 records of amendments 9 and 10 leaves \nvar{contributiontype}
 
 Table~\ref{tab:kappa} gives the agreement of Gemma's classification with the 100-record reference. One record has no classification, so each kappa uses 99 records. For multi-valued fields kappa is the mean over the values that the reference assigns at least 10 times. Modality, model family, mitigation family, and task type pass the gate of 0.60. Contribution type, metric group, and evaluation level do not, and we report those three fields as not validated.
 
-\begin{table}[ht]\centering\small
+\begin{table}[!htbp]\centering\small
 \caption{Agreement of the Gemma~4~26B classification with the 100-record calibration reference, per field (Cohen's kappa, 99 classified records). The reference is DeepSeek's draft labels, of which the first author confirmed 93 unchanged and edited 5; 2 records were labeled by hand. Fields marked $^{*}$ are below the 0.60 gate.}
 \label{tab:kappa}
 \begin{tabular}{lr}\toprule
@@ -335,7 +335,7 @@ The passing values come with a caution. The reference is an \gls{ai} draft in wh
 
 For 30 random reports, Gemma classified the full text with the same codebook. Three of the records failed validation twice and were replaced by the next records of the same draw. Twenty-eight of the 30 reports differ from the abstract-level classification in at least one field, and 2 are identical in all seven (Table~\ref{tab:fulltext}).
 
-\begin{table}[ht]\centering\small
+\begin{table}[!htbp]\centering\small
 \caption{Reports (of 30) whose full-text classification differs from the abstract-level classification, per field. Both classifications come from Gemma~4~26B and neither has a human check.}
 \label{tab:fulltext}
 \begin{tabular}{lr}\toprule
@@ -371,7 +371,7 @@ Each direction below rests on a count of abstracts. Where the field behind the c
 
 The first two rows of Table~\ref{tab:directions} follow from the densest and thinnest cells of Table~\ref{tab:matrix}. Retrieval and grounding paired with factuality metrics holds 3,368 studies; the same family with faithfulness metrics holds 1,525. A mitigation study that reports both metrics therefore joins a smaller body of work and tests whether a gain survives a change of metric. Because that densest cell lets a metric check the output against the passages the method retrieved, scoring against a source the retriever never saw reduces the circularity risk raised in Section~\ref{sec:map-shows}.
 
-\begin{table}[ht]\centering\small
+\begin{table}[!htbp]\centering\small
 \caption{Directions by reader, each tied to a count in the map.}
 \label{tab:directions}
 \renewcommand{\arraystretch}{1.1}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.32cm}>{\raggedright\arraybackslash}p{4.32cm}>{\raggedright\arraybackslash}p{5.28cm}@{}}\toprule

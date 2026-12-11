@@ -21,7 +21,7 @@ for f in glob.glob("floats/*.tex"):
     text = text.replace("{2.05cm}", "{1.55cm}").replace("p{2.6cm}", "p{2.2cm}").replace("minimum width=2.6cm", "minimum width=2.2cm")
     open("paper/acm_floats/" + os.path.basename(f), "w").write(text)
 body = body.replace("../floats/", "acm_floats/")
-body = body.replace(r"\resizebox{\textwidth}{!}{\input{acm_floats/fig-flow.tex}}", r"\resizebox{!}{0.62\textheight}{\input{acm_floats/fig-flow.tex}}")
+body = body.replace("[ht]", "[!htbp]")
 body = re.sub(r"p\{([0-9.]+)cm\}", lambda m: f"p{{{0.8 * float(m.group(1)):.2f}cm}}", body)
 body = body.replace("\\bibliographystyle{unsrtnat}", "\\bibliographystyle{ACM-Reference-Format}")
 
