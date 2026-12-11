@@ -24,7 +24,11 @@
 
 \title{Measuring and reducing hallucination in language models: a systematic map of metrics and mitigation methods}
 \author{Pierre Dantas\\
-\small Instituto Militar de Engenharia (IME), Reliable AI group}
+\small Instituto Militar de Engenharia (IME), Reliable AI group\\
+\small pierre.dantas@gmail.com
+\and Ronaldo Ribeiro Goldschmidt\\
+\small Instituto Militar de Engenharia (IME)\\
+\small ORCID 0000-0003-1688-0586}
 \date{}
 
 \begin{document}
@@ -35,7 +39,7 @@
 
 \noindent\textbf{Objective.} We map which metrics studies propose or use, which mitigation methods they evaluate, which metric groups and mitigation families co-occur, and how the counts differ by year and source type.
 
-\noindent\textbf{Method.} We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. Screening and classification followed a registered protocol with 14 amendments and a hash-chained audit ledger. Claude and the author screened titles and abstracts; a locally run model, Gemma~4~26B, classified every included record into seven fields.
+\noindent\textbf{Method.} We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. Screening and classification followed a registered protocol with 14 amendments and a hash-chained audit ledger. Claude and the first author screened titles and abstracts; a locally run model, Gemma~4~26B, classified every included record into seven fields.
 
 \noindent\textbf{Results.} The searches returned \num{55740} records. The map holds \num{\flowStudies} studies in \num{\flowReports} reports. Of the classified studies, \shr{contributiontype}{mitigation}{all} propose or evaluate a mitigation method only, \shr{contributiontype}{metric}{all} a metric only, and \shr{contributiontype}{both}{all} both. Retrieval and grounding is the most frequent mitigation family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies) and pairs most often with factuality metrics (3,368 studies). Annual counts rise from \yr{2022}{studies} in 2022 to \yr{2025}{studies} in 2025, a compound growth of 256\% a year, and reach \yr{2026}{studies} in 2026 (+60\% on 2025, with the year incomplete).
 
@@ -82,7 +86,7 @@ The registered protocol asked two further questions: what evidence supports each
 The novelty is the count, not a new metric or method. We do not claim that any method works better than another. We claim that, among \num{\flowStudies} studies the searches returned, the distribution of metrics and methods looks as Section~\ref{sec:results} shows, subject to the limits of Section~\ref{sec:reliability}.
 
 \paragraph{Impact.}\label{sec:impact}
-Section~\ref{sec:directions} turns the counts into directions for six kinds of reader. For the author's group, the map frames a planned solver-guided correction method by showing which metrics it would have to be compared on.
+Section~\ref{sec:directions} turns the counts into directions for six kinds of reader. For the authors' group, the map frames a planned solver-guided correction method by showing which metrics it would have to be compared on.
 
 \section{Background and related work}
 \label{sec:background}
@@ -203,7 +207,7 @@ The core string combines three blocks with AND, and the terms inside a block wit
 
 A script first removed every record that lacked a block A term and a block B term in its title, abstract, or author keywords. Claude (\texttt{claude-sonnet-5-5}) then screened the remaining records at title and abstract. Records with a block A term in the title or author keywords form stratum T, the other database records form stratum Ab, and citation-search records form stratum C. Human checks followed. The author screened a random 5\% of each stratum, a random 10\% of the records Claude marked uncertain, and a pilot of 100 records that both rated. The first pilot gave Cohen's kappa~\cite{cohen1960} of 0.496 and led to a prompt revision; the repeat gave 0.659. Reading kappa against the scale of Landis and Koch~\cite{landis1977}, the first value is ``moderate'' and the second ``substantial''.
 
-One sample went badly. In stratum Ab, the author checked 150 of the \num{1691} exclusions that Claude made in batches 89 to 134 and found 38 includes: 25\% with a 95\% Wilson interval~\cite{wilson1927} of 19\% to 33\%, above the 5\% threshold we had set. The author could not check the remaining exclusions in the time available. Amendments 9 and 10 therefore sent the 1,480 exclusions that no human had decided into the main map as includes. A second model, Gemma~4~26B, then screened those 1,480 records; it included 468 and excluded 1,012. The main map keeps all 1,480, and a sensitivity variant drops them.
+One sample went badly. In stratum Ab, the first author checked 150 of the \num{1691} exclusions that Claude made in batches 89 to 134 and found 38 includes: 25\% with a 95\% Wilson interval~\cite{wilson1927} of 19\% to 33\%, above the 5\% threshold we had set. The author could not check the remaining exclusions in the time available. Amendments 9 and 10 therefore sent the 1,480 exclusions that no human had decided into the main map as includes. A second model, Gemma~4~26B, then screened those 1,480 records; it included 468 and excluded 1,012. The main map keeps all 1,480, and a sensitivity variant drops them.
 
 \subsection{Classification, checks, and analysis}
 \label{sec:classification}
@@ -213,7 +217,7 @@ One sample went badly. In stratum Ab, the author checked 150 of the \num{1691} e
 We chose a local model because the full run needed about 27 million input tokens, and because a local run is repeatable on a laptop. The prompt, the codebook, and the validator are in the repository.
 
 \paragraph{Reliability checks.}\label{sec:checks}
-We planned a gate of kappa 0.60 per field on a 100-record sample that the author labels by hand before the full run. Time allowed a weaker check: DeepSeek drafted labels for the 100 records, and the author confirmed 93 unchanged, edited 5, and labeled 2 by hand. Amendment 12 started the full run without the gate, and Section~\ref{sec:reliability} reports the agreement. We also drew 30 included reports at random from the arXiv and ACL Anthology records (seed 20261211), downloaded their PDFs, and had Gemma classify the full text with the same codebook, cut at \num{90000} characters. This check came from the protocol, with amendment 14 replacing Claude by Gemma to save tokens.
+We planned a gate of kappa 0.60 per field on a 100-record sample that the first author labels by hand before the full run. Time allowed a weaker check: DeepSeek drafted labels for the 100 records, and the first author confirmed 93 unchanged, edited 5, and labeled 2 by hand. Amendment 12 started the full run without the gate, and Section~\ref{sec:reliability} reports the agreement. We also drew 30 included reports at random from the arXiv and ACL Anthology records (seed 20261211), downloaded their PDFs, and had Gemma classify the full text with the same codebook, cut at \num{90000} characters. This check came from the protocol, with amendment 14 replacing Claude by Gemma to save tokens.
 
 \paragraph{Analysis.}\label{sec:analysis}
 The synthesis is descriptive: counts and proportions per category, no significance tests, and no meta-analysis. We merged reports into studies by a script and counted each study once per value of a field. Source type (journal, conference, workshop, preprint) comes from regular expressions on venue and source. We repeated the counts in three variants: without the 1,480 records of amendments 9 and 10, without studies the classifier marked unclear in the field, and for stratum T alone. Risk of bias and certainty of evidence were not assessed, because no study result was extracted.
@@ -232,7 +236,7 @@ The searches returned 55,740 records. Deduplication removed 19,663 and the keywo
 \label{fig:flow}
 \end{figure}
 
-Claude's decision stands for \num{18204} of the \num{20024} screened records. The 1,480 records of amendments 9 and 10 entered as includes, and the author's own decisions settle the other 340. The map covers \num{12291} studies. Of the \num{12262} classified studies, \num{3215} are stratum T.
+Claude's decision stands for \num{18204} of the \num{20024} screened records. The 1,480 records of amendments 9 and 10 entered as includes, and the first author's own decisions settle the other 340. The map covers \num{12291} studies. Of the \num{12262} classified studies, \num{3215} are stratum T.
 
 \input{../floats/tab-years.tex}
 
@@ -287,7 +291,7 @@ Dropping the 1,480 records of amendments 9 and 10 leaves \nvar{contributiontype}
 Table~\ref{tab:kappa} gives the agreement of Gemma's classification with the 100-record reference. One record has no classification, so each kappa uses 99 records. For multi-valued fields kappa is the mean over the values that the reference assigns at least 10 times. Modality, model family, mitigation family, and task type pass the gate of 0.60. Contribution type, metric group, and evaluation level do not, and we report those three fields as not validated.
 
 \begin{table}[ht]\centering\small
-\caption{Agreement of the Gemma~4~26B classification with the 100-record calibration reference, per field (Cohen's kappa, 99 classified records). The reference is DeepSeek's draft labels, of which the author confirmed 93 unchanged and edited 5; 2 records were labeled by hand. Fields marked $^{*}$ are below the 0.60 gate.}
+\caption{Agreement of the Gemma~4~26B classification with the 100-record calibration reference, per field (Cohen's kappa, 99 classified records). The reference is DeepSeek's draft labels, of which the first author confirmed 93 unchanged and edited 5; 2 records were labeled by hand. Fields marked $^{*}$ are below the 0.60 gate.}
 \label{tab:kappa}
 \begin{tabular}{lr}\toprule
 Field & Kappa \\ \midrule
@@ -382,9 +386,9 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 
 \paragraph{Construct validity.} The classifier maps abstract text to codebook values. Three fields stayed below the agreement gate, and the full-text check shows that abstracts omit information in 28 of 30 reports. A count of studies per metric group is therefore a count of abstracts that mention one.
 
-\paragraph{Internal validity of screening.} Claude screened \num{18204} records alone at title and abstract, and the author's sample of Claude's exclusions found a 25\% miss rate in one stratum. Admitting the unchecked exclusions as includes reduces the risk of missed studies and raises the risk of off-topic ones; the variant without them moves shares by less than three points. Gemma's exclusions of those 1,480 records have no human check.
+\paragraph{Internal validity of screening.} Claude screened \num{18204} records alone at title and abstract, and the first author's sample of Claude's exclusions found a 25\% miss rate in one stratum. Admitting the unchecked exclusions as includes reduces the risk of missed studies and raises the risk of off-topic ones; the variant without them moves shares by less than three points. Gemma's exclusions of those 1,480 records have no human check.
 
-\paragraph{Reference quality.} The calibration reference is DeepSeek's draft, of which the author confirmed 93 of 100 unchanged. Agreement with it measures agreement with an \gls{ai} draft that a person accepted. The 36 unclassified reports are a loss of 0.3\% of the set.
+\paragraph{Reference quality.} The calibration reference is DeepSeek's draft, of which the first author confirmed 93 of 100 unchanged. Agreement with it measures agreement with an \gls{ai} draft that a person accepted. The 36 unclassified reports are a loss of 0.3\% of the set.
 
 \paragraph{External validity.} The search used six sources and English only, and it ran on December 3 and 4, 2026. Work outside those sources, work not in English, and later work are absent. The review covers text generation by language models and excludes image generation.
 
@@ -401,11 +405,11 @@ The map describes abstracts. Three of seven classified fields fell below the agr
 
 \section*{Declarations}
 
-\paragraph{Funding.} The author holds a postdoctoral fellowship at the Instituto Militar de Engenharia (IME). The funder had no role in the design, conduct, or reporting of the review.
+\paragraph{Funding.} The first author holds a postdoctoral fellowship at the Instituto Militar de Engenharia (IME). The funder had no role in the design, conduct, or reporting of the review.
 
-\paragraph{Competing interests.} The author declares no financial relationship with the developers of any model, metric, or benchmark under review.
+\paragraph{Competing interests.} The authors declare no financial relationship with the developers of any model, metric, or benchmark under review.
 
-\paragraph{Use of \glsentryshort{ai} tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts and drafting of this text. The author approved every protocol gate and takes responsibility for the content.
+\paragraph{Use of \glsentryshort{ai} tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts and drafting of this text. The first author approved every protocol gate, and both authors take responsibility for the content.
 
 \paragraph{Registration and availability.} We registered the protocol at the \gls{osf} (DOI 10.17605/OSF.IO/UFP6Q). We will release the search strings, screening decisions, codebook, classifications, prompts, and scripts in the project's public repository. Exports from databases that forbid redistribution stay out; we release their strings and hit counts instead.
 
