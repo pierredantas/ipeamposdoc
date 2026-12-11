@@ -1,0 +1,33 @@
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[anchor=east,font=\scriptsize] at (0,-0.00) {All studies};
+\fill[blue!65] (0.100,-0.25) rectangle (4.348,0.25);
+\node[font=\scriptsize,white] at (2.224,-0.00) {53\%};
+\fill[teal!70] (4.348,-0.25) rectangle (6.230,0.25);
+\node[font=\scriptsize,white] at (5.289,-0.00) {24\%};
+\fill[orange!75] (6.230,-0.25) rectangle (7.578,0.25);
+\node[font=\scriptsize,white] at (6.904,-0.00) {17\%};
+\node[anchor=west,font=\scriptsize] at (8.3,-0.00) {$n=\num{12262}$};
+\node[anchor=east,font=\scriptsize] at (0,-0.70) {Without the 1,480};
+\fill[blue!65] (0.100,-0.95) rectangle (4.510,-0.45);
+\node[font=\scriptsize,white] at (2.305,-0.70) {55\%};
+\fill[teal!70] (4.510,-0.95) rectangle (6.586,-0.45);
+\node[font=\scriptsize,white] at (5.548,-0.70) {26\%};
+\fill[orange!75] (6.586,-0.95) rectangle (7.930,-0.45);
+\node[font=\scriptsize,white] at (7.258,-0.70) {17\%};
+\node[anchor=west,font=\scriptsize] at (8.3,-0.70) {$n=\num{10798}$};
+\node[anchor=east,font=\scriptsize] at (0,-1.40) {Stratum T};
+\fill[blue!65] (0.100,-1.65) rectangle (2.989,-1.15);
+\node[font=\scriptsize,white] at (1.544,-1.40) {36\%};
+\fill[teal!70] (2.989,-1.65) rectangle (5.671,-1.15);
+\node[font=\scriptsize,white] at (4.330,-1.40) {34\%};
+\fill[orange!75] (5.671,-1.65) rectangle (8.045,-1.15);
+\node[font=\scriptsize,white] at (6.858,-1.40) {30\%};
+\node[anchor=west,font=\scriptsize] at (8.3,-1.40) {$n=\num{3215}$};
+\fill[blue!65] (0.1,-2.3) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{mitigation only};
+\fill[teal!70] (2.6,-2.3) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{both};
+\fill[orange!75] (4.2,-2.3) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{metric only};
+\end{tikzpicture}
+\caption{Contribution type under three variants of the map. Shares use the studies in each variant; the remainder is unclear or not reported.}
+\label{fig:sensitivity}
+\end{figure}
