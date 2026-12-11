@@ -241,18 +241,20 @@ Table~\ref{tab:years} gives the year and source type of the classified studies. 
 \subsection{RQ1: metrics}
 \label{sec:rq1}
 
-Of \nvar{contributiontype}{all} classified studies, \cnt{contributiontype}{mitigation}{all} (\shr{contributiontype}{mitigation}{all}) propose or evaluate a mitigation method only, \cnt{contributiontype}{metric}{all} (\shr{contributiontype}{metric}{all}) a metric only, and \cnt{contributiontype}{both}{all} (\shr{contributiontype}{both}{all}) both. The classifier names a factuality metric in \cnt{metricgroup}{factuality}{all} studies and a faithfulness metric in \cnt{metricgroup}{faithfulness}{all}. An uncertainty or abstention metric appears in \cnt{metricgroup}{uncertaintyabstention}{all}, and an informativeness or specificity metric in \cnt{metricgroup}{informativenessspecificity}{all}. The evaluation level is claim for \cnt{evaluationlevel}{claim}{all} studies, response for \cnt{evaluationlevel}{response}{all}, and token for \cnt{evaluationlevel}{token}{all}. Figure~\ref{fig:rq} shows these distributions together with those of Section~\ref{sec:rq2}.
+Of \nvar{contributiontype}{all} classified studies, \cnt{contributiontype}{mitigation}{all} (\shr{contributiontype}{mitigation}{all}) propose or evaluate a mitigation method only, \cnt{contributiontype}{metric}{all} (\shr{contributiontype}{metric}{all}) a metric only, and \cnt{contributiontype}{both}{all} (\shr{contributiontype}{both}{all}) both. The classifier names a factuality metric in \cnt{metricgroup}{factuality}{all} studies and a faithfulness metric in \cnt{metricgroup}{faithfulness}{all}. An uncertainty or abstention metric appears in \cnt{metricgroup}{uncertaintyabstention}{all}, and an informativeness or specificity metric in \cnt{metricgroup}{informativenessspecificity}{all}. The evaluation level is claim for \cnt{evaluationlevel}{claim}{all} studies, response for \cnt{evaluationlevel}{response}{all}, and token for \cnt{evaluationlevel}{token}{all}. Figure~\ref{fig:rq1} shows these distributions.
 
-\input{fig-rq.tex}
+\input{fig-rq1.tex}
 
 These metric counts overstate metric use. In the calibration sample the reference marked 45 of 100 records as naming no metric, Gemma marked 9 of 99, and it marks 6\% of all classified studies. We therefore read the counts as an upper bound on how often a metric group appears, and we draw no ranking from them.
 
 \subsection{RQ2: mitigation, tasks, and models}
 \label{sec:rq2}
 
-Figure~\ref{fig:rq} plots the counts, and Table~\ref{tab:mitigation_family} gives the mitigation families under the sensitivity variants. Retrieval and grounding appears in \cnt{mitigationfamily}{retrievalgrounding}{all} studies, training and decoding in \cnt{mitigationfamily}{trainingdecoding}{all}, verification and correction in \cnt{mitigationfamily}{verificationcorrection}{all}, abstention and refusal in \cnt{mitigationfamily}{abstentionrefusal}{all}, and another family in \cnt{mitigationfamily}{other}{all}. A further \cnt{mitigationfamily}{notreported}{all} studies name no mitigation family. Question answering is the most frequent named task (\cnt{tasktype}{questionanswering}{all} studies), ahead of summarization (\cnt{tasktype}{summarization}{all}) and dialogue (\cnt{tasktype}{dialogue}{all}), and \cnt{tasktype}{other}{all} studies name a task outside the list.
+Figure~\ref{fig:rq2} plots the counts, and Table~\ref{tab:mitigation_family} gives the mitigation families under the sensitivity variants. Retrieval and grounding appears in \cnt{mitigationfamily}{retrievalgrounding}{all} studies, training and decoding in \cnt{mitigationfamily}{trainingdecoding}{all}, verification and correction in \cnt{mitigationfamily}{verificationcorrection}{all}, abstention and refusal in \cnt{mitigationfamily}{abstentionrefusal}{all}, and another family in \cnt{mitigationfamily}{other}{all}. A further \cnt{mitigationfamily}{notreported}{all} studies name no mitigation family. Question answering is the most frequent named task (\cnt{tasktype}{questionanswering}{all} studies), ahead of summarization (\cnt{tasktype}{summarization}{all}) and dialogue (\cnt{tasktype}{dialogue}{all}), and \cnt{tasktype}{other}{all} studies name a task outside the list.
 
 GPT models are named in \cnt{modelfamily}{gpt}{all} studies, Llama in \cnt{modelfamily}{llama}{all}, Qwen in \cnt{modelfamily}{qwen}{all}, Gemini or Gemma in \cnt{modelfamily}{geminigemma}{all}, DeepSeek in \cnt{modelfamily}{deepseek}{all}, and Claude in \cnt{modelfamily}{claude}{all}. The abstract names no model in \cnt{modelfamily}{notreported}{all} studies (70\%). Text-only models appear in \cnt{modality}{textonly}{all} studies and multimodal models in \cnt{modality}{multimodal}{all} (23\%).
+
+\input{fig-rq2.tex}
 
 \input{tab-mitigation_family.tex}
 
