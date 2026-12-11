@@ -91,9 +91,9 @@ Section~\ref{sec:directions} turns the counts into directions for six kinds of r
 
 \paragraph{Kinds of hallucination.} Ji et al.\ named the two cases intrinsic and extrinsic hallucination~\cite{ji2023}. Huang et al.\ later organized the same phenomenon for \glspl{llm} around factuality and faithfulness~\cite{huang2025}. Both distinctions matter here because they predict which metric group a study uses. Our codebook keeps the two as separate metric groups, factuality and faithfulness.
 
-\paragraph{Metric.} A metric turns generated text into a score or a label for hallucination: a number per response, a verdict per claim, a flag per token. Detectors that return a label count too. A study is metric work when it proposes, validates, or compares such procedures. Scoring a new method with an existing metric does not make a study metric work; the contribution-type field codes that study as mitigation only. FActScore, for example, scores a long answer by splitting it into atomic facts and checking each against a knowledge source, so it works at claim level~\cite{min2023}. SelfCheckGPT scores a response by sampling several answers and measuring their disagreement, with no external knowledge~\cite{manakul2023}. TruthfulQA and HaluEval are benchmarks: they supply questions or generated samples that expose false answers~\cite{lin2022,li2023halueval}. Kadavath et al.\ showed that models can estimate whether they know an answer, which supports uncertainty-based metrics~\cite{kadavath2022}, and Farquhar et al.\ detect hallucination through entropy over meanings~\cite{farquhar2024}. Our metric groups follow this variety: factuality, faithfulness, informativeness and specificity, and uncertainty and abstention.
+\paragraph{Metric.} A metric turns generated text into a score or a label for hallucination: a number per response, a verdict per claim, a flag per token. Detectors that return a label count too. A study is metric work when it proposes, validates, or compares such procedures. Scoring a new method with an existing metric does not make a study metric work; the contribution-type field codes that study as mitigation only. Table~\ref{tab:def-metrics} gives the five metric groups and the three evaluation levels, with an example of each.
 
-\paragraph{Mitigation.} A mitigation method changes the model, its input, its decoding, or its output with the aim of reducing hallucination. Detection alone is a metric. A study is mitigation work when it proposes or evaluates such a change, and it is coded as both when it also contributes a metric. Surveys list the methods~\cite{tonmoy2024}; we sort them by where the change enters. \Gls{rag} supplies the model with retrieved passages~\cite{lewis2020}. Verification and correction methods check a draft and revise it; Chain-of-Verification plans verification questions~\cite{dhuliawala2024}, and RARR retrieves evidence after generation and edits the output~\cite{gao2023rarr}. Training and decoding methods change the weights or the choice of tokens: Tian et al.\ fine-tune with preference optimization on factuality rankings~\cite{tian2024factuality}, and DoLa contrasts layers when it picks tokens~\cite{chuang2024}. Abstention methods let the model decline, as R-Tuning does for questions beyond its knowledge~\cite{zhang2024rtuning}. These four families define the mitigation field of our codebook.
+\paragraph{Mitigation.} A mitigation method changes the model, its input, its decoding, or its output with the aim of reducing hallucination. Detection alone is a metric. A study is mitigation work when it proposes or evaluates such a change, and it is coded as both when it also contributes a metric. Surveys list the methods~\cite{tonmoy2024}; we sort them into four families by where the change enters, and Table~\ref{tab:def-mitigation} gives an example of each.
 
 \paragraph{Existing syntheses.} The recent surveys of hallucination in language models~\cite{huang2025,alansari2025,li2025,zhang2023siren,rawte2023} and of its mitigation~\cite{tonmoy2024} give taxonomies and discuss representative papers. Their selection of papers is not reported as a search with a stopping rule, and none reports study counts per category. We use four of them (Ji et al., Huang et al., Alansari and Luqman, Li et al.) as seeds for citation searching because their reference lists are the densest entry points we found. The map complements them: a survey says which approaches exist, and the map says how often each occurs in a search that another team could rerun.
 
@@ -236,7 +236,7 @@ Claude's decision stands for \num{18204} of the \num{20024} screened records. Th
 
 \input{../floats/tab-years.tex}
 
-Table~\ref{tab:years} gives the year and source type of the classified studies. Conference papers are \num{5740} studies, preprints \num{3240} (26\%), journal articles \num{2759}, and workshop papers \num{523}. Before 2023 the map holds 169 studies and from 2023 it holds \num{12093}.
+Table~\ref{tab:years} gives the year and source type of the classified studies. Preprints are 26\% of them. Before 2023 the map holds 169 studies and from 2023 it holds \num{12093}.
 
 \subsection{RQ1: metrics}
 \label{sec:rq1}
@@ -250,13 +250,11 @@ These metric counts overstate metric use. In the calibration sample the referenc
 \subsection{RQ2: mitigation, tasks, and models}
 \label{sec:rq2}
 
-Figure~\ref{fig:rq2} plots the counts, and Table~\ref{tab:mitigation_family} gives the mitigation families under the sensitivity variants. Retrieval and grounding appears in \cnt{mitigationfamily}{retrievalgrounding}{all} studies, training and decoding in \cnt{mitigationfamily}{trainingdecoding}{all}, verification and correction in \cnt{mitigationfamily}{verificationcorrection}{all}, abstention and refusal in \cnt{mitigationfamily}{abstentionrefusal}{all}, and another family in \cnt{mitigationfamily}{other}{all}. A further \cnt{mitigationfamily}{notreported}{all} studies name no mitigation family. Question answering is the most frequent named task (\cnt{tasktype}{questionanswering}{all} studies), ahead of summarization (\cnt{tasktype}{summarization}{all}) and dialogue (\cnt{tasktype}{dialogue}{all}), and \cnt{tasktype}{other}{all} studies name a task outside the list.
+Figure~\ref{fig:rq2} plots the counts. Retrieval and grounding is the most frequent family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies) and abstention and refusal the least (\cnt{mitigationfamily}{abstentionrefusal}{all}), while \cnt{mitigationfamily}{notreported}{all} studies name no mitigation family. Question answering is the most frequent named task (\cnt{tasktype}{questionanswering}{all} studies), and \cnt{tasktype}{other}{all} studies name a task outside the list.
 
-GPT models are named in \cnt{modelfamily}{gpt}{all} studies, Llama in \cnt{modelfamily}{llama}{all}, Qwen in \cnt{modelfamily}{qwen}{all}, Gemini or Gemma in \cnt{modelfamily}{geminigemma}{all}, DeepSeek in \cnt{modelfamily}{deepseek}{all}, and Claude in \cnt{modelfamily}{claude}{all}. The abstract names no model in \cnt{modelfamily}{notreported}{all} studies (70\%). Text-only models appear in \cnt{modality}{textonly}{all} studies and multimodal models in \cnt{modality}{multimodal}{all} (23\%).
+The abstract names no model in \cnt{modelfamily}{notreported}{all} studies (70\%), and GPT is the most frequent named family (\cnt{modelfamily}{gpt}{all} studies). Text-only models appear in \cnt{modality}{textonly}{all} studies and multimodal models in \cnt{modality}{multimodal}{all} (23\%).
 
 \input{../floats/fig-rq2.tex}
-
-\input{../floats/tab-mitigation_family.tex}
 
 \subsection{RQ3: co-occurrence}
 \label{sec:rq3}
@@ -268,9 +266,7 @@ Table~\ref{tab:matrix} gives the matrix of mitigation families against metric gr
 \subsection{RQ4: year and source type}
 \label{sec:rq4}
 
-Annual counts rise from \yr{2022}{studies} studies in 2022 to \yr{2023}{studies} in 2023 (+490\%), \yr{2024}{studies} in 2024 (+277\%), \yr{2025}{studies} in 2025 (+102\%), and \yr{2026}{studies} in 2026 (+60\%); Figure~\ref{fig:timeline} shows the counts. From 2022 to 2025 the compound growth is 256\% a year, and from 2023 to 2025 it is 176\% a year, because the 2022 base holds 82 studies. The 2026 count covers part of the year, and the 213 records dated 2027 are early-access entries.
-
-\input{../floats/fig-timeline.tex}
+Annual counts rise from \yr{2022}{studies} studies in 2022 to \yr{2023}{studies} in 2023 (+490\%), \yr{2024}{studies} in 2024 (+277\%), \yr{2025}{studies} in 2025 (+102\%), and \yr{2026}{studies} in 2026 (+60\%); Table~\ref{tab:years} gives the counts. From 2022 to 2025 the compound growth is 256\% a year, and from 2023 to 2025 it is 176\% a year, because the 2022 base holds 82 studies. The 2026 count covers part of the year, and the 213 records dated 2027 are early-access entries.
 
 The mix of mitigation families changes across the 2023 boundary. Retrieval and grounding appears in \splt{yearmitigationfamily}{retrievalgrounding}{before2023} of the 169 earlier studies (17\%) and \splt{yearmitigationfamily}{retrievalgrounding}{from2023} of the \num{12093} later ones (40\%). Training and decoding appears in \splt{yearmitigationfamily}{trainingdecoding}{before2023} earlier studies (41\%) and \splt{yearmitigationfamily}{trainingdecoding}{from2023} later ones (29\%). Figure~\ref{fig:period} sets the five families side by side. We ran no heterogeneity test. The earlier group holds 169 studies.
 
@@ -279,7 +275,7 @@ The mix of mitigation families changes across the 2023 boundary. Retrieval and g
 \subsection{Sensitivity}
 \label{sec:sensitivity}
 
-Dropping the 1,480 records of amendments 9 and 10 leaves \nvar{contributiontype}{without1480} studies, and the shares change by less than three points: mitigation-only moves from \shr{contributiontype}{mitigation}{all} to \shr{contributiontype}{mitigation}{without1480}, and metric-only from \shr{contributiontype}{metric}{all} to \shr{contributiontype}{metric}{without1480}. Restricting to stratum T leaves \nvar{contributiontype}{stratumT} studies, with metric-only at \shr{contributiontype}{metric}{stratumT}, mitigation-only at \shr{contributiontype}{mitigation}{stratumT}, and both at \shr{contributiontype}{both}{stratumT} (Figure~\ref{fig:sensitivity}). The mitigation majority of the whole map therefore comes from studies in which hallucination is a secondary topic.
+Dropping the 1,480 records of amendments 9 and 10 leaves \nvar{contributiontype}{without1480} studies, and the shares change by less than three points: mitigation-only moves from \shr{contributiontype}{mitigation}{all} to \shr{contributiontype}{mitigation}{without1480}, and metric-only from \shr{contributiontype}{metric}{all} to \shr{contributiontype}{metric}{without1480}. Restricting to stratum T leaves \nvar{contributiontype}{stratumT} studies, with metric-only at \shr{contributiontype}{metric}{stratumT}, mitigation-only at \shr{contributiontype}{mitigation}{stratumT}, and both at \shr{contributiontype}{both}{stratumT} (Figure~\ref{fig:sensitivity}). Mitigation-family shares move by about three points at most without the 1,480 records, and retrieval and grounding falls from \shr{mitigationfamily}{retrievalgrounding}{all} of studies to \shr{mitigationfamily}{retrievalgrounding}{stratumT} in stratum T. The mitigation majority of the whole map therefore comes from studies in which hallucination is a secondary topic.
 
 \input{../floats/fig-sensitivity.tex}
 
@@ -288,7 +284,7 @@ Dropping the 1,480 records of amendments 9 and 10 leaves \nvar{contributiontype}
 
 \subsection{Agreement with the calibration reference}
 
-Table~\ref{tab:kappa} gives the agreement of Gemma's classification with the 100-record reference. One record has no classification, so each kappa uses 99 records. For multi-valued fields kappa is the mean over the values that the reference assigns at least 10 times. Modality (0.875), model family (0.848), mitigation family (0.731), and task type (0.722) pass the gate of 0.60. Contribution type (0.535), metric group (0.316), and evaluation level (0.299) do not, and we report those three fields as not validated.
+Table~\ref{tab:kappa} gives the agreement of Gemma's classification with the 100-record reference. One record has no classification, so each kappa uses 99 records. For multi-valued fields kappa is the mean over the values that the reference assigns at least 10 times. Modality, model family, mitigation family, and task type pass the gate of 0.60. Contribution type, metric group, and evaluation level do not, and we report those three fields as not validated.
 
 \begin{table}[ht]\centering\small
 \caption{Agreement of the Gemma~4~26B classification with the 100-record calibration reference, per field (Cohen's kappa, 99 classified records). The reference is DeepSeek's draft labels, of which the author confirmed 93 unchanged and edited 5; 2 records were labeled by hand. Fields marked $^{*}$ are below the 0.60 gate.}
@@ -365,15 +361,15 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 
 \input{../floats/fig-tree.tex}
 
-\paragraph{Orientation by field.} The codebook has no application domain, so the map cannot say how medicine, law, or finance differ. It does record the task and the modality, so the guidance below follows those two fields. Retrieval and grounding leads in question answering (59\%) and dialogue (56\%), and training and decoding in data to text (41\%) (Table~\ref{tab:task-family}).
+\paragraph{Orientation by field.} The codebook has no application domain, so the map cannot say how medicine, law, or finance differ. It does record the task and the modality, so the guidance below follows those two fields. Retrieval and grounding leads in question answering and dialogue, and training and decoding in data to text (Table~\ref{tab:task-family}).
 
 \input{../floats/tab-task-family.tex}
 
 \begin{description}[leftmargin=1.2em,itemsep=3pt]
-\item[Question answering and retrieval research.] Retrieval and grounding appears in 59\% of the 3,040 question-answering studies, so a new retrieval method enters a crowded field. Abstention is the thin part (7\%), and the open question is what a system should do when retrieval returns nothing relevant.
-\item[Summarization and document understanding.] The share of metric-only studies is the highest of any task (30\%), and abstention appears in 1\% of 735 studies. A summarizer that can decline or flag an unsupported sentence is unmapped territory.
-\item[Dialogue and conversational agents.] Retrieval and grounding reaches 56\% of 676 studies, while metric-only work is 14\%. Metrics designed for multi-turn consistency, which a response-level score does not capture, have little coverage here.
-\item[Data-to-text and structured generation.] Training and decoding leads (41\% of 381 studies), and verification and correction reaches 31\%, a higher share than in question answering (21\%). Structured input allows a rule check on the output, which fits that pattern; we did not test the reading.
+\item[Question answering and retrieval research.] Retrieval and grounding dominates the question-answering studies, so a new retrieval method enters a crowded field. Abstention is the thin part, and the open question is what a system should do when retrieval returns nothing relevant.
+\item[Summarization and document understanding.] Summarization has the highest share of metric-only studies of any task, and abstention is nearly absent. A summarizer that can decline or flag an unsupported sentence is unmapped territory.
+\item[Dialogue and conversational agents.] Retrieval and grounding is also the leading family here, while metric-only work is rare. Metrics designed for multi-turn consistency, which a response-level score does not capture, have little coverage here.
+\item[Data-to-text and structured generation.] Training and decoding leads, and verification and correction reaches a higher share than in question answering. Structured input allows a rule check on the output, which fits that pattern; we did not test the reading.
 \item[Multimodal and vision-language research.] \cnt{modality}{multimodal}{all} studies are multimodal (23\%). Modality is the best-validated field (kappa 0.875), so this count is the one most worth trusting, and it justifies a separate metric map.
 \item[Formal methods and program analysis.] Verification and correction holds \cnt{mitigationfamily}{verificationcorrection}{all} studies, and 1,666 of them name a factuality metric. A solver-guided correction method belongs in this family, where it would be compared on factuality and faithfulness metrics.
 \item[High-stakes domains.] Domain does not appear in the codebook. Adding it is the first step before a map can advise a clinical or legal reader.
