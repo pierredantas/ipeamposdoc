@@ -7,6 +7,8 @@
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage[hidelinks]{hyperref}
 \usepackage[acronym,nomain]{glossaries}
+\usepackage{etoolbox}
+\AtBeginEnvironment{table}{\renewcommand{\small}{\footnotesize}}
 \newacronym{llm}{LLM}{large language model}
 \newacronym{rag}{RAG}{retrieval-augmented generation}
 \newacronym{prisma}{PRISMA}{Preferred Reporting Items for Systematic Reviews and Meta-Analyses}
