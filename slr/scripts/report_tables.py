@@ -48,6 +48,22 @@ for r in data:
 body.append("\n".join([r"\begin{table}[ht]\centering\small", r"\caption{Studies per publication year and source type. The year is the database year, so 2027 holds early-access records.}",
                        r"\label{tab:years}", r"\begin{tabular}{lrrrrr}\toprule", "Year & Studies & Journal & Conference & Workshop & Preprint \\\\ \\midrule",
                        *[" & ".join([r[0], *[f"{int(n):,}".replace(",", r"{,}") for n in r[1:6]]]) + r" \\" for r in data], r"\bottomrule\end{tabular}", r"\end{table}"]))
+def shade(n, mx):
+    p = int(45 * n / mx)
+    ink = ""
+    return rf"\cellcolor{{blue!{p}}}{ink}{n:,}".replace(",", r"{,}")
+
+
+def nice(v):
+    return {"informativeness_specificity": "Informativeness and specificity", "uncertainty_abstention": "Uncertainty and abstention",
+            "retrieval_grounding": "Retrieval and grounding", "verification_correction": "Verification and correction",
+            "training_decoding": "Training and decoding", "abstention_refusal": "Abstention and refusal"}.get(v, v.replace("_", " ").capitalize())
+
+
+def head(h):
+    return r"\parbox[b]{2.05cm}{\raggedleft\scriptsize " + nice(h) + "}"
+
+
 rows = list(csv.reader(open("tables/matrix_mitigation_by_metric.csv")))
 cols = [i for i, h in enumerate(rows[0]) if h not in ("unclear",) and h != "mitigation_family"]
 mx = max(int(r[i]) for r in rows[1:] if r[0] not in ("unclear",) for i in cols)
@@ -55,10 +71,10 @@ lines = []
 for r in rows[1:]:
     if r[0] == "unclear":
         continue
-    cells = [rf"\cellcolor{{blue!{int(90 * int(r[i]) / mx)}}}{int(r[i]):,}".replace(",", r"{,}") for i in cols]
-    lines.append(" & ".join([r[0].replace("_", r"\_"), *cells]) + r" \\")
+    cells = [shade(int(r[i]), mx) for i in cols]
+    lines.append(" & ".join([nice(r[0]), *cells]) + r" \\")
 body.append("\n".join([r"\begin{table}[ht]\centering\footnotesize", r"\caption{Studies per mitigation family (rows) and metric group (columns). Shading scales with the count. The metric-group columns are not validated.}",
-                       r"\label{tab:matrix}", r"\setlength{\tabcolsep}{3pt}", r"\begin{tabular}{l" + "r" * len(cols) + r"}\toprule", "Mitigation family & " + " & ".join(rows[0][i].replace("_", r"\_") for i in cols) + r" \\ \midrule",
+                       r"\label{tab:matrix}", r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(cols) + r"}\toprule", "Mitigation family & " + " & ".join(head(rows[0][i]) for i in cols) + r" \\ \midrule",
                        *lines, r"\bottomrule\end{tabular}", r"\end{table}"]))
 bars = []
 ymax = max(int(r[1]) for r in data if r[0] <= "2026")
@@ -89,9 +105,9 @@ for name in sorted(os.listdir("tables")):
 rows = list(csv.reader(open("tables/split_task_mitigation_family.csv")))
 keep = [i for i, h in enumerate(rows[0]) if h not in ("value", "unclear")]
 mx2 = max(int(r[i]) for r in rows[1:] if r[0] != "unclear" for i in keep)
-lines2 = [" & ".join([r[0].replace("_", r"\_"), *[rf"\cellcolor{{blue!{int(90 * int(r[i]) / mx2)}}}{int(r[i]):,}".replace(",", r"{,}") for i in keep]]) + r" \\" for r in rows[1:] if r[0] != "unclear"]
+lines2 = [" & ".join([nice(r[0]), *[shade(int(r[i]), mx2) for i in keep]]) + r" \\" for r in rows[1:] if r[0] != "unclear"]
 body.append("\n".join([r"\begin{table}[ht]\centering\footnotesize", r"\caption{Studies per mitigation family (rows) and task type (columns). Shading scales with the count.}", r"\label{tab:task}",
-                       r"\setlength{\tabcolsep}{3pt}", r"\begin{tabular}{l" + "r" * len(keep) + r"}\toprule", "Mitigation family & " + " & ".join(rows[0][i].replace("_", r"\_") for i in keep) + r" \\ \midrule",
+                       r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(keep) + r"}\toprule", "Mitigation family & " + " & ".join(head(rows[0][i]) for i in keep) + r" \\ \midrule",
                        *lines2, r"\bottomrule\end{tabular}", r"\end{table}"]))
 open("report_macros.tex", "w", encoding="utf-8").write("\n".join(out) + "\n")
 open("report_floats.tex", "w", encoding="utf-8").write("\n\n".join(body) + "\n")

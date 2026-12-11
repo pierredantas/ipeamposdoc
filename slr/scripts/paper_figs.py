@@ -126,7 +126,7 @@ for t in tasks:
     cells = []
     for f in fams:
         p = 100 * int(fam[f][t]) / n
-        cells.append(rf"\cellcolor{{blue!{int(p * 0.9)}}}{p:.0f}")
+        cells.append(rf"\cellcolor{{blue!{int(p * 0.45)}}}{p:.0f}")
     lines.append(" & ".join([LABEL[t], fmt(n), *cells, f"{100 * int(con['metric'][t]) / n:.0f}"]) + r" \\")
 lines += [r"\bottomrule\end{tabular}", r"\end{table}"]
 open("floats/tab-task-family.tex", "w").write("\n".join(lines) + "\n")
