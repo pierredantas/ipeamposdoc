@@ -10,6 +10,7 @@
 \usetikzlibrary{positioning,arrows.meta,calc}
 \setlength{\parindent}{1.2em}
 \setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
 \input{../flow_counts.tex}
 \input{../report_macros.tex}
 
@@ -28,7 +29,7 @@
 
 \noindent\textbf{Method.} We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. Screening and classification followed a registered protocol with 14 amendments and a hash-chained audit ledger. Claude and the author screened titles and abstracts; a locally run model, Gemma~4~26B, classified every included record into seven fields.
 
-\noindent\textbf{Results.} The searches returned \num{55740} records. The map holds \num{\flowStudies} studies in \num{\flowReports} reports. Of the classified studies, \shr{contributiontype}{mitigation}{all} propose or evaluate a mitigation method only, \shr{contributiontype}{metric}{all} a metric only, and \shr{contributiontype}{both}{all} both. Retrieval and grounding is the most frequent mitigation family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies) and pairs most often with factuality metrics (3,368 studies). Annual counts rise from \yr{2022}{studies} in 2022 to \yr{2025}{studies} in 2025, a compound growth of \textbf{256\% a year}, and reach \yr{2026}{studies} in 2026 (\textbf{+60\%} on 2025, with the year incomplete).
+\noindent\textbf{Results.} The searches returned \num{55740} records. The map holds \num{\flowStudies} studies in \num{\flowReports} reports. Of the classified studies, \shr{contributiontype}{mitigation}{all} propose or evaluate a mitigation method only, \shr{contributiontype}{metric}{all} a metric only, and \shr{contributiontype}{both}{all} both. Retrieval and grounding is the most frequent mitigation family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies) and pairs most often with factuality metrics (3,368 studies). Annual counts rise from \yr{2022}{studies} in 2022 to \yr{2025}{studies} in 2025, a compound growth of 256\% a year, and reach \yr{2026}{studies} in 2026 (+60\% on 2025, with the year incomplete).
 
 \noindent\textbf{Conclusions.} Mitigation work outnumbers metric work by about three to one, except among the \num{3215} studies that carry a hallucination term in the title or keywords, where the two are near parity. Agreement between the classifier and the calibration reference stayed below 0.60 for three of seven fields, and a full-text check of 30 reports changed at least one field in 28. The counts describe what abstracts say, not how well methods work.
 
@@ -38,13 +39,13 @@
 \section{Introduction}
 \label{sec:intro}
 
-A language model asked about a drug interaction can answer in clean prose and cite a trial that does not exist. Researchers call this failure hallucination, and the literature on it has grown from \yr{2022}{studies} studies in 2022 to \yr{2025}{studies} in 2025 in our data, a compound growth of \textbf{256\% a year}. The count reaches \yr{2026}{studies} in 2026, \textbf{+60\%} on 2025 although the year is incomplete. Two kinds of work make up that growth. One kind proposes metrics that score whether a response is factual, faithful to a given source, specific, or calibrated about what the model does not know. The other kind proposes mitigation: retrieval and grounding, verification and correction, changes to training and decoding, and abstention.
+A language model asked about a drug interaction can answer in clean prose and cite a trial that does not exist. Researchers call this failure hallucination, and the literature on it has grown from \yr{2022}{studies} studies in 2022 to \yr{2025}{studies} in 2025 in our data, a compound growth of 256\% a year. The count reaches \yr{2026}{studies} in 2026, +60\% on 2025 although the year is incomplete. Two kinds of work make up that growth. One kind proposes metrics that score whether a response is factual, faithful to a given source, specific, or calibrated about what the model does not know. The other kind proposes mitigation: retrieval and grounding, verification and correction, changes to training and decoding, and abstention.
 
 The two kinds meet badly. A mitigation paper reports its gain on one metric, and metrics disagree on what counts as a hallucination: a response can be faithful to its source and false about the world, which is the distinction that Maynez et al.\ drew for summarization~\cite{maynez2020}. A reader who sees ``reduces hallucination by 30\%'' cannot tell whether the gain survives a change of metric. Before anyone can test that question, someone has to count which metrics and methods the literature pairs. No such count exists in the surveys we found.
 
 Surveys do exist~\cite{ji2023,huang2025,alansari2025,li2025,zhang2023siren,rawte2023,tonmoy2024}. They organize the field by taxonomy and discuss selected methods. They do not report a replicable search, a screening record, or the number of studies behind each category. A systematic mapping study fills that role. It classifies a large body of work along a few dimensions and reports how many studies fall into each cell, which shows where evidence is dense and where it is thin~\cite{petersen2008,petersen2015}.
 
-This paper reports such a map for hallucination metrics and mitigation methods. We screened \num{20024} records at title and abstract, kept \num{\flowStudies} studies, and classified each along seven dimensions. The unit of count is the study, so a preprint and its published version count once.
+We built such a map for hallucination metrics and mitigation methods. Screening \num{20024} records at title and abstract left \num{\flowStudies} studies, and we classified each along seven dimensions. The unit of count is the study, so a preprint and its published version count once.
 
 \subsection{Research questions}
 \label{sec:rq}
@@ -58,22 +59,20 @@ We ask four questions.
 \end{description}
 The registered protocol asked two further questions: what evidence supports each metric's validity, and where gains depend on the metric chosen. An abstract rarely holds that evidence, so we dropped both after the design changed to a mapping study (Section~\ref{sec:deviations}).
 
-\subsection{Contributions and novelty}
+\subsection{Contributions, novelty, and impact}
 \label{sec:contrib}
 
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
 \item \textbf{A joint map of metrics and mitigation} (Section~\ref{sec:results}). The map counts \num{\flowStudies} studies per metric group, mitigation family, task, model family, and year, and gives the full matrix of mitigation families against metric groups. The four surveys we seeded from do not report such counts.
 \item \textbf{A shift in what the field emphasizes} (Section~\ref{sec:rq4}). Retrieval and grounding rises from 17\% of studies before 2023 to 40\% from 2023, while training and decoding falls from 41\% to 29\%.
 \item \textbf{A gap statement the field can act on} (Section~\ref{sec:discussion}). The map locates thin spots: \cnt{mitigationfamily}{abstentionrefusal}{all} abstention and refusal studies against \cnt{mitigationfamily}{retrievalgrounding}{all} on retrieval and grounding, and \cnt{modelfamily}{notreported}{all} studies whose abstracts name no model.
-\item \textbf{An auditable, LLM-assisted pipeline with measured limits} (Sections~\ref{sec:method} and~\ref{sec:reliability}). Every gate of the review is hash-chained in a ledger, and the paper reports where the pipeline falls short: three of seven fields fall below the agreement gate we set, and a full-text check changes at least one field for 28 of 30 reports.
+\item \textbf{An auditable, LLM-assisted pipeline with measured limits} (Sections~\ref{sec:method} and~\ref{sec:reliability}). Every gate of the review is hash-chained in a ledger. The paper reports where the pipeline falls short: three of seven fields fall below the agreement gate we set, and a full-text check changes at least one field for 28 of 30 reports.
 \end{enumerate}
 
 The novelty is the count, not a new metric or method. We do not claim that any method works better than another. We claim that, among \num{\flowStudies} studies the searches returned, the distribution of metrics and methods looks as Section~\ref{sec:results} shows, subject to the limits of Section~\ref{sec:reliability}.
 
-\subsection{Impact}
-\label{sec:impact}
-
-Three groups can use the map. Researchers who propose a mitigation method can see which metric groups the neighboring work reports and choose a comparison set that readers will recognize. Researchers who propose a metric can see which mitigation families have no named metric, such as abstention and refusal, where 306 of \cnt{mitigationfamily}{abstentionrefusal}{all} studies name an uncertainty or abstention metric and 99 do not. Practitioners who choose a mitigation for a product can see how thick the published evidence is behind each family. For the author's group, the map frames a planned solver-guided correction method by showing which metrics that method would have to be compared on.
+\paragraph{Impact.}\label{sec:impact}
+Section~\ref{sec:directions} turns the counts into directions for six kinds of reader. For the author's group, the map frames a planned solver-guided correction method by showing which metrics it would have to be compared on.
 
 \section{Background and related work}
 \label{sec:background}
@@ -110,7 +109,7 @@ Response & The metric scores the whole output & \\ \bottomrule
 \end{tabular}
 \end{table}
 
-A field can also hold ``not reported'', when the abstract names no metric, or ``unclear'', when it names one but gives too little to choose a group. The contribution type follows from the groups and families. A study is \emph{metric only} when it proposes, validates, or compares ways to measure hallucination and proposes no method to reduce it. It is \emph{mitigation only} when it proposes or evaluates a reduction method and scores it with an existing metric. It is \emph{both} when it proposes a measure and a method.
+A field can also hold ``not reported'', when the abstract names no metric, or ``unclear'', when it names one but gives too little to choose a group. The contribution type follows from the groups and families. A study is \emph{metric only} when it proposes, validates, or compares ways to measure hallucination and adds no method to reduce it. It is \emph{mitigation only} when it proposes or tests a reduction method and scores it with an existing metric. It is \emph{both} when it contributes a measure and a method.
 
 \subsection{Mitigation families}
 \label{sec:def-mitigation}
@@ -136,12 +135,22 @@ A study with a mitigation aim but no stated method is ``unclear'', and a study t
 \section{Method}
 \label{sec:method}
 
-The review follows PRISMA 2020~\cite{page2021} and its search extension PRISMA-S~\cite{rethlefsen2021}, with the mapping-study conventions of Petersen et al.~\cite{petersen2008,petersen2015} and the review guidelines of Kitchenham and Charters~\cite{kitchenham2007}. The checklists, the flow diagram, and every search string are in the repository. This section describes the design in the order the work ran.
+The review follows PRISMA 2020~\cite{page2021} and its search extension PRISMA-S~\cite{rethlefsen2021}, with the mapping-study conventions of Petersen et al.~\cite{petersen2008,petersen2015} and the review guidelines of Kitchenham and Charters~\cite{kitchenham2007}. The checklists, the flow diagram, and every search string are in the repository.
 
-\subsection{Protocol and registration}
+\subsection{Protocol, registration, and deviations}
 \label{sec:protocol}
 
-We froze the protocol in git and registered it in the Open Science Framework Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q) before any search, screening, or extraction. A hash-chained ledger records each gate: protocol freeze, search, screening, extraction, synthesis, and the final gate. Each gate carries the hash of the files it froze and the identity of the person who approved it. The ledger has 22 entries and passes its own verification. Fourteen amendments changed the protocol after registration; Section~\ref{sec:deviations} lists the ones that affect the results.
+\paragraph{Registration.} We froze the protocol in git and registered it in the Open Science Framework Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q) before any search, screening, or extraction. A hash-chained ledger records each gate: protocol freeze, search, screening, extraction, synthesis, and the final gate. Each gate carries the hash of the files it froze and the identity of the person who approved it. The ledger has 22 entries and passes its own verification. Fourteen amendments changed the protocol after registration; the next paragraph lists the ones that affect the results.
+
+\paragraph{Deviations from the registered protocol.}\label{sec:deviations}
+Four amendments changed what the paper can claim:
+\begin{itemize}[leftmargin=2em,itemsep=2pt]
+\item Amendments 9 and 10 admitted the 1,480 unchecked exclusions as includes.
+\item Amendment 11 turned the review into an abstract-level mapping study with no full-text stage and no extraction of results; it removed two research questions and the risk-of-bias step.
+\item Amendment 12 started the classification without the kappa gate and reduced the human checks to what time allowed.
+\item Amendment 14 let Gemma, not Claude, classify the 30 full-text papers.
+\end{itemize}
+We did not update the OSF registration, which still describes the first design. Readers who need the registered design can find it in the frozen protocol file.
 
 \subsection{Eligibility}
 \label{sec:eligibility}
@@ -167,38 +176,35 @@ A record whose abstract left criterion 3 or 4 unknown stayed included.
 \subsection{Search}
 \label{sec:search}
 
-We searched Scopus, Web of Science Core Collection, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv on December 3 and 4, 2026. On December 4 we ran backward and forward citation searching on OpenAlex from four surveys~\cite{ji2023,huang2025,alansari2025,li2025}, following the snowballing logic of Wohlin~\cite{wohlin2014}. We searched no registers or grey-literature sites and contacted no authors.
+We searched Scopus, Web of Science Core Collection, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv on December 3 and 4, 2026. On December 4 we ran backward and forward citation searching on OpenAlex from four surveys~\cite{ji2023,huang2025,alansari2025,li2025}, following the snowballing logic of Wohlin~\cite{wohlin2014}. We searched no registers or gray-literature sites and contacted no authors.
 
-The core string combines three blocks with AND and the terms inside a block with OR. Block A covers hallucination (\texttt{hallucinat*}, ``\texttt{factual error*}'', ``\texttt{factual consistency}'', \texttt{factuality}, \texttt{unfaithful*}, ``\texttt{unsupported claim*}'', \texttt{confabulat*}). Block B covers models (``\texttt{language model*}'', \texttt{LLM*}, ``\texttt{text generation}'', ``\texttt{generative AI}''). Block C covers the contribution (\texttt{metric*}, \texttt{measure*}, \texttt{evaluat*}, \texttt{benchmark*}, \texttt{detect*}, \texttt{mitigat*}, \texttt{reduc*}, ``\texttt{retrieval-augmented}'', \texttt{RAG}, ``\texttt{self-correct*}'', \texttt{verif*}, \texttt{ground*}, \texttt{abstain}, \texttt{abstention}, \texttt{refus*}, \texttt{uncertainty}). Each database received the string in its own syntax, restricted to title, abstract, and keywords from 2018 on. Appendix~\ref{app:search} gives the strings as run. The searches returned \num{\flowDbIdentified} database records and \num{\flowOtIdentified} citation-search records.
+The core string combines three blocks with AND, and the terms inside a block with OR:
+\begin{description}[leftmargin=4.2em,itemsep=2pt]\raggedright
+\item[Block A] covers hallucination (\texttt{hallucinat*}, ``\texttt{factual error*}'', ``\texttt{factual consistency}'', \texttt{factuality}, \texttt{unfaithful*}, ``\texttt{unsupported claim*}'', \texttt{confabulat*}).
+\item[Block B] covers models (``\texttt{language model*}'', \texttt{LLM*}, ``\texttt{text generation}'', ``\texttt{generative AI}'').
+\item[Block C] covers the contribution (\texttt{metric*}, \texttt{measure*}, \texttt{evaluat*}, \texttt{benchmark*}, \texttt{detect*}, \texttt{mitigat*}, \texttt{reduc*}, ``\texttt{retrieval-augmented}'', \texttt{RAG}, ``\texttt{self-correct*}'', \texttt{verif*}, \texttt{ground*}, \texttt{abstain}, \texttt{abstention}, \texttt{refus*}, \texttt{uncertainty}).
+\end{description}
+\noindent Each database received the string in its own syntax, restricted to title, abstract, and keywords from 2018 on. Appendix~\ref{app:search} gives the strings as run. The searches returned \num{\flowDbIdentified} database records and \num{\flowOtIdentified} citation-search records.
 
 \subsection{Screening}
 \label{sec:screening}
 
-A script first removed every record that lacked a block A term and a block B term in its title, abstract, or author keywords. Claude (\texttt{claude-sonnet-5-5}) then screened the remaining records at title and abstract. Records with a block A term in the title or author keywords form stratum T, the other database records form stratum Ab, and citation-search records form stratum C. The author screened a random 5\% of each stratum, a random 10\% of the records Claude marked uncertain, and a pilot of 100 records that both rated. The first pilot gave Cohen's kappa~\cite{cohen1960} of 0.496 and led to a prompt revision; the repeat gave 0.659. Reading kappa against the scale of Landis and Koch~\cite{landis1977}, the first value is moderate and the second substantial.
+A script first removed every record that lacked a block A term and a block B term in its title, abstract, or author keywords. Claude (\texttt{claude-sonnet-5-5}) then screened the remaining records at title and abstract. Records with a block A term in the title or author keywords form stratum T, the other database records form stratum Ab, and citation-search records form stratum C. Human checks followed. The author screened a random 5\% of each stratum, a random 10\% of the records Claude marked uncertain, and a pilot of 100 records that both rated. The first pilot gave Cohen's kappa~\cite{cohen1960} of 0.496 and led to a prompt revision; the repeat gave 0.659. Reading kappa against the scale of Landis and Koch~\cite{landis1977}, the first value is ``moderate'' and the second ``substantial''.
 
 One sample went badly. In stratum Ab, the author checked 150 of the \num{1691} exclusions that Claude made in batches 89 to 134 and found 38 includes: 25\% with a 95\% Wilson interval~\cite{wilson1927} of 19\% to 33\%, above the 5\% threshold we had set. The author could not check the remaining exclusions in the time available. Amendments 9 and 10 therefore sent the 1,480 exclusions that no human had decided into the main map as includes. A second model, Gemma~4~26B, then screened those 1,480 records; it included 468 and excluded 1,012. The main map keeps all 1,480, and a sensitivity variant drops them.
 
-\subsection{Classification}
+\subsection{Classification, checks, and analysis}
 \label{sec:classification}
 
-Gemma~4~26B (\texttt{google/gemma-4-26b-a4b-qat}, run in LM Studio with thinking off) classified every included report from its title and abstract into seven fields of a fixed codebook: contribution type, metric group, evaluation level, mitigation family, task type, model family, and modality. Each field takes values from a closed list, ``not reported'' when the abstract is silent, or ``unclear'' when the abstract says something the classifier cannot map. A multi-valued field gives a study every value it fits. Replies outside the value lists were retried at three temperatures and once more with a format reminder; 36 of \num{\flowReports} reports still failed and stay unclassified.
+\paragraph{Classification.} Gemma~4~26B (\texttt{google/gemma-4-26b-a4b-qat}, run in LM Studio with thinking off) classified every included report from its title and abstract into seven fields of a fixed codebook: contribution type, metric group, evaluation level, mitigation family, task type, model family, and modality. Each field takes values from a closed list, ``not reported'' when the abstract is silent, or ``unclear'' when the abstract says something the classifier cannot map. A multi-valued field gives a study every value it fits. Replies outside the value lists were retried at three temperatures and once more with a format reminder; 36 of \num{\flowReports} reports still failed and stay unclassified.
 
 We chose a local model because the full run needed about 27 million input tokens, and because a local run is repeatable on a laptop. The prompt, the codebook, and the validator are in the repository.
 
-\subsection{Reliability checks}
-\label{sec:checks}
-
+\paragraph{Reliability checks.}\label{sec:checks}
 We planned a gate of kappa 0.60 per field on a 100-record sample that the author labels by hand before the full run. Time allowed a weaker check: DeepSeek drafted labels for the 100 records, and the author confirmed 93 unchanged, edited 5, and labeled 2 by hand. Amendment 12 started the full run without the gate, and Section~\ref{sec:reliability} reports the agreement. We also drew 30 included reports at random from the arXiv and ACL Anthology records (seed 20261211), downloaded their PDFs, and had Gemma classify the full text with the same codebook, cut at \num{90000} characters. This check came from the protocol, with amendment 14 replacing Claude by Gemma to save tokens.
 
-\subsection{Analysis}
-\label{sec:analysis}
-
+\paragraph{Analysis.}\label{sec:analysis}
 The synthesis is descriptive: counts and proportions per category, no significance tests, and no meta-analysis. We merged reports into studies by a script and counted each study once per value of a field. Source type (journal, conference, workshop, preprint) comes from regular expressions on venue and source. We repeated the counts in three variants: without the 1,480 records of amendments 9 and 10, without studies the classifier marked unclear in the field, and for stratum T alone. Risk of bias and certainty of evidence were not assessed, because no study result was extracted.
-
-\subsection{Deviations from the registered protocol}
-\label{sec:deviations}
-
-Four amendments changed what the paper can claim. Amendments 9 and 10 admitted the 1,480 unchecked exclusions as includes. Amendment 11 turned the review into an abstract-level mapping study with no full-text stage and no extraction of results; it removed two research questions and the risk-of-bias step. Amendment 12 started the classification without the kappa gate and reduced the human checks to what time allowed. Amendment 14 let Gemma, not Claude, classify the 30 full-text papers. We did not update the OSF registration, which still describes the first design. Readers who need the registered design can find it in the frozen protocol file.
 
 \section{Results}
 \label{sec:results}
@@ -206,7 +212,7 @@ Four amendments changed what the paper can claim. Amendments 9 and 10 admitted t
 \subsection{Selection}
 \label{sec:selection}
 
-The searches returned 55,740 records. Deduplication removed 19,663 and the keyword prefilter removed 16,053, leaving \num{20024} records for title and abstract screening. Screening excluded \num{7019}: R2 (hallucination is not the topic) for 3,284, R5 (editorial, position paper, survey, thesis) for 1,920, R3 (neither a metric nor a method) for 1,153, R4 (no empirical evaluation) for 313, R1 (not about language models) for 295, R7 (not English) for 40, and R6 (outside the date window) for 14. The remaining \num{\flowReports} reports belong to \num{\flowStudies} studies; \num{12262} of those studies are classified. Figure~\ref{fig:flow} shows the flow.
+The searches returned 55,740 records. Deduplication removed 19,663 and the keyword prefilter removed 16,053, leaving \num{20024} records for title and abstract screening. Screening excluded \num{7019} records under seven codes (Table~\ref{tab:eligibility}): R2 for 3,284, R5 for 1,920, R3 for 1,153, R4 for 313, R1 for 295, R7 for 40, and R6 for 14. The remaining \num{\flowReports} reports belong to \num{\flowStudies} studies; \num{12262} of those studies are classified. Figure~\ref{fig:flow} shows the flow.
 
 \begin{figure}[p]\centering
 \resizebox{\textwidth}{!}{\input{../floats/fig-flow.tex}}
@@ -223,7 +229,7 @@ Table~\ref{tab:years} gives the year and source type of the classified studies. 
 \subsection{RQ1: metrics}
 \label{sec:rq1}
 
-Of \nvar{contributiontype}{all} classified studies, \cnt{contributiontype}{mitigation}{all} (\shr{contributiontype}{mitigation}{all}) propose or evaluate a mitigation method only, \cnt{contributiontype}{metric}{all} (\shr{contributiontype}{metric}{all}) a metric only, and \cnt{contributiontype}{both}{all} (\shr{contributiontype}{both}{all}) both. The classifier names a factuality metric in \cnt{metricgroup}{factuality}{all} studies, a faithfulness metric in \cnt{metricgroup}{faithfulness}{all}, an uncertainty or abstention metric in \cnt{metricgroup}{uncertaintyabstention}{all}, and an informativeness or specificity metric in \cnt{metricgroup}{informativenessspecificity}{all}. The evaluation level is claim for \cnt{evaluationlevel}{claim}{all} studies, response for \cnt{evaluationlevel}{response}{all}, and token for \cnt{evaluationlevel}{token}{all}. Figure~\ref{fig:rq1} shows the three distributions.
+Of \nvar{contributiontype}{all} classified studies, \cnt{contributiontype}{mitigation}{all} (\shr{contributiontype}{mitigation}{all}) propose or evaluate a mitigation method only, \cnt{contributiontype}{metric}{all} (\shr{contributiontype}{metric}{all}) a metric only, and \cnt{contributiontype}{both}{all} (\shr{contributiontype}{both}{all}) both. The classifier names a factuality metric in \cnt{metricgroup}{factuality}{all} studies and a faithfulness metric in \cnt{metricgroup}{faithfulness}{all}. An uncertainty or abstention metric appears in \cnt{metricgroup}{uncertaintyabstention}{all}, and an informativeness or specificity metric in \cnt{metricgroup}{informativenessspecificity}{all}. The evaluation level is claim for \cnt{evaluationlevel}{claim}{all} studies, response for \cnt{evaluationlevel}{response}{all}, and token for \cnt{evaluationlevel}{token}{all}. Figure~\ref{fig:rq1} shows the three distributions.
 
 \input{../floats/fig-rq1.tex}
 
@@ -250,11 +256,11 @@ Table~\ref{tab:matrix} gives the matrix of mitigation families against metric gr
 \subsection{RQ4: year and source type}
 \label{sec:rq4}
 
-Annual counts rise from \yr{2022}{studies} studies in 2022 to \yr{2023}{studies} in 2023 (\textbf{+490\%}), \yr{2024}{studies} in 2024 (\textbf{+277\%}), \yr{2025}{studies} in 2025 (\textbf{+102\%}), and \yr{2026}{studies} in 2026 (\textbf{+60\%}); Figure~\ref{fig:timeline} shows the counts. From 2022 to 2025 the compound growth is \textbf{256\% a year}, and from 2023 to 2025 it is 176\% a year, because the 2022 base is small. The 2026 count covers part of the year, and the 213 records dated 2027 are early-access entries.
+Annual counts rise from \yr{2022}{studies} studies in 2022 to \yr{2023}{studies} in 2023 (+490\%), \yr{2024}{studies} in 2024 (+277\%), \yr{2025}{studies} in 2025 (+102\%), and \yr{2026}{studies} in 2026 (+60\%); Figure~\ref{fig:timeline} shows the counts. From 2022 to 2025 the compound growth is 256\% a year, and from 2023 to 2025 it is 176\% a year, because the 2022 base holds 82 studies. The 2026 count covers part of the year, and the 213 records dated 2027 are early-access entries.
 
 \input{../floats/fig-timeline.tex}
 
-The mix of mitigation families changes across the 2023 boundary. Retrieval and grounding appears in \splt{yearmitigationfamily}{retrievalgrounding}{before2023} of the 169 earlier studies (17\%) and \splt{yearmitigationfamily}{retrievalgrounding}{from2023} of the \num{12093} later ones (40\%). Training and decoding appears in \splt{yearmitigationfamily}{trainingdecoding}{before2023} earlier studies (41\%) and \splt{yearmitigationfamily}{trainingdecoding}{from2023} later ones (29\%). Figure~\ref{fig:period} sets the five families side by side. We ran no test of heterogeneity, and the earlier group is small.
+The mix of mitigation families changes across the 2023 boundary. Retrieval and grounding appears in \splt{yearmitigationfamily}{retrievalgrounding}{before2023} of the 169 earlier studies (17\%) and \splt{yearmitigationfamily}{retrievalgrounding}{from2023} of the \num{12093} later ones (40\%). Training and decoding appears in \splt{yearmitigationfamily}{trainingdecoding}{before2023} earlier studies (41\%) and \splt{yearmitigationfamily}{trainingdecoding}{from2023} later ones (29\%). Figure~\ref{fig:period} sets the five families side by side. We ran no heterogeneity test. The earlier group holds 169 studies.
 
 \input{../floats/fig-period.tex}
 
@@ -287,11 +293,11 @@ Evaluation level$^{*}$ & 0.288 \\ \bottomrule
 \end{tabular}
 \end{table}
 
-The passing values come with a caution. The reference is mostly an AI draft that a person confirmed, and confirming a draft is easier than labeling from scratch, so agreement with it likely exceeds agreement with an independent human label. The 0.60 gate was set before the run, and we kept it as the line between fields we report and fields we flag.
+The passing values come with a caution. The reference is an AI draft in which a person confirmed 93 of 100 records unchanged, and confirming a draft is easier than labeling from scratch, so agreement with it likely exceeds agreement with an independent human label. The 0.60 gate was set before the run, and we kept it as the line between fields we report and fields we flag.
 
 \subsection{Abstract level against full text}
 
-For 30 random reports, Gemma classified the full text with the same codebook. Three of the records failed validation twice and were replaced by the next records of the same draw. Twenty-eight of the 30 reports differ from the abstract-level classification in at least one field, and only 2 are identical in all seven (Table~\ref{tab:fulltext}).
+For 30 random reports, Gemma classified the full text with the same codebook. Three of the records failed validation twice and were replaced by the next records of the same draw. Twenty-eight of the 30 reports differ from the abstract-level classification in at least one field, and 2 are identical in all seven (Table~\ref{tab:fulltext}).
 
 \begin{table}[ht]\centering\small
 \caption{Reports (of 30) whose full-text classification differs from the abstract-level classification, per field. Both classifications come from Gemma~4~26B and neither has a human check.}
@@ -314,8 +320,9 @@ For model family the cause is plain: the abstract names no model in 21 reports w
 \label{sec:discussion}
 
 \subsection{What the map shows}
+\label{sec:map-shows}
 
-Mitigation work outnumbers metric work by about three to one in the whole map (\cnt{contributiontype}{mitigation}{all} mitigation-only studies against \cnt{contributiontype}{metric}{all} metric-only), and the ratio narrows to near parity in stratum T (\cnt{contributiontype}{mitigation}{stratumT} against \cnt{contributiontype}{metric}{stratumT}). Two readings fit. Studies that treat hallucination as one component of a larger system report a mitigation and use an existing metric, which pulls the whole map toward mitigation. Studies built around hallucination spend more effort on measuring it. We favor the second reading but did not test it, and the contribution-type field it rests on is one of the three that fell below the gate.
+Mitigation work outnumbers metric work by about three to one in the whole map (\cnt{contributiontype}{mitigation}{all} mitigation-only studies against \cnt{contributiontype}{metric}{all} metric-only), and the ratio narrows to near parity in stratum T (\cnt{contributiontype}{mitigation}{stratumT} against \cnt{contributiontype}{metric}{stratumT}). Two readings fit. Studies that treat hallucination as one component of a larger system report a mitigation and use an existing metric, which pulls the whole map toward mitigation. Work built around hallucination spends more effort on measuring it. We favor the second reading but did not test it, and the contribution-type field it rests on is one of the three that fell below the gate.
 
 The shift toward retrieval and grounding after 2022 fits the spread of RAG~\cite{lewis2020} into applied work. The shift is also a statement about what abstracts mention: a paper that adds a retrieval step will name it, while a paper that tunes a loss may describe itself as ``training''.
 
@@ -324,9 +331,9 @@ Retrieval and grounding paired with factuality metrics is the densest cell (3,36
 \subsection{Directions for researchers}
 \label{sec:directions}
 
-The map is a count of abstracts, so each direction below names the count it rests on and the field that count comes from. Where the field fell below the agreement gate (contribution type, metric group, evaluation level), the direction is a lead to check, not a finding.
+Each direction below rests on a count of abstracts. Where the field behind the count fell below the agreement gate (contribution type, metric group, evaluation level), read the direction as a lead to check, not a finding.
 
-Table~\ref{tab:directions} gives one direction per reader. The first two rows follow from the densest and thinnest cells of Table~\ref{tab:matrix}. Retrieval and grounding paired with factuality metrics holds 3,368 studies and the same family with faithfulness metrics holds 1,525, so a mitigation study that reports both metrics joins a smaller body of work and tests whether a gain survives a change of metric. Because that densest cell lets a metric check the output against the passages the method retrieved, scoring against a source the retriever never saw removes the circularity risk of Section~\ref{sec:discussion}.
+The first two rows of Table~\ref{tab:directions} follow from the densest and thinnest cells of Table~\ref{tab:matrix}. Retrieval and grounding paired with factuality metrics holds 3,368 studies; the same family with faithfulness metrics holds 1,525. A mitigation study that reports both metrics therefore joins a smaller body of work and tests whether a gain survives a change of metric. Because that densest cell lets a metric check the output against the passages the method retrieved, scoring against a source the retriever never saw reduces the circularity risk raised in Section~\ref{sec:map-shows}.
 
 \begin{table}[ht]\centering\small
 \caption{Directions by reader, each tied to a count in the map.}
@@ -346,7 +353,7 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 
 \input{../floats/fig-tree.tex}
 
-\paragraph{Orientation by field.} The codebook has no application domain, so the map cannot say how medicine, law, or finance differ. It does record the task and the modality, and these separate research communities well enough to guide a first choice. Table~\ref{tab:task-family} shows that the mix of mitigation families changes with the task.
+\paragraph{Orientation by field.} The codebook has no application domain, so the map cannot say how medicine, law, or finance differ. It does record the task and the modality, so the guidance below follows those two fields. Retrieval and grounding leads in question answering (59\%) and dialogue (56\%), and training and decoding in data to text (41\%) (Table~\ref{tab:task-family}).
 
 \input{../floats/tab-task-family.tex}
 
@@ -360,7 +367,7 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 \item[High-stakes domains.] Domain does not appear in the codebook. Adding it is the first step before a map can advise a clinical or legal reader.
 \end{description}
 
-\paragraph{Open problems.} Four follow from the map. First, a validated extraction of the metric each mitigation study used requires full texts, and about 7,700 of the \num{\flowReports} reports are paywalled or carry no DOI. Second, \cnt{modelfamily}{notreported}{all} studies name no model in the abstract. Third, the map counts uses and gathers no evidence on whether a metric tracks what people mean by hallucination. Fourth, multimodal hallucination needs its own metric map.
+\paragraph{Open problems.} Four follow from the map. First, a validated extraction of the metric each mitigation study used requires full texts, and about 7,700 of the \num{\flowReports} reports sit behind a paywall or carry no DOI (amendment 11 records the count). Second, \cnt{modelfamily}{notreported}{all} studies name no model in the abstract. Third, the map counts uses and gathers no evidence on whether a metric tracks what people mean by hallucination. Fourth, multimodal hallucination needs its own metric map.
 
 \subsection{Threats to validity}
 \label{sec:threats}
@@ -369,18 +376,18 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 
 \paragraph{Internal validity of screening.} Claude screened \num{18204} records alone at title and abstract, and the author's sample of Claude's exclusions found a 25\% miss rate in one stratum. Admitting the unchecked exclusions as includes reduces the risk of missed studies and raises the risk of off-topic ones; the variant without them moves shares by less than three points. Gemma's exclusions of those 1,480 records have no human check.
 
-\paragraph{Reference quality.} The calibration reference is DeepSeek's draft, mostly confirmed. Agreement with it measures agreement with an AI draft that a person accepted. The 36 unclassified reports are a loss of 0.3\% of the set.
+\paragraph{Reference quality.} The calibration reference is DeepSeek's draft, of which the author confirmed 93 of 100 unchanged. Agreement with it measures agreement with an AI draft that a person accepted. The 36 unclassified reports are a loss of 0.3\% of the set.
 
 \paragraph{External validity.} The search used six sources and English only, and it ran on December 3 and 4, 2026. Work outside those sources, work not in English, and later work are absent. The review covers text generation by language models and excludes image generation.
 
-\paragraph{Conclusion validity.} We report counts and shares without tests. The earlier period (169 studies) is small, so the change in family shares across 2023 rests on a thin base.
+\paragraph{Conclusion validity.} We report counts and shares without tests. The earlier period holds 169 studies against \num{12093} from 2023, so the change in family shares rests on a base of 169.
 
-\paragraph{Reproducibility.} Every count in the paper is generated from the frozen files by a script, and the ledger lets a reader verify that the files match the gates. A rerun of the classifier on another machine can give different labels, since sampling at nonzero temperature changes replies; we set the prompt and model in the repository and cannot promise identical output.
+\paragraph{Reproducibility.} A script generates every count in the paper from the frozen files, and the ledger lets a reader verify that the files match the gates. A rerun of the classifier on another machine can give different labels, since sampling at nonzero temperature changes replies; we set the prompt and model in the repository and cannot promise identical output.
 
 \section{Conclusion}
 \label{sec:conclusion}
 
-We mapped \num{\flowStudies} studies on hallucination metrics and mitigation methods. Mitigation papers outnumber metric papers three to one in the whole set and reach near parity among studies built around hallucination. Retrieval and grounding is the largest mitigation family and pairs most often with factuality metrics. Annual counts grew from 82 studies in 2022 to \num{3685} in 2025 (\textbf{256\% a year}) and to \num{5884} in 2026 (\textbf{+60\%}), although the yearly rate fell from 490\% in 2023 to 102\% in 2025.
+We mapped \num{\flowStudies} studies on hallucination metrics and mitigation methods. Mitigation papers outnumber metric papers three to one in the whole set and reach near parity among studies built around hallucination. Retrieval and grounding is the largest mitigation family and pairs most often with factuality metrics. Annual counts grew from 82 studies in 2022 to \num{3685} in 2025 (256\% a year) and to \num{5884} in 2026 (+60\%), although the yearly rate fell from 490\% in 2023 to 102\% in 2025.
 
 The map describes abstracts. Three of seven classified fields fell below the agreement gate, no person verified the classification, and a full-text check changed at least one field for 28 of 30 reports. The next step is a human-labeled sample of full texts that tests which metric groups and mitigation families the abstract level gets right, and a pairing analysis of which metric each mitigation study reports.
 
@@ -392,7 +399,7 @@ The map describes abstracts. Three of seven classified fields fell below the agr
 
 \paragraph{Use of AI tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts and drafting of this text. The author approved every protocol gate and takes responsibility for the content.
 
-\paragraph{Registration and availability.} The protocol is registered at the Open Science Framework (DOI 10.17605/OSF.IO/UFP6Q). The search strings, screening decisions, codebook, classifications, prompts, and scripts will be released in the project's public repository. Exports from databases that forbid redistribution stay out; their strings and hit counts are released instead.
+\paragraph{Registration and availability.} We registered the protocol at the Open Science Framework (DOI 10.17605/OSF.IO/UFP6Q). We will release the search strings, screening decisions, codebook, classifications, prompts, and scripts in the project's public repository. Exports from databases that forbid redistribution stay out; we release their strings and hit counts instead.
 
 \bibliographystyle{unsrtnat}
 \bibliography{../references,paper}
