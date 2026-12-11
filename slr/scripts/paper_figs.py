@@ -1,7 +1,7 @@
 """Draw the bar figures and the task-by-family table of the manuscript from tables/*.csv.
 
 Usage from slr/: python3 scripts/paper_figs.py
-Writes floats/tab-rq.tex, fig-period.tex, fig-sensitivity.tex, fig-period.tex, fig-sensitivity.tex, tab-task-family.tex.
+Writes floats/fig-rq.tex, fig-period.tex, fig-sensitivity.tex, tab-task-family.tex.
 """
 import csv
 
@@ -56,42 +56,15 @@ def ranked(name, keep, rest=("not_reported",)):
 
 N = field("contribution_type")
 total = sum(N[k] for k in ("metric", "mitigation", "both", "unclear", "not_reported"))
-def rq_table(columns):
-    blocks = []
-    for panels in columns:
-        rows = []
-        for title, items, total, _ in panels:
-            if rows:
-                rows.append(("blank",))
-            rows.append(("head", title))
-            rows += [("row", LABEL[k], fmt(n), f"{100 * n / total:.0f}\\%") for k, n in items]
-        blocks.append(rows)
-    height = max(map(len, blocks))
-    for rows in blocks:
-        rows += [("blank",)] * (height - len(rows))
-    out = [r"\begin{table}[ht]\centering\small",
-           r"\caption{Studies per value for six classified fields. A study with several values counts once in each, so the shares of a field need not sum to 100\%. Shares use the \num{12262} classified studies. Contribution type, metric group, and evaluation level are below the agreement gate of Section~\ref{sec:reliability}.}",
-           r"\label{tab:rq}", r"\begin{tabular}{@{}lrr@{\hspace{2em}}lrr@{}}\toprule",
-           r"Value & Studies & Share & Value & Studies & Share \\ \midrule"]
-    for i in range(height):
-        cells = []
-        for rows in blocks:
-            r = rows[i]
-            cells.append(rf"\multicolumn{{3}}{{@{{}}l}}{{\textit{{{r[1]}}}}}" if r[0] == "head" else " & ".join(r[1:]) if r[0] == "row" else r"\multicolumn{3}{@{}l}{}")
-        out.append(" & ".join(cells) + r" \\")
-    out += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
-    open("floats/tab-rq.tex", "w").write("\n".join(out) + "\n")
-
-
 G = "gray!55"
-rq_table([
+figure("fig-rq", "Studies per value for six classified fields. Left: contribution type, metric group, evaluation level, and mitigation family. Right: task and model family. A study with several values counts once in each, so the bars of a panel need not sum to the total. Percentages use the \\num{12262} classified studies. Contribution type, metric group, and evaluation level are below the agreement gate of Section~\\ref{sec:reliability}.", "fig:rq", [
     [("Contribution type", [(k, N[k]) for k in ("mitigation", "metric", "both")], total, G),
      ("Metric group", ranked("metric_group", ["factuality", "faithfulness", "uncertainty_abstention", "informativeness_specificity", "other"]), total, G),
      ("Evaluation level", ranked("evaluation_level", ["claim", "response", "token"], ()), total, G),
      ("Mitigation family", ranked("mitigation_family", ["retrieval_grounding", "training_decoding", "verification_correction", "abstention_refusal", "other"]), total, G)],
     [("Task", ranked("task_type", ["question_answering", "summarization", "dialogue", "data_to_text", "open_generation", "other"]), total, G),
      ("Model family", ranked("model_family", ["gpt", "llama", "qwen", "gemini_gemma", "deepseek", "claude", "mistral", "t5_bart", "other_named"]), total, G)],
-])
+], 0.0003)
 
 # 4.5: family shares before and from 2023
 rows = {r["value"]: (int(r["before_2023"]), int(r["from_2023"])) for r in csv.DictReader(open("tables/split_year_mitigation_family.csv"))}
