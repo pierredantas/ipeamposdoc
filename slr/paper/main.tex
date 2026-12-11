@@ -276,20 +276,20 @@ Dropping the 1,480 records of amendments 9 and 10 leaves \nvar{contributiontype}
 
 \subsection{Agreement with the calibration reference}
 
-Table~\ref{tab:kappa} gives Gemma's agreement with the 100-record reference. For multi-valued fields kappa is the mean over the values that the reference assigns at least 10 times. Modality (0.874), model family (0.873), task type (0.716), and mitigation family (0.713) pass the gate of 0.60. Contribution type (0.511), metric group (0.310), and evaluation level (0.288) do not, and we report those three fields as not validated.
+Table~\ref{tab:kappa} gives the agreement of Gemma's classification with the 100-record reference. One record has no classification, so each kappa uses 99 records. For multi-valued fields kappa is the mean over the values that the reference assigns at least 10 times. Modality (0.875), model family (0.848), mitigation family (0.731), and task type (0.722) pass the gate of 0.60. Contribution type (0.535), metric group (0.316), and evaluation level (0.299) do not, and we report those three fields as not validated.
 
 \begin{table}[ht]\centering\small
-\caption{Agreement of Gemma~4~26B with the 100-record calibration reference, per field (Cohen's kappa). The reference is DeepSeek's draft labels, of which the author confirmed 93 unchanged and edited 5; 2 records were labeled by hand. Fields marked $^{*}$ are below the 0.60 gate.}
+\caption{Agreement of the Gemma~4~26B classification with the 100-record calibration reference, per field (Cohen's kappa, 99 classified records). The reference is DeepSeek's draft labels, of which the author confirmed 93 unchanged and edited 5; 2 records were labeled by hand. Fields marked $^{*}$ are below the 0.60 gate.}
 \label{tab:kappa}
 \begin{tabular}{lr}\toprule
 Field & Kappa \\ \midrule
-Modality & 0.874 \\
-Model family & 0.873 \\
-Task type & 0.716 \\
-Mitigation family & 0.713 \\
-Contribution type$^{*}$ & 0.511 \\
-Metric group$^{*}$ & 0.310 \\
-Evaluation level$^{*}$ & 0.288 \\ \bottomrule
+Modality & 0.875 \\
+Model family & 0.848 \\
+Mitigation family & 0.731 \\
+Task type & 0.722 \\
+Contribution type$^{*}$ & 0.535 \\
+Metric group$^{*}$ & 0.316 \\
+Evaluation level$^{*}$ & 0.299 \\ \bottomrule
 \end{tabular}
 \end{table}
 
@@ -362,7 +362,7 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 \item[Summarization and document understanding.] The share of metric-only studies is the highest of any task (30\%), and abstention appears in 1\% of 735 studies. A summarizer that can decline or flag an unsupported sentence is unmapped territory.
 \item[Dialogue and conversational agents.] Retrieval and grounding reaches 56\% of 676 studies, while metric-only work is 14\%. Metrics designed for multi-turn consistency, which a response-level score does not capture, have little coverage here.
 \item[Data-to-text and structured generation.] Training and decoding leads (41\% of 381 studies), and verification and correction reaches 31\%, a higher share than in question answering (21\%). Structured input allows a rule check on the output, which fits that pattern; we did not test the reading.
-\item[Multimodal and vision-language research.] \cnt{modality}{multimodal}{all} studies are multimodal (23\%). Modality is the best-validated field (kappa 0.874), so this count is the one most worth trusting, and it justifies a separate metric map.
+\item[Multimodal and vision-language research.] \cnt{modality}{multimodal}{all} studies are multimodal (23\%). Modality is the best-validated field (kappa 0.875), so this count is the one most worth trusting, and it justifies a separate metric map.
 \item[Formal methods and program analysis.] Verification and correction holds \cnt{mitigationfamily}{verificationcorrection}{all} studies, and 1,666 of them name a factuality metric. A solver-guided correction method belongs in this family, where it would be compared on factuality and faithfulness metrics.
 \item[High-stakes domains.] Domain does not appear in the codebook. Adding it is the first step before a map can advise a clinical or legal reader.
 \end{description}

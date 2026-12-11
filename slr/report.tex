@@ -93,17 +93,17 @@ Selective reporting of results does not apply, since no results were extracted. 
 Certainty of evidence was not assessed, because the map holds no effect estimates. We report instead the agreement of the classifier with the calibration reference (Table~\ref{tab:kappa}). For 30 random included reports with an open PDF (arXiv or the ACL Anthology, seed 20261211), Gemma classified the full text with the same codebook, cut at 90,000 characters, and we compared it with the abstract-level classification. Amendment 14 replaced Claude with Gemma for this check. A record whose reply failed validation twice was replaced by the next record of the same draw, which happened for three records (Q3-05113, Q3-08273, Q3-07115). Pierre did not verify the records that differ, and no human check of the 13,005 classifications exists beyond the calibration sample.
 
 \begin{table}[ht]\centering\small
-\caption{Agreement of Gemma 4 26B with the 100-record calibration reference, per field. The reference is DeepSeek's draft labels, of which Pierre confirmed 93 unchanged and edited 5 (2 further records were labeled by hand). Kappa is Cohen's kappa; for multi-valued fields it is the mean over values that the reference assigns at least 10 times. Fields marked $^{*}$ are below the 0.60 gate and are not validated.}
+\caption{Agreement of the Gemma 4 26B classification with the 100-record calibration reference, per field (99 classified records). The reference is DeepSeek's draft labels, of which Pierre confirmed 93 unchanged and edited 5 (2 further records were labeled by hand). Kappa is Cohen's kappa; for multi-valued fields it is the mean over values that the reference assigns at least 10 times. Fields marked $^{*}$ are below the 0.60 gate and are not validated.}
 \label{tab:kappa}
 \begin{tabular}{lr}\toprule
 Field & Kappa \\ \midrule
-Modality & 0.874 \\
-Model family & 0.873 \\
-Task type & 0.716 \\
-Mitigation family & 0.713 \\
-Contribution type$^{*}$ & 0.511 \\
-Metric group$^{*}$ & 0.310 \\
-Evaluation level$^{*}$ & 0.288 \\ \bottomrule
+Modality & 0.875 \\
+Model family & 0.848 \\
+Mitigation family & 0.731 \\
+Task type & 0.722 \\
+Contribution type$^{*}$ & 0.535 \\
+Metric group$^{*}$ & 0.316 \\
+Evaluation level$^{*}$ & 0.299 \\ \bottomrule
 \end{tabular}
 \end{table}
 
