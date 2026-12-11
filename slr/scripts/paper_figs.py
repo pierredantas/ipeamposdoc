@@ -1,7 +1,7 @@
 """Draw the bar figures and the task-by-family table of the manuscript from tables/*.csv.
 
 Usage from slr/: python3 scripts/paper_figs.py
-Writes floats/fig-rq1.tex, fig-rq2.tex, fig-period.tex, fig-sensitivity.tex, tab-task-family.tex.
+Writes floats/fig-rq.tex, fig-period.tex, fig-sensitivity.tex, tab-task-family.tex.
 """
 import csv
 
@@ -26,23 +26,24 @@ def field(name, variant="all"):
     return {r["value"]: int(r[variant]) for r in rows}
 
 
-def panel(title, items, total, scale, y0, color):
-    out = [rf"\node[anchor=west,font=\small\bfseries] at (-3.6,{y0:.2f}) {{{title}}};"]
+def panel(title, items, total, scale, y0, color, x0=0.0):
+    out = [rf"\node[anchor=west,font=\small\bfseries] at ({x0 - 3.6:.2f},{y0:.2f}) {{{title}}};"]
     for i, (key, n) in enumerate(items):
         y = y0 - 0.5 - 0.42 * i
         c = "white" if key == "not_reported" else color
-        out.append(rf"\node[anchor=east,font=\scriptsize] at (0,{y:.2f}) {{{LABEL[key]}}};")
-        out.append(rf"\filldraw[fill={c},draw=black,line width=0.3pt] (0.1,{y - 0.14:.2f}) rectangle ({0.1 + scale * n:.3f},{y + 0.14:.2f});")
-        out.append(rf"\node[anchor=west,font=\scriptsize] at ({0.1 + scale * n + 0.1:.3f},{y:.2f}) {{{fmt(n)} ({100 * n / total:.0f}\%)}};")
+        out.append(rf"\node[anchor=east,font=\scriptsize] at ({x0:.2f},{y:.2f}) {{{LABEL[key]}}};")
+        out.append(rf"\filldraw[fill={c},draw=black,line width=0.3pt] ({x0 + 0.1:.2f},{y - 0.14:.2f}) rectangle ({x0 + 0.1 + scale * n:.3f},{y + 0.14:.2f});")
+        out.append(rf"\node[anchor=west,font=\scriptsize] at ({x0 + 0.1 + scale * n + 0.1:.3f},{y:.2f}) {{{fmt(n)} ({100 * n / total:.0f}\%)}};")
     return out, y0 - 0.5 - 0.42 * len(items) - 0.3
 
 
-def figure(name, caption, label, panels, scale):
+def figure(name, caption, label, columns, scale, column_gap=8.0):
     out = [r"\begin{figure}[ht]\centering", r"\begin{tikzpicture}[x=1cm,y=1cm]"]
-    y = 0.0
-    for title, items, total, color in panels:
-        lines, y = panel(title, items, total, scale, y, color)
-        out += lines
+    for c, panels in enumerate(columns):
+        y = 0.0
+        for title, items, total, color in panels:
+            lines, y = panel(title, items, total, scale, y, color, c * column_gap)
+            out += lines
     out += [r"\end{tikzpicture}", rf"\caption{{{caption}}}", rf"\label{{{label}}}", r"\end{figure}"]
     open(f"floats/{name}.tex", "w").write("\n".join(out) + "\n")
 
@@ -55,17 +56,15 @@ def ranked(name, keep, rest=("not_reported",)):
 
 N = field("contribution_type")
 total = sum(N[k] for k in ("metric", "mitigation", "both", "unclear", "not_reported"))
-figure("fig-rq1", "Metrics and contribution type, studies per value. A study with several metric groups counts once in each, so the bars of a panel need not sum to the total. Percentages use the \\num{12262} classified studies. The three fields are below the agreement gate of Section~\\ref{sec:reliability}.", "fig:rq1", [
-    ("Contribution type", [(k, N[k]) for k in ("mitigation", "metric", "both")], total, "gray!55"),
-    ("Metric group", ranked("metric_group", ["factuality", "faithfulness", "uncertainty_abstention", "informativeness_specificity", "other"]), total, "gray!55"),
-    ("Evaluation level", ranked("evaluation_level", ["claim", "response", "token"], ()), total, "gray!55"),
-], 0.00085)
-
-figure("fig-rq2", "Mitigation families, tasks, and model families named in the abstracts, studies per value. A study with several values counts once in each. Percentages use the \\num{12262} classified studies.", "fig:rq2", [
-    ("Mitigation family", ranked("mitigation_family", ["retrieval_grounding", "training_decoding", "verification_correction", "abstention_refusal", "other"]), total, "gray!55"),
-    ("Task", ranked("task_type", ["question_answering", "summarization", "dialogue", "data_to_text", "open_generation", "other"]), total, "gray!55"),
-    ("Model family", ranked("model_family", ["gpt", "llama", "qwen", "gemini_gemma", "deepseek", "claude", "mistral", "t5_bart", "other_named"]), total, "gray!55"),
-], 0.00085)
+G = "gray!55"
+figure("fig-rq", "Studies per value for six classified fields. Left: contribution type, metric group, evaluation level, and mitigation family. Right: task and model family. A study with several values counts once in each, so the bars of a panel need not sum to the total. Percentages use the \\num{12262} classified studies. Contribution type, metric group, and evaluation level are below the agreement gate of Section~\\ref{sec:reliability}.", "fig:rq", [
+    [("Contribution type", [(k, N[k]) for k in ("mitigation", "metric", "both")], total, G),
+     ("Metric group", ranked("metric_group", ["factuality", "faithfulness", "uncertainty_abstention", "informativeness_specificity", "other"]), total, G),
+     ("Evaluation level", ranked("evaluation_level", ["claim", "response", "token"], ()), total, G),
+     ("Mitigation family", ranked("mitigation_family", ["retrieval_grounding", "training_decoding", "verification_correction", "abstention_refusal", "other"]), total, G)],
+    [("Task", ranked("task_type", ["question_answering", "summarization", "dialogue", "data_to_text", "open_generation", "other"]), total, G),
+     ("Model family", ranked("model_family", ["gpt", "llama", "qwen", "gemini_gemma", "deepseek", "claude", "mistral", "t5_bart", "other_named"]), total, G)],
+], 0.0003)
 
 # 4.5: family shares before and from 2023
 rows = {r["value"]: (int(r["before_2023"]), int(r["from_2023"])) for r in csv.DictReader(open("tables/split_year_mitigation_family.csv"))}
