@@ -3,9 +3,9 @@
   font=\scriptsize,
   root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.8cm,minimum height=1.2cm},
   goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=2.0cm,minimum height=1.0cm,font=\scriptsize\bfseries},
-  ask/.style={draw,rounded corners=3pt,fill=blue!8,align=center,text width=3.3cm,minimum height=0.9cm},
-  met/.style={draw,rounded corners=3pt,fill=teal!14,align=left,text width=5.3cm,minimum height=1.0cm},
-  mit/.style={draw,rounded corners=3pt,fill=orange!16,align=left,text width=5.3cm,minimum height=1.0cm},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=3.3cm,minimum height=0.9cm},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=5.3cm,minimum height=1.0cm},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=5.3cm,minimum height=1.0cm},
   lab/.style={font=\scriptsize,fill=white,inner sep=1pt}]
 \node[root] (r) at (0,-5.1) {What do you need to decide?};
 \node[goal] (m) at (2.7,-2.1) {Measure hallucination};
@@ -33,6 +33,6 @@
 \edge{q2}{l3}{yes}\edge{q3}{l4}{yes}
 \edge{q4}{l5}{yes}\edge{q5}{l6}{yes}\edge{q6}{l7}{yes}\edge{q7}{l8}{yes}
 \end{tikzpicture}
-\caption{Decision tree for choosing a metric type or a mitigation family. Teal leaves are metric types and orange leaves are mitigation families. Questions in a branch are not exclusive: a study may follow several and combine the leaves. Counts and task shares come from the map (Table~\ref{tab:task-family}). The tree reports where evidence is dense, not which choice performs best, and the metric groups are below the agreement gate of Section~\ref{sec:reliability}.}
+\caption{Decision tree for choosing a metric type or a mitigation family. Shaded leaves are metric types and unshaded leaves are mitigation families. Questions in a branch are not exclusive: a study may follow several and combine the leaves. Counts and task shares come from the map (Table~\ref{tab:task-family}). The tree reports where evidence is dense, not which choice performs best, and the metric groups are below the agreement gate of Section~\ref{sec:reliability}.}
 \label{fig:tree}
 \end{figure}

@@ -51,7 +51,7 @@ body.append("\n".join([r"\begin{table}[ht]\centering\small", r"\caption{Studies 
 def shade(n, mx):
     p = int(45 * n / mx)
     ink = ""
-    return rf"\cellcolor{{blue!{p}}}{ink}{n:,}".replace(",", r"{,}")
+    return rf"\cellcolor{{gray!{p}}}{ink}{n:,}".replace(",", r"{,}")
 
 
 def nice(v):
@@ -76,6 +76,7 @@ for r in rows[1:]:
 body.append("\n".join([r"\begin{table}[ht]\centering\footnotesize", r"\caption{Studies per mitigation family (rows) and metric group (columns). Shading scales with the count. The metric-group columns are not validated.}",
                        r"\label{tab:matrix}", r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(cols) + r"}\toprule", "Mitigation family & " + " & ".join(head(rows[0][i]) for i in cols) + r" \\ \midrule",
                        *lines, r"\bottomrule\end{tabular}", r"\end{table}"]))
+SERIES = ("black!70", "black!45", "black!20", "white")
 bars = []
 ymax = max(int(r[1]) for r in data if r[0] <= "2026")
 x = 0.0
@@ -84,15 +85,15 @@ for r in data:
         continue
     h = 5.0 * int(r[1]) / ymax
     y = 0.0
-    for n, colr in zip(r[2:6], ("blue!70", "teal!70", "orange!70", "gray!60")):
+    for n, colr in zip(r[2:6], SERIES):
         hh = 5.0 * int(n) / ymax
-        bars.append(rf"\fill[{colr}] ({x:.2f},{y:.3f}) rectangle ({x + 0.8:.2f},{y + hh:.3f});")
+        bars.append(rf"\filldraw[fill={colr},draw=black,line width=0.3pt] ({x:.2f},{y:.3f}) rectangle ({x + 0.8:.2f},{y + hh:.3f});")
         y += hh
     bars.append(rf"\node[font=\scriptsize,below] at ({x + 0.4:.2f},0) {{{r[0]}}};")
     label = f"{int(r[1]):,}".replace(",", r"{,}")
     bars.append(rf"\node[font=\scriptsize,above] at ({x + 0.4:.2f},{h:.3f}) {{{label}}};")
     x += 1.0
-legend = " ".join(rf"\fill[{c}] ({0.0 + 2.2 * i:.1f},-0.9) rectangle ++(0.25,0.25) node[right,font=\scriptsize]{{{t}}};" for i, (c, t) in enumerate(zip(("blue!70", "teal!70", "orange!70", "gray!60"), ("journal", "conference", "workshop", "preprint"))))
+legend = " ".join(rf"\filldraw[fill={c},draw=black,line width=0.3pt] ({0.0 + 2.2 * i:.1f},-0.9) rectangle ++(0.25,0.25) node[right,font=\scriptsize]{{{t}}};" for i, (c, t) in enumerate(zip(SERIES, ("journal", "conference", "workshop", "preprint"))))
 body.append("\n".join([r"\begin{figure}[ht]\centering", r"\begin{tikzpicture}[x=1.15cm,y=0.9cm]", *bars, legend, r"\draw (0,0) -- (" + f"{x:.1f}" + r",0);", r"\end{tikzpicture}",
                        r"\caption{Studies per publication year and source type, 2019 to 2027. The 2027 bar holds early-access records.}", r"\label{fig:timeline}", r"\end{figure}"]))
 out.append(r"\newcommand{\splt}[3]{\csname splt#1#2#3\endcsname}")
