@@ -47,8 +47,8 @@ for r in data:
         out.append(rf"\expandafter\newcommand\csname yr{r[0]}{h}\endcsname{{{int(n):,}}}".replace(",", r"{,}"))
 body.append("\n".join([r"\begin{table}[ht]\centering\small", r"\caption{Studies per publication year and source type. The year is the database year, so 2027 holds early-access records.}",
                        r"\label{tab:years}", r"\begin{tabular}{lrrrrr}\toprule", "Year & Journal & Conference & Workshop & Preprint & Total \\\\ \\midrule",
-                       *[" & ".join([r[0], *[f"{int(n):,}".replace(",", r"{,}") for n in r[2:6] + r[1:2]]]) + r" \\" for r in data], r"\midrule",
-                       " & ".join(["Total", *[f"{sum(int(r[i]) for r in data):,}".replace(",", r"{,}") for i in (2, 3, 4, 5, 1)]]) + r" \\", r"\bottomrule\end{tabular}", r"\end{table}"]))
+                       *[" & ".join([r[0], *[f"{int(n):,}".replace(",", r"{,}") for n in r[2:6]], r"\textbf{" + f"{int(r[1]):,}".replace(",", r"{,}") + "}"]) + r" \\" for r in data], r"\midrule",
+                       " & ".join([r"\textbf{Total}", *[r"\textbf{" + f"{sum(int(r[i]) for r in data):,}".replace(",", r"{,}") + "}" for i in (2, 3, 4, 5, 1)]]) + r" \\", r"\bottomrule\end{tabular}", r"\end{table}"]))
 def shade(n, mx):
     p = int(45 * n / mx)
     ink = ""
