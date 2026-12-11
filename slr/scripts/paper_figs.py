@@ -93,28 +93,58 @@ figure("fig-period", r"Share of studies naming each mitigation family, before 20
        [[(f"Before 2023 ({nb} studies)", [(k, rows[k][0]) for k in order], nb)],
         [(f"From 2023 ({fmt(na)} studies)", [(k, rows[k][1]) for k in order], na)]])
 
-# 4.6: contribution type shares across variants
+# 4.6: contribution type under three variants, as two overlapping circles
+import math
+
+
+def lens(d, r1, r2):
+    if d >= r1 + r2:
+        return 0.0
+    if d <= abs(r1 - r2):
+        return math.pi * min(r1, r2) ** 2
+    a1 = r1 ** 2 * math.acos((d * d + r1 ** 2 - r2 ** 2) / (2 * d * r1))
+    a2 = r2 ** 2 * math.acos((d * d + r2 ** 2 - r1 ** 2) / (2 * d * r2))
+    return a1 + a2 - 0.5 * math.sqrt((-d + r1 + r2) * (d + r1 - r2) * (d - r1 + r2) * (d + r1 + r2))
+
+
+def distance(r1, r2, area):
+    lo, hi = abs(r1 - r2), r1 + r2
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if lens(mid, r1, r2) > area else (lo, mid)
+    return (lo + hi) / 2
+
+
 variants = [("all", "All studies"), ("without_1480", "Without the 1,480"), ("stratum_T", "Stratum T")]
-out = [r"\begin{figure}[ht]\centering", r"\begin{tikzpicture}[x=1cm,y=1cm]"]
-colors = {"mitigation": "black!70", "both": "gray!35", "metric": "white"}
+BOX_W, BOX_H, GAP, UNIT = 4.9, 3.8, 0.5, 8.5
+out = [r"\begin{figure}[ht]\centering", r"\resizebox{\textwidth}{!}{%", r"\begin{tikzpicture}[x=1cm,y=1cm]"]
 for i, (v, name) in enumerate(variants):
     f = field("contribution_type", v)
     tot = sum(f[k] for k in ("metric", "mitigation", "both", "unclear", "not_reported"))
-    y = -0.7 * i
-    out.append(rf"\node[anchor=east,font=\scriptsize] at (0,{y:.2f}) {{{name}}};")
-    x = 0.1
-    for k in ("mitigation", "both", "metric"):
-        w = 8.0 * f[k] / tot
-        out.append(rf"\filldraw[fill={colors[k]},draw=black,line width=0.3pt] ({x:.3f},{y - 0.25:.2f}) rectangle ({x + w:.3f},{y + 0.25:.2f});")
-        ink = "white" if k == "mitigation" else "black"
-        out.append(rf"\node[font=\scriptsize,text={ink}] at ({x + w / 2:.3f},{y:.2f}) {{{100 * f[k] / tot:.0f}\%}};")
-        x += w
-    out.append(rf"\node[anchor=west,font=\scriptsize] at (8.3,{y:.2f}) {{$n=\num{{{tot}}}$}};")
-out += [r"\filldraw[fill=black!70,draw=black,line width=0.3pt] (0.1,-2.3) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{mitigation only};",
-        r"\filldraw[fill=gray!35,draw=black,line width=0.3pt] (2.6,-2.3) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{both};",
-        r"\filldraw[fill=white,draw=black,line width=0.3pt] (4.2,-2.3) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{metric only};",
-        r"\end{tikzpicture}",
-        r"\caption{Contribution type under three variants of the map. Shares use the studies in each variant; the remainder is unclear or not reported.}",
+    share = {k: f[k] / tot for k in ("metric", "mitigation", "both")}
+    r1 = math.sqrt(UNIT * (share["metric"] + share["both"]) / math.pi)
+    r2 = math.sqrt(UNIT * (share["mitigation"] + share["both"]) / math.pi)
+    d = distance(r1, r2, UNIT * share["both"])
+    x0 = i * (BOX_W + GAP)
+    left, right = -r1, d + r2
+    shift = x0 + (BOX_W - (right - left)) / 2 - left
+    c1, c2, cy = shift, shift + d, 2.0
+    lens_l, lens_r = c2 - r2, c1 + r1
+    out.append(rf"\draw[gray!60,line width=0.3pt] ({x0:.2f},0) rectangle ({x0 + BOX_W:.2f},{BOX_H:.2f});")
+    out.append(rf"\fill[gray,fill opacity=0.28] ({c1:.3f},{cy:.2f}) circle ({r1:.3f});")
+    out.append(rf"\fill[gray,fill opacity=0.60] ({c2:.3f},{cy:.2f}) circle ({r2:.3f});")
+    out.append(rf"\draw[line width=0.4pt] ({c1:.3f},{cy:.2f}) circle ({r1:.3f});")
+    out.append(rf"\draw[line width=0.4pt] ({c2:.3f},{cy:.2f}) circle ({r2:.3f});")
+    for x, k in (((c1 - r1 + lens_l) / 2, "metric"), ((lens_l + lens_r) / 2, "both"), ((lens_r + c2 + r2) / 2, "mitigation")):
+        out.append(rf"\node[font=\footnotesize] at ({x:.3f},{cy:.2f}) {{{100 * share[k]:.0f}\%}};")
+    out.append(rf"\node[anchor=north west,font=\scriptsize] at ({x0 + 0.08:.2f},{BOX_H - 0.06:.2f}) {{metric}};")
+    out.append(rf"\node[anchor=north east,font=\scriptsize] at ({x0 + BOX_W - 0.08:.2f},{BOX_H - 0.06:.2f}) {{mitigation}};")
+    rest = 1 - sum(share.values())
+    out.append(rf"\node[anchor=south west,font=\scriptsize,text=gray!60!black] at ({x0 + 0.08:.2f},0.05) {{{100 * rest:.0f}\% unclear}};")
+    out.append(rf"\node[anchor=north,font=\footnotesize\bfseries] at ({x0 + BOX_W / 2:.2f},-0.1) {{{name}}};")
+    out.append(rf"\node[anchor=north,font=\scriptsize] at ({x0 + BOX_W / 2:.2f},-0.5) {{$n={fmt(tot)}$}};")
+out += [r"\end{tikzpicture}}",
+        r"\caption{Contribution type under three variants of the map. Circle area is proportional to the share of the variant's studies that contribute a metric (left) or a mitigation method (right), and the overlap is the share that contribute both. Each box is one variant, so the three boxes show shares and not counts. The corner figure is the share coded unclear or not reported.}",
         r"\label{fig:sensitivity}", r"\end{figure}"]
 open("floats/fig-sensitivity.tex", "w").write("\n".join(out) + "\n")
 
