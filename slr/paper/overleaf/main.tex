@@ -6,6 +6,12 @@
 \usepackage{siunitx}
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage[hidelinks]{hyperref}
+\usepackage[acronym,nomain]{glossaries}
+\newacronym{llm}{LLM}{large language model}
+\newacronym{rag}{RAG}{retrieval-augmented generation}
+\newacronym{prisma}{PRISMA}{Preferred Reporting Items for Systematic Reviews and Meta-Analyses}
+\newacronym{osf}{OSF}{Open Science Framework}
+\newacronym{ai}{AI}{artificial intelligence}
 \sisetup{group-separator={,},group-minimum-digits=4}
 \usetikzlibrary{positioning,arrows.meta,calc}
 \setlength{\parindent}{1.2em}
@@ -33,7 +39,7 @@
 
 \noindent\textbf{Conclusions.} Mitigation work outnumbers metric work by about three to one, except among the \num{3215} studies that carry a hallucination term in the title or keywords, where the ratio falls to 1.2 to 1. Agreement between the classifier and the calibration reference stayed below 0.60 for three of seven fields, and a full-text check of 30 reports changed at least one field in 28. The counts describe what abstracts say, not how well methods work.
 
-\noindent\textbf{Keywords:} hallucination; language models; evaluation metrics; mitigation; systematic mapping study; PRISMA 2020.
+\noindent\textbf{Keywords:} hallucination; language models; evaluation metrics; mitigation; systematic mapping study; \glsentryshort{prisma} 2020.
 \end{abstract}
 
 \section{Introduction}
@@ -68,7 +74,7 @@ The registered protocol asked two further questions: what evidence supports each
 \item \textbf{A joint map of metrics and mitigation} (Section~\ref{sec:results}). The map counts \num{\flowStudies} studies per metric group, mitigation family, task, model family, and year, and gives the full matrix of mitigation families against metric groups. The four surveys we seeded from do not report such counts.
 \item \textbf{A shift in what the field emphasizes} (Section~\ref{sec:rq4}). Retrieval and grounding rises from 17\% of studies before 2023 to 40\% from 2023, while training and decoding falls from 41\% to 29\%.
 \item \textbf{A gap statement the field can act on} (Section~\ref{sec:discussion}). The map locates thin spots: \cnt{mitigationfamily}{abstentionrefusal}{all} abstention and refusal studies against \cnt{mitigationfamily}{retrievalgrounding}{all} on retrieval and grounding, and \cnt{modelfamily}{notreported}{all} studies whose abstracts name no model.
-\item \textbf{An auditable, LLM-assisted pipeline with measured limits} (Sections~\ref{sec:method} and~\ref{sec:reliability}). Every gate of the review is hash-chained in a ledger. The paper reports where the pipeline falls short: three of seven fields fall below the agreement gate we set, and a full-text check changes at least one field for 28 of 30 reports.
+\item \textbf{An auditable, \gls{llm}-assisted pipeline with measured limits} (Sections~\ref{sec:method} and~\ref{sec:reliability}). Every gate of the review is hash-chained in a ledger. The paper reports where the pipeline falls short: three of seven fields fall below the agreement gate we set, and a full-text check changes at least one field for 28 of 30 reports.
 \end{enumerate}
 
 The novelty is the count, not a new metric or method. We do not claim that any method works better than another. We claim that, among \num{\flowStudies} studies the searches returned, the distribution of metrics and methods looks as Section~\ref{sec:results} shows, subject to the limits of Section~\ref{sec:reliability}.
@@ -83,7 +89,7 @@ Section~\ref{sec:directions} turns the counts into directions for six kinds of r
 
 \paragraph{Metrics.} Metrics differ in the unit they score. FActScore scores a long answer by splitting it into atomic facts and checking each against a knowledge source, so it works at claim level~\cite{min2023}. SelfCheckGPT scores a response by sampling several answers and measuring their disagreement, with no external knowledge~\cite{manakul2023}. TruthfulQA and HaluEval are benchmarks: they supply questions or generated samples that expose false answers~\cite{lin2022,li2023halueval}. Kadavath et al.\ showed that models can estimate whether they know an answer, which supports uncertainty-based metrics~\cite{kadavath2022}, and Farquhar et al.\ detect hallucination through entropy over meanings~\cite{farquhar2024}. Our metric groups follow this variety: factuality, faithfulness, informativeness and specificity, and uncertainty and abstention.
 
-\paragraph{Mitigation.} Retrieval-augmented generation (RAG) supplies the model with retrieved passages~\cite{lewis2020}. Verification and correction methods check a draft and revise it; Chain-of-Verification plans verification questions~\cite{dhuliawala2024}, and RARR retrieves evidence after generation and edits the output~\cite{gao2023rarr}. Decoding methods such as DoLa change how tokens are chosen~\cite{chuang2024}. Abstention methods let the model decline. These four families, plus training-time methods, define the mitigation field of our codebook.
+\paragraph{Mitigation.} \Gls{rag} supplies the model with retrieved passages~\cite{lewis2020}. Verification and correction methods check a draft and revise it; Chain-of-Verification plans verification questions~\cite{dhuliawala2024}, and RARR retrieves evidence after generation and edits the output~\cite{gao2023rarr}. Decoding methods such as DoLa change how tokens are chosen~\cite{chuang2024}. Abstention methods let the model decline. These four families, plus training-time methods, define the mitigation field of our codebook.
 
 \paragraph{Existing syntheses.} The recent surveys of hallucination in language models~\cite{huang2025,alansari2025,li2025,zhang2023siren,rawte2023} and of its mitigation~\cite{tonmoy2024} give taxonomies and discuss representative papers. Their selection of papers is not reported as a search with a stopping rule, and none reports study counts per category. We use four of them (Ji et al., Huang et al., Alansari and Luqman, Li et al.) as seeds for citation searching because their reference lists are the densest entry points we found. The map complements them: a survey says which approaches exist, and the map says how often each occurs in a search that another team could rerun.
 
@@ -124,7 +130,7 @@ A study takes every family that its abstract names as a way to reduce hallucinat
 \renewcommand{\arraystretch}{1.1}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{7.0cm}>{\raggedright\arraybackslash}p{4.8cm}@{}}\toprule
 Family & Definition & Example \\ \midrule
-Retrieval and grounding & The model receives retrieved or supplied evidence: retrieval-augmented generation, knowledge graphs, tool or search results, and citations to sources & RAG~\cite{lewis2020} \\ \addlinespace[2pt]
+Retrieval and grounding & The model receives retrieved or supplied evidence: \gls{rag}, knowledge graphs, tool or search results, and citations to sources & \gls{rag}~\cite{lewis2020} \\ \addlinespace[2pt]
 Verification and correction & A check or a second pass tests the output and fixes or filters it: self-check, a critic or verifier model, a fact-checking loop, post-hoc editing, and solver or rule-based validation & Chain-of-Verification~\cite{dhuliawala2024}, RARR~\cite{gao2023rarr} \\ \addlinespace[2pt]
 Training and decoding & The change sits in the weights or in the token choice: fine-tuning, preference optimization, reinforcement learning, contrastive or constrained decoding, and steering of activations & DoLa~\cite{chuang2024} \\ \addlinespace[2pt]
 Abstention and refusal & The method makes the model decline, say it does not know, or express calibrated uncertainty & \\ \addlinespace[2pt]
@@ -137,12 +143,12 @@ A study with a mitigation aim but no stated method is ``unclear'', and a study t
 \section{Method}
 \label{sec:method}
 
-The review follows PRISMA 2020~\cite{page2021} and its search extension PRISMA-S~\cite{rethlefsen2021}, with the mapping-study conventions of Petersen et al.~\cite{petersen2008,petersen2015} and the review guidelines of Kitchenham and Charters~\cite{kitchenham2007}. The checklists, the flow diagram, and every search string are in the repository.
+The review follows \gls{prisma} 2020~\cite{page2021} and its search extension \gls{prisma}-S~\cite{rethlefsen2021}, with the mapping-study conventions of Petersen et al.~\cite{petersen2008,petersen2015} and the review guidelines of Kitchenham and Charters~\cite{kitchenham2007}. The checklists, the flow diagram, and every search string are in the repository.
 
 \subsection{Protocol, registration, and deviations}
 \label{sec:protocol}
 
-\paragraph{Registration.} We froze the protocol in git and registered it in the Open Science Framework Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q) before any search, screening, or extraction. A hash-chained ledger records each gate: protocol freeze, search, screening, extraction, synthesis, and the final gate. Each gate carries the hash of the files it froze and the identity of the person who approved it. The ledger has 22 entries and passes its own verification. Fourteen amendments changed the protocol after registration; the next paragraph lists the ones that affect the results.
+\paragraph{Registration.} We froze the protocol in git and registered it in the \gls{osf} Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q) before any search, screening, or extraction. A hash-chained ledger records each gate: protocol freeze, search, screening, extraction, synthesis, and the final gate. Each gate carries the hash of the files it froze and the identity of the person who approved it. The ledger has 22 entries and passes its own verification. Fourteen amendments changed the protocol after registration; the next paragraph lists the ones that affect the results.
 
 \paragraph{Deviations from the registered protocol.}\label{sec:deviations}
 Four amendments changed what the paper can claim:
@@ -152,7 +158,7 @@ Four amendments changed what the paper can claim:
 \item Amendment 12 started the classification without the kappa gate and reduced the human checks to what time allowed.
 \item Amendment 14 let Gemma, not Claude, classify the 30 full-text papers.
 \end{itemize}
-We did not update the OSF registration, which still describes the first design. Readers who need the registered design can find it in the frozen protocol file.
+We did not update the \gls{osf} registration, which still describes the first design. Readers who need the registered design can find it in the frozen protocol file.
 
 \subsection{Eligibility}
 \label{sec:eligibility}
@@ -218,7 +224,7 @@ The searches returned 55,740 records. Deduplication removed 19,663 and the keywo
 
 \begin{figure}[p]\centering
 \resizebox{\textwidth}{!}{\input{fig-flow.tex}}
-\caption{PRISMA 2020 flow diagram, generated from the review files. The review has no retrieval or full-text stage.}
+\caption{\glsentryshort{prisma} 2020 flow diagram, generated from the review files. The review has no retrieval or full-text stage.}
 \label{fig:flow}
 \end{figure}
 
@@ -293,7 +299,7 @@ Evaluation level$^{*}$ & 0.299 \\ \bottomrule
 \end{tabular}
 \end{table}
 
-The passing values come with a caution. The reference is an AI draft in which a person confirmed 93 of 100 records unchanged, and confirming a draft is easier than labeling from scratch, so agreement with it likely exceeds agreement with an independent human label. The 0.60 gate was set before the run, and we kept it as the line between fields we report and fields we flag.
+The passing values come with a caution. The reference is an \gls{ai} draft in which a person confirmed 93 of 100 records unchanged, and confirming a draft is easier than labeling from scratch, so agreement with it likely exceeds agreement with an independent human label. The 0.60 gate was set before the run, and we kept it as the line between fields we report and fields we flag.
 
 \subsection{Abstract level against full text}
 
@@ -324,7 +330,7 @@ For model family the cause is plain: the abstract names no model in 21 reports w
 
 Mitigation work outnumbers metric work by about three to one in the whole map (\cnt{contributiontype}{mitigation}{all} mitigation-only studies against \cnt{contributiontype}{metric}{all} metric-only), and the ratio narrows to 1.2 to 1 in stratum T (\cnt{contributiontype}{mitigation}{stratumT} against \cnt{contributiontype}{metric}{stratumT}). Two readings fit. Studies that treat hallucination as one component of a larger system report a mitigation and use an existing metric, which pulls the whole map toward mitigation. Work built around hallucination spends more effort on measuring it. We favor the second reading but did not test it, and the contribution-type field it rests on is one of the three that fell below the gate.
 
-The shift toward retrieval and grounding after 2022 fits the spread of RAG~\cite{lewis2020} into applied work. The shift is also a statement about what abstracts mention: a paper that adds a retrieval step will name it, while a paper that tunes a loss may describe itself as ``training''.
+The shift toward retrieval and grounding after 2022 fits the spread of \gls{rag}~\cite{lewis2020} into applied work. The shift is also a statement about what abstracts mention: a paper that adds a retrieval step will name it, while a paper that tunes a loss may describe itself as ``training''.
 
 Retrieval and grounding paired with factuality metrics is the densest cell (3,368 studies). This is the combination in which a metric can check the output against the same passages that the method retrieved, so the pairing deserves a closer look for circularity. The map shows that the pairing is common; it does not show that it is circular.
 
@@ -376,7 +382,7 @@ Figure~\ref{fig:tree} turns these directions into a decision tree. A reader star
 
 \paragraph{Internal validity of screening.} Claude screened \num{18204} records alone at title and abstract, and the author's sample of Claude's exclusions found a 25\% miss rate in one stratum. Admitting the unchecked exclusions as includes reduces the risk of missed studies and raises the risk of off-topic ones; the variant without them moves shares by less than three points. Gemma's exclusions of those 1,480 records have no human check.
 
-\paragraph{Reference quality.} The calibration reference is DeepSeek's draft, of which the author confirmed 93 of 100 unchanged. Agreement with it measures agreement with an AI draft that a person accepted. The 36 unclassified reports are a loss of 0.3\% of the set.
+\paragraph{Reference quality.} The calibration reference is DeepSeek's draft, of which the author confirmed 93 of 100 unchanged. Agreement with it measures agreement with an \gls{ai} draft that a person accepted. The 36 unclassified reports are a loss of 0.3\% of the set.
 
 \paragraph{External validity.} The search used six sources and English only, and it ran on December 3 and 4, 2026. Work outside those sources, work not in English, and later work are absent. The review covers text generation by language models and excludes image generation.
 
@@ -397,9 +403,9 @@ The map describes abstracts. Three of seven classified fields fell below the agr
 
 \paragraph{Competing interests.} The author declares no financial relationship with the developers of any model, metric, or benchmark under review.
 
-\paragraph{Use of AI tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts and drafting of this text. The author approved every protocol gate and takes responsibility for the content.
+\paragraph{Use of \glsentryshort{ai} tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts and drafting of this text. The author approved every protocol gate and takes responsibility for the content.
 
-\paragraph{Registration and availability.} We registered the protocol at the Open Science Framework (DOI 10.17605/OSF.IO/UFP6Q). We will release the search strings, screening decisions, codebook, classifications, prompts, and scripts in the project's public repository. Exports from databases that forbid redistribution stay out; we release their strings and hit counts instead.
+\paragraph{Registration and availability.} We registered the protocol at the \gls{osf} (DOI 10.17605/OSF.IO/UFP6Q). We will release the search strings, screening decisions, codebook, classifications, prompts, and scripts in the project's public repository. Exports from databases that forbid redistribution stay out; we release their strings and hit counts instead.
 
 \bibliographystyle{unsrtnat}
 \bibliography{references}
