@@ -1,0 +1,15 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Studies per mitigation family (rows) and metric group (columns). Shading scales with the count. The metric-group columns are not validated.}
+\label{tab:matrix}
+\providecommand{\diagcell}[2]{\begin{tikzpicture}[baseline=(n.south),inner sep=1.5pt]\node[minimum width=2.2cm,minimum height=1.35cm] (n) {};\draw[line width=0.4pt] (n.north west) -- (n.south east);\node[anchor=north east,font=\scriptsize] at (n.north east) {#2};\node[anchor=south west,font=\scriptsize,align=left] at (n.south west) {#1};\end{tikzpicture}}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.2cm}rrrrrr}\toprule
+\diagcell{Mitigation\\family}{Metric group} & \parbox[b]{1.55cm}{\raggedleft\scriptsize Factuality} & \parbox[b]{1.55cm}{\raggedleft\scriptsize Faithfulness} & \parbox[b]{1.55cm}{\raggedleft\scriptsize Informativeness and specificity} & \parbox[b]{1.55cm}{\raggedleft\scriptsize Uncertainty and abstention} & \parbox[b]{1.55cm}{\raggedleft\scriptsize Other} & \parbox[b]{1.55cm}{\raggedleft\scriptsize Not reported} \\ \midrule
+Retrieval and grounding & \cellcolor{gray!45}3{,}368 & \cellcolor{gray!20}1{,}525 & \cellcolor{gray!4}348 & \cellcolor{gray!4}309 & \cellcolor{gray!6}463 & \cellcolor{gray!1}147 \\
+Verification and correction & \cellcolor{gray!22}1{,}666 & \cellcolor{gray!13}1{,}037 & \cellcolor{gray!1}138 & \cellcolor{gray!4}327 & \cellcolor{gray!10}817 & \cellcolor{gray!0}66 \\
+Training and decoding & \cellcolor{gray!19}1{,}457 & \cellcolor{gray!17}1{,}305 & \cellcolor{gray!2}151 & \cellcolor{gray!5}379 & \cellcolor{gray!10}779 & \cellcolor{gray!1}103 \\
+Abstention and refusal & \cellcolor{gray!2}179 & \cellcolor{gray!1}111 & \cellcolor{gray!0}15 & \cellcolor{gray!4}306 & \cellcolor{gray!0}22 & \cellcolor{gray!0}2 \\
+Other & \cellcolor{gray!7}534 & \cellcolor{gray!3}297 & \cellcolor{gray!1}97 & \cellcolor{gray!1}125 & \cellcolor{gray!10}756 & \cellcolor{gray!1}90 \\
+Not reported & \cellcolor{gray!14}1{,}056 & \cellcolor{gray!9}695 & \cellcolor{gray!1}139 & \cellcolor{gray!4}344 & \cellcolor{gray!7}538 & \cellcolor{gray!5}407 \\
+\bottomrule\end{tabular}
+\end{table}

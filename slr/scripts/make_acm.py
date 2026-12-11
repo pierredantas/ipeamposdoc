@@ -91,3 +91,10 @@ head = r"""\documentclass[acmsmall]{acmart}
 \maketitle
 """
 open("paper/main_acm.tex", "w").write(head + body)
+
+flat = (head + body).replace("\\input{../flow_counts.tex}", "\\input{flow_counts.tex}").replace("\\input{../report_macros.tex}", "\\input{report_macros.tex}")
+flat = flat.replace("\\bibliography{../references,paper}", "\\bibliography{references}")
+open("paper/overleaf/main_acm.tex", "w").write(flat)
+os.makedirs("paper/overleaf/acm_floats", exist_ok=True)
+for f in glob.glob("paper/acm_floats/*.tex"):
+    open("paper/overleaf/acm_floats/" + os.path.basename(f), "w").write(open(f).read())
