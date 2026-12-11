@@ -88,22 +88,10 @@ figure("fig-rq2", r"Studies per value for the fields of RQ2: mitigation family, 
 rows = {r["value"]: (int(r["before_2023"]), int(r["from_2023"])) for r in csv.DictReader(open("tables/split_year_mitigation_family.csv"))}
 nb = sum(int(r["before_2023"]) for r in csv.DictReader(open("tables/split_year_contribution_type.csv")))
 na = sum(int(r["from_2023"]) for r in csv.DictReader(open("tables/split_year_contribution_type.csv")))
-out = [r"\begin{figure}[ht]\centering", r"\begin{tikzpicture}[x=1cm,y=1cm]"]
 order = ["retrieval_grounding", "training_decoding", "verification_correction", "abstention_refusal", "other"]
-for i, k in enumerate(order):
-    y = -0.75 * i
-    b, a = 100 * rows[k][0] / nb, 100 * rows[k][1] / na
-    out.append(rf"\node[anchor=east,font=\scriptsize] at (0,{y - 0.16:.2f}) {{{LABEL[k]}}};")
-    out.append(rf"\filldraw[fill=white,draw=black,line width=0.3pt] (0.1,{y:.2f}) rectangle ({0.1 + b * 0.1:.2f},{y + 0.28:.2f});")
-    out.append(rf"\node[anchor=west,font=\scriptsize] at ({0.2 + b * 0.1:.2f},{y + 0.14:.2f}) {{{b:.0f}\%}};")
-    out.append(rf"\filldraw[fill=gray!60,draw=black,line width=0.3pt] (0.1,{y - 0.3:.2f}) rectangle ({0.1 + a * 0.1:.2f},{y:.2f});")
-    out.append(rf"\node[anchor=west,font=\scriptsize] at ({0.2 + a * 0.1:.2f},{y - 0.15:.2f}) {{{a:.0f}\%}};")
-out += [r"\filldraw[fill=white,draw=black,line width=0.3pt] (0,-4.0) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{before 2023 (" + f"{nb}" + r" studies)};",
-        r"\filldraw[fill=gray!60,draw=black,line width=0.3pt] (5.2,-4.0) rectangle ++(0.25,0.25) node[right,font=\scriptsize,text=black]{from 2023 (" + f"\\num{{{na}}}" + r" studies)};",
-        r"\end{tikzpicture}",
-        r"\caption{Share of studies naming each mitigation family, before 2023 and from 2023. A study with several families counts once in each. The earlier group is small.}",
-        r"\label{fig:period}", r"\end{figure}"]
-open("floats/fig-period.tex", "w").write("\n".join(out) + "\n")
+figure("fig-period", r"Share of studies naming each mitigation family, before 2023 and from 2023. A study with several families counts once in each, so the bars of a panel need not sum to 100\%. Lighter bars are residual categories. The earlier group is small.", "fig:period",
+       [[(f"Before 2023 ({nb} studies)", [(k, rows[k][0]) for k in order], nb)],
+        [(f"From 2023 ({fmt(na)} studies)", [(k, rows[k][1]) for k in order], na)]])
 
 # 4.6: contribution type shares across variants
 variants = [("all", "All studies"), ("without_1480", "Without the 1,480"), ("stratum_T", "Stratum T")]
