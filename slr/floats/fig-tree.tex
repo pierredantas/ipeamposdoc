@@ -1,47 +1,38 @@
 \begin{figure}[ht]\centering
 \begin{tikzpicture}[
   font=\scriptsize,
-  >={Stealth[length=2mm]},
-  start/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=6.2cm,minimum height=0.8cm},
-  ask/.style={draw,rounded corners=3pt,fill=blue!10,align=center,text width=4.6cm,minimum height=0.9cm},
-  act/.style={draw,rounded corners=3pt,fill=teal!12,align=center,text width=2.5cm,minimum height=0.9cm},
-  task/.style={act,text width=2.2cm,minimum height=2.4cm},
-  fin/.style={draw,rounded corners=3pt,fill=orange!15,align=center,text width=13.6cm,minimum height=0.9cm},
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.8cm,minimum height=1.2cm},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=2.0cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=blue!8,align=center,text width=3.3cm,minimum height=0.9cm},
+  met/.style={draw,rounded corners=3pt,fill=teal!14,align=left,text width=5.3cm,minimum height=1.0cm},
+  mit/.style={draw,rounded corners=3pt,fill=orange!16,align=left,text width=5.3cm,minimum height=1.0cm},
   lab/.style={font=\scriptsize,fill=white,inner sep=1pt}]
-\node[start] (s) at (0,0) {What does the study contribute?};
-\node[ask] (m) at (-4,-1.7) {A metric, or a choice of metric};
-\node[ask] (g) at (4,-1.7) {A mitigation method};
-\draw[->] (s) -- (m); \draw[->] (s) -- (g);
-
-\node[ask] (d1) at (-4,-3.6) {Does the model receive a source: document, passages, table, or image?};
-\draw[->] (m) -- (d1);
-\node[act] (faith) at (-6.4,-5.9) {Faithfulness metric: score against the given source};
-\node[act] (fact) at (-1.6,-5.9) {Factuality metric: score against an external knowledge source};
-\draw[->] (d1.south) -- ++(0,-0.3) -| node[lab,pos=0.25]{yes} (faith.north);
-\draw[->] (d1.south) -- ++(0,-0.3) -| node[lab,pos=0.25]{no} (fact.north);
-\node[act,text width=6cm] (claim) at (-4,-7.7) {Long outputs: score each claim, not only the response (5,625 studies score at claim level)};
-
-\node[ask] (d2) at (4,-3.6) {Which task does the method target?};
-\draw[->] (g) -- (d2);
-\node[task] (qa) at (1.2,-6.1) {Question answering, dialogue: retrieval and grounding (59\%, 56\% of studies)};
-\node[task] (dt) at (4.0,-6.1) {Data to text, open generation: training and decoding (41\%, 36\%), then verification (31\%, 26\%)};
-\node[task] (su) at (6.8,-6.1) {Summarization: no family leads (23 to 27\% each); compare two};
-\draw[->] (d2.south) -- ++(0,-0.3) -| (qa.north);
-\draw[->] (d2.south) -- ++(0,-0.3) -| (dt.north);
-\draw[->] (d2.south) -- ++(0,-0.3) -| (su.north);
-
-\node[ask] (d3) at (4,-8.6) {Must the system decline to answer?};
-\draw[->] (dt.south) -- (d3.north);
-\draw[->] (qa.south) |- ($(d3.north)+(0,0.3)$);
-\draw[->] (su.south) |- ($(d3.north)+(0,0.3)$);
-\node[act,text width=3.4cm] (abst) at (6.9,-10.2) {Add abstention and an uncertainty metric; report coverage with accuracy};
-\draw[->] (d3.east) -| node[lab,pos=0.2]{yes} (abst.north);
-
-\node[fin] (end) at (0,-12.0) {Every study: report one factuality and one faithfulness metric; score factuality against a source the method did not retrieve; name the model and the metric in the abstract.};
-\draw[->] (claim.south) -- (claim.south |- end.north);
-\draw[->] (d3.south) -- node[lab,pos=0.3]{no} (d3.south |- end.north);
-\draw[->] (abst.south) -- (abst.south |- end.north);
+\node[root] (r) at (0,-5.1) {What do you need to decide?};
+\node[goal] (m) at (2.7,-2.1) {Measure hallucination};
+\node[goal] (d) at (2.7,-8.1) {Reduce hallucination};
+\node[ask] (q1) at (6.2,-0.7) {Does the model receive a source?};
+\node[ask] (q2) at (6.2,-2.8) {Are the outputs long form?};
+\node[ask] (q3) at (6.2,-4.2) {Must the system say that it does not know?};
+\node[ask] (q4) at (6.2,-6.0) {Can the system retrieve trusted evidence?};
+\node[ask] (q5) at (6.2,-7.4) {Can a rule, solver, or second model check the output?};
+\node[ask] (q6) at (6.2,-8.8) {Do you control the weights or the decoding?};
+\node[ask] (q7) at (6.2,-10.2) {Is a wrong answer worse than no answer?};
+\node[met] (l1) at (11.9,0) {\textbf{Faithfulness metric.} Score against the given source: summarization, RAG, data to text, image input (3{,}692 studies)};
+\node[met] (l2) at (11.9,-1.4) {\textbf{Factuality metric.} Score against world knowledge or an external source: open question answering (5{,}875 studies)};
+\node[met] (l3) at (11.9,-2.8) {\textbf{Claim-level scoring.} Split the answer into claims and check each (5{,}625 studies)};
+\node[met] (l4) at (11.9,-4.2) {\textbf{Uncertainty and abstention metric.} Calibration, abstention rate, refusal rate (1{,}190 studies)};
+\node[mit] (l5) at (11.9,-6.0) {\textbf{Retrieval and grounding.} Densest in question answering (59\%) and dialogue (56\%); 4{,}871 studies};
+\node[mit] (l6) at (11.9,-7.4) {\textbf{Verification and correction.} Highest share of any named task in data to text (31\%); 3{,}269 studies};
+\node[mit] (l7) at (11.9,-8.8) {\textbf{Training and decoding.} Leads in data to text (41\%) and open generation (36\%); 3{,}553 studies};
+\node[mit] (l8) at (11.9,-10.2) {\textbf{Abstention and refusal.} Pair with an uncertainty metric; 405 studies, 7\% of question answering};
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+\edge{r}{m}{}\edge{r}{d}{}
+\edge{m}{q1}{}\edge{m}{q2}{}\edge{m}{q3}{}
+\edge{d}{q4}{}\edge{d}{q5}{}\edge{d}{q6}{}\edge{d}{q7}{}
+\edge{q1}{l1}{yes}\edge{q1}{l2}{no}
+\edge{q2}{l3}{yes}\edge{q3}{l4}{yes}
+\edge{q4}{l5}{yes}\edge{q5}{l6}{yes}\edge{q6}{l7}{yes}\edge{q7}{l8}{yes}
 \end{tikzpicture}
-\caption{Decision chart for choosing metrics and mitigation methods, drawn from how the literature pairs them. Percentages are shares of the studies that name the task (Table~\ref{tab:task-family}). The chart follows where evidence is dense, not which method performs best, and the metric groups it uses are below the agreement gate of Section~\ref{sec:reliability}.}
-\label{fig:flowchart}
+\caption{Decision tree for choosing a metric type or a mitigation family. Teal leaves are metric types and orange leaves are mitigation families. Questions in a branch are not exclusive: a study may follow several and combine the leaves. Counts and task shares come from the map (Table~\ref{tab:task-family}). The tree reports where evidence is dense, not which choice performs best, and the metric groups are below the agreement gate of Section~\ref{sec:reliability}.}
+\label{fig:tree}
 \end{figure}
