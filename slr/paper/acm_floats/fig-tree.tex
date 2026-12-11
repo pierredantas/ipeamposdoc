@@ -1,0 +1,38 @@
+\begin{figure}[!htbp]\centering
+\resizebox{\textwidth}{!}{\begin{tikzpicture}[
+  font=\scriptsize,
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.8cm,minimum height=1.2cm},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=2.0cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=3.3cm,minimum height=0.9cm},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=5.3cm,minimum height=1.0cm},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=5.3cm,minimum height=1.0cm},
+  lab/.style={font=\scriptsize,fill=white,inner sep=1pt}]
+\node[root] (r) at (0,-5.1) {What do you need to decide?};
+\node[goal] (m) at (2.7,-2.1) {Measure hallucination};
+\node[goal] (d) at (2.7,-8.1) {Reduce hallucination};
+\node[ask] (q1) at (6.2,-0.7) {Does the model receive a source?};
+\node[ask] (q2) at (6.2,-2.8) {Are the outputs long form?};
+\node[ask] (q3) at (6.2,-4.2) {Must the system say that it does not know?};
+\node[ask] (q4) at (6.2,-6.0) {Can the system retrieve trusted evidence?};
+\node[ask] (q5) at (6.2,-7.4) {Can a rule, solver, or second model check the output?};
+\node[ask] (q6) at (6.2,-8.8) {Do you control the weights or the decoding?};
+\node[ask] (q7) at (6.2,-10.2) {Is a wrong answer worse than no answer?};
+\node[met] (l1) at (11.9,0) {\textbf{Faithfulness metric.} Score against the given source: summarization, RAG, data to text, image input (3{,}692 studies)};
+\node[met] (l2) at (11.9,-1.4) {\textbf{Factuality metric.} Score against world knowledge or an external source: open question answering (5{,}875 studies)};
+\node[met] (l3) at (11.9,-2.8) {\textbf{Claim-level scoring.} Split the answer into claims and check each (5{,}625 studies)};
+\node[met] (l4) at (11.9,-4.2) {\textbf{Uncertainty and abstention metric.} Calibration, abstention rate, refusal rate (1{,}190 studies)};
+\node[mit] (l5) at (11.9,-6.0) {\textbf{Retrieval and grounding.} Densest in question answering (59\%) and dialogue (56\%); 4{,}871 studies};
+\node[mit] (l6) at (11.9,-7.4) {\textbf{Verification and correction.} Highest share of any named task in data to text (31\%); 3{,}269 studies};
+\node[mit] (l7) at (11.9,-8.8) {\textbf{Training and decoding.} Leads in data to text (41\%) and open generation (36\%); 3{,}553 studies};
+\node[mit] (l8) at (11.9,-10.2) {\textbf{Abstention and refusal.} Pair with an uncertainty metric; 405 studies, 7\% of question answering};
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+\edge{r}{m}{}\edge{r}{d}{}
+\edge{m}{q1}{}\edge{m}{q2}{}\edge{m}{q3}{}
+\edge{d}{q4}{}\edge{d}{q5}{}\edge{d}{q6}{}\edge{d}{q7}{}
+\edge{q1}{l1}{yes}\edge{q1}{l2}{no}
+\edge{q2}{l3}{yes}\edge{q3}{l4}{yes}
+\edge{q4}{l5}{yes}\edge{q5}{l6}{yes}\edge{q6}{l7}{yes}\edge{q7}{l8}{yes}
+\end{tikzpicture}}
+\caption{Decision tree for choosing a metric type or a mitigation family. Shaded leaves are metric types and unshaded leaves are mitigation families. Questions in a branch are not exclusive: a study may follow several and combine the leaves. Counts and task shares come from the map (Table~\ref{tab:task-family}). The tree reports where evidence is dense, not which choice performs best, and the metric groups are below the agreement gate of Section~\ref{sec:reliability}.}
+\label{fig:tree}
+\end{figure}
