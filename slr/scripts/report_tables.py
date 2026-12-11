@@ -74,8 +74,11 @@ for r in rows[1:]:
         continue
     cells = [shade(int(r[i]), mx) for i in cols]
     lines.append(" & ".join([nice(r[0]), *cells]) + r" \\")
+DIAG = (r"\providecommand{\diagcell}[2]{\begin{tikzpicture}[baseline=(n.south),inner sep=1.5pt]\node[minimum width=2.6cm,minimum height=1.35cm] (n) {};"
+        r"\draw[line width=0.4pt] (n.north west) -- (n.south east);\node[anchor=north east,font=\scriptsize] at (n.north east) {#2};"
+        r"\node[anchor=south west,font=\scriptsize,align=left] at (n.south west) {#1};\end{tikzpicture}}")
 body.append("\n".join([r"\begin{table}[ht]\centering\footnotesize", r"\caption{Studies per mitigation family (rows) and metric group (columns). Shading scales with the count. The metric-group columns are not validated.}",
-                       r"\label{tab:matrix}", r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(cols) + r"}\toprule", "Mitigation family & " + " & ".join(head(rows[0][i]) for i in cols) + r" \\ \midrule",
+                       r"\label{tab:matrix}", DIAG, r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(cols) + r"}\toprule", r"\diagcell{Mitigation\\family}{Metric group} & " + " & ".join(head(rows[0][i]) for i in cols) + r" \\ \midrule",
                        *lines, r"\bottomrule\end{tabular}", r"\end{table}"]))
 SERIES = ("black!70", "black!45", "black!20", "white")
 bars = []
@@ -109,7 +112,7 @@ keep = [i for i, h in enumerate(rows[0]) if h not in ("value", "unclear")]
 mx2 = max(int(r[i]) for r in rows[1:] if r[0] != "unclear" for i in keep)
 lines2 = [" & ".join([nice(r[0]), *[shade(int(r[i]), mx2) for i in keep]]) + r" \\" for r in rows[1:] if r[0] != "unclear"]
 body.append("\n".join([r"\begin{table}[ht]\centering\footnotesize", r"\caption{Studies per mitigation family (rows) and task type (columns). Shading scales with the count.}", r"\label{tab:task}",
-                       r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(keep) + r"}\toprule", "Mitigation family & " + " & ".join(head(rows[0][i]) for i in keep) + r" \\ \midrule",
+                       DIAG, r"\setlength{\tabcolsep}{2pt}", r"\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}" + "r" * len(keep) + r"}\toprule", r"\diagcell{Mitigation\\family}{Task type} & " + " & ".join(head(rows[0][i]) for i in keep) + r" \\ \midrule",
                        *lines2, r"\bottomrule\end{tabular}", r"\end{table}"]))
 open("report_macros.tex", "w", encoding="utf-8").write("\n".join(out) + "\n")
 open("report_floats.tex", "w", encoding="utf-8").write("\n\n".join(body) + "\n")
