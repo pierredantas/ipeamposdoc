@@ -107,13 +107,13 @@ Value & Definition & Example \\ \midrule
 \multicolumn{3}{@{}l}{\textit{Metric group}} \\ \addlinespace[2pt]
 Factuality & Agreement of the output with world knowledge or an external knowledge source, as in fact checking, claim verification against a knowledge base, and factual precision & FActScore~\cite{min2023}, TruthfulQA~\cite{lin2022} \\ \addlinespace[2pt]
 Faithfulness & Agreement of the output with a source given to the model: the document in summarization, the retrieved passages, the table in data-to-text, or the image in a vision-language model, where object hallucination counts & Intrinsic and extrinsic errors in summarization~\cite{maynez2020,ji2023} \\ \addlinespace[2pt]
-Informativeness and specificity & How much useful, specific, or complete content the output has, reported alongside or against a hallucination measure, so that an empty answer does not score as perfect & \\ \addlinespace[2pt]
+Informativeness and specificity & How much useful, specific, or complete content the output has, reported alongside or against a hallucination measure, so that an empty answer does not score as perfect & TruthfulQA~\cite{lin2022} \\ \addlinespace[2pt]
 Uncertainty and abstention & Calibration, confidence, uncertainty estimates, abstention rate, or refusal rate, used as a signal of hallucination or as a guard against it & Self-knowledge~\cite{kadavath2022}, entropy over meanings~\cite{farquhar2024} \\ \addlinespace[2pt]
 Other & A hallucination metric or detector that fits none of the four groups & Sampling disagreement~\cite{manakul2023} \\ \midrule
 \multicolumn{3}{@{}l}{\textit{Evaluation level}} \\ \addlinespace[2pt]
-Token & The metric scores single tokens or spans & \\ \addlinespace[2pt]
+Token & The metric scores single tokens or spans & Token-level detection~\cite{zhou2021} \\ \addlinespace[2pt]
 Claim & The metric scores a statement, a sentence, or an extracted fact & FActScore~\cite{min2023} \\ \addlinespace[2pt]
-Response & The metric scores the whole output & \\ \bottomrule
+Response & The metric scores the whole output & - \\ \bottomrule
 \end{tabular}
 \end{table}
 
