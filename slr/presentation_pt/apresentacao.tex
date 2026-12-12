@@ -14,8 +14,10 @@
 \usetheme{CambridgeUS}
 \usepackage{beamer_udl_theme}
 \setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.3cm,text margin right=1.3cm}
 \usetheme{default}
 \setbeamertemplate{footline}[frame number]
+\setbeamertemplate{blocks}[rounded][shadow=false]
 \setbeamerfont{frametitle}{size=\large}
 
 \definecolor{ink}{rgb}{0.29,0.29,0.29}
@@ -171,13 +173,13 @@ Artigos revisados por pares e \emph{preprints} valem, e um \emph{preprint} e sua
 \textbf{Scopus, Web of Science, IEEE Xplore, ACM DL, ACL Anthology e arXiv}, em 3 e 4 de dezembro de 2026, sobre título, resumo e palavras-chave desde 2018. Sem registros, literatura cinzenta ou contato com autores.
 \vspace{10pt}
 \begin{columns}[T]
-\column{0.28\textwidth}
+\column{0.26\textwidth}
 \begin{block}{Bloco A: alucinação}\scriptsize hallucinat*, factual error*, factual consistency, factuality, unfaithful*, unsupported claim*, confabulat*\end{block}
-\column{0.09\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
-\column{0.24\textwidth}
+\column{0.08\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
+\column{0.22\textwidth}
 \begin{block}{Bloco B: modelos}\scriptsize language model*, LLM*, text generation, generative AI\end{block}
-\column{0.09\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
-\column{0.30\textwidth}
+\column{0.08\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
+\column{0.27\textwidth}
 \begin{block}{Bloco C: contribuição}\scriptsize metric*, measure*, evaluat*, benchmark*, detect*, mitigat*, reduc*, retrieval-augmented, RAG, self-correct*, verif*, ground*, abstain, abstention, refus*, uncertainty\end{block}
 \end{columns}
 \vspace{2pt}
@@ -208,6 +210,7 @@ Sem etapa de recuperação ou texto completo. Exclusões por código: R2 3.284; 
 \begin{frame}{Triagem: o Claude primeiro, verificações humanas depois}
 \begin{columns}[T]
 \column{0.58\textwidth}
+\small
 \begin{itemize}
 \item \textbf{Pré-filtro por \emph{script}:} removeu registros sem termo do bloco A e do bloco B no título, resumo ou palavras-chave.
 \item \textbf{Claude} (\texttt{claude-sonnet-5-5}) triou os demais por título e resumo, em três estratos: T (termo de alucinação no título ou nas palavras-chave), Ab e C (citações).
@@ -245,8 +248,9 @@ Sem etapa de recuperação ou texto completo. Exclusões por código: R2 3.284; 
 
 \begin{frame}{Classificação: Gemma 4 26B, sete campos, listas fechadas}
 \begin{columns}[T]
-\column{0.5\textwidth}
-\footnotesize
+\column{0.52\textwidth}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}ll@{}}\toprule
 Campo & Valores \\ \midrule
 Tipo de contribuição & métrica, mitigação, ambos \\
@@ -257,7 +261,8 @@ Tipo de tarefa & resumo, QA, diálogo, \ldots \\
 Família de modelo & GPT, Llama, Qwen, \ldots \\
 Modalidade & só texto, multimodal \\ \bottomrule
 \end{tabular}
-\column{0.5\textwidth}
+\column{0.44\textwidth}
+\footnotesize
 \begin{itemize}
 \item Entrada: título e resumo. Todo campo admite ``não informado'' e ``incerto''.
 \item Campo multivalorado dá ao estudo todos os valores que couberem.
@@ -278,7 +283,7 @@ Modalidade & só texto, multimodal \\ \bottomrule
 O DeepSeek redigiu rótulos para 100 registros. O primeiro autor confirmou 93 sem alteração, editou 5 e rotulou 2 à mão.
 \end{block}
 \begin{block}{Leitura}
-Os três campos abaixo de 0,60 (tipo de contribuição, grupo de métrica, nível de avaliação) são relatados como não validados. Confirmar um rascunho é mais fácil do que rotular do zero, então a concordância provavelmente supera a de um rótulo humano independente.
+\footnotesize Três campos abaixo de 0,60 (contribuição, grupo de métrica, nível de avaliação) são relatados como não validados. Confirmar um rascunho é mais fácil do que rotular do zero, então a concordância provavelmente supera a de um rótulo independente.
 \end{block}
 \end{columns}
 \end{frame}
@@ -288,6 +293,7 @@ Os três campos abaixo de 0,60 (tipo de contribuição, grupo de métrica, níve
 \column{0.55\textwidth}
 \hbarchart{Família de modelo,Nível de avaliação,Grupo de métrica,Família de mitigação,Tipo de tarefa,Tipo de contribuição,Modalidade}{34}{5.4cm}{(24,Família de modelo) (22,Nível de avaliação) (16,Grupo de métrica) (13,Família de mitigação) (12,Tipo de tarefa) (7,Tipo de contribuição) (1,Modalidade)}
 \column{0.43\textwidth}
+\small
 \begin{itemize}
 \item 30 relatos sorteados entre registros do arXiv e do ACL Anthology (semente 20261211), classificados pelo Gemma no texto completo com o mesmo livro de códigos.
 \item Família de modelo: o resumo não cita modelo em 21 relatos em que o texto completo cita.
@@ -378,6 +384,7 @@ Não informada & 1.056 & 695 & 139 & 344 & 538 & 407 \\ \bottomrule
 
 {\scriptsize * 2026 incompleto; 213 registros de 2027 são acesso antecipado. \emph{Preprints}: 26\% dos estudos.}
 \column{0.43\textwidth}
+\footnotesize
 \begin{itemize}
 \item Crescimento: +490\% em 2023, +277\% em 2024, +102\% em 2025.
 \item 256\% ao ano de 2022 a 2025 (176\% ao ano de 2023 a 2025, pois a base de 2022 tem 82 estudos).
@@ -412,18 +419,19 @@ Somente estrato T & 3.215 & 1.161 & 954 & 1.078 \\ \bottomrule
 \begin{columns}[T]
 \column{0.32\textwidth}
 \begin{block}{Mitigação domina}
-Estudos que tratam alucinação como um componente relatam mitigação com métrica existente. Trabalhos centrados em alucinação gastam mais esforço medindo. Preferimos a segunda leitura e não a testamos.
+\scriptsize Estudos com alucinação como um componente relatam mitigação com métrica existente; trabalhos centrados nela medem mais. Preferimos a segunda leitura e não a testamos.
 \end{block}
 \column{0.32\textwidth}
 \begin{block}{Recuperação em alta}
-De 17\% para 40\% dos estudos após 2022, junto com a difusão do RAG. Também diz o que os resumos mencionam.
+\scriptsize De 17\% para 40\% dos estudos após 2022, junto com a difusão do RAG. Também diz o que os resumos mencionam.
 \end{block}
 \column{0.32\textwidth}
 \begin{block}{Pontos frágeis}
-405 estudos de abstenção e recusa contra 4.871 de recuperação e ancoragem; 8.539 resumos sem modelo citado.
+\scriptsize 405 estudos de abstenção e recusa contra 4.871 de recuperação e ancoragem; 8.539 resumos sem modelo citado.
 \end{block}
 \end{columns}
 \vspace{4pt}\textbf{Problemas em aberto}
+\footnotesize
 \begin{itemize}
 \item Extrair com validade a métrica de cada estudo de mitigação exige textos completos; cerca de 7.700 relatos estão atrás de \emph{paywall} ou sem DOI.
 \item O mapa conta usos e não reúne evidência de que uma métrica acompanha o que as pessoas chamam de alucinação.
