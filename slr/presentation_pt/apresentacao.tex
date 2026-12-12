@@ -1,0 +1,519 @@
+\documentclass[10pt,svgnames]{beamer}
+\usepackage[brazilian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usetheme{CambridgeUS}
+\usepackage{beamer_udl_theme}
+\setbeamertemplate{navigation symbols}{}
+\usetheme{default}
+\setbeamertemplate{footline}[frame number]
+\setbeamerfont{frametitle}{size=\large}
+
+\definecolor{ink}{rgb}{0.29,0.29,0.29}
+\definecolor{bar}{rgb}{0.29,0.29,0.29}
+\definecolor{barhi}{rgb}{0.70,0.20,0.17}
+\definecolor{baralt}{rgb}{0.67,0.67,0.67}
+
+% \hbarchart{symbolic coords}{xmax}{height}{coordinates}
+\newcommand{\hbarchart}[4]{\hbarchartp{#1}{#2}{#3}{#4}{0}}
+\newcommand{\hbarchartp}[5]{%
+\begin{tikzpicture}
+\begin{axis}[xbar,xmin=0,xmax=#2,height=#3,width=\linewidth,
+  symbolic y coords={#1},ytick=data,y dir=reverse,
+  nodes near coords,nodes near coords align={horizontal},
+  every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,use comma,1000 sep={.},fixed,precision=#5},
+  xticklabel style={font=\scriptsize},yticklabel style={font=\scriptsize},
+  bar width=7pt,enlarge y limits=0.12,axis x line=none,axis y line*=left,
+  ]
+\addplot[fill=bar,draw=none] coordinates {#4};
+\end{axis}\end{tikzpicture}}
+
+\tikzset{
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.4cm,minimum height=1.2cm,font=\scriptsize},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.6cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=2.4cm,minimum height=0.9cm,font=\scriptsize},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  lab/.style={font=\scriptsize,fill=white,inner sep=1pt}}
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+
+% \venn{r1}{r2}{d}{only left}{only right}{both}
+\newcommand{\venn}[6]{\begin{tikzpicture}
+\fill[gray!45,opacity=0.7] (0,0) circle (#1);
+\fill[barhi!45,opacity=0.7] (#3,0) circle (#2);
+\draw[ink,thick] (0,0) circle (#1);\draw[ink,thick] (#3,0) circle (#2);
+\node[font=\footnotesize\bfseries] at ({(-#1+#3-#2)/2},0) {#4};
+\node[font=\footnotesize\bfseries] at ({(#3-#2+#1)/2},0) {#6};
+\node[font=\footnotesize\bfseries] at ({(#1+#3+#2)/2},0) {#5};
+\node[font=\scriptsize] at (0,#1+0.3) {Mitigação};
+\node[font=\scriptsize] at (#3,#1+0.3) {Métrica};
+\end{tikzpicture}}
+
+\title{Métricas de alucinação e métodos de mitigação}
+\subtitle{Um mapeamento sistemático de 12.291 estudos, conforme o PRISMA 2020}
+\author{Pierre Dantas \\ {\scriptsize Pós-doutorando, pierre.dantas@ime.eb.br} \\[5pt]
+Ronaldo Ribeiro Goldschmidt \\ {\scriptsize Orientador, ronaldo.rgold@ime.eb.br}}
+\institute[IME e IPEAM]{Instituto Militar de Engenharia (IME) \\ Instituto de Pesquisas do Exército na Amazônia (IPEAM)}
+\date{Dezembro de 2026}
+\titlegraphic{\includegraphics[height=1.6cm]{logo/IME.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM.jpg}}
+
+\begin{document}
+
+\begin{frame}[plain]\titlepage\end{frame}
+
+\begin{frame}{Roteiro}
+\tableofcontents
+\end{frame}
+
+\section{Motivação}
+\begin{frame}{A literatura sobre alucinação cresceu 45 vezes em três anos}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\begin{itemize}
+\item Artigos de mitigação relatam ganho em uma métrica, e as métricas divergem sobre o que é alucinação.
+\item Uma resposta pode ser fiel à fonte e falsa sobre o mundo (Maynez et al., 2020).
+\item As revisões existentes oferecem taxonomias. Nenhuma relata busca replicável, registro de triagem ou contagem de estudos por categoria.
+\end{itemize}
+\column{0.45\textwidth}
+\begin{tikzpicture}
+\begin{axis}[ybar,height=5.2cm,width=\linewidth,symbolic x coords={2022,2023,2024,2025,2026*},xtick=data,
+  nodes near coords,every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,use comma,1000 sep={.},fixed,precision=0},ymin=0,ymax=7000,
+  ytick=\empty,axis y line=none,bar width=14pt,xticklabel style={font=\scriptsize},
+  title={\footnotesize Estudos por ano}]
+\addplot[fill=bar,draw=none] coordinates {(2022,82) (2023,484) (2024,1827) (2025,3685) (2026*,5884)};
+\end{axis}\end{tikzpicture}
+
+{\scriptsize * 2026 incompleto.}
+\end{columns}
+\begin{block}{A lacuna}
+Antes de testar se um ganho sobrevive à troca de métrica, é preciso contar quais métricas e métodos a literatura combina.
+\end{block}
+\end{frame}
+
+\begin{frame}{Cinco questões de pesquisa}
+\begin{description}
+\item[QP1] Quais métricas medem alucinação, por aquilo que medem e pelo nível (token, afirmação, resposta)?
+\item[QP2] Quais famílias de mitigação os estudos avaliam, em quais tarefas e famílias de modelos?
+\item[QP3] Quais grupos de métricas e famílias de mitigação aparecem juntos no mesmo estudo?
+\item[QP4] Como as contagens variam por ano e por tipo de fonte?
+\item[QP5] Quais combinações servem a cada aplicação, lida por tarefa e modalidade?
+\end{description}
+\vfill{\footnotesize Duas questões registradas, sobre validade das métricas e ganhos que dependem da métrica, foram retiradas quando o desenho passou a trabalhar com resumos (emenda 11).}
+\end{frame}
+
+\section{Metodologia}
+\begin{frame}{PRISMA 2020: do protocolo à síntese}
+\centering
+{\hyphenpenalty=10000\exhyphenpenalty=10000 \begin{tikzpicture}[box/.style={draw=ink,rounded corners,fill=gray!12,minimum width=3.2cm,minimum height=1.2cm,align=center,font=\scriptsize,text width=3.0cm},>=stealth]
+\node[box] (a) at (0,0) {\textbf{1 Protocolo}\\congelado no git, registrado no OSF};
+\node[box] (b) at (3.6,0) {\textbf{2 Elegibilidade}\\seis critérios, códigos R1 a R7};
+\node[box] (c) at (7.2,0) {\textbf{3 Busca}\\6 bases mais busca por citações};
+\node[box] (d) at (0,-2.2) {\textbf{4 Triagem}\\Claude e verificações humanas};
+\node[box] (e) at (3.6,-2.2) {\textbf{5 Classificação}\\Gemma, 7 campos do livro de códigos};
+\node[box] (f) at (7.2,-2.2) {\textbf{6 Síntese}\\contagens e 3 variantes de sensibilidade};
+\foreach \i/\j in {a/b,b/c,d/e,e/f} \draw[->] (\i) -- (\j);
+\draw[->] (c.south) -- ++(0,-0.5) -| (d.north);
+\end{tikzpicture}}
+\begin{itemize}
+\item Segue o PRISMA 2020 e o PRISMA-S, com as convenções de Petersen et al. e as diretrizes de Kitchenham e Charters.
+\item Desenho sobre resumos: sem etapa de recuperação ou texto completo, sem extração de resultados e sem avaliação de risco de viés.
+\item Cada etapa fica registrada em um livro-razão encadeado por \emph{hash}, com 22 entradas aprovadas pelo primeiro autor.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Protocolo, registro e desvios}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{block}{Registrado antes de qualquer busca}
+Protocolo congelado no git e registrado no OSF Registries em 3 de dezembro de 2026 (DOI 10.17605/OSF.IO/UFP6Q). Catorze emendas vieram depois.
+\end{block}
+\begin{block}{Trilha de auditoria}
+Etapas: congelamento, busca, triagem, extração, síntese e fechamento. Cada uma guarda o \emph{hash} dos arquivos e o aprovador.
+\end{block}
+\column{0.5\textwidth}
+\textbf{Quatro emendas mudam o que o artigo pode afirmar}
+\begin{itemize}
+\item \textbf{9 e 10:} as 1.480 exclusões sem decisão humana entram no mapa como inclusões.
+\item \textbf{11:} vira mapeamento sobre resumos; remove duas QPs e o risco de viés.
+\item \textbf{12:} a classificação começa sem o limiar de kappa.
+\item \textbf{14:} o Gemma, e não o Claude, classifica os 30 textos completos.
+\end{itemize}
+{\footnotesize O registro no OSF ainda descreve o primeiro desenho.}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Elegibilidade: seis critérios, julgados por título e resumo}
+\footnotesize
+\begin{tabular}{@{}clp{6.3cm}l@{}}\toprule
+ & Critério & O registro passa quando & Código \\ \midrule
+1 & Objeto & trata de texto gerado por modelo de linguagem neural & R1 \\
+2 & Tema & alucinação, erro factual, infidelidade ou saída sem suporte é o tema declarado; citar o risco apenas como motivação não basta & R2 \\
+3 & Contribuição & contribui ou avalia uma métrica de alucinação, um método de mitigação, ou ambos & R3 \\
+4 & Evidência & relata avaliação empírica em ao menos um conjunto de dados ou \emph{benchmark} & R4 \\
+5 & Data & apareceu de 1º de janeiro de 2018 até a data da busca & R6 \\
+6 & Idioma & está em inglês & R7 \\ \bottomrule
+\end{tabular}
+
+\normalsize\vspace{4pt}
+Artigos revisados por pares e \emph{preprints} valem, e um \emph{preprint} e sua versão publicada contam como um estudo. Revisões, artigos de posição, tutoriais, editoriais e teses saem pelo código R5, e suas listas de referências foram consultadas. Resumo que deixou o critério 3 ou 4 em aberto permaneceu incluído.
+\end{frame}
+
+\begin{frame}{Busca: seis bases, uma cadeia central, busca por citações}
+\textbf{Scopus, Web of Science, IEEE Xplore, ACM DL, ACL Anthology e arXiv}, em 3 e 4 de dezembro de 2026, sobre título, resumo e palavras-chave desde 2018. Sem registros, literatura cinzenta ou contato com autores.
+\vspace{10pt}
+\begin{columns}[T]
+\column{0.28\textwidth}
+\begin{block}{Bloco A: alucinação}\scriptsize hallucinat*, factual error*, factual consistency, factuality, unfaithful*, unsupported claim*, confabulat*\end{block}
+\column{0.09\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
+\column{0.24\textwidth}
+\begin{block}{Bloco B: modelos}\scriptsize language model*, LLM*, text generation, generative AI\end{block}
+\column{0.09\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
+\column{0.30\textwidth}
+\begin{block}{Bloco C: contribuição}\scriptsize metric*, measure*, evaluat*, benchmark*, detect*, mitigat*, reduc*, retrieval-augmented, RAG, self-correct*, verif*, ground*, abstain, abstention, refus*, uncertainty\end{block}
+\end{columns}
+\vspace{2pt}
+Termos dentro de um bloco são unidos por OR. \textbf{Busca por citações:} para trás e para frente no OpenAlex, a partir de quatro revisões (Ji et al., Huang et al., Alansari e Luqman, Li et al.), seguindo a lógica de \emph{snowballing} de Wohlin.
+\end{frame}
+
+\begin{frame}{Fluxo PRISMA 2020: 55.740 registros, 12.291 estudos}
+\centering\scriptsize
+\begin{tikzpicture}[scale=0.8,transform shape,b/.style={draw=ink,minimum width=3.7cm,minimum height=0.8cm,align=center,fill=gray!10},d/.style={b,fill=ink,text=white},>=stealth]
+\node[b] (a1) at (0,0) {Registros de bases\\35.430 (6 fontes)};
+\node[b] (a2) at (4.5,0) {Registros de citações\\20.310 (OpenAlex)};
+\node[b] (a3) at (9,0) {Total identificado: 55.740};
+\node[b] (b1) at (0,-1.35) {Duplicatas 14.477\\Pré-filtro 2.455};
+\node[b] (b2) at (4.5,-1.35) {Duplicatas 5.186\\Pré-filtro 13.598};
+\node[b] (b3) at (9,-1.35) {Removidos: 19.663 duplicatas\\e 16.053 pelo pré-filtro};
+\node[b] (c1) at (0,-2.7) {Triados: 18.498\\Excluídos: 6.052};
+\node[b] (c2) at (4.5,-2.7) {Triados: 1.526\\Excluídos: 967};
+\node[b] (c3) at (9,-2.7) {Triados: 20.024\\Excluídos: 7.019};
+\node[d] (d1) at (0,-4.0) {12.446 relatos};
+\node[d] (d2) at (4.5,-4.0) {559 relatos};
+\node[d] (d3) at (9,-4.0) {13.005 relatos\\12.291 estudos};
+\foreach \i/\j in {a1/b1,b1/c1,c1/d1,a2/b2,b2/c2,c2/d2} \draw[->] (\i) -- (\j);
+\end{tikzpicture}
+
+Sem etapa de recuperação ou texto completo. Exclusões por código: R2 3.284; R5 1.920; R3 1.153; R4 313; R1 295; R7 40; R6 14.
+\end{frame}
+
+\begin{frame}{Triagem: o Claude primeiro, verificações humanas depois}
+\begin{columns}[T]
+\column{0.58\textwidth}
+\begin{itemize}
+\item \textbf{Pré-filtro por \emph{script}:} removeu registros sem termo do bloco A e do bloco B no título, resumo ou palavras-chave.
+\item \textbf{Claude} (\texttt{claude-sonnet-5-5}) triou os demais por título e resumo, em três estratos: T (termo de alucinação no título ou nas palavras-chave), Ab e C (citações).
+\item \textbf{Verificações humanas:} 5\% aleatórios de cada estrato, 10\% dos registros incertos do Claude e um piloto de 100 registros.
+\item A decisão do Claude vale para 18.204 dos 20.024 registros; as decisões do primeiro autor resolvem outros 340.
+\end{itemize}
+\column{0.4\textwidth}
+\centering\footnotesize Concordância com o primeiro autor no piloto (kappa de Cohen)
+
+\hbarchartp{Primeiro piloto,Após revisar o prompt}{1.3}{3cm}{(0.496,Primeiro piloto) (0.659,Após revisar o prompt)}{3}
+
+\scriptsize Escala de Landis e Koch: 0,496 é moderada, 0,659 é substancial.
+\end{columns}
+\end{frame}
+
+\begin{frame}{Uma verificação que falhou mudou o desenho}
+\begin{columns}[T]
+\column{0.38\textwidth}
+\centering
+{\Huge\color{barhi}\textbf{25\%}}\\[2pt]
+\footnotesize de inclusões perdidas: 38 em 150 exclusões do Claude no estrato Ab (intervalo de Wilson de 95\%: 19\% a 33\%)\\[8pt]
+{\Huge\color{ink}\textbf{5\%}}\\[2pt]
+\footnotesize limiar definido antes
+\column{0.6\textwidth}
+\textbf{Resposta (emendas 9 e 10)}
+\begin{enumerate}
+\item Das 1.691 exclusões nos lotes 89 a 134, o autor pôde verificar 150.
+\item As 1.480 exclusões sem decisão humana entraram no mapa como inclusões.
+\item O Gemma 4 26B as triou: 468 inclusões e 1.012 exclusões. O mapa principal mantém as 1.480.
+\item Uma variante de sensibilidade as descarta; as proporções variam menos de 3 pontos.
+\end{enumerate}
+\end{columns}
+\vfill{\footnotesize Admitir exclusões não verificadas como inclusões reduz o risco de perder estudos e aumenta o risco de incluir estudos fora do tema.}
+\end{frame}
+
+\begin{frame}{Classificação: Gemma 4 26B, sete campos, listas fechadas}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\footnotesize
+\begin{tabular}{@{}ll@{}}\toprule
+Campo & Valores \\ \midrule
+Tipo de contribuição & métrica, mitigação, ambos \\
+Grupo de métrica & 5 grupos \\
+Nível de avaliação & token, afirmação, resposta \\
+Família de mitigação & 4 famílias \\
+Tipo de tarefa & resumo, QA, diálogo, \ldots \\
+Família de modelo & GPT, Llama, Qwen, \ldots \\
+Modalidade & só texto, multimodal \\ \bottomrule
+\end{tabular}
+\column{0.5\textwidth}
+\begin{itemize}
+\item Entrada: título e resumo. Todo campo admite ``não informado'' e ``incerto''.
+\item Campo multivalorado dá ao estudo todos os valores que couberem.
+\item Execução no LM Studio, sem modo de raciocínio: cerca de 27 milhões de \emph{tokens} de entrada, repetível em um \emph{laptop}.
+\item Respostas inválidas foram repetidas em três temperaturas; 36 de 13.005 relatos seguem sem classificação.
+\item Relatos viram estudos por \emph{script}; cada estudo conta uma vez por valor.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Confiabilidade}
+\begin{frame}{Concordância: três de sete campos ficam abaixo do limiar de 0,60}
+\begin{columns}[T]
+\column{0.58\textwidth}
+\hbarchartp{Modalidade,Família de modelo,Família de mitigação,Tipo de tarefa,Tipo de contribuição,Grupo de métrica,Nível de avaliação}{1.6}{6cm}{(0.875,Modalidade) (0.848,Família de modelo) (0.731,Família de mitigação) (0.722,Tipo de tarefa) (0.535,Tipo de contribuição) (0.316,Grupo de métrica) (0.299,Nível de avaliação)}{3}
+\column{0.4\textwidth}
+\begin{block}{Referência}
+O DeepSeek redigiu rótulos para 100 registros. O primeiro autor confirmou 93 sem alteração, editou 5 e rotulou 2 à mão.
+\end{block}
+\begin{block}{Leitura}
+Os três campos abaixo de 0,60 (tipo de contribuição, grupo de métrica, nível de avaliação) são relatados como não validados. Confirmar um rascunho é mais fácil do que rotular do zero, então a concordância provavelmente supera a de um rótulo humano independente.
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Texto completo: 28 de 30 relatos diferem do nível do resumo}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\hbarchart{Família de modelo,Nível de avaliação,Grupo de métrica,Família de mitigação,Tipo de tarefa,Tipo de contribuição,Modalidade}{34}{5.4cm}{(24,Família de modelo) (22,Nível de avaliação) (16,Grupo de métrica) (13,Família de mitigação) (12,Tipo de tarefa) (7,Tipo de contribuição) (1,Modalidade)}
+\column{0.43\textwidth}
+\begin{itemize}
+\item 30 relatos sorteados entre registros do arXiv e do ACL Anthology (semente 20261211), classificados pelo Gemma no texto completo com o mesmo livro de códigos.
+\item Família de modelo: o resumo não cita modelo em 21 relatos em que o texto completo cita.
+\item Os dois níveis vêm do Gemma e nenhum tem verificação humana; o teste não diz qual nível acerta.
+\item Lemos o mapa como um mapa de resumos.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Resultados}
+\begin{frame}{Mitigação supera métrica em três para um}
+\centering
+\begin{columns}[T]
+\column{0.5\textwidth}\centering
+{\footnotesize\textbf{Todos os estudos classificados}}
+
+\venn{1.45}{1.06}{1.5}{6.511}{2.067}{2.884}
+\column{0.5\textwidth}\centering
+{\footnotesize\textbf{Somente o estrato T}}
+
+\venn{1.25}{1.19}{1.5}{1.161}{954}{1.078}
+\end{columns}
+\vspace{2pt}
+\begin{itemize}
+\item Em todo o mapa, 53\% dos estudos são só mitigação, 24\% combinam as duas coisas e 17\% são só métrica; a razão é de cerca de 3:1.
+\item No estrato T (3.215 estudos com termo de alucinação no título ou nas palavras-chave), a razão cai para \textbf{1,2:1}. A maioria de mitigação vem de estudos em que alucinação é tema secundário.
+\end{itemize}
+{\scriptsize Círculos proporcionais aos totais dentro de cada diagrama. Ficam fora 800 estudos ``não informado'' ou ``incerto''. Tipo de contribuição está abaixo do limiar de concordância.}
+\end{frame}
+
+\begin{frame}{QP1: métricas de factualidade aparecem mais}
+\begin{columns}[T]
+\column{0.58\textwidth}
+\hbarchart{Factualidade,Fidelidade,Outras,Incerteza e abstenção,Não informado,Informatividade}{8800}{5.2cm}{(5875,Factualidade) (3692,Fidelidade) (2720,Outras) (1190,Incerteza e abstenção) (727,Não informado) (666,Informatividade)}
+\column{0.4\textwidth}
+\begin{block}{Limite superior}
+Na amostra de calibração, a referência marcou 45 de 100 registros sem métrica; o Gemma marcou 9 de 99.
+\end{block}
+\begin{block}{Sem ranking}
+O grupo de métrica está abaixo do limiar. Um estudo com vários valores conta uma vez em cada, e as barras não somam 12.262.
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{QP2: recuperação lidera; 70\% dos resumos não citam modelo}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\centering\footnotesize\textbf{Família de mitigação}
+
+\hbarchart{Recuperação e ancoragem,Treino e decodificação,Verificação e correção,Outra,Não informada,Abstenção e recusa}{10500}{5cm}{(4871,Recuperação e ancoragem) (3553,Treino e decodificação) (3269,Verificação e correção) (1661,Outra) (2560,Não informada) (405,Abstenção e recusa)}
+\column{0.5\textwidth}
+\centering\footnotesize\textbf{Tarefa e família de modelo (citadas)}
+
+\hbarchart{Perguntas e resp.,Resumo,Diálogo,GPT,Llama,Qwen}{5200}{5cm}{(3040,Perguntas e resp.) (735,Resumo) (676,Diálogo) (1746,GPT) (808,Llama) (671,Qwen)}
+\end{columns}
+{\scriptsize 8.539 estudos (70\%) não citam modelo; 23\% são multimodais.}
+\end{frame}
+
+\begin{frame}{QP3: recuperação com métricas de factualidade é a célula mais densa}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Família de mitigação & Factualidade & Fidelidade & Informat. & Incerteza & Outras & Não inf. \\ \midrule
+Recuperação e ancoragem & \cellcolor{gray!60}3.368 & \cellcolor{gray!30}1.525 & 348 & 309 & 463 & 147 \\
+Verificação e correção & \cellcolor{gray!35}1.666 & \cellcolor{gray!20}1.037 & 138 & 327 & 817 & 66 \\
+Treino e decodificação & \cellcolor{gray!30}1.457 & \cellcolor{gray!25}1.305 & 151 & 379 & 779 & 103 \\
+Abstenção e recusa & 179 & 111 & 15 & \cellcolor{gray!30}306 & 22 & 2 \\
+Outra & 534 & 297 & 97 & 125 & 756 & 90 \\
+Não informada & 1.056 & 695 & 139 & 344 & 538 & 407 \\ \bottomrule
+\end{tabular}
+\normalsize
+\begin{itemize}
+\item Abstenção e recusa é a única família em que um grupo domina a linha: 306 de 405 citam métrica de incerteza ou abstenção.
+\item Os 2.560 estudos sem família de mitigação incluem 1.056 com métrica de factualidade, o lado só métrica do mapa.
+\item Métrica que confere a saída contra os mesmos trechos recuperados pelo método merece exame de circularidade. O mapa mostra que o par é comum, não que seja circular.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{QP4: as contagens anuais sobem todo ano, a taxas decrescentes}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\begin{tikzpicture}
+\begin{axis}[ybar,height=5.5cm,width=\linewidth,symbolic x coords={2018,2019,2020,2021,2022,2023,2024,2025,2026*},xtick=data,
+  nodes near coords,every node near coord/.append style={font=\tiny},ymin=0,ymax=7000,ytick=\empty,axis y line=none,
+  bar width=9pt,xticklabel style={font=\tiny}]
+\addplot[fill=bar,draw=none] coordinates {(2018,2) (2019,10) (2020,35) (2021,40) (2022,82) (2023,484) (2024,1827) (2025,3685) (2026*,5884)};
+\end{axis}\end{tikzpicture}
+
+{\scriptsize * 2026 incompleto; 213 registros de 2027 são acesso antecipado. \emph{Preprints}: 26\% dos estudos.}
+\column{0.43\textwidth}
+\begin{itemize}
+\item Crescimento: +490\% em 2023, +277\% em 2024, +102\% em 2025.
+\item 256\% ao ano de 2022 a 2025 (176\% ao ano de 2023 a 2025, pois a base de 2022 tem 82 estudos).
+\item Recuperação e ancoragem sobe de \textbf{17\%} (169 estudos antes de 2023) para \textbf{40\%} (12.093 depois).
+\item Treino e decodificação cai de 41\% para 29\%.
+\item Sem teste de heterogeneidade.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Sensibilidade: as conclusões se mantêm nas três variantes}
+\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Variante & Estudos & Só mitigação & Só métrica & Ambos \\ \midrule
+Todos & 12.262 & 6.511 & 2.067 & 2.884 \\
+Sem os 1.480 & 10.798 & 5.953 & 1.813 & 2.802 \\
+Sem incertos & 11.982 & 6.511 & 2.067 & 2.884 \\
+Somente estrato T & 3.215 & 1.161 & 954 & 1.078 \\ \bottomrule
+\end{tabular}
+\normalsize
+\begin{itemize}
+\item Sem os 1.480 registros, as proporções de contribuição variam menos de três pontos e as de família de mitigação cerca de três pontos, no máximo.
+\item Recuperação e ancoragem cai de 40\% dos estudos no total para 23\% no estrato T (750 de 3.215).
+\item No estrato T, a razão métrica para mitigação se aproxima da paridade: é a principal conclusão de sensibilidade.
+\end{itemize}
+\end{frame}
+
+\section{Discussão}
+\begin{frame}{O que o mapa mostra e como lê-lo}
+\begin{columns}[T]
+\column{0.32\textwidth}
+\begin{block}{Mitigação domina}
+Estudos que tratam alucinação como um componente relatam mitigação com métrica existente. Trabalhos centrados em alucinação gastam mais esforço medindo. Preferimos a segunda leitura e não a testamos.
+\end{block}
+\column{0.32\textwidth}
+\begin{block}{Recuperação em alta}
+De 17\% para 40\% dos estudos após 2022, junto com a difusão do RAG. Também diz o que os resumos mencionam.
+\end{block}
+\column{0.32\textwidth}
+\begin{block}{Pontos frágeis}
+405 estudos de abstenção e recusa contra 4.871 de recuperação e ancoragem; 8.539 resumos sem modelo citado.
+\end{block}
+\end{columns}
+\vspace{4pt}\textbf{Problemas em aberto}
+\begin{itemize}
+\item Extrair com validade a métrica de cada estudo de mitigação exige textos completos; cerca de 7.700 relatos estão atrás de \emph{paywall} ou sem DOI.
+\item O mapa conta usos e não reúne evidência de que uma métrica acompanha o que as pessoas chamam de alucinação.
+\item Alucinação multimodal precisa de um mapa de métricas próprio.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Figura 6: árvore de decisão (1/2), medir a alucinação}
+\centering
+{\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[scale=0.9,transform shape]
+\node[root] (r) at (0,-2.4) {O que você precisa decidir?};
+\node[goal] (m) at (2.0,-2.4) {Medir a alucinação};
+\node[ask] (q1) at (4.7,-0.8) {O modelo recebe uma fonte?};
+\node[ask] (q2) at (4.7,-3.2) {As saídas são longas?};
+\node[ask] (q3) at (4.7,-4.8) {O sistema precisa dizer que não sabe?};
+\node[met] (l1) at (8.9,0) {\textbf{Métrica de fidelidade.} Pontua contra a fonte dada: resumo, RAG, dados para texto, entrada de imagem (3.692 estudos)};
+\node[met] (l2) at (8.9,-1.6) {\textbf{Métrica de factualidade.} Pontua contra conhecimento do mundo ou fonte externa: perguntas e respostas abertas (5.875 estudos)};
+\node[met] (l3) at (8.9,-3.2) {\textbf{Pontuação por afirmação.} Divide a resposta em afirmações e checa cada uma (5.625 estudos)};
+\node[met] (l4) at (8.9,-4.8) {\textbf{Métrica de incerteza e abstenção.} Calibração, taxa de abstenção, taxa de recusa (1.190 estudos)};
+\edge{r}{m}{}
+\edge{m}{q1}{}\edge{m}{q2}{}\edge{m}{q3}{}
+\edge{q1}{l1}{sim}\edge{q1}{l2}{não}
+\edge{q2}{l3}{sim}\edge{q3}{l4}{sim}
+\end{tikzpicture}}
+
+\vfill{\scriptsize Folhas em cinza são tipos de métrica. As perguntas de um ramo não são exclusivas: um estudo pode seguir várias e combinar as folhas. Os grupos de métrica estão abaixo do limiar de concordância.}
+\end{frame}
+
+\begin{frame}{Figura 6: árvore de decisão (2/2), reduzir a alucinação}
+\centering
+{\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[scale=0.9,transform shape]
+\node[root] (r) at (0,-2.4) {O que você precisa decidir?};
+\node[goal] (d) at (2.0,-2.4) {Reduzir a alucinação};
+\node[ask] (q4) at (4.7,0) {O sistema pode recuperar evidência confiável?};
+\node[ask] (q5) at (4.7,-1.6) {Uma regra, um solver ou um segundo modelo pode checar a saída?};
+\node[ask] (q6) at (4.7,-3.2) {Você controla os pesos ou a decodificação?};
+\node[ask] (q7) at (4.7,-4.8) {Uma resposta errada é pior que nenhuma resposta?};
+\node[mit] (l5) at (8.9,0) {\textbf{Recuperação e ancoragem.} Mais densa em perguntas e respostas (59\%) e diálogo (56\%); 4.871 estudos};
+\node[mit] (l6) at (8.9,-1.6) {\textbf{Verificação e correção.} Maior fatia entre as tarefas nomeadas em dados para texto (31\%); 3.269 estudos};
+\node[mit] (l7) at (8.9,-3.2) {\textbf{Treino e decodificação.} Lidera em dados para texto (41\%) e geração aberta (36\%); 3.553 estudos};
+\node[mit] (l8) at (8.9,-4.8) {\textbf{Abstenção e recusa.} Combina com métrica de incerteza; 405 estudos, 7\% de perguntas e respostas};
+\edge{r}{d}{}
+\edge{d}{q4}{}\edge{d}{q5}{}\edge{d}{q6}{}\edge{d}{q7}{}
+\edge{q4}{l5}{sim}\edge{q5}{l6}{sim}\edge{q6}{l7}{sim}\edge{q7}{l8}{sim}
+\end{tikzpicture}}
+
+\vfill{\scriptsize Folhas em branco são famílias de mitigação. A árvore mostra onde a evidência é densa, não qual escolha tem melhor desempenho. Contagens e fatias por tarefa vêm do mapa.}
+\end{frame}
+
+\begin{frame}{Ameaças à validade}
+\footnotesize
+\begin{columns}[T]
+\column{0.5\textwidth}
+\begin{block}{Construto}
+As contagens são de resumos que mencionam um valor. A checagem em texto completo mudou ao menos um campo em 28 de 30 relatos.
+\end{block}
+\begin{block}{Interna: triagem}
+O Claude triou 18.204 registros sozinho; um estrato mostrou 25\% de perda. As exclusões do Gemma sobre 1.480 registros não têm verificação humana.
+\end{block}
+\begin{block}{Qualidade da referência}
+A referência é um rascunho de IA aceito por uma pessoa em 93 de 100 casos; a concordância tende a ser otimista.
+\end{block}
+\column{0.5\textwidth}
+\begin{block}{Externa}
+Seis fontes, só inglês, 3 e 4 de dezembro de 2026. Geração de texto apenas; geração de imagens excluída.
+\end{block}
+\begin{block}{Conclusão}
+Contagens e proporções, sem testes. O período anterior tem 169 estudos.
+\end{block}
+\begin{block}{Reprodutibilidade}
+\emph{Scripts} regeneram toda contagem a partir de arquivos congelados. Reexecutar o classificador pode dar rótulos diferentes.
+\end{block}
+\end{columns}
+\end{frame}
+
+\section{Conclusão}
+\begin{frame}{Conclusão}
+\begin{columns}[T]
+\column{0.32\textwidth}\centering{\Huge\textbf{12.291}}\\\footnotesize estudos mapeados a partir de 55.740 registros, com 7 campos cada
+\column{0.32\textwidth}\centering{\Huge\textbf{3 : 1}}\\\footnotesize mitigação para métrica no total; 1,2:1 onde alucinação é o tema
+\column{0.32\textwidth}\centering{\Huge\textbf{3 de 7}}\\\footnotesize campos abaixo do limiar de concordância; o mapa descreve resumos
+\end{columns}
+\vspace{8pt}
+\begin{block}{Próximos passos}
+\begin{itemize}
+\item Amostra de textos completos rotulada por humanos, para testar quais campos o nível do resumo acerta.
+\item Análise de pares: qual métrica cada estudo de mitigação relata.
+\item Submissão à ACM Computing Surveys; código, livro de códigos, \emph{prompts} e decisões no repositório público.
+\end{itemize}
+\end{block}
+\end{frame}
+
+\end{document}
