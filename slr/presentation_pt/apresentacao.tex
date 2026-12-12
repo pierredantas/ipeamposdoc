@@ -347,9 +347,9 @@ O grupo de métrica está abaixo do limiar. Um estudo com vários valores conta 
 \end{frame}
 
 \begin{frame}{QP3: recuperação com métricas de factualidade é a célula mais densa}
-\scriptsize
+\scriptsize\centering
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\begin{tabular}{lrrrrrr}\toprule
 Família de mitigação & Factualidade & Fidelidade & Informat. & Incerteza & Outras & Não inf. \\ \midrule
 Recuperação e ancoragem & \cellcolor{gray!60}3.368 & \cellcolor{gray!30}1.525 & 348 & 309 & 463 & 147 \\
 Verificação e correção & \cellcolor{gray!35}1.666 & \cellcolor{gray!20}1.037 & 138 & 327 & 817 & 66 \\
@@ -358,7 +358,7 @@ Abstenção e recusa & 179 & 111 & 15 & \cellcolor{gray!30}306 & 22 & 2 \\
 Outra & 534 & 297 & 97 & 125 & 756 & 90 \\
 Não informada & 1.056 & 695 & 139 & 344 & 538 & 407 \\ \bottomrule
 \end{tabular}
-\normalsize
+\normalsize\vspace{8pt}\raggedright
 \begin{itemize}
 \item Abstenção e recusa é a única família em que um grupo domina a linha: 306 de 405 citam métrica de incerteza ou abstenção.
 \item Os 2.560 estudos sem família de mitigação incluem 1.056 com métrica de factualidade, o lado só métrica do mapa.
@@ -389,15 +389,17 @@ Não informada & 1.056 & 695 & 139 & 344 & 538 & 407 \\ \bottomrule
 \end{frame}
 
 \begin{frame}{Sensibilidade: as conclusões se mantêm nas três variantes}
-\small
-\begin{tabular}{@{}lrrrr@{}}\toprule
+\small\centering
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrrrr}\toprule
 Variante & Estudos & Só mitigação & Só métrica & Ambos \\ \midrule
 Todos & 12.262 & 6.511 & 2.067 & 2.884 \\
 Sem os 1.480 & 10.798 & 5.953 & 1.813 & 2.802 \\
 Sem incertos & 11.982 & 6.511 & 2.067 & 2.884 \\
 Somente estrato T & 3.215 & 1.161 & 954 & 1.078 \\ \bottomrule
 \end{tabular}
-\normalsize
+\normalsize\vspace{10pt}\raggedright
 \begin{itemize}
 \item Sem os 1.480 registros, as proporções de contribuição variam menos de três pontos e as de família de mitigação cerca de três pontos, no máximo.
 \item Recuperação e ancoragem cai de 40\% dos estudos no total para 23\% no estrato T (750 de 3.215).
