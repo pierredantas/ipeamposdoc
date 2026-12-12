@@ -526,4 +526,55 @@ Contagens e proporções, sem testes. O período anterior tem 169 estudos.
 \end{block}
 \end{frame}
 
+\section{Comparação com o estudo do grupo}
+\begin{frame}{Estudo do grupo: o que difere (1/2)}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{1.9cm}p{4.6cm}p{4.6cm}@{}}\toprule
+ & \textbf{Este mapeamento} & \textbf{Estudo do grupo} \\\midrule
+Evidência & estudos primários & RSLs e \emph{surveys} (literatura secundária) \\
+Tema & alucinação: métricas e mitigação & confiabilidade técnica: alucinação, inconsistência, robustez, calibração, raciocínio \\
+Questões & 5 QPs (tendências, tipos, QP3 a QP5) & QPE1 detectar, QPE2 avaliar, QPE3 mitigar \\
+Busca & 55.740 registros & 7.503 registros em ACM, IEEE, Scopus e WoS \\
+Seleção & PRISMA 2020; triagem com LLM, $\kappa$ contra humanos & pontuação por palavras-chave, ano e páginas; corte em 75 pontos \\
+Corpus & 12.291 estudos (12.262 classificados) & 122 selecionados, 103 lidos; 19 RSLs de alta relevância e 18 artigos de apoio \\
+Produto & mapa com contagens por campo & taxonomia P, D, A, M com 5 facetas \\
+Validação & $\kappa$ por campo; 28 de 30 relatórios divergem no texto completo & releitura às cegas das classes da v1; v2 em andamento \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\begin{frame}{Estudo do grupo: sobreposições e uso conjunto (2/2)}
+\footnotesize
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{block}{Sobreposições}
+\scriptsize
+\begin{itemize}
+\item Mesmo objeto: LLMs, com a alucinação como problema central (P1).
+\item Mesma divisão: medir (D, A) e reduzir (M).
+\item Busca com blocos \emph{LLM} AND verbos AND confiabilidade.
+\item Leitura por LLM, com checagem humana.
+\end{itemize}
+\end{block}
+\begin{block}{Lacunas}
+\scriptsize
+\begin{itemize}
+\item Nós não cobrimos robustez, calibração e raciocínio.
+\item O grupo não conta estudos primários.
+\end{itemize}
+\end{block}
+\column{0.48\textwidth}
+\begin{block}{Uso conjunto}
+\scriptsize
+\begin{itemize}
+\item Usar as classes M1 a M7 e D1 a D7 como esquema de rótulos nos 12.262 estudos.
+\item Testar com nossas contagens as afirmações do grupo, como o RAG ser a estratégia mais estudada (18 de 44 em [019]).
+\item Comparar nossa árvore de decisão com os eixos D e A da taxonomia.
+\item Alinhar as buscas antes de unir os corpora.
+\end{itemize}
+\end{block}
+\end{columns}
+\end{frame}
+
 \end{document}
