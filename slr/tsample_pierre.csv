@@ -1,0 +1,352 @@
+id,decision,reason_code,note
+Q2-00012,exclude,R3,
+Q2-00016,include,,uncertain: multimodal model (criterion 1)
+Q2-00018,include,,uncertain: multimodal model (criterion 1)
+Q2-00021,include,,uncertain: multimodal model (criterion 1)
+Q2-00030,include,,uncertain: multimodal model (criterion 1)
+Q2-00351,include,,uncertain: multimodal model (criterion 1)
+Q2-00352,include,,uncertain: multimodal model (criterion 1)
+Q2-00471,include,,
+Q2-00488,include,,
+Q2-00570,include,,uncertain: multimodal model (criterion 1)
+Q2-00591,include,,uncertain: multimodal model (criterion 1)
+Q2-01032,include,,
+Q2-02125,exclude,R2,
+Q2-02196,include,,
+Q3-00229,include,,
+Q3-00558,include,,
+Q3-00609,include,,uncertain: multimodal model (criterion 1)
+Q3-00637,include,,uncertain: multimodal model (criterion 1)
+Q3-00763,include,,
+Q3-00868,include,,uncertain: multimodal model (criterion 1)
+Q3-00912,include,,
+Q3-00955,include,,uncertain: multimodal model (criterion 1)
+Q3-00956,include,,uncertain: multimodal model (criterion 1)
+Q3-01296,include,,
+Q3-01312,include,,
+Q3-01889,exclude,R1,
+Q3-01970,include,,uncertain: multimodal model (criterion 1)
+Q3-01973,include,,uncertain: multimodal model (criterion 1)
+Q3-02016,include,,
+Q3-02062,include,,
+Q3-02064,include,,
+Q3-02122,include,,uncertain: multimodal model (criterion 1)
+Q3-02139,include,,uncertain: multimodal model (criterion 1)
+Q3-02166,include,,uncertain: multimodal model (criterion 1)
+Q3-02233,include,,
+Q3-02258,include,,
+Q3-02351,include,,uncertain: multimodal model (criterion 1)
+Q3-02385,exclude,R3,
+Q3-02494,include,,uncertain: multimodal model (criterion 1)
+Q3-02535,include,,uncertain: multimodal model (criterion 1)
+Q3-02561,include,,
+Q3-02576,include,,uncertain: multimodal model (criterion 1)
+Q3-02624,exclude,R3,
+Q3-02639,include,,uncertain: multimodal model (criterion 1)
+Q3-02652,include,,
+Q3-02667,include,,uncertain: multimodal model (criterion 1)
+Q3-02685,include,,
+Q3-02743,include,,uncertain: multimodal model (criterion 1)
+Q3-02758,include,,uncertain: multimodal model (criterion 1)
+Q3-02803,include,,uncertain: multimodal model (criterion 1)
+Q3-02810,exclude,R3,
+Q3-03037,include,,
+Q3-03055,include,,
+Q3-03117,include,,uncertain: multimodal model (criterion 1)
+Q3-03141,include,,
+Q3-03282,include,,uncertain: multimodal model (criterion 1)
+Q3-03397,exclude,R3,
+Q3-03479,include,,uncertain: multimodal model (criterion 1)
+Q3-03601,include,,uncertain: multimodal model (criterion 1)
+Q3-03723,exclude,R3,
+Q3-03854,include,,uncertain: multimodal model (criterion 1)
+Q3-03900,include,,uncertain: multimodal model (criterion 1)
+Q3-04157,include,,
+Q3-04249,include,,uncertain: multimodal model (criterion 1)
+Q3-04486,include,,uncertain: multimodal model (criterion 1)
+Q3-04673,include,,
+Q3-04759,include,,
+Q3-04802,include,,uncertain: multimodal model (criterion 1)
+Q3-04817,include,,uncertain: multimodal model (criterion 1)
+Q3-04855,include,,uncertain: multimodal model (criterion 1)
+Q3-04872,include,,
+Q3-05010,include,,uncertain: multimodal model (criterion 1)
+Q3-05080,include,,
+Q3-05125,include,,uncertain: multimodal model (criterion 1)
+Q3-05172,include,,
+Q3-05255,include,,
+Q3-05312,include,,uncertain: multimodal model (criterion 1)
+Q3-05488,include,,
+Q3-05594,include,,uncertain: multimodal model (criterion 1)
+Q3-05605,include,,uncertain: multimodal model (criterion 1)
+Q3-05639,include,,uncertain: multimodal model (criterion 1)
+Q3-05670,include,,uncertain: multimodal model (criterion 1)
+Q3-05678,include,,uncertain: multimodal model (criterion 1)
+Q3-05695,include,,uncertain: multimodal model (criterion 1)
+Q3-05846,include,,
+Q3-05847,include,,uncertain: multimodal model (criterion 1)
+Q3-05889,include,,
+Q3-05923,include,,
+Q3-06013,include,,uncertain: multimodal model (criterion 1)
+Q3-06014,include,,
+Q3-06039,include,,uncertain: multimodal model (criterion 1)
+Q3-06059,include,,
+Q3-06206,include,,uncertain: multimodal model (criterion 1)
+Q3-06375,include,,uncertain: multimodal model (criterion 1)
+Q3-06481,include,,uncertain: multimodal model (criterion 1)
+Q3-06907,include,,uncertain: multimodal model (criterion 1)
+Q3-06958,exclude,R3,
+Q3-06990,include,,
+Q3-07163,include,,uncertain: multimodal model (criterion 1)
+Q3-07201,include,,uncertain: multimodal model (criterion 1)
+Q3-07256,include,,
+Q3-07327,include,,uncertain: multimodal model (criterion 1)
+Q3-07342,include,,uncertain: multimodal model (criterion 1)
+Q3-07845,include,,uncertain: multimodal model (criterion 1)
+Q3-07900,include,,uncertain: multimodal model (criterion 1)
+Q3-08030,include,,
+Q3-08096,include,,
+Q3-08205,include,,
+Q3-08279,exclude,R2,
+Q3-08498,include,,
+Q3-08519,include,,
+Q3-08785,include,,uncertain: multimodal model (criterion 1)
+Q3-08880,include,,uncertain: multimodal model (criterion 1)
+Q3-08893,include,,uncertain: multimodal model (criterion 1)
+Q3-08907,include,,uncertain: multimodal model (criterion 1)
+Q3-09055,include,,uncertain: multimodal model (criterion 1)
+Q3-09115,include,,uncertain: multimodal model (criterion 1)
+Q3-09122,include,,
+Q3-09186,include,,uncertain: multimodal model (criterion 1)
+Q3-09264,include,,uncertain: multimodal model (criterion 1)
+Q3-09436,include,,uncertain: multimodal model (criterion 1)
+Q3-09590,include,,uncertain: multimodal model (criterion 1)
+Q3-09602,include,,uncertain: multimodal model (criterion 1)
+Q3-09743,include,,uncertain: multimodal model (criterion 1)
+Q3-09744,include,,uncertain: multimodal model (criterion 1)
+Q3-09949,include,,uncertain: multimodal model (criterion 1)
+Q3-09975,include,,uncertain: multimodal model (criterion 1)
+Q3-09990,include,,uncertain: multimodal model (criterion 1)
+Q3-10042,include,,uncertain: multimodal model (criterion 1)
+Q3-10098,exclude,R3,
+Q3-10105,include,,uncertain: multimodal model (criterion 1)
+Q4-00017,exclude,R6,
+Q4-00076,exclude,R6,
+Q4-00195,exclude,R6,
+Q4-00202,exclude,R6,
+Q4-00217,exclude,R6,
+Q4-00246,exclude,R6,
+Q4-00249,exclude,R6,
+Q4-00262,exclude,R6,
+Q4-00298,exclude,R6,
+Q4-00334,exclude,R6,
+Q4-00345,include,,
+Q4-00407,exclude,R6,
+Q4-00471,exclude,R6,
+Q4-00494,exclude,R6,
+Q4-00514,exclude,R2,
+Q4-00548,include,,uncertain: multimodal model (criterion 1)
+Q4-00594,include,,
+Q4-00614,include,,
+Q4-00666,include,,
+Q4-00719,include,,
+Q4-00812,include,,
+Q4-00851,include,,uncertain: multimodal model (criterion 1)
+Q4-00941,include,,
+Q4-00973,exclude,R4,
+Q4-01240,include,,
+Q4-01294,include,,
+Q4-01647,include,,
+Q4-01722,include,,
+Q4-01758,include,,
+Q4-01917,include,,
+Q4-02018,include,,
+Q4-02510,include,,
+Q4-02587,include,,
+Q4-02655,include,,
+Q4-02742,include,,
+Q4-02935,include,,
+Q4-02968,exclude,R5,
+Q4-03008,include,,uncertain: multimodal model (criterion 1)
+Q4-03098,include,,uncertain: hallucination reduction is a secondary method component
+Q4-03443,include,,uncertain: multimodal model (criterion 1)
+Q4-03466,include,,uncertain: multimodal model (criterion 1)
+Q4-03480,exclude,R3,
+Q4-03532,include,,uncertain: multimodal model (criterion 1)
+Q4-03866,include,,uncertain: multimodal model (criterion 1)
+Q4-03874,include,,
+Q4-03903,exclude,R2,
+Q4-04239,include,,
+Q4-04262,include,,uncertain: multimodal model (criterion 1)
+Q4-04413,include,,uncertain: multimodal model (criterion 1)
+Q4-04445,include,,
+Q4-04542,include,,
+Q4-04588,include,,uncertain: multimodal model (criterion 1)
+Q4-04632,include,,uncertain: multimodal model (criterion 1)
+Q4-04635,exclude,R4,
+Q4-04641,include,,uncertain: multimodal model (criterion 1)
+Q4-04643,include,,uncertain: multimodal model (criterion 1)
+Q4-04687,include,,uncertain: multimodal model (criterion 1)
+Q4-04692,include,,uncertain: multimodal model (criterion 1)
+Q4-04945,include,,uncertain: multimodal model (criterion 1)
+Q4-04949,include,,
+Q4-04964,include,,
+Q4-04983,include,,
+Q4-05243,include,,uncertain: multimodal model (criterion 1)
+Q4-05245,include,,
+Q4-05325,include,,
+Q4-05408,include,,uncertain: multimodal model (criterion 1)
+Q4-05434,include,,uncertain: multimodal model (criterion 1)
+Q4-05491,include,,
+Q4-05564,exclude,R4,
+Q4-05725,include,,
+Q4-05783,include,,uncertain: multimodal model (criterion 1)
+Q4-05804,exclude,R3,
+Q4-06180,include,,uncertain: multimodal model (criterion 1)
+Q4-06446,include,,uncertain: hallucination reduction is a secondary method component
+Q4-06612,include,,
+Q4-06698,include,,
+Q4-06839,include,,
+Q4-06887,exclude,R2,
+Q4-07036,include,,
+Q4-07056,include,,
+Q4-07061,include,,
+Q4-07137,include,,
+Q4-07175,include,,uncertain: multimodal model (criterion 1)
+Q4-07232,exclude,R3,
+Q4-07274,include,,
+Q4-07389,include,,
+Q4-07479,include,,uncertain: multimodal model (criterion 1)
+Q4-07481,exclude,R2,
+Q4-07550,include,,
+Q4-07679,include,,uncertain: multimodal model (criterion 1)
+Q4-07680,include,,
+Q4-07762,exclude,R3,
+Q4-07955,include,,uncertain: multimodal model (criterion 1)
+Q4-08087,include,,
+Q4-08117,include,,
+Q4-08173,include,,uncertain: multimodal model (criterion 1)
+Q4-08230,include,,uncertain: multimodal model (criterion 1)
+Q4-08316,include,,uncertain: multimodal model (criterion 1)
+Q4-08328,include,,uncertain: multimodal model (criterion 1)
+Q4-08386,include,,uncertain: multimodal model (criterion 1)
+Q4-08558,include,,uncertain: multimodal model (criterion 1)
+Q4-08571,include,,
+Q4-08759,include,,uncertain: multimodal model (criterion 1)
+Q4-08771,include,,
+Q4-08844,include,,
+Q4-08855,include,,uncertain: multimodal model (criterion 1)
+Q4-08902,include,,uncertain: multimodal model (criterion 1)
+Q4-08955,include,,
+Q4-09089,include,,
+Q4-09139,include,,
+Q4-09473,include,,uncertain: multimodal model (criterion 1)
+Q4-09568,include,,uncertain: multimodal model (criterion 1)
+Q4-09721,include,,
+Q4-09796,include,,uncertain: multimodal model (criterion 1)
+Q4-10035,include,,
+Q4-10045,exclude,R5,
+Q4-10112,include,,
+Q4-10183,include,,
+Q4-10207,include,,uncertain: multimodal model (criterion 1)
+Q4-10310,include,,uncertain: multimodal model (criterion 1)
+Q4-10353,include,,
+Q4-10372,include,,
+Q4-10410,include,,
+Q4-10746,include,,
+Q4-10789,exclude,R2,
+Q4-10790,include,,
+Q4-10847,include,,
+Q4-10899,include,,
+Q5-00023,include,,
+Q5-00467,include,,uncertain: multimodal model (criterion 1)
+Q5-03056,include,,uncertain: multimodal model (criterion 1)
+Q5-04586,include,,
+Q6-00006,include,,uncertain: multimodal model (criterion 1)
+Q6-00012,include,,
+Q6-00022,include,,
+Q6-00033,include,,uncertain: multimodal model (criterion 1)
+Q6-00052,include,,
+Q6-00135,include,,uncertain: multimodal model (criterion 1)
+Q6-00136,include,,uncertain: multimodal model (criterion 1)
+Q6-00142,include,,uncertain: multimodal model (criterion 1)
+Q6-00152,include,,uncertain: multimodal model (criterion 1)
+Q6-00162,include,,uncertain: multimodal model (criterion 1)
+Q6-00178,include,,uncertain: multimodal model (criterion 1)
+Q6-00180,include,,uncertain: multimodal model (criterion 1)
+Q6-00210,include,,
+Q7-00007,include,,
+Q7-00041,include,,
+Q7-00090,include,,
+Q7-00327,exclude,R4,
+Q7-00414,include,,
+Q7-00418,include,,uncertain: multimodal model (criterion 1)
+Q7-00482,include,,uncertain: multimodal model (criterion 1)
+Q7-00491,include,,
+Q7-00517,include,,
+Q7-00529,include,,uncertain: multimodal model (criterion 1)
+Q7-00581,include,,uncertain: multimodal model (criterion 1)
+Q7-00648,include,,
+Q7-00742,include,,uncertain: multimodal model (criterion 1)
+Q7-00743,include,,uncertain: multimodal model (criterion 1)
+Q7-00876,include,,
+Q7-00933,include,,uncertain: multimodal model (criterion 1)
+Q7-00986,include,,
+Q7-01020,include,,
+Q7-01111,include,,
+Q7-01206,include,,uncertain: multimodal model (criterion 1)
+Q7-01231,exclude,R4,
+Q7-01344,include,,
+Q7-01501,include,,uncertain: multimodal model (criterion 1)
+Q7-01561,include,,
+Q7-01562,include,,
+Q7-01563,include,,
+Q7-01591,include,,
+Q7-01652,include,,uncertain: multimodal model (criterion 1)
+Q7-01730,include,,
+Q7-01844,include,,
+Q7-01988,include,,
+Q7-02019,include,,
+Q7-02145,include,,
+Q7-02175,include,,
+Q7-02225,exclude,R2,
+Q7-02231,include,,
+Q7-02353,include,,
+Q7-02372,include,,
+Q7-02385,include,,
+Q7-02386,include,,
+Q7-02456,include,,
+Q7-02499,include,,
+Q7-02532,include,,
+Q7-02781,include,,
+Q7-02835,include,,
+Q7-02841,include,,uncertain: multimodal model (criterion 1)
+Q7-02946,include,,
+Q8-00066,include,,
+Q8-00075,include,,
+Q8-00107,include,,
+Q8-00135,exclude,R2,
+Q8-00347,include,,
+Q9-00100,include,,
+Q9-00105,exclude,R2,
+Q9-00109,include,,uncertain: multimodal model (criterion 1)
+Q9-00140,include,,uncertain: multimodal model (criterion 1)
+Q9-00146,include,,
+Q9-00154,include,,uncertain: multimodal model (criterion 1)
+Q9-00220,include,,uncertain: multimodal model (criterion 1)
+Q9-00241,exclude,R3,
+Q9-00363,include,,uncertain: multimodal model (criterion 1)
+Q9-00505,exclude,R5,
+Q9-00528,include,,
+Q9-00534,include,,uncertain: multimodal model (criterion 1)
+Q9-00552,include,,
+Q9-00606,include,,uncertain: multimodal model (criterion 1)
+Q9-00609,include,,uncertain: multimodal model (criterion 1)
+Q9-00647,include,,
+Q9-00832,include,,uncertain: multimodal model (criterion 1)
+Q9-00857,include,,
+Q9-00871,include,,uncertain: multimodal model (criterion 1)
+Q9-00878,include,,uncertain: multimodal model (criterion 1)
+Q9-00899,include,,uncertain: multimodal model (criterion 1)
+Q9-00941,include,,
+Q9-01059,include,,
