@@ -1,0 +1,615 @@
+\documentclass[10pt,svgnames]{beamer}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usetheme{CambridgeUS}
+\usepackage{beamer_udl_theme}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.3cm,text margin right=1.3cm}
+\usetheme{default}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamerfont{frametitle}{size=\large}
+
+\definecolor{ink}{rgb}{0.29,0.29,0.29}
+\definecolor{bar}{rgb}{0.29,0.29,0.29}
+\definecolor{barhi}{rgb}{0.70,0.20,0.17}
+\definecolor{baralt}{rgb}{0.67,0.67,0.67}
+
+% \hbarchart{symbolic coords}{xmax}{height}{coordinates}
+\newcommand{\hbarchart}[4]{\hbarchartp{#1}{#2}{#3}{#4}{0}}
+\newcommand{\hbarchartp}[5]{%
+\begin{tikzpicture}
+\begin{axis}[xbar,xmin=0,xmax=#2,height=#3,width=\linewidth,
+  symbolic y coords={#1},ytick=data,y dir=reverse,
+  nodes near coords,nodes near coords align={horizontal},
+  every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,1000 sep={,},fixed,precision=#5},
+  xticklabel style={font=\scriptsize},yticklabel style={font=\scriptsize},
+  bar width=7pt,enlarge y limits=0.12,axis x line=none,axis y line*=left,
+  ]
+\addplot[fill=bar,draw=none] coordinates {#4};
+\end{axis}\end{tikzpicture}}
+
+\tikzset{
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.4cm,minimum height=1.2cm,font=\scriptsize},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.6cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=2.4cm,minimum height=0.9cm,font=\scriptsize},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  lab/.style={font=\scriptsize,fill=white,inner sep=1pt}}
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+
+% \venn{r1}{r2}{d}{only left}{only right}{both}
+\newcommand{\venn}[6]{\begin{tikzpicture}
+\fill[gray!45,opacity=0.7] (0,0) circle (#1);
+\fill[barhi!45,opacity=0.7] (#3,0) circle (#2);
+\draw[ink,thick] (0,0) circle (#1);\draw[ink,thick] (#3,0) circle (#2);
+\node[font=\footnotesize\bfseries] at ({(-#1+#3-#2)/2},0) {#4};
+\node[font=\footnotesize\bfseries] at ({(#3-#2+#1)/2},0) {#6};
+\node[font=\footnotesize\bfseries] at ({(#1+#3+#2)/2},0) {#5};
+\node[font=\scriptsize] at (0,#1+0.3) {Mitigation};
+\node[font=\scriptsize] at (#3,#1+0.3) {Metric};
+\end{tikzpicture}}
+
+\title{Hallucination metrics and mitigation methods}
+\subtitle{A systematic mapping of 12,291 studies, following PRISMA 2020}
+\author{Pierre Dantas \\ {\scriptsize Postdoctoral researcher, pierre.dantas@ime.eb.br} \\[5pt]
+Ronaldo Ribeiro Goldschmidt \\ {\scriptsize Advisor, ronaldo.rgold@ime.eb.br}}
+\institute[IME e IPEAM]{Military Institute of Engineering (IME) \\ Army Research Institute in the Amazon (IPEAM)}
+\date{December 2026}
+\titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
+
+\begin{document}
+
+\begin{frame}[plain]\titlepage\end{frame}
+
+\begin{frame}{Outline}
+\tableofcontents
+\end{frame}
+
+\section{Motivation}
+\begin{frame}{The hallucination literature grew 45-fold in three years}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\begin{itemize}
+\item Mitigation papers report a gain on one metric, and the metrics disagree on what counts as hallucination.
+\item An answer can be faithful to the source and false about the world (Maynez et al., 2020).
+\item Existing reviews offer taxonomies. None reports a replicable search, a screening record, or a count of studies per category.
+\end{itemize}
+\column{0.45\textwidth}
+\begin{tikzpicture}
+\begin{axis}[ybar,height=5.2cm,width=\linewidth,symbolic x coords={2022,2023,2024,2025,2026*},xtick=data,
+  nodes near coords,every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,1000 sep={,},fixed,precision=0},ymin=0,ymax=7000,
+  ytick=\empty,axis y line=none,bar width=14pt,xticklabel style={font=\scriptsize},
+  title={\footnotesize Studies per year}]
+\addplot[fill=bar,draw=none] coordinates {(2022,82) (2023,484) (2024,1827) (2025,3685) (2026*,5884)};
+\end{axis}\end{tikzpicture}
+
+{\scriptsize * 2026 incomplete.}
+\end{columns}
+\begin{block}{The gap}
+Before testing whether a gain survives a change of metric, we need to count which metrics and methods the literature combines.
+\end{block}
+\end{frame}
+
+\begin{frame}{Five research questions}
+\begin{description}
+\item[RQ1] Which metrics measure hallucination, by what they measure and by level (token, claim, response)?
+\item[RQ2] Which mitigation families do the studies evaluate, on which tasks and model families?
+\item[RQ3] Which metric groups and mitigation families appear together in the same study?
+\item[RQ4] How do the counts vary by year and by source type?
+\item[RQ5] Which combinations serve each application, read by task and modality?
+\end{description}
+\vfill{\footnotesize Two registered questions, on metric validity and metric-dependent gains, were dropped when the design moved to abstracts (amendment 11).}
+\end{frame}
+
+\section{Methodology}
+\begin{frame}{PRISMA 2020: from protocol to synthesis}
+\centering
+{\hyphenpenalty=10000\exhyphenpenalty=10000 \begin{tikzpicture}[box/.style={draw=ink,rounded corners,fill=gray!12,minimum width=3.2cm,minimum height=1.2cm,align=center,font=\scriptsize,text width=3.0cm},>=stealth]
+\node[box] (a) at (0,0) {\textbf{1 Protocol}\\frozen in git, registered on OSF};
+\node[box] (b) at (3.6,0) {\textbf{2 Eligibility}\\six criteria, codes R1 to R7};
+\node[box] (c) at (7.2,0) {\textbf{3 Search}\\6 databases plus citation search};
+\node[box] (d) at (0,-2.2) {\textbf{4 Screening}\\Claude and human checks};
+\node[box] (e) at (3.6,-2.2) {\textbf{5 Classification}\\Gemma, 7 codebook fields};
+\node[box] (f) at (7.2,-2.2) {\textbf{6 Synthesis}\\counts and 3 sensitivity variants};
+\foreach \i/\j in {a/b,b/c,d/e,e/f} \draw[->] (\i) -- (\j);
+\draw[->] (c.south) -- ++(0,-0.5) -| (d.north);
+\end{tikzpicture}}
+\begin{itemize}
+\item Follows PRISMA 2020 and PRISMA-S, with the conventions of Petersen et al. and the guidelines of Kitchenham and Charters.
+\item Abstract-based design: no retrieval or full-text stage, no results extraction, and no risk-of-bias assessment.
+\item Each stage is recorded in a hash-chained ledger, with 22 entries approved by the first author.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Protocol, registration, and deviations}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{block}{Registered before any search}
+Protocol frozen in git and registered on OSF Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q). Fourteen amendments followed.
+\end{block}
+\begin{block}{Audit trail}
+Stages: freeze, search, screening, extraction, synthesis, and closure. Each stores the file hashes and the approver.
+\end{block}
+\column{0.5\textwidth}
+\textbf{Four amendments change what the paper can claim}
+\begin{itemize}
+\item \textbf{9 and 10:} the 1,480 exclusions without a human decision enter the map as inclusions.
+\item \textbf{11:} becomes a mapping over abstracts; removes two RQs and the risk of bias.
+\item \textbf{12:} classification starts without the kappa threshold.
+\item \textbf{14:} Gemma, not Claude, classifies the 30 full texts.
+\end{itemize}
+{\footnotesize The OSF record still describes the first design.}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Eligibility: six criteria, judged by title and abstract}
+\footnotesize
+\begin{tabular}{@{}clp{6.3cm}l@{}}\toprule
+  & Criterion & A record passes when & Code \\ \midrule
+1 & Object & it concerns text generated by a neural language model & R1 \\
+2 & Topic & hallucination, factual error, unfaithfulness, or unsupported output is the stated topic; citing the risk only as motivation is not enough & R2 \\
+3 & Contribution & it contributes or evaluates a hallucination metric, a mitigation method, or both & R3 \\
+4 & Evidence & it reports empirical evaluation on at least one dataset or benchmark & R4 \\
+5 & Date & it appeared from January 1, 2018 until the search date & R6 \\
+6 & Language & it is in English & R7 \\ \bottomrule
+\end{tabular}
+
+\normalsize\vspace{4pt}
+Peer-reviewed papers and preprints both qualify, and a preprint and its published version count as one study. Reviews, position papers, tutorials, editorials, and theses are excluded under code R5, and their reference lists were consulted. An abstract that left criterion 3 or 4 open stayed included.
+\end{frame}
+
+\begin{frame}{Search: six databases, one core string, citation search}
+\textbf{Scopus, Web of Science, IEEE Xplore, ACM DL, ACL Anthology, and arXiv}, on December 3 and 4, 2026, over title, abstract, and keywords since 2018. No registers, gray literature, or author contact.
+\vspace{10pt}
+\begin{columns}[T]
+\column{0.26\textwidth}
+\begin{block}{Block A: hallucination}\scriptsize hallucinat*, factual error*, factual consistency, factuality, unfaithful*, unsupported claim*, confabulat*\end{block}
+\column{0.08\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
+\column{0.22\textwidth}
+\begin{block}{Block B: models}\scriptsize language model*, LLM*, text generation, generative AI\end{block}
+\column{0.08\textwidth}\centering\vspace{0.9cm}{\scriptsize\textbf{AND}}
+\column{0.27\textwidth}
+\begin{block}{Block C: contribution}\scriptsize metric*, measure*, evaluat*, benchmark*, detect*, mitigat*, reduc*, retrieval-augmented, RAG, self-correct*, verif*, ground*, abstain, abstention, refus*, uncertainty\end{block}
+\end{columns}
+\vspace{2pt}
+Terms within a block are joined by OR. \textbf{Citation search:} backward and forward in OpenAlex, from four reviews (Ji et al., Huang et al., Alansari and Luqman, Li et al.), following Wohlin's snowballing logic.
+\end{frame}
+
+\begin{frame}{PRISMA 2020 flow: 55,740 records, 12,291 studies}
+\centering\scriptsize
+\begin{tikzpicture}[scale=0.8,transform shape,b/.style={draw=ink,minimum width=3.7cm,minimum height=0.8cm,align=center,fill=gray!10},d/.style={b,fill=ink,text=white},>=stealth]
+\node[b] (a1) at (0,0) {Database records\\35,430 (6 sources)};
+\node[b] (a2) at (4.5,0) {Citation records\\20,310 (OpenAlex)};
+\node[b] (a3) at (9,0) {Total identified: 55,740};
+\node[b] (b1) at (0,-1.35) {Duplicates 14,477\\Prefilter 2,455};
+\node[b] (b2) at (4.5,-1.35) {Duplicates 5,186\\Prefilter 13,598};
+\node[b] (b3) at (9,-1.35) {Removed: 19,663 duplicates\\and 16,053 by the prefilter};
+\node[b] (c1) at (0,-2.7) {Screened: 18,498\\Excluded: 6,052};
+\node[b] (c2) at (4.5,-2.7) {Screened: 1,526\\Excluded: 967};
+\node[b] (c3) at (9,-2.7) {Screened: 20,024\\Excluded: 7,019};
+\node[d] (d1) at (0,-4.0) {12,446 reports};
+\node[d] (d2) at (4.5,-4.0) {559 reports};
+\node[d] (d3) at (9,-4.0) {13,005 reports\\12,291 studies};
+\foreach \i/\j in {a1/b1,b1/c1,c1/d1,a2/b2,b2/c2,c2/d2} \draw[->] (\i) -- (\j);
+\end{tikzpicture}
+
+No retrieval or full-text stage. Exclusions by code: R2 3,284; R5 1,920; R3 1,153; R4 313; R1 295; R7 40; R6 14.
+\end{frame}
+
+\begin{frame}{Screening: Claude first, human checks after}
+\begin{columns}[T]
+\column{0.58\textwidth}
+\small
+\begin{itemize}
+\item \textbf{Scripted prefilter:} removed records with no term from block A and block B in the title, abstract, or keywords.
+\item \textbf{Claude} (\texttt{claude-sonnet-5-5}) screened the rest by title and abstract, in three strata: T (hallucination term in the title or keywords), Ab, and C (citations).
+\item \textbf{Human checks:} a random 5\% of each stratum, 10\% of Claude's uncertain records, and a pilot of 100 records.
+\item Claude's decision stands for 18,204 of the 20,024 records; the first author's decisions settle another 340.
+\end{itemize}
+\column{0.4\textwidth}
+\centering\footnotesize Agreement with the first author in the pilot (Cohen's kappa)
+
+\hbarchartp{First pilot,After prompt revision}{1.3}{3cm}{(0.496,First pilot) (0.659,After prompt revision)}{3}
+
+\scriptsize Landis and Koch scale: 0.496 is moderate, 0.659 is substantial.
+\end{columns}
+\end{frame}
+
+\begin{frame}{A failed check changed the design}
+\begin{columns}[T]
+\column{0.38\textwidth}
+\centering
+{\Huge\color{barhi}\textbf{25\%}}\\[2pt]
+\footnotesize of inclusions missed: 38 of 150 Claude exclusions in the Ab stratum (95\% Wilson interval: 19\% to 33\%)\\[8pt]
+{\Huge\color{ink}\textbf{5\%}}\\[2pt]
+\footnotesize threshold set beforehand
+\column{0.6\textwidth}
+\textbf{Response (amendments 9 and 10)}
+\begin{enumerate}
+\item Of the 1,691 exclusions in batches 89 to 134, the author could check 150.
+\item The 1,480 exclusions without a human decision entered the map as inclusions.
+\item Gemma 4 26B screened them: 468 inclusions and 1,012 exclusions. The main map keeps all 1,480.
+\item A sensitivity variant drops them; proportions shift by less than 3 points.
+\end{enumerate}
+\end{columns}
+\vfill{\footnotesize Admitting unchecked exclusions as inclusions lowers the risk of losing studies and raises the risk of including off-topic studies.}
+\end{frame}
+
+\begin{frame}{Classification: Gemma 4 26B, seven fields, closed lists}
+\begin{columns}[T]
+\column{0.52\textwidth}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ll@{}}\toprule
+Field & Values \\ \midrule
+Contribution type & metric, mitigation, both \\
+Metric group & 5 groups \\
+Evaluation level & token, claim, response \\
+Mitigation family & 4 families \\
+Task type & summarization, QA, dialogue, \ldots \\
+Model family & GPT, Llama, Qwen, \ldots \\
+Modality & text only, multimodal \\ \bottomrule
+\end{tabular}
+\column{0.44\textwidth}
+\footnotesize
+\begin{itemize}
+\item Input: title and abstract. Every field admits ``not reported'' and ``uncertain''.
+\item A multi-valued field gives the study every value that fits.
+\item Run in LM Studio, without reasoning mode: about 27 million input tokens, repeatable on a laptop.
+\item Invalid responses were retried at three temperatures; 36 of 13,005 reports remain unclassified.
+\item Reports become studies by script; each study counts once per value.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Reliability}
+\begin{frame}{Agreement: three of seven fields fall below the 0.60 threshold}
+\begin{columns}[T]
+\column{0.58\textwidth}
+\hbarchartp{Modality,Model family,Mitigation family,Task type,Contribution type,Metric group,Evaluation level}{1.6}{6cm}{(0.875,Modality) (0.848,Model family) (0.731,Mitigation family) (0.722,Task type) (0.535,Contribution type) (0.316,Metric group) (0.299,Evaluation level)}{3}
+\column{0.4\textwidth}
+\begin{block}{Reference}
+DeepSeek drafted labels for 100 records. The first author confirmed 93 unchanged, edited 5, and labeled 2 by hand.
+\end{block}
+\begin{block}{Reading}
+\footnotesize Three fields below 0.60 (contribution, metric group, evaluation level) are reported as not validated. Confirming a draft is easier than labeling from scratch, so agreement probably exceeds that of an independent label.
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Full text: 28 of 30 reports differ from the abstract level}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\hbarchart{Model family,Evaluation level,Metric group,Mitigation family,Task type,Contribution type,Modality}{34}{5.4cm}{(24,Model family) (22,Evaluation level) (16,Metric group) (13,Mitigation family) (12,Task type) (7,Contribution type) (1,Modality)}
+\column{0.43\textwidth}
+\small
+\begin{itemize}
+\item 30 reports drawn from arXiv and ACL Anthology records (seed 20261211), classified by Gemma on the full text with the same codebook.
+\item Model family: the abstract names no model in 21 reports where the full text does.
+\item Both levels come from Gemma and neither has human verification; the test does not say which level is right.
+\item We read the map as a map of abstracts.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Results}
+\begin{frame}{Mitigation outnumbers metrics three to one}
+\centering
+\begin{columns}[T]
+\column{0.5\textwidth}\centering
+{\footnotesize\textbf{All classified studies}}
+
+\venn{1.45}{1.06}{1.5}{6,511}{2,067}{2,884}
+\column{0.5\textwidth}\centering
+{\footnotesize\textbf{Stratum T only}}
+
+\venn{1.25}{1.19}{1.5}{1,161}{954}{1,078}
+\end{columns}
+\vspace{2pt}
+\begin{itemize}
+\item Across the map, 53\% of studies are mitigation only, 24\% combine both, and 17\% are metric only; the ratio is about 3:1.
+\item In stratum T (3,215 studies with a hallucination term in the title or keywords), the ratio falls to \textbf{1.2:1}. Most of the mitigation majority comes from studies where hallucination is a secondary topic.
+\end{itemize}
+{\scriptsize Circles are proportional to the totals within each diagram. 800 ``not reported'' or ``uncertain'' studies are left out. Contribution type is below the agreement threshold.}
+\end{frame}
+
+\begin{frame}{RQ1: factuality metrics appear most}
+\begin{columns}[T]
+\column{0.58\textwidth}
+\hbarchart{Factuality,Faithfulness,Other,Uncertainty,Not reported,Informativeness}{8800}{5.2cm}{(5875,Factuality) (3692,Faithfulness) (2720,Other) (1190,Uncertainty) (727,Not reported) (666,Informativeness)}
+\column{0.4\textwidth}
+\begin{block}{Upper bound}
+In the calibration sample, the reference marked 45 of 100 records as having no metric; Gemma marked 9 of 99.
+\end{block}
+\begin{block}{No ranking}
+The metric group is below the threshold. A study with several values counts once in each, and the bars do not sum to 12,262.
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{RQ2: retrieval leads; 70\% of abstracts name no model}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\centering\footnotesize\textbf{Mitigation family}
+
+\hbarchart{Retrieval and grounding,Training and decoding,Verification and correction,Other,Not reported,Abstention and refusal}{10500}{5cm}{(4871,Retrieval and grounding) (3553,Training and decoding) (3269,Verification and correction) (1661,Other) (2560,Not reported) (405,Abstention and refusal)}
+\column{0.5\textwidth}
+\centering\footnotesize\textbf{Task and model family (named)}
+
+\hbarchart{Question answering,Summarization,Dialogue,GPT,Llama,Qwen}{5200}{5cm}{(3040,Question answering) (735,Summarization) (676,Dialogue) (1746,GPT) (808,Llama) (671,Qwen)}
+\end{columns}
+{\scriptsize 8,539 studies (70\%) name no model; 23\% are multimodal.}
+\end{frame}
+
+\begin{frame}{RQ3: retrieval with factuality metrics is the densest cell}
+\scriptsize\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrr}\toprule
+Mitigation family & Factuality & Faithfulness & Informat. & Uncertainty & Other & Not rep. \\ \midrule
+Retrieval and grounding & \cellcolor{gray!60}3,368 & \cellcolor{gray!30}1,525 & 348 & 309 & 463 & 147 \\
+Verification and correction & \cellcolor{gray!35}1,666 & \cellcolor{gray!20}1,037 & 138 & 327 & 817 & 66 \\
+Training and decoding & \cellcolor{gray!30}1,457 & \cellcolor{gray!25}1,305 & 151 & 379 & 779 & 103 \\
+Abstention and refusal & 179 & 111 & 15 & \cellcolor{gray!30}306 & 22 & 2 \\
+Other & 534 & 297 & 97 & 125 & 756 & 90 \\
+Not reported & 1,056 & 695 & 139 & 344 & 538 & 407 \\ \bottomrule
+\end{tabular}
+\normalsize\vspace{8pt}\raggedright
+\begin{itemize}
+\item Abstention and refusal is the only family where one group dominates the row: 306 of 405 name an uncertainty or abstention metric.
+\item The 2,560 studies with no mitigation family include 1,056 with a factuality metric, the metric-only side of the map.
+\item A metric that checks the output against the same passages the method retrieved deserves a circularity check. The map shows the pairing is common, not that it is circular.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{RQ4: annual counts rise every year, at decreasing rates}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\begin{tikzpicture}
+\begin{axis}[ybar,height=5.5cm,width=\linewidth,symbolic x coords={2018,2019,2020,2021,2022,2023,2024,2025,2026*},xtick=data,
+  nodes near coords,every node near coord/.append style={font=\tiny},ymin=0,ymax=7000,ytick=\empty,axis y line=none,
+  bar width=9pt,xticklabel style={font=\tiny}]
+\addplot[fill=bar,draw=none] coordinates {(2018,2) (2019,10) (2020,35) (2021,40) (2022,82) (2023,484) (2024,1827) (2025,3685) (2026*,5884)};
+\end{axis}\end{tikzpicture}
+
+{\scriptsize * 2026 incomplete; 213 records from 2027 are early access. Preprints: 26\% of studies.}
+\column{0.43\textwidth}
+\footnotesize
+\begin{itemize}
+\item Growth: +490\% in 2023, +277\% in 2024, +102\% in 2025.
+\item 256\% per year from 2022 to 2025 (176\% per year from 2023 to 2025, since the 2022 base has 82 studies).
+\item Retrieval and grounding rises from \textbf{17\%} (169 studies before 2023) to \textbf{40\%} (12,093 after).
+\item Training and decoding falls from 41\% to 29\%.
+\item No heterogeneity test.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Sensitivity: the conclusions hold in all three variants}
+\small\centering
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrrrr}\toprule
+Variant & Studies & Mitigation only & Metric only & Both \\ \midrule
+All & 12,262 & 6,511 & 2,067 & 2,884 \\
+Without the 1,480 & 10,798 & 5,953 & 1,813 & 2,802 \\
+Without uncertain & 11,982 & 6,511 & 2,067 & 2,884 \\
+Stratum T only & 3,215 & 1,161 & 954 & 1,078 \\ \bottomrule
+\end{tabular}
+\normalsize\vspace{10pt}\raggedright
+\begin{itemize}
+\item Without the 1,480 records, contribution proportions shift by less than three points and mitigation-family proportions by about three points at most.
+\item Retrieval and grounding falls from 40\% of studies overall to 23\% in stratum T (750 of 3,215).
+\item In stratum T, the metric-to-mitigation ratio approaches parity: this is the main sensitivity finding.
+\end{itemize}
+\end{frame}
+
+\section{Discussion}
+\begin{frame}{What the map shows and how to read it}
+\begin{columns}[T]
+\column{0.32\textwidth}
+\begin{block}{Mitigation dominates}
+\scriptsize Studies with hallucination as one component report mitigation with an existing metric; work centered on it measures more. We prefer the second reading and did not test it.
+\end{block}
+\column{0.32\textwidth}
+\begin{block}{Retrieval on the rise}
+\scriptsize From 17\% to 40\% of studies after 2022, alongside the spread of RAG. It also reflects what abstracts mention.
+\end{block}
+\column{0.32\textwidth}
+\begin{block}{Weak spots}
+\scriptsize 405 abstention and refusal studies against 4,871 on retrieval and grounding; 8,539 abstracts with no model named.
+\end{block}
+\end{columns}
+\vspace{4pt}\textbf{Open problems}
+\footnotesize
+\begin{itemize}
+\item Extracting each mitigation study's metric validly requires full texts; about 7,700 reports are behind a paywall or lack a DOI.
+\item The map counts uses and gathers no evidence that a metric tracks what people call hallucination.
+\item Multimodal hallucination needs its own metric map.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Figure 6: decision tree (1/2), measuring hallucination}
+\centering
+{\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[scale=0.9,transform shape]
+\node[root] (r) at (0,-2.4) {What do you need to decide?};
+\node[goal] (m) at (2.0,-2.4) {Measure hallucination};
+\node[ask] (q1) at (4.7,-0.8) {Does the model receive a source?};
+\node[ask] (q2) at (4.7,-3.2) {Are the outputs long?};
+\node[ask] (q3) at (4.7,-4.8) {Must the system say it does not know?};
+\node[met] (l1) at (8.9,0) {\textbf{Faithfulness metric.} Scores against the given source: summarization, RAG, data-to-text, image input (3,692 studies)};
+\node[met] (l2) at (8.9,-1.6) {\textbf{Factuality metric.} Scores against world knowledge or an external source: open-domain question answering (5,875 studies)};
+\node[met] (l3) at (8.9,-3.2) {\textbf{Claim-level scoring.} Splits the answer into claims and checks each one (5,625 studies)};
+\node[met] (l4) at (8.9,-4.8) {\textbf{Uncertainty and abstention metric.} Calibration, abstention rate, refusal rate (1,190 studies)};
+\edge{r}{m}{}
+\edge{m}{q1}{}\edge{m}{q2}{}\edge{m}{q3}{}
+\edge{q1}{l1}{yes}\edge{q1}{l2}{no}
+\edge{q2}{l3}{yes}\edge{q3}{l4}{yes}
+\end{tikzpicture}}
+
+\vfill{\scriptsize Gray leaves are metric types. The questions in a branch are not exclusive: a study can follow several and combine the leaves. The metric groups are below the agreement threshold.}
+\end{frame}
+
+\begin{frame}{Figure 6: decision tree (2/2), reducing hallucination}
+\centering
+{\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[scale=0.9,transform shape]
+\node[root] (r) at (0,-2.4) {What do you need to decide?};
+\node[goal] (d) at (2.0,-2.4) {Reduce hallucination};
+\node[ask] (q4) at (4.7,0) {Can the system retrieve reliable evidence?};
+\node[ask] (q5) at (4.7,-1.6) {Can a rule, a solver, or a second model check the output?};
+\node[ask] (q6) at (4.7,-3.2) {Do you control the weights or the decoding?};
+\node[ask] (q7) at (4.7,-4.8) {Is a wrong answer worse than no answer?};
+\node[mit] (l5) at (8.9,0) {\textbf{Retrieval and grounding.} Densest in question answering (59\%) and dialogue (56\%); 4,871 studies};
+\node[mit] (l6) at (8.9,-1.6) {\textbf{Verification and correction.} Largest share among the named tasks in data-to-text (31\%); 3,269 studies};
+\node[mit] (l7) at (8.9,-3.2) {\textbf{Training and decoding.} Leads in data-to-text (41\%) and open-ended generation (36\%); 3,553 studies};
+\node[mit] (l8) at (8.9,-4.8) {\textbf{Abstention and refusal.} Pairs with an uncertainty metric; 405 studies, 7\% of question answering};
+\edge{r}{d}{}
+\edge{d}{q4}{}\edge{d}{q5}{}\edge{d}{q6}{}\edge{d}{q7}{}
+\edge{q4}{l5}{yes}\edge{q5}{l6}{yes}\edge{q6}{l7}{yes}\edge{q7}{l8}{yes}
+\end{tikzpicture}}
+
+\vfill{\scriptsize White leaves are mitigation families. The tree shows where the evidence is dense, not which choice performs best. Counts and per-task shares come from the map.}
+\end{frame}
+
+\begin{frame}{Threats to validity}
+\footnotesize
+\begin{columns}[T]
+\column{0.5\textwidth}
+\begin{block}{Construct}
+Counts come from abstracts that mention a value. The full-text check changed at least one field in 28 of 30 reports.
+\end{block}
+\begin{block}{Internal: screening}
+Claude screened 18,204 records alone; one stratum showed a 25\% loss. Gemma's exclusions over 1,480 records have no human verification.
+\end{block}
+\begin{block}{Reference quality}
+The reference is an AI draft accepted by a person in 93 of 100 cases; agreement tends to be optimistic.
+\end{block}
+\column{0.5\textwidth}
+\begin{block}{External}
+Six sources, English only, December 3 and 4, 2026. Text generation only; image generation excluded.
+\end{block}
+\begin{block}{Conclusion}
+Counts and proportions, without tests. The earlier period has 169 studies.
+\end{block}
+\begin{block}{Reproducibility}
+Scripts regenerate every count from frozen files. Rerunning the classifier may give different labels.
+\end{block}
+\end{columns}
+\end{frame}
+
+\section{Conclusion}
+\begin{frame}{Conclusion}
+\begin{columns}[T]
+\column{0.32\textwidth}\centering{\Huge\textbf{12,291}}\\\footnotesize studies mapped from 55,740 records, with 7 fields each
+\column{0.32\textwidth}\centering{\Huge\textbf{3 : 1}}\\\footnotesize mitigation to metric overall; 1.2:1 where hallucination is the topic
+\column{0.32\textwidth}\centering{\Huge\textbf{3 de 7}}\\\footnotesize fields below the agreement threshold; the map describes abstracts
+\end{columns}
+\vspace{8pt}
+\begin{block}{Next steps}
+\begin{itemize}
+\item A human-labeled sample of full texts, to test which fields the abstract level gets right.
+\item Pair analysis: which metric each mitigation study reports.
+\item Submission to ACM Computing Surveys; code, codebook, prompts, and decisions in the public repository.
+\end{itemize}
+\end{block}
+\end{frame}
+
+\section{Comparison with the group's study}
+\begin{frame}{Group study: what differs (1/3)}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\centering
+\begin{tabular}{@{}p{1.5cm}p{3.8cm}p{4.2cm}@{}}\toprule
+ & \textbf{This mapping} & \textbf{Group study} \\\midrule
+Evidence & primary studies & SLRs and surveys (secondary literature) \\
+Topic & hallucination: metrics and mitigation & technical reliability: hallucination, inconsistency, robustness, calibration, reasoning \\
+Questions & 5 RQs (trends, types, RQ3 to RQ5) & RQE1 detect, RQE2 evaluate, RQE3 mitigate \\
+Search & 55,740 records & 7,503 records in ACM, IEEE, Scopus, and WoS \\
+Selection & PRISMA 2020; LLM screening, $\kappa$ against humans & scoring by keywords, year, and pages; cutoff at 75 points \\
+Corpus & 12,291 studies (12,262 classified) & 122 selected, 103 read; 19 high-relevance SLRs and 18 supporting papers \\
+Product & map with counts per field & taxonomy P, D, A, M with 5 facets \\
+Validation & $\kappa$ per field; 28 of 30 reports differ at full text & blind rereading of the v1 classes; v2 in progress \\
+\bottomrule\end{tabular}
+\end{frame}
+
+\begin{frame}{Group study: overlaps and joint use (2/3)}
+\footnotesize
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{block}{Overlaps}
+\scriptsize
+\begin{itemize}
+\item Same object: LLMs, with hallucination as the central problem (P1).
+\item Same split: measure (D, A) and reduce (M).
+\item Search with blocks LLM AND verbs AND reliability.
+\item Reading by LLM, with human checking.
+\end{itemize}
+\end{block}
+\begin{block}{Gaps}
+\scriptsize
+\begin{itemize}
+\item We do not cover robustness, calibration, and reasoning.
+\item The group does not count primary studies.
+\end{itemize}
+\end{block}
+\column{0.48\textwidth}
+\begin{block}{Joint use}
+\scriptsize
+\begin{itemize}
+\item Use classes M1 to M7 and D1 to D7 as a labeling scheme over the 12,262 studies.
+\item Test the group's claims with our counts, such as RAG being the most studied strategy (18 of 44 in [019]).
+\item Compare our decision tree with the D and A axes of the taxonomy.
+\item Align the searches before merging the corpora.
+\end{itemize}
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Proposal: two papers and a third joint work (3/3)}
+\footnotesize
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{block}{Paper 1: mapping}
+\scriptsize
+Primary studies on hallucination metrics and mitigation. PRISMA 2020 method, 12,291 studies. Cites the group's study as related work.
+\end{block}
+\begin{block}{Paper 2: taxonomy}
+\scriptsize
+Classes of reliability detection, evaluation, and mitigation drawn from SLRs. Cites the mapping as complementary primary evidence.
+\end{block}
+\column{0.48\textwidth}
+\begin{block}{Work 3: merger}
+\scriptsize
+Label the 12,262 studies with the taxonomy's D and M classes and test its claims with the map's counts. Joint paper, after the first two.
+\end{block}
+\begin{block}{Why keep them separate}
+\scriptsize
+\begin{itemize}
+\item Primary and secondary evidence.
+\item Hallucination scope and reliability scope.
+\item Selection with $\kappa$ and selection by scoring.
+\item Manuscript 1 already in CSUR format; taxonomy at v2.
+\end{itemize}
+\end{block}
+\end{columns}
+\vspace{4pt}
+\begin{block}{Cross-reference}
+\scriptsize
+Each paper states the difference in evidence and scope, to avoid a duplication reading.
+\end{block}
+\end{frame}
+
+\end{document}
