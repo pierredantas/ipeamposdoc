@@ -312,6 +312,30 @@ O DeepSeek redigiu os rótulos e Pierre aceitou 93 de 100. Não é um juiz indep
 \note{Os três campos abaixo de 0,60 são contribuição, grupo de métrica e nível de avaliação. Confirmar um rascunho é mais fácil do que rotular do zero, então a concordância provavelmente supera a de um rótulo independente. O primeiro autor editou 5 e rotulou 2 à mão.}
 \end{frame}
 
+\begin{frame}{Exemplo: um registro, dois conjuntos de rótulos}
+\begin{block}{\footnotesize Detecting Hallucinations in Large Language Models via Internal Attention Divergence Signals}\scriptsize
+``We propose a lightweight and single-pass uncertainty quantification method for detecting hallucinations in Large Language Models. [\ldots] attention divergence is highly predictive of answer correctness [\ldots]''
+\end{block}
+\vspace{2pt}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lllc@{}}\toprule
+Campo & Referência & Gemma & \\ \midrule
+Tipo de contribuição & métrica & métrica & \checkmark \\
+Grupo de métrica & incerteza e abstenção & incerteza e abstenção & \checkmark \\
+Nível de avaliação & token & token & \checkmark \\
+Família de mitigação & não informada & não informada & \checkmark \\
+Tipo de tarefa & \textbf{perguntas e respostas} & \textbf{não informado} & \textbf{$\times$} \\
+Família de modelo & não informada & não informada & \checkmark \\
+Modalidade & só texto & só texto & \checkmark \\ \bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\small Concorda em 6 de 7 campos. O resumo cita ``task types'' sem nomear a tarefa, e a referência escolheu perguntas e respostas.
+\note{Registro Q4-03304 da amostra de calibração. A coluna Referência é o rótulo confirmado por Pierre a partir do rascunho do DeepSeek; a coluna Gemma vem do arquivo classification.csv da classificação final. O kappa por campo do slide anterior é calculado sobre 100 registros como este, campo a campo. Escolhi um exemplo com uma discordância para mostrar o que conta como erro; a maioria dos campos concorda em registros simples assim.}
+\end{frame}
+
 \begin{frame}{Texto completo: 28 de 30 relatos mudam}
 \begin{columns}[T]
 \column{0.55\textwidth}
