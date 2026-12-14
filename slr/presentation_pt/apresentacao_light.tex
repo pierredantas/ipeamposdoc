@@ -532,47 +532,56 @@ O método recupera trechos e a métrica confere a resposta contra os mesmos trec
 \end{frame}
 
 \section{Comparação com o estudo do grupo}
-\begin{frame}{Estudo do grupo: o que difere}
-\footnotesize
-\setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.2}
+\begin{frame}{Estudo do grupo: o que difere (1/2)}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
 \centering
-\begin{tabular}{@{}p{1.6cm}p{3.6cm}p{4.2cm}@{}}\toprule
- & \textbf{Este mapeamento} & \textbf{Grupo} \\\midrule
-Evidência & estudos primários & RSLs e \emph{surveys} \\
-Tema & alucinação & confiabilidade técnica \\
-Busca & 55.740 registros & 7.503 registros \\
-Seleção & PRISMA, triagem com LLM e $\kappa$ & pontuação, corte em 75 \\
-Corpus & 12.291 estudos & 122 selecionados, 103 lidos \\
-Produto & mapa de contagens & taxonomia P, D, A, M \\
+\begin{tabular}{@{}p{1.5cm}p{3.8cm}p{4.2cm}@{}}\toprule
+ & \textbf{Este mapeamento} & \textbf{Estudo do grupo} \\\midrule
+Evidência & estudos primários & RSLs e \emph{surveys} (literatura secundária) \\
+Tema & alucinação: métricas e mitigação & confiabilidade técnica: alucinação, inconsistência, robustez, calibração, raciocínio \\
+Questões & 5 QPs (tendências, tipos, QP3 a QP5) & QPE1 detectar, QPE2 avaliar, QPE3 mitigar \\
+Busca & 55.740 registros & 7.503 registros em ACM, IEEE, Scopus e WoS \\
+Seleção & PRISMA 2020; triagem com LLM, $\kappa$ contra humanos & pontuação por palavras-chave, ano e páginas; corte em 75 pontos \\
+Corpus & 12.291 estudos (12.262 classificados) & 122 selecionados, 103 lidos; 19 RSLs de alta relevância e 18 artigos de apoio \\
+Produto & mapa com contagens por campo & taxonomia P, D, A, M com 5 facetas \\
+Validação & $\kappa$ por campo; 28 de 30 relatórios divergem no texto completo & releitura às cegas das classes da v1; v2 em andamento \\
 \bottomrule\end{tabular}
-
-\vspace{6pt}
-\begin{block}{Taxonomia vs. mapa}\scriptsize
-\textbf{Taxonomia:} define as categorias do campo e como elas se relacionam, como uma árvore de classes. A do grupo usa quatro eixos, \textbf{P} problema, \textbf{D} detecção, \textbf{A} avaliação e \textbf{M} mitigação, com classes numeradas (D1 a D7, M1 a M7).\\
-\textbf{Mapa (nosso):} conta quantos estudos caem em cada categoria. A taxonomia diz \emph{quais} categorias existem; o mapa diz \emph{quantos} estudos há em cada.
-\end{block}
-\note{Usar os números da v1 do grupo. A v2 diverge (104 artigos lidos) e o documento principal da v2 não foi lido. Questões do grupo: QPE1 detectar, QPE2 avaliar, QPE3 mitigar. Lacunas: nós não cobrimos robustez, calibração e raciocínio; o grupo não conta estudos primários. Checar se as bases de busca coincidem antes de unir os corpora.}
 \end{frame}
 
-\begin{frame}{Proposta: dois artigos e um terceiro trabalho}
+\begin{frame}{Proposta: dois artigos e um terceiro trabalho (2/2)}
+\footnotesize
 \begin{columns}[T]
 \column{0.48\textwidth}
 \begin{block}{Artigo 1: mapeamento}
-\small Estudos primários, 12.291 estudos. Cita o grupo como trabalho relacionado.
+\scriptsize
+Estudos primários sobre métricas e mitigação de alucinação. Método PRISMA 2020, 12.291 estudos. Cita o estudo do grupo como trabalho relacionado.
 \end{block}
 \begin{block}{Artigo 2: taxonomia}
-\small A partir de RSLs. Cita o mapeamento como evidência primária.
+\scriptsize
+Classes de detecção, avaliação e mitigação de confiabilidade a partir de RSLs. Cita o mapeamento como evidência primária complementar.
 \end{block}
 \column{0.48\textwidth}
 \begin{block}{Trabalho 3: junção}
-\small Rotular os 12.262 estudos com as classes D e M e testar as afirmações da taxonomia.
+\scriptsize
+Rotular os 12.262 estudos com as classes D e M da taxonomia e testar suas afirmações com as contagens do mapa. Artigo conjunto, depois dos dois primeiros.
 \end{block}
 \begin{block}{Por que separar}
-\small Primário vs. secundário; alucinação vs. confiabilidade; $\kappa$ vs. pontuação
+\scriptsize
+\begin{itemize}
+\item Evidência primária e secundária.
+\item Escopo de alucinação e de confiabilidade.
+\item Seleção com $\kappa$ e seleção por pontuação.
+\item Manuscrito 1 já no formato do CSUR; taxonomia na v2.
+\end{itemize}
 \end{block}
 \end{columns}
-\note{Terminar com a pergunta ao grupo: topam as citações cruzadas? Exemplo de afirmação a testar: o RAG como estratégia mais estudada (18 de 44 em [019]). O manuscrito 1 já está no formato do CSUR; a taxonomia está na v2.}
+\vspace{4pt}
+\begin{block}{Referência cruzada}
+\scriptsize
+Cada artigo declara a diferença de evidência e de escopo, para evitar a leitura de duplicação.
+\end{block}
 \end{frame}
 
 \begin{frame}{Para discutir: ameaças à validade e melhorias}
