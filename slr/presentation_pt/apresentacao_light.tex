@@ -6,6 +6,8 @@
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \usepackage{colortbl}
 \usepackage{tikz}
 \usetikzlibrary{calc}
@@ -355,14 +357,21 @@ Estudos com termo de alucinação no \textbf{título} ou nas palavras-chave (3.2
 
 \begin{frame}{QP1: métricas de factualidade lideram}
 \begin{columns}[T]
-\column{0.6\textwidth}
-\hbarchart{Factualidade,Fidelidade,Outras,Incerteza e abstenção,Não informado,Informatividade}{8800}{5.2cm}{(5875,Factualidade) (3692,Fidelidade) (2720,Outras) (1190,Incerteza e abstenção) (727,Não informado) (666,Informatividade)}
 \column{0.38\textwidth}
-\vspace{1cm}\large
-\begin{itemize}
-\item Sem ranking: campo abaixo do limiar
-\item Estudo conta em cada valor
-\end{itemize}
+\hbarchart{Factualidade,Fidelidade,Outras,Incerteza e abstenção,Não informado,Informatividade}{9500}{5.2cm}{(5875,Factualidade) (3692,Fidelidade) (2720,Outras) (1190,Incerteza e abstenção) (727,Não informado) (666,Informatividade)}
+{\scriptsize Sem ranking: o campo está abaixo do limiar. Um estudo conta em cada valor.}
+\column{0.6\textwidth}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}L{1.15cm}L{2.2cm}L{2.2cm}@{}}\toprule
+ & \textbf{Factualidade}\newline\emph{(factuality)} & \textbf{Fidelidade}\newline\emph{(faithfulness)} \\ \midrule
+\textbf{Referência} & conhecimento do mundo ou base de dados externa & contexto imediato: \emph{prompt}, documento, RAG \\ \midrule
+\textbf{Pergunta} & \emph{``Isso é verdade na realidade?''} & \emph{``Isso está escrito no texto base?''} \\ \midrule
+\textbf{Tipo de erro} & inventar fatos & extrapolar ou contradizer a fonte \\ \midrule
+\textbf{Uso} & \emph{chatbots} abertos, perguntas e respostas (QA) & sistemas RAG, resumo, extração de dados \\ \midrule
+\textbf{Estudos} & 5.875 & 3.692 \\ \bottomrule
+\end{tabular}
 \end{columns}
 \note{As barras não somam 12.262 porque um estudo com vários valores conta uma vez em cada. Limite superior: na calibração, a referência marcou 45 de 100 registros sem métrica; o Gemma marcou 9 de 99.}
 \end{frame}
