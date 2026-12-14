@@ -88,27 +88,30 @@ Ronaldo Ribeiro Goldschmidt \\ {\scriptsize Orientador, ronaldo.rgold@ime.eb.br}
 \end{frame}
 
 \section{Motivação}
-\begin{frame}{Alucinação: 45 vezes mais estudos em três anos}
+\begin{frame}{Alucinação virou tema central, mas cada estudo mede do seu jeito}
 \begin{columns}[T]
 \column{0.5\textwidth}
-\vspace{0.6cm}
-\begin{itemize}\Large
-\item Cada artigo usa sua métrica
-\item Fiel à fonte $\neq$ verdadeiro
-\item Sem contagem replicável
-\end{itemize}
+\begin{block}{O que é alucinação}\small
+Texto fluente do modelo, mas falso ou sem apoio na fonte
+\end{block}
+\vspace{4pt}
+\begin{enumerate}\large
+\item Em 3 anos: de 82 para 3.685 estudos por ano
+\item Cada estudo escolhe sua métrica, e as métricas discordam
+\item Ninguém contou quais métricas e métodos aparecem
+\end{enumerate}
 \column{0.5\textwidth}
 \begin{tikzpicture}
 \begin{axis}[ybar,height=5.2cm,width=\linewidth,symbolic x coords={2022,2023,2024,2025,2026*},xtick=data,
   nodes near coords,every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,use comma,1000 sep={.},fixed,precision=0},ymin=0,ymax=7000,
   ytick=\empty,axis y line=none,bar width=14pt,xticklabel style={font=\scriptsize},
-  title={\footnotesize Estudos por ano}]
+  title={\footnotesize Estudos por ano (45 vezes mais de 2022 a 2025)}]
 \addplot[fill=bar,draw=none] coordinates {(2022,82) (2023,484) (2024,1827) (2025,3685) (2026*,5884)};
 \end{axis}\end{tikzpicture}
 
 {\scriptsize * 2026 incompleto.}
 \end{columns}
-\note{Ganho em uma métrica pode sumir em outra. Exemplo: Maynez et al., 2020, uma resposta fiel à fonte e falsa sobre o mundo. As revisões existentes dão taxonomias, sem busca replicável nem contagem por categoria.}
+\note{Ordem da fala: o campo cresceu, cada artigo mede de um jeito, e por isso falta um mapa. Ganho em uma métrica pode sumir em outra. Exemplo de discordância: uma resposta fiel à fonte pode ser falsa sobre o mundo (Maynez et al., 2020). As revisões existentes dão taxonomias, sem busca replicável nem contagem por categoria.}
 \end{frame}
 
 \begin{frame}{A lacuna}
@@ -146,9 +149,12 @@ Ronaldo Ribeiro Goldschmidt \\ {\scriptsize Orientador, ronaldo.rgold@ime.eb.br}
 \draw[->] (c.south) -- ++(0,-0.5) -| (d.north);
 \end{tikzpicture}}
 
-\vspace{6pt}
-\large Só resumos \quad$\cdot$\quad livro-razão com \emph{hash}
-\note{Seguimos PRISMA 2020 e PRISMA-S, com Petersen et al. e Kitchenham e Charters. Sem texto completo, sem extração de resultados e sem risco de viés. O livro-razão tem 22 entradas aprovadas pelo primeiro autor.}
+\vspace{4pt}
+\begin{block}{Livro-razão (\emph{ledger}) com \emph{hash}}\small
+Registro das decisões, em ordem. Cada entrada guarda o \emph{hash} (impressão digital) da anterior: alterar algo antigo quebra a cadeia, então a auditoria vê.
+\end{block}
+{\small Só resumos: sem texto completo}
+\note{Seguimos PRISMA 2020 e PRISMA-S, com Petersen et al. e Kitchenham e Charters. Sem texto completo, sem extração de resultados e sem risco de viés. Se perguntarem: é um \emph{log} à prova de adulteração, parecido com um \emph{blockchain} simples, mas em arquivo no git. O livro-razão tem 22 entradas aprovadas pelo primeiro autor.}
 \end{frame}
 
 \begin{frame}{Protocolo e desvios}
@@ -168,42 +174,45 @@ Git e OSF\\3 dez 2026\\14 emendas depois
 \end{itemize}
 {\footnotesize O OSF ainda descreve o primeiro desenho.}
 \end{columns}
-\note{Dizer com franqueza que o registro no OSF não reflete as emendas 11 a 14, e que o repositório guarda o histórico. DOI do registro: 10.17605/OSF.IO/UFP6Q. Cada etapa guarda o hash dos arquivos e o aprovador.}
+\note{Contexto das emendas 9 e 10: o Claude excluiu registros demais no estrato Ab. Em 150 exclusões verificadas à mão, 38 eram inclusões (25\%, intervalo de Wilson 19\% a 33\%), contra um limiar de 5\%. Por isso as 1.480 exclusões sem verificação humana entraram no mapa como inclusões, e uma variante de sensibilidade as descarta. Dizer com franqueza que o registro no OSF não reflete as emendas 11 a 14, e que o repositório guarda o histórico. DOI do registro: 10.17605/OSF.IO/UFP6Q. Cada etapa guarda o hash dos arquivos e o aprovador.}
 \end{frame}
 
 \begin{frame}{Elegibilidade: seis critérios}
 \large
 \begin{tabular}{@{}cl@{}}
-1 & Texto de modelo de linguagem neural \\
+1 & Texto gerado por LLM (GPT, Llama, \ldots) \\
 2 & Alucinação é o tema declarado \\
-3 & Métrica, mitigação ou ambos \\
-4 & Avaliação empírica \\
-5 & Desde 1º jan 2018 \\
-6 & Inglês \\
+3 & Propõe ou avalia métrica ou mitigação \\
+4 & Tem experimento em \emph{benchmark} \\
+5 & Publicado desde 1º jan 2018 \\
+6 & Em inglês \\
 \end{tabular}
 
-\vspace{10pt}
-\normalsize Revisões e artigos de posição saem; \emph{preprint} e versão publicada contam uma vez.
-\note{Julgamento por título e resumo. Citar o risco só como motivação não basta no critério 2. Em dúvida sobre os critérios 3 e 4, o registro ficou incluído. Revisões saem pelo código R5, mas suas referências foram consultadas.}
+\vspace{8pt}
+\begin{block}{Ficam de fora}\small
+Revisões, tutoriais, editoriais e \textbf{artigos de posição} (defendem uma opinião ou agenda, sem experimento)
+\end{block}
+\note{Julgamento por título e resumo. Critério 1: o texto precisa ser produzido por um modelo de linguagem neural, ou seja, uma rede neural treinada para prever texto, como GPT e Llama; sistemas por regras ou modelos estatísticos antigos não entram. Critério 2: citar alucinação só como motivação não basta. Em dúvida sobre os critérios 3 e 4, o registro ficou incluído. Preprint e versão publicada contam uma vez. Revisões saem pelo código R5, mas suas referências foram consultadas.}
 \end{frame}
 
 \begin{frame}{Busca: seis bases e uma cadeia}
-\textbf{Scopus, Web of Science, IEEE Xplore, ACM DL, ACL Anthology, arXiv}\\
-{\footnotesize 3 e 4 de dezembro de 2026, desde 2018}
-\vspace{10pt}
-\begin{columns}[T]
-\column{0.26\textwidth}
-\begin{block}{A: alucinação}\scriptsize hallucinat*, factual error*, unfaithful*, confabulat*\end{block}
-\column{0.08\textwidth}\centering\vspace{0.7cm}{\scriptsize\textbf{AND}}
-\column{0.22\textwidth}
-\begin{block}{B: modelos}\scriptsize language model*, LLM*, generative AI\end{block}
-\column{0.08\textwidth}\centering\vspace{0.7cm}{\scriptsize\textbf{AND}}
-\column{0.27\textwidth}
-\begin{block}{C: contribuição}\scriptsize metric*, evaluat*, detect*, mitigat*, retrieval-augmented, abstain\end{block}
-\end{columns}
-\vspace{8pt}
-\textbf{Mais:} citações para trás e para frente (OpenAlex), a partir de 4 revisões
-\note{As listas da tela são resumidas; a cadeia completa está no protocolo. Termos dentro de um bloco são unidos por OR. As quatro revisões são Ji et al., Huang et al., Alansari e Luqman, e Li et al. A lógica de snowballing segue Wohlin. Sem literatura cinzenta nem contato com autores.}
+\small\textbf{Scopus, Web of Science, IEEE Xplore, ACM DL, ACL Anthology, arXiv}; título, resumo e palavras-chave, desde 2018; 3 e 4 de dez 2026
+\vspace{4pt}
+
+\scriptsize
+\begin{block}{A (alucinação) \hfill OR dentro do bloco}
+hallucinat*, ``factual error*'', ``factual consistency'', factuality, unfaithful*, ``unsupported claim*'', confabulat*
+\end{block}
+\centering\textbf{AND}
+\begin{block}{B (modelos)}
+``language model*'', LLM*, ``text generation'', ``generative AI''
+\end{block}
+\centering\textbf{AND}
+\begin{block}{C (contribuição)}
+metric*, measure*, evaluat*, benchmark*, detect*, mitigat*, reduc*, ``retrieval-augmented'', RAG, ``self-correct*'', verif*, ground*, abstain, abstention, refus*, ``uncertainty''
+\end{block}
+\raggedright\small\textbf{Mais:} citações para trás e para frente (OpenAlex), a partir de 4 revisões
+\note{Esta é a cadeia central do protocolo (item 7), completa. Cada base recebeu a cadeia na sua sintaxe: IEEE (limite de 10 curingas), ACM (curinga em frase é ignorado) e arXiv (sem curinga em frase) exigiram formas por extenso; no arXiv só os blocos A e B. As cadeias exatas executadas estão em searches.csv. As quatro revisões são Ji et al., Huang et al., Alansari e Luqman, e Li et al. A lógica de snowballing segue Wohlin. Sem literatura cinzenta nem contato com autores.}
 \end{frame}
 
 \begin{frame}{Fluxo PRISMA: 55.740 registros, 12.291 estudos}
@@ -232,7 +241,7 @@ Git e OSF\\3 dez 2026\\14 emendas depois
 \begin{itemize}
 \item \textbf{\emph{Script}:} remove o que não tem termo A e B
 \item \textbf{Claude:} título e resumo, 3 estratos
-\item \textbf{Humanos:} 5\% por estrato, 10\% dos incertos, piloto de 100
+\item \textbf{Humanos:} 5\% por estrato, 10\% dos incertos, piloto de 100 registros
 \end{itemize}
 \column{0.42\textwidth}
 \centering\footnotesize Kappa de Cohen no piloto
@@ -241,25 +250,11 @@ Git e OSF\\3 dez 2026\\14 emendas depois
 
 \scriptsize 0,496 moderada; 0,659 substancial (Landis e Koch)
 \end{columns}
-\note{Modelo: claude-sonnet-5-5. Estratos: T (termo de alucinação no título ou nas palavras-chave), Ab e C (citações). A decisão do Claude vale para 18.204 dos 20.024 registros; as decisões do primeiro autor resolvem outros 340.}
-\end{frame}
-
-\begin{frame}{Uma verificação falhou e mudou o desenho}
-\begin{columns}[T]
-\column{0.4\textwidth}
-\centering
-\numero{25\%}{de inclusões perdidas pelo Claude no estrato Ab (38 de 150)}\\[10pt]
-\numero{5\%}{limiar definido antes}
-\column{0.56\textwidth}
-\textbf{Resposta (emendas 9 e 10)}
-\begin{enumerate}
-\item 1.480 exclusões sem humano
-\item Entram no mapa como inclusões
-\item Gemma reexamina: 468 incluem, 1.012 excluem
-\item Variante sem elas: proporções mudam menos de 3 pontos
-\end{enumerate}
-\end{columns}
-\note{Este é o slide para mostrar honestidade metodológica. Intervalo de Wilson de 95\%: 19\% a 33\%. Dos 1.691 excluídos nos lotes 89 a 134, só foi possível verificar 150. Custo da escolha: menos risco de perder estudos, mais risco de incluir estudos fora do tema.}
+\vspace{4pt}
+\begin{block}{Kappa de Cohen}\small
+Concordância entre dois avaliadores (aqui, Pierre e Claude) descontada a que ocorreria por acaso. 0 = acaso; 1 = concordância total; acima de 0,60 = aceitável.
+\end{block}
+\note{Modelo: claude-sonnet-5-5. Resultado que mudou o desenho: em 150 exclusões do Claude no estrato Ab que Pierre verificou, 38 eram inclusões (25\%, limiar de 5\%); ver nota do slide de protocolo. Estratos: T (termo de alucinação no título ou nas palavras-chave), Ab e C (citações). A decisão do Claude vale para 18.204 dos 20.024 registros; as decisões do primeiro autor resolvem outros 340.}
 \end{frame}
 
 \begin{frame}{Classificação: Gemma 4 26B, sete campos}
@@ -331,9 +326,11 @@ Modalidade & texto, multimodal \\ \bottomrule
 
 \venn{1.25}{1.19}{1.5}{1.161}{954}{1.078}
 \end{columns}
-\vspace{4pt}
-\large Estrato T (alucinação como tema): \textbf{1,2 : 1}
-\note{No mapa todo, 53\% só mitigação, 24\% ambos, 17\% só métrica. No estrato T, 3.215 estudos com termo de alucinação no título ou nas palavras-chave, a razão cai. A maioria de mitigação vem de estudos em que alucinação é tema secundário. Ficam fora 800 estudos não informado ou incerto. Lembrar: tipo de contribuição está abaixo do limiar de concordância.}
+\vspace{2pt}
+\begin{block}{Estrato T: alucinação é o tema}\small
+Estudos com termo de alucinação no \textbf{título} ou nas palavras-chave (3.215). Nos demais, o termo só aparece no resumo. Neste estrato a razão é \textbf{1,2 : 1}.
+\end{block}
+\note{No mapa todo, 53\% só mitigação, 24\% ambos, 17\% só métrica. No estrato T a razão cai. A maioria de mitigação vem de estudos em que alucinação é tema secundário. Ficam fora 800 estudos não informado ou incerto. Lembrar: tipo de contribuição está abaixo do limiar de concordância.}
 \end{frame}
 
 \begin{frame}{QP1: métricas de factualidade lideram}
@@ -361,6 +358,7 @@ Modalidade & texto, multimodal \\ \bottomrule
 
 \hbarchart{Perguntas e resp.,Resumo,Diálogo,GPT,Llama,Qwen}{5200}{5cm}{(3040,Perguntas e resp.) (735,Resumo) (676,Diálogo) (1746,GPT) (808,Llama) (671,Qwen)}
 \end{columns}
+{\scriptsize Recuperação e ancoragem (RAG): o modelo busca trechos em uma base externa e responde apoiado neles.}
 \note{8.539 estudos (70\%) não citam modelo no resumo; 23\% são multimodais. Abstenção e recusa tem 405 estudos contra 4.871 de recuperação: ponto frágil da literatura.}
 \end{frame}
 
@@ -379,8 +377,11 @@ Não informada & 1.056 & 695 & 139 & 344 & 538 & 407 \\ \bottomrule
 \normalsize\vspace{12pt}\raggedright
 \begin{itemize}
 \item Abstenção e recusa: 306 de 405 usam métrica de incerteza
-\item Par comum, mas \textbf{possível circularidade}
+\item Par mais denso: recuperação com factualidade
 \end{itemize}
+\begin{block}{Circularidade}\small
+O método recupera trechos e a métrica confere a resposta contra os mesmos trechos. A nota sobe sem a resposta ser mais verdadeira. O mapa mostra que o par é comum, não que seja circular.
+\end{block}
 \note{Métrica que confere a saída contra os mesmos trechos recuperados pelo método merece exame de circularidade. O mapa mostra que o par é comum, não que seja circular. Os 2.560 estudos sem família de mitigação incluem 1.056 com métrica de factualidade, o lado só métrica do mapa.}
 \end{frame}
 
@@ -434,7 +435,7 @@ Só estrato T & 3.215 & 1.161 & 954 & 1.078 \\ \bottomrule
 \end{block}
 \column{0.32\textwidth}
 \begin{block}{Recuperação em alta}
-\small 17\% para 40\% após 2022
+\small Recuperação (RAG): busca trechos externos e responde com base neles. De 17\% para 40\% dos estudos após 2022
 \end{block}
 \column{0.32\textwidth}
 \begin{block}{Pontos frágeis}
@@ -556,6 +557,11 @@ Seleção & PRISMA, triagem com LLM e $\kappa$ & pontuação, corte em 75 \\
 Corpus & 12.291 estudos & 122 selecionados, 103 lidos \\
 Produto & mapa de contagens & taxonomia P, D, A, M \\
 \bottomrule\end{tabular}
+
+\vspace{6pt}
+\begin{block}{Taxonomia}\scriptsize
+Sistema de classes para organizar o campo. A do grupo usa quatro eixos: \textbf{P} problema, \textbf{D} detecção, \textbf{A} avaliação, \textbf{M} mitigação. Cada eixo tem classes numeradas (D1 a D7, M1 a M7).
+\end{block}
 \note{Usar os números da v1 do grupo. A v2 diverge (104 artigos lidos) e o documento principal da v2 não foi lido. Questões do grupo: QPE1 detectar, QPE2 avaliar, QPE3 mitigar. Lacunas: nós não cobrimos robustez, calibração e raciocínio; o grupo não conta estudos primários. Checar se as bases de busca coincidem antes de unir os corpora.}
 \end{frame}
 
