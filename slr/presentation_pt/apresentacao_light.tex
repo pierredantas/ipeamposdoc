@@ -299,11 +299,15 @@ Modalidade & texto, multimodal \\ \bottomrule
 \column{0.6\textwidth}
 \hbarchartp{Modalidade,Família de modelo,Família de mitigação,Tipo de tarefa,Tipo de contribuição,Grupo de métrica,Nível de avaliação}{1.6}{6cm}{(0.875,Modalidade) (0.848,Família de modelo) (0.731,Família de mitigação) (0.722,Tipo de tarefa) (0.535,Tipo de contribuição) (0.316,Grupo de métrica) (0.299,Nível de avaliação)}{3}
 \column{0.38\textwidth}
-\vspace{1cm}\large
-\begin{itemize}
-\item Referência: rascunho do DeepSeek, 93 de 100 aceitos
-\item Os 3 campos baixos: \textbf{não validados}
-\end{itemize}
+\begin{block}{O que o gráfico mostra}\footnotesize
+Quanto o Gemma concorda com o rótulo de referência em 100 registros, um kappa por campo.
+\end{block}
+\begin{block}{Como ler}\footnotesize
+Acima de 0,60: usamos. Abaixo: \textbf{não validado} (contribuição, grupo de métrica, nível de avaliação).
+\end{block}
+\begin{block}{Limite da referência}\footnotesize
+O DeepSeek redigiu os rótulos e Pierre aceitou 93 de 100. Não é um juiz independente, então o kappa tende a ser otimista.
+\end{block}
 \end{columns}
 \note{Os três campos abaixo de 0,60 são contribuição, grupo de métrica e nível de avaliação. Confirmar um rascunho é mais fácil do que rotular do zero, então a concordância provavelmente supera a de um rótulo independente. O primeiro autor editou 5 e rotulou 2 à mão.}
 \end{frame}
