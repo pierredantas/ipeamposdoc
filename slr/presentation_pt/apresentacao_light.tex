@@ -223,6 +223,28 @@ metric*, measure*, evaluat*, benchmark*, detect*, mitigat*, reduc*, ``retrieval-
 \note{Ler só a primeira e a última linha: 55.740 entram, 12.291 estudos saem. O resto é para quem perguntar. Exclusões por código: R2 3.284; R5 1.920; R3 1.153; R4 313; R1 295; R7 40; R6 14.}
 \end{frame}
 
+\begin{frame}{IA no método: o que o PRISMA permite e como validamos}
+\begin{block}{PRISMA 2020, itens 8 e 9}\small
+Permite ferramenta de automação, desde que declarada. Não a trata como revisor humano.
+\end{block}
+\vspace{2pt}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{1.8cm}p{1.9cm}p{2.9cm}p{2.5cm}@{}}\toprule
+Etapa & Ferramenta & Validação humana & Resultado \\ \midrule
+Pré-filtro & \emph{script} & regra fixa, reproduzível & sem julgamento \\
+Triagem & Claude & piloto de 100; 5\% por estrato; 10\% dos incertos & $\kappa$ 0,496 $\to$ 0,659; 25\% de perda no Ab \\
+2ª triagem (1.480) & Gemma 4 26B & sem verificação humana & mantidos como inclusões \\
+Classificação & Gemma 4 26B & 100 registros contra referência & 3 de 7 campos abaixo de 0,60 \\
+Texto completo & Gemma 4 26B & 30 relatos, sem humano & 28 de 30 diferem \\ \bottomrule
+\end{tabular}
+
+\vspace{6pt}
+\small \textbf{Limites declarados:} só um modelo tria sozinho (segundo avaliador parcial); a referência da classificação é rascunho do DeepSeek aceito em 93 de 100 casos.
+\note{Mensagem: o uso de IA é aceitável porque cada etapa tem ferramenta declarada, prompt fixo e uma checagem humana com número. Onde a checagem falhou, o desenho mudou (25\% de perda no estrato Ab levou às emendas 9 e 10) ou o campo foi marcado como não validado. O padrão de revisão sistemática espera dois humanos independentes; nós declaramos que o segundo avaliador é parcial, que é o que o item 8 exige. Modelos: claude-sonnet-5-5 na triagem; Gemma 4 26B, local no LM Studio, sem modo de raciocínio, na segunda triagem, na classificação e nos 30 textos completos; DeepSeek só redigiu os rótulos de referência. Prompts e decisões ficam no repositório público.}
+\end{frame}
+
 \begin{frame}{Triagem: Claude primeiro, humanos depois}
 \begin{columns}[T]
 \column{0.55\textwidth}
