@@ -299,14 +299,11 @@ Modalidade & texto, multimodal \\ \bottomrule
 \column{0.6\textwidth}
 \hbarchartp{Modalidade,Família de modelo,Família de mitigação,Tipo de tarefa,Tipo de contribuição,Grupo de métrica,Nível de avaliação}{1.6}{6cm}{(0.875,Modalidade) (0.848,Família de modelo) (0.731,Família de mitigação) (0.722,Tipo de tarefa) (0.535,Tipo de contribuição) (0.316,Grupo de métrica) (0.299,Nível de avaliação)}{3}
 \column{0.38\textwidth}
-\begin{block}{O que o gráfico mostra}\footnotesize
-Quanto o Gemma concorda com o rótulo de referência em 100 registros, um kappa por campo.
+\begin{block}{O que mostra}\scriptsize
+Concordância (kappa) do Gemma com a referência, por campo, em 100 registros. Acima de 0,60: usamos. Abaixo: \textbf{não validado}.
 \end{block}
-\begin{block}{Como ler}\footnotesize
-Acima de 0,60: usamos. Abaixo: \textbf{não validado} (contribuição, grupo de métrica, nível de avaliação).
-\end{block}
-\begin{block}{Limite da referência}\footnotesize
-O DeepSeek redigiu os rótulos e Pierre aceitou 93 de 100. Não é um juiz independente, então o kappa tende a ser otimista.
+\begin{block}{Referência: o gabarito}\scriptsize
+Rascunho do DeepSeek revisado por Pierre: 93 aceitos, 5 editados, 2 rotulados à mão. Não é juiz independente, então o kappa tende a ser otimista.
 \end{block}
 \end{columns}
 \note{Os três campos abaixo de 0,60 são contribuição, grupo de métrica e nível de avaliação. Confirmar um rascunho é mais fácil do que rotular do zero, então a concordância provavelmente supera a de um rótulo independente. O primeiro autor editou 5 e rotulou 2 à mão.}
@@ -334,21 +331,6 @@ Modalidade & só texto & só texto & \checkmark \\ \bottomrule
 \vspace{4pt}
 \small Concorda em 6 de 7 campos. O resumo cita ``task types'' sem nomear a tarefa, e a referência escolheu perguntas e respostas.
 \note{Registro Q4-03304 da amostra de calibração. A coluna Referência é o rótulo confirmado por Pierre a partir do rascunho do DeepSeek; a coluna Gemma vem do arquivo classification.csv da classificação final. O kappa por campo do slide anterior é calculado sobre 100 registros como este, campo a campo. Escolhi um exemplo com uma discordância para mostrar o que conta como erro; a maioria dos campos concorda em registros simples assim.}
-\end{frame}
-
-\begin{frame}{Texto completo: 28 de 30 relatos mudam}
-\begin{columns}[T]
-\column{0.55\textwidth}
-\hbarchart{Família de modelo,Nível de avaliação,Grupo de métrica,Família de mitigação,Tipo de tarefa,Tipo de contribuição,Modalidade}{34}{5.4cm}{(24,Família de modelo) (22,Nível de avaliação) (16,Grupo de métrica) (13,Família de mitigação) (12,Tipo de tarefa) (7,Tipo de contribuição) (1,Modalidade)}
-\column{0.42\textwidth}
-\vspace{1cm}\large
-\begin{itemize}
-\item 30 relatos sorteados
-\item Resumo vs. texto completo
-\item \textbf{Lemos como mapa de resumos}
-\end{itemize}
-\end{columns}
-\note{Sorteio entre arXiv e ACL Anthology, semente 20261211, classificados pelo Gemma com o mesmo livro de códigos. Exemplo: o resumo não cita modelo em 21 relatos em que o texto completo cita. Os dois níveis vêm do Gemma e nenhum tem verificação humana; o teste não diz qual nível acerta.}
 \end{frame}
 
 \section{Resultados}
@@ -396,7 +378,7 @@ Estudos com termo de alucinação no \textbf{título} ou nas palavras-chave (3.2
 
 \hbarchart{Perguntas e resp.,Resumo,Diálogo,GPT,Llama,Qwen}{5200}{5cm}{(3040,Perguntas e resp.) (735,Resumo) (676,Diálogo) (1746,GPT) (808,Llama) (671,Qwen)}
 \end{columns}
-{\scriptsize Recuperação e ancoragem (RAG): o modelo busca trechos em uma base externa e responde apoiado neles.}
+{\scriptsize Recuperação e ancoragem (RAG and grounding): o modelo busca trechos em uma base externa e responde apoiado neles.}
 \note{8.539 estudos (70\%) não citam modelo no resumo; 23\% são multimodais. Abstenção e recusa tem 405 estudos contra 4.871 de recuperação: ponto frágil da literatura.}
 \end{frame}
 
