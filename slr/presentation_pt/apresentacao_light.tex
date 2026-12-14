@@ -149,32 +149,19 @@ Texto fluente do modelo, mas falso ou sem apoio na fonte
 \draw[->] (c.south) -- ++(0,-0.5) -| (d.north);
 \end{tikzpicture}}
 
-\vspace{4pt}
+\vspace{2pt}
+\begin{columns}[T]
+\column{0.3\textwidth}
+\begin{block}{Antes da busca}
+Git e OSF\\3 dez 2026\\14 emendas depois
+\end{block}
+\column{0.66\textwidth}
 \begin{block}{Livro-razão (\emph{ledger}) com \emph{hash}}\small
 Registro das decisões, em ordem. Cada entrada guarda o \emph{hash} (impressão digital) da anterior: alterar algo antigo quebra a cadeia, então a auditoria vê.
 \end{block}
-{\small Só resumos: sem texto completo}
-\note{Seguimos PRISMA 2020 e PRISMA-S, com Petersen et al. e Kitchenham e Charters. Sem texto completo, sem extração de resultados e sem risco de viés. Se perguntarem: é um \emph{log} à prova de adulteração, parecido com um \emph{blockchain} simples, mas em arquivo no git. O livro-razão tem 22 entradas aprovadas pelo primeiro autor.}
-\end{frame}
-
-\begin{frame}{Protocolo e desvios}
-\begin{columns}[T]
-\column{0.45\textwidth}
-\begin{block}{Antes da busca}
-\large
-Git e OSF\\3 dez 2026\\14 emendas depois
-\end{block}
-\column{0.52\textwidth}
-\textbf{Quatro emendas mudam o que afirmamos}
-\begin{itemize}
-\item \textbf{9 e 10:} 1.480 exclusões sem humano viram inclusões
-\item \textbf{11:} mapa de resumos
-\item \textbf{12:} sem limiar de kappa
-\item \textbf{14:} Gemma classifica o texto completo
-\end{itemize}
-{\footnotesize O OSF ainda descreve o primeiro desenho.}
 \end{columns}
-\note{Contexto das emendas 9 e 10: o Claude excluiu registros demais no estrato Ab. Em 150 exclusões verificadas à mão, 38 eram inclusões (25\%, intervalo de Wilson 19\% a 33\%), contra um limiar de 5\%. Por isso as 1.480 exclusões sem verificação humana entraram no mapa como inclusões, e uma variante de sensibilidade as descarta. Dizer com franqueza que o registro no OSF não reflete as emendas 11 a 14, e que o repositório guarda o histórico. DOI do registro: 10.17605/OSF.IO/UFP6Q. Cada etapa guarda o hash dos arquivos e o aprovador.}
+{\small Só resumos: sem texto completo}
+\note{Protocolo congelado no git e registrado no OSF em 3 dez 2026, com 14 emendas depois. Emendas que mudam o que afirmamos: 9 e 10 (1.480 exclusões sem humano viram inclusões), 11 (mapa de resumos), 12 (sem limiar de kappa), 14 (Gemma classifica o texto completo). Contexto das emendas 9 e 10: o Claude excluiu registros demais no estrato Ab. Em 150 exclusões verificadas à mão, 38 eram inclusões (25\%, intervalo de Wilson 19\% a 33\%), contra um limiar de 5\%. Por isso as 1.480 exclusões sem verificação humana entraram no mapa como inclusões, e uma variante de sensibilidade as descarta. Dizer com franqueza que o registro no OSF não reflete as emendas 11 a 14, e que o repositório guarda o histórico. DOI do registro: 10.17605/OSF.IO/UFP6Q. Cada etapa guarda o hash dos arquivos e o aprovador. Seguimos PRISMA 2020 e PRISMA-S, com Petersen et al. e Kitchenham e Charters. Sem texto completo, sem extração de resultados e sem risco de viés. Se perguntarem: é um \emph{log} à prova de adulteração, parecido com um \emph{blockchain} simples, mas em arquivo no git. O livro-razão tem 22 entradas aprovadas pelo primeiro autor.}
 \end{frame}
 
 \begin{frame}{Elegibilidade: seis critérios}
