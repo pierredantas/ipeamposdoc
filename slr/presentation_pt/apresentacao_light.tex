@@ -379,14 +379,18 @@ Estudos com termo de alucinação no \textbf{título} ou nas palavras-chave (3.2
 \begin{frame}{QP2: recuperação lidera; 70\% sem modelo citado}
 \begin{columns}[T]
 \column{0.5\textwidth}
-\centering\footnotesize\textbf{Família de mitigação}
+\centering\footnotesize\textbf{Família de mitigação}\\{\scriptsize como o método reduz a alucinação}
 
-\hbarchart{Recuperação e ancoragem,Treino e decodificação,Verificação e correção,Outra,Não informada,Abstenção e recusa}{10500}{5cm}{(4871,Recuperação e ancoragem) (3553,Treino e decodificação) (3269,Verificação e correção) (1661,Outra) (2560,Não informada) (405,Abstenção e recusa)}
+\hbarchart{Recuperação e ancoragem,Treino e decodificação,Verificação e correção,Outra,Não informada,Abstenção e recusa}{10500}{4.1cm}{(4871,Recuperação e ancoragem) (3553,Treino e decodificação) (3269,Verificação e correção) (1661,Outra) (2560,Não informada) (405,Abstenção e recusa)}
 \column{0.5\textwidth}
-\centering\footnotesize\textbf{Tarefa e modelo (citados)}
+\centering\footnotesize\textbf{Tarefa e família de modelo}\\{\scriptsize só os que o resumo cita}
 
-\hbarchart{Perguntas e resp.,Resumo,Diálogo,GPT,Llama,Qwen}{5200}{5cm}{(3040,Perguntas e resp.) (735,Resumo) (676,Diálogo) (1746,GPT) (808,Llama) (671,Qwen)}
+\hbarchart{Perguntas e resp.,Resumo,Diálogo,GPT,Llama,Qwen}{5200}{4.1cm}{(3040,Perguntas e resp.) (735,Resumo) (676,Diálogo) (1746,GPT) (808,Llama) (671,Qwen)}
 \end{columns}
+\vspace{2pt}
+\begin{block}{Como ler o gráfico da direita}\scriptsize
+\textbf{Tarefa:} o que o modelo faz no estudo (perguntas e respostas, resumo, diálogo). \textbf{Família de modelo:} qual LLM o resumo cita (GPT, Llama, Qwen). Os dois campos aparecem no mesmo gráfico, e 70\% dos resumos não citam modelo.
+\end{block}
 {\scriptsize Recuperação e ancoragem (RAG and grounding): o modelo busca trechos em uma base externa e responde apoiado neles.}
 \note{8.539 estudos (70\%) não citam modelo no resumo; 23\% são multimodais. Abstenção e recusa tem 405 estudos contra 4.871 de recuperação: ponto frágil da literatura.}
 \end{frame}
