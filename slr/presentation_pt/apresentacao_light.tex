@@ -164,22 +164,23 @@ Registro das decisões, em ordem. Cada entrada guarda o \emph{hash} (impressão 
 \note{Protocolo congelado no git e registrado no OSF em 3 dez 2026, com 14 emendas depois. Emendas que mudam o que afirmamos: 9 e 10 (1.480 exclusões sem humano viram inclusões), 11 (mapa de resumos), 12 (sem limiar de kappa), 14 (Gemma classifica o texto completo). Contexto das emendas 9 e 10: o Claude excluiu registros demais no estrato Ab. Em 150 exclusões verificadas à mão, 38 eram inclusões (25\%, intervalo de Wilson 19\% a 33\%), contra um limiar de 5\%. Por isso as 1.480 exclusões sem verificação humana entraram no mapa como inclusões, e uma variante de sensibilidade as descarta. Dizer com franqueza que o registro no OSF não reflete as emendas 11 a 14, e que o repositório guarda o histórico. DOI do registro: 10.17605/OSF.IO/UFP6Q. Cada etapa guarda o hash dos arquivos e o aprovador. Seguimos PRISMA 2020 e PRISMA-S, com Petersen et al. e Kitchenham e Charters. Sem texto completo, sem extração de resultados e sem risco de viés. Se perguntarem: é um \emph{log} à prova de adulteração, parecido com um \emph{blockchain} simples, mas em arquivo no git. O livro-razão tem 22 entradas aprovadas pelo primeiro autor.}
 \end{frame}
 
-\begin{frame}{Elegibilidade: seis critérios}
-\large
-\begin{tabular}{@{}cl@{}}
-1 & Texto gerado por LLM (GPT, Llama, \ldots) \\
-2 & Alucinação é o tema declarado \\
-3 & Propõe ou avalia métrica ou mitigação \\
-4 & Tem experimento em \emph{benchmark} \\
-5 & Publicado desde 1º jan 2018 \\
-6 & Em inglês \\
+\begin{frame}{Elegibilidade: seis critérios, por título e resumo}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}cp{1.5cm}p{3.7cm}p{3.5cm}@{}}\toprule
+ & Critério & O registro passa quando & Em outras palavras \\ \midrule
+1 & Objeto & trata de texto gerado por modelo de linguagem neural (R1) & o estudo é sobre texto produzido por um LLM, como ChatGPT ou Llama; imagem pura fica fora \\
+2 & Tema & alucinação, erro factual, infidelidade ou saída sem suporte é o tema declarado (R2) & citar alucinação só como motivação não basta \\
+3 & Contribuição & contribui ou avalia uma métrica de alucinação, um método de mitigação, ou ambos (R3) & propõe ou testa um jeito de medir ou de reduzir \\
+4 & Evidência & relata avaliação empírica em ao menos um conjunto de dados ou \emph{benchmark} (R4) & mostra resultado medido em dados de teste; só opinião ou teoria não passa \\
+5 & Data & apareceu de 1º jan 2018 até a data da busca (R6) & 2018 em diante \\
+6 & Idioma & está em inglês (R7) & \\ \bottomrule
 \end{tabular}
 
-\vspace{8pt}
-\begin{block}{Ficam de fora}\small
-Revisões, tutoriais, editoriais e \textbf{artigos de posição} (defendem uma opinião ou agenda, sem experimento)
-\end{block}
-\note{Julgamento por título e resumo. Critério 1: o texto precisa ser produzido por um modelo de linguagem neural, ou seja, uma rede neural treinada para prever texto, como GPT e Llama; sistemas por regras ou modelos estatísticos antigos não entram. Critério 2: citar alucinação só como motivação não basta. Em dúvida sobre os critérios 3 e 4, o registro ficou incluído. Preprint e versão publicada contam uma vez. Revisões saem pelo código R5, mas suas referências foram consultadas.}
+\vspace{6pt}
+\small Saem pelo código R5: revisões, tutoriais, editoriais, teses e \textbf{artigos de posição} (defendem uma opinião ou agenda, sem experimento). Preprint e versão publicada contam uma vez. Dúvida sobre os critérios 3 e 4: o registro fica incluído.
+\note{Julgamento por título e resumo, não pelo texto completo. Modelo de linguagem neural é uma rede neural treinada para prever texto, como GPT e Llama; sistemas por regras ou modelos estatísticos antigos não entram. Benchmark é um conjunto de dados de teste com resposta conhecida, usado para comparar métodos. As listas de referência das revisões excluídas foram consultadas na busca por citações.}
 \end{frame}
 
 \begin{frame}{Busca: seis bases e uma cadeia}
