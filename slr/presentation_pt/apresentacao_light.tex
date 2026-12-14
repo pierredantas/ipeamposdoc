@@ -511,32 +511,6 @@ O método recupera trechos e a métrica confere a resposta contra os mesmos trec
 \note{Frase obrigatória: a árvore mostra onde há evidência, não qual escolha tem melhor desempenho. Fatias por tarefa: recuperação 59\% em perguntas e respostas e 56\% em diálogo; verificação 31\% em dados para texto; treino e decodificação 41\% em dados para texto e 36\% em geração aberta.}
 \end{frame}
 
-\begin{frame}{Ameaças à validade}
-\begin{columns}[T]
-\column{0.5\textwidth}
-\begin{block}{Construto}
-\small Contagens de resumos; 28 de 30 mudam no texto completo
-\end{block}
-\begin{block}{Triagem}
-\small Claude sozinho em 18.204 registros; 25\% de perda em um estrato
-\end{block}
-\begin{block}{Referência}
-\small Rascunho de IA; concordância otimista
-\end{block}
-\column{0.5\textwidth}
-\begin{block}{Externa}
-\small Seis fontes, só inglês, dezembro de 2026
-\end{block}
-\begin{block}{Conclusão}
-\small Contagens, sem testes estatísticos
-\end{block}
-\begin{block}{Reprodutibilidade}
-\small \emph{Scripts} regeneram as contagens; o classificador pode variar
-\end{block}
-\end{columns}
-\note{Deixar claro que as exclusões do Gemma sobre os 1.480 registros não têm verificação humana. Texto de imagens fora do escopo: só geração de texto. O período anterior a 2023 tem 169 estudos.}
-\end{frame}
-
 \section{Conclusão}
 \begin{frame}{Conclusão}
 \begin{columns}[T]
@@ -597,6 +571,27 @@ Sistema de classes para organizar o campo. A do grupo usa quatro eixos: \textbf{
 \end{block}
 \end{columns}
 \note{Terminar com a pergunta ao grupo: topam as citações cruzadas? Exemplo de afirmação a testar: o RAG como estratégia mais estudada (18 de 44 em [019]). O manuscrito 1 já está no formato do CSUR; a taxonomia está na v2.}
+\end{frame}
+
+\begin{frame}{Para discutir: ameaças à validade e melhorias}
+\small
+\begin{itemize}
+\item \textbf{Resumos, não textos completos.} 28 de 30 relatos mudam de rótulo.\\
+\emph{Melhoria:} textos completos rotulados por humanos. \textbf{(já previsto)}
+\item \textbf{Triagem quase só com o Claude.} 25\% de perda no estrato Ab.\\
+\emph{Melhoria:} humano confere 150 exclusões do Gemma. \textbf{(previsto, opcional)}
+\item \textbf{Referência feita de rascunho de IA.} 93 de 100 aceitos.\\
+\emph{Melhoria:} amostra rotulada do zero. \textbf{(proposta)}
+\item \textbf{Seis fontes, só inglês.}\\
+\emph{Melhoria:} outras línguas e fontes. \textbf{(proposta)}
+\item \textbf{Contagens sem testes estatísticos.}\\
+\emph{Melhoria:} teste de tendência por ano. \textbf{(proposta)}
+\item \textbf{Classificador pode variar.}\\
+\emph{Melhoria:} repetir a classificação e reportar a variação. \textbf{(proposta)}
+\end{itemize}
+\vspace{2pt}
+{\footnotesize\textbf{Decidir com o orientador:} quais propostas entram neste artigo e quais ficam para o próximo.}
+\note{Slide de discussão, não de apresentação. As três propostas não estão no protocolo; só entram no trabalho se o orientador concordar, e a seção de ameaças do artigo continua declarando as limitações de qualquer forma. Ameaças originais: construto (contagens de resumos); interna, triagem (Claude triou 18.204 registros sozinho; as exclusões do Gemma sobre 1.480 registros não têm verificação humana); qualidade da referência; externa (seis fontes, só inglês, dezembro de 2026, geração de texto apenas); conclusão (contagens sem testes; o período anterior a 2023 tem 169 estudos); reprodutibilidade (scripts regeneram as contagens; reexecutar o classificador pode dar rótulos diferentes).}
 \end{frame}
 
 \end{document}
