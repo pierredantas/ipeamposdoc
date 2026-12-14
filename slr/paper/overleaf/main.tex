@@ -99,7 +99,23 @@ Section~\ref{sec:directions} turns the counts into directions for six kinds of r
 
 \paragraph{Mitigation.} A mitigation method changes the model, its input, its decoding, or its output with the aim of reducing hallucination. Detection alone is a metric. A study is mitigation work when it proposes or evaluates such a change, and it is coded as both when it also contributes a metric. Surveys list the methods~\cite{tonmoy2024}; we sort them into four families by where the change enters, and Table~\ref{tab:def-mitigation} gives an example of each.
 
-\paragraph{Existing syntheses.} The recent surveys of hallucination in language models~\cite{huang2025,alansari2025,li2025,zhang2023siren,rawte2023} and of its mitigation~\cite{tonmoy2024} give taxonomies and discuss representative papers. Their selection of papers is not reported as a search with a stopping rule, and none reports study counts per category. We use four of them (Ji et al., Huang et al., Alansari and Luqman, Li et al.) as seeds for citation searching because their reference lists are the densest entry points we found. The map complements them: a survey says which approaches exist, and the map says how often each occurs in a search that another team could rerun.
+\paragraph{Existing syntheses.} The recent surveys of hallucination in language models~\cite{ji2023,huang2025,alansari2025,li2025,zhang2023siren,rawte2023} and of its mitigation~\cite{tonmoy2024} give taxonomies and discuss representative papers. We read the full text of all seven. None names the databases it searched, a search string, inclusion or exclusion criteria, or a search date; none reports how many records it identified, screened, or kept; and none counts studies per category (Table~\ref{tab:syntheses}). The only count is a total, ``over thirty-two techniques'' in the abstract of \citet{tonmoy2024}. We use four of the seven (Ji et al., Huang et al., Alansari and Luqman, Li et al.) as seeds for citation searching because their reference lists are the densest entry points we found. The map complements them: a survey says which approaches exist, and the map says how often each occurs in a search that another team could rerun.
+
+\begin{table}[ht]\centering\small
+\caption{What seven surveys report about their own paper selection. We read the arXiv full text of each and searched it for the terms PRISMA, inclusion and exclusion criteria, screening, database names, and method or scope headings; published versions were not compared.}
+\label{tab:syntheses}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lccc@{}}\toprule
+Survey & Search reported & Screening reported & Counts per category \\ \midrule
+\citet{ji2023} & No & No & No \\
+\citet{huang2025} & No & No & No \\
+\citet{zhang2023siren} & No & No & No \\
+\citet{rawte2023} & No & No & No \\
+\citet{tonmoy2024} & No & No & Total only \\
+\citet{alansari2025} & No & No & No \\
+\citet{li2025} & No & No & No \\ \bottomrule
+\end{tabular}
+\end{table}
 
 \subsection{Metric groups and evaluation levels}
 \label{sec:def-metrics}
