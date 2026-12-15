@@ -1,0 +1,421 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/071 - Arévalo-Royo2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 74474,
+ "chars_body": 53761,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "reasoning",
+    "quote": "published evidence on reasoning anomalies in LLMs"
+   }
+  ],
+  "metrics": [
+   {
+    "value": "VERGE",
+    "quote": "91.7% reported for VERGE on AR-LSAT"
+   },
+   {
+    "value": "AR-LSAT",
+    "quote": "91.7% reported for VERGE on AR-LSAT"
+   }
+  ],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "Models such as GPT [2]"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "published evidence on reasoning anomalies in LLMs"
+    },
+    {
+     "value": "other",
+     "quote": "mathematical reasoning settings"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "SimpleQA",
+     "quote": "According to the SimpleQA benchmark"
+    },
+    {
+     "value": "RAGTruth",
+     "quote": "The RAGTruth corpus [7] demonstrated"
+    },
+    {
+     "value": "VERGE",
+     "quote": "VERGE on AR-LSAT"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Models such as GPT [2]"
+    },
+    {
+     "value": "claude",
+     "quote": "Claude, and Gemini have been proven"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "Claude, and Gemini have been proven"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "revealing that all models score between 12 and 14 percentage points lower on reasoning tasks"
+    },
+    {
+     "value": "reasoning",
+     "quote": "identifying patterns such as the reverse curse, systematic cognitive biases, and the split-brain syndrome"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BIG-Bench Hard",
+     "quote": "cause drops of up to 36 percentage points on BIG-Bench Hard"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "addressing reasoning anomalies, hallucinations, or reasoning failures in large language models"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "SimpleQA",
+     "quote": "hallucination rates from the SimpleQA benchmark"
+    },
+    {
+     "value": "GSM-IC",
+     "quote": "based on GSM-IC [11] and GSM8K [28]"
+    },
+    {
+     "value": "GSM8K",
+     "quote": "based on GSM-IC [11] and GSM8K [28]"
+    },
+    {
+     "value": "Self-Consistency",
+     "quote": "consolidating results from Self-Consistency [29]"
+    },
+    {
+     "value": "CoVe",
+     "quote": "consolidating results from Self-Consistency [29], CoVe [30]"
+    },
+    {
+     "value": "Tree of Thoughts",
+     "quote": "Tree of Thoughts [31]"
+    },
+    {
+     "value": "Process Reward Models",
+     "quote": "Process Reward Models [32]"
+    },
+    {
+     "value": "multi-agent debate",
+     "quote": "multi-agent debate [35]"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": 127
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "The literature review reveals three main gaps: • There is no unified framework that integrates the detection of factual hallucinations, reasoning failures, and CoT inaccuracies."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Semantic entropy",
+     "quote": "Fabrication of facts Inventing citations Semantic entropy [39]"
+    },
+    {
+     "value": "Faithfulness probing",
+     "quote": "Post hoc rationalization Faithfulness probing [18]"
+    },
+    {
+     "value": "Consistency tests",
+     "quote": "Consistency tests [22]"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "HaluEval provides a large-scale collection of generated and human-annotated hallucinated samples"
+    },
+    {
+     "value": "FActScore",
+     "quote": "FActScore further shows that factuality evaluation should be fine-grained"
+    },
+    {
+     "value": "SimpleQA",
+     "quote": "Figure 2 presents the hallucination rates of seven models on SimpleQA."
+    },
+    {
+     "value": "GSM8K",
+     "quote": "The results are significant: +17.9 pp on GSM8K"
+    },
+    {
+     "value": "SVAMP",
+     "quote": "+11.0 on SVAMP"
+    },
+    {
+     "value": "AQuA",
+     "quote": "+12.2 on AQuA"
+    },
+    {
+     "value": "StrategyQA",
+     "quote": "+6.4 on StrategyQA"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "Mündler et al. [42] found that ChatGPT-4-0314 produces self-contradictions"
+    },
+    {
+     "value": "other_named",
+     "quote": "o4-mini reaches 79% and GPT-4.5 reaches 37.1%"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "detecting reasoning anomalies"
+    },
+    {
+     "value": "question_answering",
+     "quote": "reduce hallucination and error propagation in question answering"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "fact verification tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "GSM8K",
+     "quote": "+17.9 pp on GSM8K"
+    },
+    {
+     "value": "SVAMP",
+     "quote": "+11.0 on SVAMP"
+    },
+    {
+     "value": "AQuA",
+     "quote": "+12.2 on AQuA"
+    },
+    {
+     "value": "StrategyQA",
+     "quote": "+6.4 on StrategyQA"
+    },
+    {
+     "value": "SATLM",
+     "quote": "SATLM [33] converts problems into SAT specifications"
+    },
+    {
+     "value": "VERGE",
+     "quote": "VERGE [34] combines LLMs with SMT solvers (Z3)"
+    },
+    {
+     "value": "AR-LSAT",
+     "quote": "achieving 91.7% on AR-LSAT"
+    },
+    {
+     "value": "MATH",
+     "quote": "outperform the result in MATH (78%)"
+    },
+    {
+     "value": "GSM8K",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "MMLU",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "ARC-C",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "HellaSwag",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "BBEH",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "claude",
+     "quote": "Claude 3.5 reaches 89.9%"
+    },
+    {
+     "value": "deepseek",
+     "quote": "DeepSeek-R1 only 39.7%"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "the limits of reasoning in state-of-the-art models"
+    },
+    {
+     "value": "other",
+     "quote": "detecting and mitigating reasoning anomalies"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "GSM8K",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "MMLU",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "ARC-C",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "HellaSwag",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "BBEH",
+     "quote": "Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
+    },
+    {
+     "value": "HLE (Humanity’s Last Exam)",
+     "quote": "the HLE (Humanity’s Last Exam) dataset [58]"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA [37] reveals a particularly concerning phenomenon"
+    },
+    {
+     "value": "GPQA",
+     "quote": "evaluate the framework on benchmarks such as BBEH [38], GPQA [52]"
+    },
+    {
+     "value": "SimpleQA",
+     "quote": "evaluate the framework on benchmarks such as BBEH [38], GPQA [52] and SimpleQA"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-3 175B: 58% vs. 94% for humans"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "the existence of a systematic gap of 12 to 14 percentage points between performance in knowledge and reasoning"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BBEH",
+     "quote": "benchmarks such as BBEH [38]"
+    },
+    {
+     "value": "Semantic Entropy Probes",
+     "quote": "Semantic Entropy Probes [46]"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

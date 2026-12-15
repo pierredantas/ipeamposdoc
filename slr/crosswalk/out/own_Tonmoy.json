@@ -1,0 +1,662 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Tonmoy2024.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 75972,
+ "chars_body": 75972,
+ "stage_a": {
+  "design": "survey",
+  "n_included": 32,
+  "scope": "hallucination",
+  "tasks": [],
+  "metrics": [],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "advanced models like GPT-4"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "financial analysis reports"
+    },
+    {
+     "value": "other",
+     "quote": "providing erroneous legal advice"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "advanced models like GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "Prompting GPT-3 To Be Reliable"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 32
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "performs reasoning to form evidence chains"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "biography generation"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "queries a fixed LLM (GPT-3.5)"
+    },
+    {
+     "value": "gpt",
+     "quote": "models like the GPT-3"
+    },
+    {
+     "value": "bert",
+     "quote": "albert-large-v2"
+    },
+    {
+     "value": "bert",
+     "quote": "distilroberta-base"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "short-form QA"
+    },
+    {
+     "value": "reasoning",
+     "quote": "multi-hop reasoning"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Prompting GPT-3 To Be Reliable"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "specifically BART"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "medical generative QA systems"
+    },
+    {
+     "value": "reasoning",
+     "quote": "superiority of this method across reasoning tasks"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "low resource language summarization"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "TruthfulQA",
+     "quote": "improves the performance of LLaMA models on the TruthfulQA benchmark."
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "improves the performance of LLaMA models on the TruthfulQA benchmark."
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "information-seeking dialogue systems"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "knowledge-to-text generator"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "UPRISE",
+     "quote": "innovations like UPRISE"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Reducing hallucination in open-domain dialogues"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Plug-and-play modules for fact-checking"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Prompting gpt-3 to be reliable"
+    },
+    {
+     "value": "bert",
+     "quote": "Albert: A lite bert for self-supervised learning"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "QA"
+    },
+    {
+     "value": "reasoning",
+     "quote": "reasoning"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "KF1",
+     "quote": "KF1"
+    },
+    {
+     "value": "BLEU-4",
+     "quote": "BLEU-4"
+    },
+    {
+     "value": "ROUGE-1",
+     "quote": "ROUGE-1"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR"
+    },
+    {
+     "value": "BLEURT",
+     "quote": "BLEURT"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "BERTScore"
+    },
+    {
+     "value": "chrF",
+     "quote": "chrF"
+    },
+    {
+     "value": "BARTScore",
+     "quote": "BARTScore"
+    },
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy"
+    },
+    {
+     "value": "Recall",
+     "quote": "Recall"
+    },
+    {
+     "value": "F1",
+     "quote": "F1"
+    },
+    {
+     "value": "F1-score",
+     "quote": "F1-score"
+    },
+    {
+     "value": "recall @ 5",
+     "quote": "recall @ 5"
+    },
+    {
+     "value": "FACTSCORE",
+     "quote": "FACTSCORE"
+    },
+    {
+     "value": "Perplexity",
+     "quote": "Perplexity"
+    },
+    {
+     "value": "ECE",
+     "quote": "ECE"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-3.5"
+    },
+    {
+     "value": "gpt",
+     "quote": "ChatGPT"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "InstructGPT"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-3"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama 2"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama 1"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama 2 7B"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama 2 13B"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama 1 65B"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "T5"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "Flan-T5"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "T5-Base"
+    },
+    {
+     "value": "other_named",
+     "quote": "Palm"
+    },
+    {
+     "value": "other_named",
+     "quote": "Palm 540B"
+    },
+    {
+     "value": "other_named",
+     "quote": "LaMDA"
+    },
+    {
+     "value": "other_named",
+     "quote": "BLOOM"
+    },
+    {
+     "value": "other_named",
+     "quote": "Alpaca"
+    },
+    {
+     "value": "other_named",
+     "quote": "Dolly"
+    },
+    {
+     "value": "other_named",
+     "quote": "StableLM"
+    },
+    {
+     "value": "other_named",
+     "quote": "Vicuna"
+    },
+    {
+     "value": "other_named",
+     "quote": "MPT"
+    },
+    {
+     "value": "other_named",
+     "quote": "XLNet"
+    },
+    {
+     "value": "other_named",
+     "quote": "T0"
+    },
+    {
+     "value": "other_named",
+     "quote": "OPT"
+    },
+    {
+     "value": "other_named",
+     "quote": "DPR-BERT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": true,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "Summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "QA"
+    },
+    {
+     "value": "dialogue",
+     "quote": "dialogue"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "ROUGE-L",
+     "quote": "ROUGE-L"
+    },
+    {
+     "value": "BERT-Precision",
+     "quote": "BERT-Precision"
+    },
+    {
+     "value": "MemoTrap",
+     "quote": "MemoTrap"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA"
+    },
+    {
+     "value": "StrategyQA",
+     "quote": "StrategyQA"
+    },
+    {
+     "value": "GSM8K",
+     "quote": "GSM8K"
+    },
+    {
+     "value": "Vicuna QA",
+     "quote": "Vicuna QA"
+    },
+    {
+     "value": "AIS",
+     "quote": "AIS"
+    },
+    {
+     "value": "True (%)",
+     "quote": "True (%)"
+    },
+    {
+     "value": "MC acc. (%)",
+     "quote": "MC acc. (%)"
+    },
+    {
+     "value": "CE",
+     "quote": "CE"
+    },
+    {
+     "value": "KL",
+     "quote": "KL"
+    },
+    {
+     "value": "BLEU",
+     "quote": "BLEU"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE"
+    },
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy"
+    },
+    {
+     "value": "precision",
+     "quote": "precision"
+    },
+    {
+     "value": "recall",
+     "quote": "recall"
+    },
+    {
+     "value": "F1 score",
+     "quote": "F1 score"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR"
+    },
+    {
+     "value": "CIDEr",
+     "quote": "CIDEr"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "faithfulness"
+    },
+    {
+     "value": "F1-score",
+     "quote": "F1-score"
+    },
+    {
+     "value": "FactScore",
+     "quote": "FactScore"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-2"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-3.5"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-3"
+    },
+    {
+     "value": "llama",
+     "quote": "LLaMA"
+    },
+    {
+     "value": "llama",
+     "quote": "LLaMA-1"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama2-chat"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "FLAN-T5"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "T5"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "BART"
+    },
+    {
+     "value": "bert",
+     "quote": "BERT"
+    },
+    {
+     "value": "Vicuna"
+    },
+    {
+     "value": "other_named",
+     "quote": "Alpaca"
+    },
+    {
+     "value": "other_named",
+     "quote": "BLOOM"
+    },
+    {
+     "value": "other_named",
+     "quote": "Phoenix-7B"
+    }
+   ],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": true,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Information-Seeking dialogue"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Knowledge-to-Text Gen"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "BERTScore",
+     "quote": "BERTScore"
+    },
+    {
+     "value": "BLEU",
+     "quote": "BLEU"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR"
+    },
+    {
+     "value": "BART-large",
+     "quote": "BART-large"
+    },
+    {
+     "value": "T5-large",
+     "quote": "T5-large"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "BERTScore"
+    }
+   ],
+   "model_families_dropped": 2,
+   "n_included": null
+  }
+ ]
+}

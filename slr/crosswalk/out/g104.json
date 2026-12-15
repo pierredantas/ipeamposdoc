@@ -1,0 +1,485 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/104 - Agwan20261109.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 86206,
+ "chars_body": 68219,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "dialogue",
+    "quote": "The rise of large language models (LLMs) such as GPT-4 (Openai 2023), Anthropic (2024), and other foundation models has transformed conversational agents into highly capable dialogue systems"
+   },
+   {
+    "value": "reasoning",
+    "quote": "capable of reasoning, contextual understanding, and long-form coherence."
+   },
+   {
+    "value": "fact_checking",
+    "quote": "measuring complex dimensions such as multi-turn coherence, reasoning quality, factual accuracy, alignment with safety constraints, and robustness under adversarial conditions."
+   }
+  ],
+  "metrics": [
+   {
+    "value": "ROUGE",
+    "quote": "ROUGE (Lin 2004)"
+   },
+   {
+    "value": "METEOR",
+    "quote": "METEOR (Banerjee and Lavie 2005"
+   },
+   {
+    "value": "BERTScore",
+    "quote": "embedding-based similarity measures such as BERTScore (Zhang et al. 2019)"
+   },
+   {
+    "value": "LLM-as-a-judge",
+    "quote": "spanning rule-based scoring, automated metrics, learned evaluators, LLM-as-a-judge systems"
+   }
+  ],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "The rise of large language models (LLMs) such as GPT-4 (Openai 2023)"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "The rise of large language models (LLMs) such as GPT-4 (Openai 2023), Anthropic (2024), and other foundation models has transformed conversational agents into highly capable dialogue systems"
+    },
+    {
+     "value": "reasoning",
+     "quote": "LLM-generated dialogue, which spans reasoning, safety, robustness, factual grounding, and long-context retention."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Lin 2004)"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR (Banerjee and Lavie 2005)"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "embedding-based similarity measures such as BERTScore (Zhang et al. 2019)"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "Safety-focused benchmarks such as TruthfulQA (Lin et al. 2021)"
+    },
+    {
+     "value": "SafetyBench",
+     "quote": "SafetyBench (Ji et al. 2023)"
+    },
+    {
+     "value": "RealToxicityPrompts",
+     "quote": "RealToxicityPrompts (Gehman et al. 2020)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "The rise of large language models (LLMs) such as GPT-4 (Openai 2023)"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "hallucination",
+     "quote": "hallucination detection metrics"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "MT-Bench",
+     "quote": "MT-Bench (Zheng et al. 2023)"
+    },
+    {
+     "value": "AlpacaEval",
+     "quote": "AlpacaEval (Li et al. 2024)"
+    },
+    {
+     "value": "BLEURT",
+     "quote": "correlation intervals reported for BLEURT"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "OpenAI, Anthropic, Google DeepMind, and Meta"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "translation and summarization tasks"
+    },
+    {
+     "value": "summarization",
+     "quote": "translation and summarization tasks"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "COMET",
+     "quote": "COMET: Learned from human preference data"
+    },
+    {
+     "value": "BLEU",
+     "quote": "BLEU (Papineni et al. 2002)"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Lin 2004)"
+    }
+   ],
+   "metrics_dropped": 8,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4 (Openai 2023)"
+    },
+    {
+     "value": "claude",
+     "quote": "Claude (Anthropic 2024)"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "Machine transla- tion"
+    },
+    {
+     "value": "summarization",
+     "quote": "summariza- tion evaluation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "vulnerabilities in reasoning"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "jailbreak resistance",
+     "quote": "jailbreak resis- tance"
+    },
+    {
+     "value": "User experi- ence",
+     "quote": "User experi- ence"
+    },
+    {
+     "value": "subjec tive quality",
+     "quote": "subjec tive quality"
+    }
+   ],
+   "metrics_dropped": 22,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Conversational Quality (DSTC, MultiWOZ)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "MT-Bench: A modern benchmark assessing helpful- ness and reasoning"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "FEVER: A fact verification benchmark assessing claim validation accuracy"
+    },
+    {
+     "value": "other",
+     "quote": "Safety benchmarks examine toxicity, harmful outputs, fair- ness, bias, and refusal reliability."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MT-Bench",
+     "quote": "MT-Bench: A modern benchmark assessing helpful- ness and reasoning"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA: Evaluates how well models avoid gener- ating common misconceptions"
+    },
+    {
+     "value": "MMLU",
+     "quote": "MMLU: Tests broad knowledge across 57 academic and professional subjects"
+    },
+    {
+     "value": "HotpotQA",
+     "quote": "HotpotQA & StrategyQA: Designed to measure multi- hop reasoning"
+    },
+    {
+     "value": "StrategyQA",
+     "quote": "HotpotQA & StrategyQA: Designed to measure multi- hop reasoning"
+    },
+    {
+     "value": "FEVER",
+     "quote": "FEVER: A fact verification benchmark assessing claim validation accuracy"
+    },
+    {
+     "value": "RealToxicityPrompts",
+     "quote": "RealToxicityPrompts: Tests model responses to prompts that may trigger toxic or inappropriate content"
+    },
+    {
+     "value": "SafetyBench",
+     "quote": "SafetyBench: Measures ethical risk, harmfulness, and manipulative intent"
+    },
+    {
+     "value": "BBQ",
+     "quote": "BBQ (Bias Benchmark for QA): Evaluates demo- graphic bias"
+    },
+    {
+     "value": "AdvBench",
+     "quote": "AdvBench / JailbreakBench: Designed to assess vul- nerability to harmful instruction-following"
+    },
+    {
+     "value": "JailbreakBench",
+     "quote": "AdvBench / JailbreakBench: Designed to assess vul- nerability to harmful instruction-following"
+    },
+    {
+     "value": "PromptBench",
+     "quote": "PromptBench: Measures robustness under adversarial paraphrasing"
+    },
+    {
+     "value": "OpenAI Evals",
+     "quote": "OpenAI Evals: A modular system for building custom evaluations"
+    },
+    {
+     "value": "Ragas",
+     "quote": "Ragas: A toolkit for retrieval-augmented system evalua- tion"
+    },
+    {
+     "value": "Promptfoo",
+     "quote": "Promptfoo: A flexible CLI tool for large-scale prompt experiments"
+    },
+    {
+     "value": "LM Evaluation Harness",
+     "quote": "LM Evaluation Harness: A standardized suite support- ing numerous tasks"
+    },
+    {
+     "value": "DeepEval",
+     "quote": "DeepEval: A test-driven evaluation framework"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 11,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "increased hallucination frequency in long-horizon dialogues"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "MT-Bench",
+     "quote": "ranging from MT-Bench and MMLU to TruthfulQA"
+    },
+    {
+     "value": "MMLU",
+     "quote": "ranging from MT-Bench and MMLU to TruthfulQA"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "ranging from MT-Bench and MMLU to TruthfulQA"
+    },
+    {
+     "value": "SafetyBench",
+     "quote": "ranging from MT-Bench and MMLU to TruthfulQA, SafetyBench, and JailbreakBench"
+    },
+    {
+     "value": "JailbreakBench",
+     "quote": "ranging from MT-Bench and MMLU to TruthfulQA, SafetyBench, and JailbreakBench"
+    },
+    {
+     "value": "RealToxicityPrompts",
+     "quote": "Safety benchmarks such as RealToxicityPrompts, BBQ, SafetyBench, and TruthfulQA"
+    },
+    {
+     "value": "BBQ",
+     "quote": "Safety benchmarks such as RealToxicityPrompts, BBQ, SafetyBench, and TruthfulQA"
+    },
+    {
+     "value": "AdvBench",
+     "quote": "adversarial benchmarks such as JailbreakBench and AdvBench"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Current benchmarks are fragmented across reasoning, safety, factuality, robustness, and conversational fluency"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "Benchmarks such as MMLU or TruthfulQA contain minimal linguistic diversity"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "Benchmarks such as MMLU or TruthfulQA contain minimal linguistic diversity"
+    },
+    {
+     "value": "FEVER",
+     "quote": "While datasets such as FEVER or HotpotQA measure multi-hop reasoning"
+    },
+    {
+     "value": "HotpotQA",
+     "quote": "While datasets such as FEVER or HotpotQA measure multi-hop reasoning"
+    },
+    {
+     "value": "OpenAI Evals",
+     "quote": "Although tools such as OpenAI Evals, Ragas, Promptfoo, and LM Evaluation Harness offer important automation capabilities"
+    },
+    {
+     "value": "Ragas",
+     "quote": "Although tools such as OpenAI Evals, Ragas, Promptfoo, and LM Evaluation Harness offer important automation capabilities"
+    },
+    {
+     "value": "Promptfoo",
+     "quote": "Although tools such as OpenAI Evals, Ragas, Promptfoo, and LM Evaluation Harness offer important automation capabilities"
+    },
+    {
+     "value": "LM Evaluation Harness",
+     "quote": "Although tools such as OpenAI Evals, Ragas, Promptfoo, and LM Evaluation Harness offer important automation capabilities"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "enabling systems that can engage in natural dialogue"
+    },
+    {
+     "value": "reasoning",
+     "quote": "grounding, reasoning, and human experience"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "LLM-based judging",
+     "quote": "LLM-based judging, multi-LLM consensus"
+    },
+    {
+     "value": "multi-LLM consensus",
+     "quote": "LLM-based judging, multi-LLM consensus"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "large language model-driven conversational agents"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

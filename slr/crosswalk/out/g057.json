@@ -1,0 +1,769 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/057 - Zhao2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 153903,
+ "chars_body": 153903,
+ "stage_a": {
+  "design": "scoping_review",
+  "n_included": 157,
+  "scope": "rag_evaluation",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "Clinical question answering was the most frequently represented application"
+   }
+  ],
+  "metrics": [
+   {
+    "value": "grounding",
+    "quote": "Grounding and faithfulness evaluation was reported in 41/157 (26.1%) studies"
+   },
+   {
+    "value": "faithfulness",
+    "quote": "Grounding and faithfulness evaluation was reported in 41/157 (26.1%) studies"
+   },
+   {
+    "value": "evidence verification",
+    "quote": "fine-grained evidence verification was reported in 22/157 (14%) studies"
+   },
+   {
+    "value": "human evaluation",
+    "quote": "Human evaluation was reported in 94/157 (59.9%) studies"
+   },
+   {
+    "value": "interrater reliability",
+    "quote": "interrater reliability was reported in 26/94 (27.7%) studies"
+   },
+   {
+    "value": "LLM-as-judge",
+    "quote": "LLM-as-judge evaluation was reported in 41/157 (26.1%) studies"
+   },
+   {
+    "value": "safety-related evaluation",
+    "quote": "Formal safety-related evaluation was reported in 45/157 (28.7%) studies"
+   },
+   {
+    "value": "graph construction evaluation",
+    "quote": "graph construction evaluation was reported in 6/27 (22.2%) studies"
+   }
+  ],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Clinical question answering was the most frequently represented application"
+    },
+    {
+     "value": "other",
+     "quote": "clinical decision support"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "grounding",
+     "quote": "Grounding and faithfulness evaluation was reported in 41/157"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "Grounding and faithfulness evaluation was reported in 41/157"
+    },
+    {
+     "value": "fine-grained evidence verification",
+     "quote": "fine-grained evidence verification was reported in 22/157"
+    },
+    {
+     "value": "human evaluation",
+     "quote": "Human evaluation was reported in 94/157"
+    },
+    {
+     "value": "interrater reliability",
+     "quote": "interrater reliability was reported in 26/94"
+    },
+    {
+     "value": "LLM-as-judge",
+     "quote": "LLM-as-judge evaluation was reported in 41/157"
+    },
+    {
+     "value": "safety-related evaluation",
+     "quote": "Formal safety-related evaluation was reported in 45/157"
+    },
+    {
+     "value": "intermediate-artifact evaluation",
+     "quote": "intermediate-artifact evaluation was reported in 11/27"
+    },
+    {
+     "value": "graph construction evaluation",
+     "quote": "graph construction evaluation was reported in 6/27"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 157
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "health care tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "grounding and faithfulness evaluation",
+     "quote": "grounding and faithfulness evaluation"
+    },
+    {
+     "value": "citation and source correctness evaluation",
+     "quote": "citation and source correctness evaluation"
+    },
+    {
+     "value": "formal safety-related evaluation",
+     "quote": "formal safety-related evaluation"
+    },
+    {
+     "value": "GraphRAG construction evaluation",
+     "quote": "GraphRAG construction evaluation"
+    }
+   ],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "health care–relevant system in which an LLM produced generative outputs and implemented RAG"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "grounding and faithfulness",
+     "quote": "grounding and faithfulness"
+    },
+    {
+     "value": "citation and source correctness",
+     "quote": "citation and source correctness"
+    },
+    {
+     "value": "end-to-end task performance",
+     "quote": "end-to-end task performance"
+    },
+    {
+     "value": "human end-to-end system levels",
+     "quote": "human end-to-end system levels"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "application task categories"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "end-to-end task evaluation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "human evaluation",
+     "quote": "including human evaluation"
+    },
+    {
+     "value": "formal safety-related evaluation",
+     "quote": "formal safety-related evaluation"
+    },
+    {
+     "value": "grounding and faithfulness evaluation",
+     "quote": "grounding and faithfulness evaluation"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "clinical decision support tasks"
+    },
+    {
+     "value": "other",
+     "quote": "patient or caregiver education"
+    },
+    {
+     "value": "other",
+     "quote": "Summary or report generation"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Medical visual question answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "IRR",
+     "quote": "human evaluation with IRR reporting"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 157
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "reasoning, or generation, or public-mixed knowledge sources were reported in 119"
+    },
+    {
+     "value": "other",
+     "quote": "application task category"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "precision-based metrics",
+     "quote": "precision-based metrics (n=23, 48.9%)"
+    },
+    {
+     "value": "recall metrics",
+     "quote": "recall metrics (n=32, 68.1%)"
+    },
+    {
+     "value": "mean reciprocal rank",
+     "quote": "mean reciprocal rank (n=8, 17%)"
+    },
+    {
+     "value": "context precision",
+     "quote": "context precision, context recall, retrieval accuracy, relevance judgments, or structured assessment of retrieved evidence"
+    },
+    {
+     "value": "context recall",
+     "quote": "context precision, context recall, retrieval accuracy, relevance judgments, or structured assessment of retrieved evidence"
+    },
+    {
+     "value": "retrieval accuracy",
+     "quote": "context precision, context recall, retrieval accuracy, relevance judgments, or structured assessment of retrieved evidence"
+    },
+    {
+     "value": "relevance judgments",
+     "quote": "context precision, context recall, retrieval accuracy, relevance judgments, or structured assessment of retrieved evidence"
+    },
+    {
+     "value": "human evaluation",
+     "quote": "Human evaluation used 94/157 (59.9%)"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 157
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "fact_checking",
+     "quote": "Fact-checking or misinformation evaluation framed as public-health risk mitigation."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "IRR",
+     "quote": "IRR was reported in 26 (27.7%) of the human-evaluated studies."
+    },
+    {
+     "value": "LLM-as-judge",
+     "quote": "LLM-as-judge evaluation was reported in 41 (26.1%) studies."
+    },
+    {
+     "value": "retrieval metrics",
+     "quote": "These included task-performance metrics, retrieval metrics, lexical-overlap or semantic-similarity metrics"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 157
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "inference-time RAG and GraphRAG systems in health care"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Fine-grained evidence verification",
+     "quote": "Fine-grained evidence verification"
+    },
+    {
+     "value": "Citation and source correctness evaluation",
+     "quote": "Citation and source correctness evaluation"
+    },
+    {
+     "value": "Conflict or contradiction handling evaluation",
+     "quote": "Conflict or contradiction handling evaluation"
+    },
+    {
+     "value": "Formal safety-related evaluation",
+     "quote": "Formal safety-related evaluation"
+    },
+    {
+     "value": "Human evaluation with interrater reliability reporting",
+     "quote": "Human evaluation with interrater reliability reporting"
+    },
+    {
+     "value": "LLM-as-judge evaluation with bias-control measures",
+     "quote": "LLM-as-judge evaluation with bias-control measures"
+    },
+    {
+     "value": "GraphRAG construction evaluation",
+     "quote": "GraphRAG construction evaluation"
+    },
+    {
+     "value": "GraphRAG intermediate-artifact evaluation",
+     "quote": "GraphRAG intermediate-artifact evaluation"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The literature frequently reported evaluations labeled as grounding, faithfulness, citation and source correctness, or hallucination assessment"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "grounding",
+     "quote": "Grounding concerns whether generated claims are supported by retrieved evidence available at inference time."
+    },
+    {
+     "value": "faithfulness",
+     "quote": "Faithfulness concerns whether the response remains appropriately constrained by retrieved evidence"
+    },
+    {
+     "value": "factuality",
+     "quote": "Factuality concerns correctness with respect to an external reference standard"
+    },
+    {
+     "value": "usefulness",
+     "quote": "interpretation of end points such as usefulness, appropriateness, and safety"
+    },
+    {
+     "value": "appropriateness",
+     "quote": "interpretation of end points such as usefulness, appropriateness, and safety"
+    },
+    {
+     "value": "safety",
+     "quote": "interpretation of end points such as usefulness, appropriateness, and safety"
+    },
+    {
+     "value": "LLM-as-judge",
+     "quote": "LLM-as-judge evaluation was used in a subset of studies"
+    },
+    {
+     "value": "TRIPOD-LLM",
+     "quote": "LLM-specific reporting standards in biomedicine, such as TRIPOD-LLM"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "grounding",
+     "quote": "Grounding, faithfulness, and citation and source correctness are more interpretable"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "Grounding, faithfulness, and citation and source correctness are more interpretable"
+    },
+    {
+     "value": "citation and source correctness",
+     "quote": "Grounding, faithfulness, and citation and source correctness are more interpretable"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": true,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "multimodal retrieval-augmented generation with large language models for medical VQA"
+    },
+    {
+     "value": "other",
+     "quote": "emergency radiology diagnosis and classification"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "answering clinical questions on medication-related osteonecrosis of the jaw"
+    },
+    {
+     "value": "question_answering",
+     "quote": "medical question answering"
+    },
+    {
+     "value": "question_answering",
+     "quote": "accurate discharge QA"
+    },
+    {
+     "value": "question_answering",
+     "quote": "nursing question answering"
+    },
+    {
+     "value": "summarization",
+     "quote": "summarize and extract key clinical information"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "multimodal retrieval-augmented radiology report generation"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "multimodal retrieval augmentation for accurate medical radiology report generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "medical question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "knowledge graph-elicited reasoning"
+    },
+    {
+     "value": "other",
+     "quote": "decision support tool"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "medical question answering"
+    },
+    {
+     "value": "other",
+     "quote": "clinical decision making"
+    }
+   ],
+   "tasks_dropped": 6,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "medical and biological QA"
+    },
+    {
+     "value": "question_answering",
+     "quote": "reliable medical question answering"
+    },
+    {
+     "value": "question_answering",
+     "quote": "medical question answering"
+    },
+    {
+     "value": "question_answering",
+     "quote": "biomedical question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "personalized syndrome differentiation reasoning method"
+    },
+    {
+     "value": "other",
+     "quote": "surgical decision support and workflow enhancement"
+    },
+    {
+     "value": "other",
+     "quote": "clinical diagnosis and treatment generation"
+    },
+    {
+     "value": "other",
+     "quote": "automatic pediatric dental record understanding and safe antibiotic recommendation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Japanese medical question answering"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "automatic pediatric dental record understanding"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "text generation with LLMs"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "graph-based retrieval-augmented large language model for fact-checking"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "advancing radiology report generation"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "radiology report generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "reinforced reasoning augmented generation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "medical question answering on a heart failure dataset"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "enhancing GraphRAG for medical QA with summarization"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "3D CT report generation"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "factual precision in long form text generation"
+    },
+    {
+     "value": "other",
+     "quote": "depression screening and suicide risk stratification"
+    },
+    {
+     "value": "other",
+     "quote": "medical diagnosis and treatment"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "FActScore",
+     "quote": "FActScore: fine-grained atomic evaluation of factual precision"
+    },
+    {
+     "value": "MT-Bench",
+     "quote": "Judging LLM-as-a-Judge with MT-Bench"
+    },
+    {
+     "value": "MedSafetyBench",
+     "quote": "MedSafetyBench: evaluating and improving the medical safety"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gemini_gemma",
+     "quote": "comparative study of Gemini"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false
+  }
+ ]
+}

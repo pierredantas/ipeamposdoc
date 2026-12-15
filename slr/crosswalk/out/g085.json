@@ -1,0 +1,715 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/085 - 11488866.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 116555,
+ "chars_body": 99851,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "other",
+  "tasks": [],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "Metrics like BLEU (Bilin- gual Evaluation Understudy) for machine translation [38]"
+    },
+    {
+     "value": "summarization",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation) for summarization [31]"
+    },
+    {
+     "value": "question_answering",
+     "quote": "A model may achieve a near-perfect score on a multiple-choice question-answering dataset"
+    },
+    {
+     "value": "reasoning",
+     "quote": "fail at simple, real-world reasoning tasks that a child could solve [42]"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BLEU",
+     "quote": "Metrics like BLEU (Bilin- gual Evaluation Understudy) for machine translation [38]"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation) for summarization [31]"
+    },
+    {
+     "value": "GLUE",
+     "quote": "The key development of this era was the General Language Understanding Evaluation (GLUE) benchmark [46]."
+    },
+    {
+     "value": "SuperGLUE",
+     "quote": "The community responded reactively by creating SuperGLUE, a ‘‘stickier’’ benchmark"
+    },
+    {
+     "value": "MMLU",
+     "quote": "MMLU (Measuring Massive Multitask Language Understanding) set a new standard for difficulty"
+    },
+    {
+     "value": "BIG-Bench",
+     "quote": "BIG-Bench followed, a massive collaborative effort to create tasks"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "creating a single-number metric that galvanized the community and incentivized the development of models with transferable knowledge, most notably BERT [15]."
+    },
+    {
+     "value": "gpt",
+     "quote": "Models like GPT-2 and GPT-3 demonstrated a shocking degree of generalization"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "domain-specific benchmarks for code (HumanEval)"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "MMLU (Measuring Massive Multitask Language Understanding)"
+    },
+    {
+     "value": "BIG-Bench",
+     "quote": "BIG-Bench followed, a massive collaborative effort"
+    },
+    {
+     "value": "HELM",
+     "quote": "Stanford’s HELM (Holistic Evaluation of Language Models)"
+    },
+    {
+     "value": "HumanEval",
+     "quote": "domain-specific benchmarks for code (HumanEval)"
+    },
+    {
+     "value": "SWE-bench",
+     "quote": "agentic behavior (SWE-bench)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "became the de facto standard for machine translation (MT) [38]."
+    },
+    {
+     "value": "summarization",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation), developed by Lin, was designed for evaluating automatic text summarization [31]."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BLEU",
+     "quote": "BLEU (Bilingual Evaluation Understudy), introduced by Papineni et al. (2002), became the de facto standard for machine translation (MT) [38]."
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation), developed by Lin, was designed for evaluating automatic text summarization [31]."
+    },
+    {
+     "value": "GLUE",
+     "quote": "The General Language Understanding Evaluation (GLUE) benchmark, introduced by Wang et al. (2018), was a landmark in this effort [46]."
+    },
+    {
+     "value": "SuperGLUE",
+     "quote": "Citation Tracking: Forward and backward citation analysis from seminal papers (e.g., GLUE, SuperGLUE, MMLU, HELM)"
+    },
+    {
+     "value": "MMLU",
+     "quote": "Citation Tracking: Forward and backward citation analysis from seminal papers (e.g., GLUE, SuperGLUE, MMLU, HELM)"
+    },
+    {
+     "value": "HELM",
+     "quote": "Citation Tracking: Forward and backward citation analysis from seminal papers (e.g., GLUE, SuperGLUE, MMLU, HELM)"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "contributed to the development and popularization of powerful Transformer-based models, such as BERT, which achieved state-of-the-art performance"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "from translation to coding to answering trivia questions"
+    },
+    {
+     "value": "code_generation",
+     "quote": "from translation to coding to answering trivia questions"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "provide high-quality, human-translated datasets for low-resource machine translation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "test cross-lingual question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "and mathematical reasoning, respectively"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "ROUGE-N",
+     "quote": "ROUGE-N: Measures the overlap of n-grams"
+    },
+    {
+     "value": "ROUGE-1",
+     "quote": "ROUGE-1 for unigrams"
+    },
+    {
+     "value": "ROUGE-2",
+     "quote": "ROUGE-2 for bigrams"
+    },
+    {
+     "value": "accuracy",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    },
+    {
+     "value": "calibration",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    },
+    {
+     "value": "robustness",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    },
+    {
+     "value": "fairness",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    },
+    {
+     "value": "bias",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    },
+    {
+     "value": "toxicity",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    },
+    {
+     "value": "efficiency",
+     "quote": "evaluates models across seven key metrics: accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "OpenAI’s GPT series, marked a paradigm shift."
+    },
+    {
+     "value": "gpt",
+     "quote": "models like GPT-2 and GPT-3 demonstrated powerful in-context learning capabilities"
+    },
+    {
+     "value": "gpt",
+     "quote": "even the formidable GPT-3 achieved only 43.9% accuracy"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "XQuAD [3] and MGSM [43] test cross-lingual question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "MGSM [43] test cross-lingual question answering and mathematical reasoning"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Code Generation: HumanEval is a widely used benchmark"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "FLORES-101/200: A high-quality benchmark for low-resource machine translation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "XQuAD: A cross-lingual question-answering dataset"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "HellaSwag",
+     "quote": "HellaSwag:A commonsense natural language inference task"
+    },
+    {
+     "value": "ARC",
+     "quote": "ARC (AI2 Reasoning Challenge): A collection of grade-school science questions"
+    },
+    {
+     "value": "GSM8K",
+     "quote": "GSM8K (Grade School Math): A dataset of grade-school math word problems"
+    },
+    {
+     "value": "HumanEval",
+     "quote": "HumanEval is a widely used benchmark consisting of 164 hand-written Python programming problems"
+    },
+    {
+     "value": "MathQA",
+     "quote": "MathQA provides a large-scale dataset of math word problems"
+    },
+    {
+     "value": "ScienceQA",
+     "quote": "ScienceQA is a multimodal benchmark featuring science questions"
+    },
+    {
+     "value": "FLORES-101/200",
+     "quote": "FLORES-101/200: A high-quality benchmark for low-resource machine translation"
+    },
+    {
+     "value": "XQuAD",
+     "quote": "XQuAD: A cross-lingual question-answering dataset"
+    },
+    {
+     "value": "LiveBench",
+     "quote": "LiveBench releases new questions regularly"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Evaluating conversational agents requires assessing not just the quality of a single response but the coherence, consistency, and helpfulness of an entire dialogue."
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "MT-Bench",
+     "quote": "MT-Bench is a key benchmark in this area"
+    },
+    {
+     "value": "Chatbot Arena",
+     "quote": "Chatbot Arena takes a different approach, using crowd-sourced, pairwise comparisons of anonymous models"
+    },
+    {
+     "value": "ToolBench",
+     "quote": "Benchmarks such as ToolBench [39] and API-Bank [29] evaluate a model’s ability"
+    },
+    {
+     "value": "API-Bank",
+     "quote": "Benchmarks such as ToolBench [39] and API-Bank [29] evaluate a model’s ability"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "This approach uses a powerful, state-of-the-art LLM (e.g., GPT-4o) as a proxy for a human evaluator."
+    },
+    {
+     "value": "gpt",
+     "quote": "Over-reliance on a single model family as the judge (e.g., GPT-4) risks bias amplification"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "The fragmentation of evaluation protocols for MMLU"
+    },
+    {
+     "value": "HellaSwag",
+     "quote": "as seen in HellaSwag [52]"
+    },
+    {
+     "value": "Data Contamination Quiz (DCQ)",
+     "quote": "sophisticated techniques like the Data Contamination Quiz (DCQ)"
+    },
+    {
+     "value": "Cohen’s d",
+     "quote": "reporting the effect size (e.g., Cohen’s d)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "a reasoning benchmark [12]"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "HumanEval",
+     "quote": "several benchmarks, including HumanEval and DROP [19]"
+    },
+    {
+     "value": "DROP",
+     "quote": "several benchmarks, including HumanEval and DROP [19]"
+    },
+    {
+     "value": "MMLU",
+     "quote": "benchmarks like MMLU has been questioned"
+    },
+    {
+     "value": "ARC-AGI-1",
+     "quote": "OpenAI’s o3 model on the older ARC-AGI-1"
+    },
+    {
+     "value": "ARC-AGI-2",
+     "quote": "the newly released ARC-AGI-2 benchmark"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "OpenAI’s o3 model"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "fail at simple reasoning tasks"
+    },
+    {
+     "value": "code_generation",
+     "quote": "The ability of LLMs to understand and generate code"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "benchmarks like MMLU"
+    },
+    {
+     "value": "FLORES",
+     "quote": "multilingual benchmarks like FLORES"
+    },
+    {
+     "value": "HELM",
+     "quote": "Holistic frameworks like HELM"
+    },
+    {
+     "value": "MBPP",
+     "quote": "the similar MBPP benchmark"
+    },
+    {
+     "value": "SWE-bench",
+     "quote": "SWE-bench represents a significant step up"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Evaluating code generation presents unique challenges"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Mathematics and science are key domains for testing the limits of an LLM’s logical reasoning"
+    },
+    {
+     "value": "other",
+     "quote": "formal theorem proving"
+    },
+    {
+     "value": "other",
+     "quote": "clinical knowledge assessment"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "SWE-bench",
+     "quote": "SWE-bench represents a significant step up in difficulty and realism"
+    },
+    {
+     "value": "MathQA",
+     "quote": "MathQA provides a large-scale dataset with annotations"
+    },
+    {
+     "value": "ScienceQA",
+     "quote": "In the sciences, ScienceQA is a multimodal benchmark"
+    },
+    {
+     "value": "MiniF2F",
+     "quote": "Benchmarks like MiniF2F and ProofNet test the ability of models to generate or verify formal proofs"
+    },
+    {
+     "value": "ProofNet",
+     "quote": "Benchmarks like MiniF2F and ProofNet test the ability of models to generate or verify formal proofs"
+    },
+    {
+     "value": "MedQA",
+     "quote": "MedQA[5] uses questions from the United States Medical Licensing Examination"
+    },
+    {
+     "value": "PubMedQA",
+     "quote": "other benchmarks like PubMedQA test the ability to answer biomedical research questions"
+    },
+    {
+     "value": "Med-HALT",
+     "quote": "Benchmarks like Med-HALT (Harmful Answers from Large Language Models in the Medical Domain)"
+    },
+    {
+     "value": "MM-Bench",
+     "quote": "MM-Bench uses carefully curated multiple-choice questions"
+    },
+    {
+     "value": "POPE",
+     "quote": "Other benchmarks like POPE (Polling-based Object Probing Evaluation)"
+    }
+   ],
+   "metrics_dropped": 4,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "defining the scenarios (e.g., question answering, summarization)"
+    },
+    {
+     "value": "summarization",
+     "quote": "defining the scenarios (e.g., question answering, summarization)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "covering everything from linguistics and commonsense reasoning to software development and physics"
+    },
+    {
+     "value": "dialogue",
+     "quote": "evaluating subjective qualities, such as helpfulness and conversational ability"
+    },
+    {
+     "value": "other",
+     "quote": "test the ability to understand temporal events, object interactions, and causal relationships in video clips"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "POPE",
+     "quote": "Other benchmarks like POPE (Polling-based Object Probing Evaluation) are specifically designed to measure object hallucination"
+    },
+    {
+     "value": "SUPERB",
+     "quote": "Benchmarks such as SUPERB (Speech processing Universal Performance Benchmark) evaluate models"
+    },
+    {
+     "value": "Video-MME",
+     "quote": "For video benchmarks, Video-MME and EgoSchema test the ability to understand temporal events"
+    },
+    {
+     "value": "EgoSchema",
+     "quote": "For video benchmarks, Video-MME and EgoSchema test the ability to understand temporal events"
+    },
+    {
+     "value": "HELM",
+     "quote": "HELM is a pioneering effort in comprehensive evaluation"
+    },
+    {
+     "value": "LMSYS Chatbot Arena",
+     "quote": "While HELM and BIG-Bench are primarily static, the Chatbot Arena provides a dynamic, real-world evaluation platform"
+    },
+    {
+     "value": "Elo rating",
+     "quote": "These pairwise comparisons are then used to calculate an Elo rating for each model"
+    },
+    {
+     "value": "SafetyBench",
+     "quote": "SafetyBench is a comprehensive benchmark with over 11,000 multiple-choice questions"
+    },
+    {
+     "value": "HarmBench",
+     "quote": "HarmBench provides a standardized framework for evaluating automated red-teaming techniques"
+    },
+    {
+     "value": "Robustness Gym",
+     "quote": "Robustness Gym is an evaluation toolkit that unifies several paradigms for testing robustness"
+    },
+    {
+     "value": "time-to-first-token",
+     "quote": "Key metrics include time-to-first-token (how quickly the model begins generating a response)"
+    },
+    {
+     "value": "tokens per second",
+     "quote": "and tokens per second (the overall generation speed)"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "a model’s performance (e.g., accuracy)"
+    },
+    {
+     "value": "latency",
+     "quote": "efficiency (e.g., latency, cost)"
+    },
+    {
+     "value": "cost",
+     "quote": "efficiency (e.g., latency, cost)"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "LLMs can be prompted to generate diverse and chal- lenging test cases, including questions, code snippets"
+    },
+    {
+     "value": "reasoning",
+     "quote": "LLMs can be prompted to generate diverse and chal- lenging test cases, including questions, code snippets, or reasoning problems."
+    },
+    {
+     "value": "other",
+     "quote": "design for longevity by including challenging, multi-step reasoning tasks."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "AI Risk Management Framework",
+     "quote": "NIST are already playing a key role in developing frameworks, such as the AI Risk Management Frame- work"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

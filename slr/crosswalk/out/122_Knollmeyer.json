@@ -1,0 +1,337 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/122 - Knollmeyer2024137.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 44872,
+ "chars_body": 36698,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 12,
+  "scope": "rag_evaluation",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "context relevance, faithfulness, answer relevance, correctness, and citation quality"
+   }
+  ],
+  "metrics": [
+   {
+    "value": "context relevance",
+    "quote": "context relevance, faithfulness, answer relevance, correctness, and citation quality"
+   },
+   {
+    "value": "faithfulness",
+    "quote": "context relevance, faithfulness, answer relevance, correctness, and citation quality"
+   },
+   {
+    "value": "answer relevance",
+    "quote": "context relevance, faithfulness, answer relevance, correctness, and citation quality"
+   },
+   {
+    "value": "correctness",
+    "quote": "context relevance, faithfulness, answer relevance, correctness, and citation quality"
+   },
+   {
+    "value": "citation quality",
+    "quote": "context relevance, faithfulness, answer relevance, correctness, and citation quality"
+   }
+  ],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "Even the most powerful models such as GPT-4 struggle with hallucinations"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "particularly in long-tail knowledge questions"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "context relevance",
+     "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
+    },
+    {
+     "value": "faithfulness",
+     "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
+    },
+    {
+     "value": "answer relevance",
+     "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
+    },
+    {
+     "value": "correctness",
+     "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
+    },
+    {
+     "value": "citation quality",
+     "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Traditional pre-trained LLMs such as GPT and BERT"
+    },
+    {
+     "value": "bert",
+     "quote": "Traditional pre-trained LLMs such as GPT and BERT"
+    },
+    {
+     "value": "gpt",
+     "quote": "even the most powerful models such as GPT-4 struggle with made-up facts"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 12
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "open-domain question answering (QA)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "single-hop and multi-hop reasoning tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Mean Reciprocal Rank (MRR)",
+     "quote": "position-based measures like Mean Reciprocal Rank (MRR)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 12
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The evaluation dimension of context relevance pertains to the retrieval step"
+    },
+    {
+     "value": "other",
+     "quote": "The evaluation dimensions faithfulness refers to the generation step"
+    },
+    {
+     "value": "other",
+     "quote": "The evaluation dimensions answer relevance refers to the generation step"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Recall@k",
+     "quote": "Recall@k and MRR@k are key lexical metrics"
+    },
+    {
+     "value": "MRR@k",
+     "quote": "MRR@k calculates context relevance"
+    },
+    {
+     "value": "Context Relevance Score (CRS)",
+     "quote": "The Context Relevance Score (CRS) is calculated"
+    },
+    {
+     "value": "k-precision",
+     "quote": "Adlakha et al. (2023) propose k-precision to evaluate the degree of faithfulness"
+    },
+    {
+     "value": "Faithfulness Coefficient (FC)",
+     "quote": "the formula for calculating the Faithfulness Coefficient (FC) is as follows"
+    },
+    {
+     "value": "Faithfulness Score (FS)",
+     "quote": "The Faithfulness Score (𝐅𝐒) is then calculated"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Adlakha et al. (2023) found that GPT-4 had the highest agreement"
+    },
+    {
+     "value": "gpt",
+     "quote": "followed by GPT-3.5"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Open-domain QA datasets such as SQuAD2.0, HotpotQA, and Natural Questions"
+    },
+    {
+     "value": "other",
+     "quote": "assessing whether an LLM correctly cites its sources when generating text"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Faithfulness Score (FS)",
+     "quote": "The Faithfulness Score (𝐅𝐒) is then calculated"
+    },
+    {
+     "value": "Answer Relevance Score (ARS)",
+     "quote": "The Answer Relevance Score (ARS) is obtained by"
+    },
+    {
+     "value": "recall",
+     "quote": "As a primary lexical metric Adlakha et al. (2023) propose using recall"
+    },
+    {
+     "value": "Exact Match (EM)",
+     "quote": "Traditional metrics like Exact Match (EM), F1, and ROUGE"
+    },
+    {
+     "value": "F1",
+     "quote": "Traditional metrics like Exact Match (EM), F1, and ROUGE"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "Traditional metrics like Exact Match (EM), F1, and ROUGE"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "semantic similarity metrics like BERTScore"
+    },
+    {
+     "value": "Correctness Coefficient (CC)",
+     "quote": "Correctness Coefficient (CC) is the average of all response scores"
+    },
+    {
+     "value": "citation recall",
+     "quote": "citation recall and citation precision"
+    },
+    {
+     "value": "citation precision",
+     "quote": "citation recall and citation precision"
+    },
+    {
+     "value": "Recall@k",
+     "quote": "recall-oriented metrics like Recall@k or MRR@k"
+    },
+    {
+     "value": "MRR@k",
+     "quote": "recall-oriented metrics like Recall@k or MRR@k"
+    },
+    {
+     "value": "RAGAS",
+     "quote": "Synthetic datasets such as RAGAS and ARES"
+    },
+    {
+     "value": "ARES",
+     "quote": "Synthetic datasets such as RAGAS and ARES"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "By using LLMs such as GPT-3.5 and GPT-4 as evaluators"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Open-domain QA datasets like HotpotQA (Yang et al., 2018) or QAMPARI (Amouyal et al., 2022) are specifically designed for multi-hop reasoning."
+    },
+    {
+     "value": "reasoning",
+     "quote": "In terms of reasoning, single-hop and multi-hop queries require different approaches and datasets"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "RAGAS",
+     "quote": "Synthetic datasets such as RAGAS and ARES are specifically designed to evaluate the effectiveness of RAG systems"
+    },
+    {
+     "value": "ARES",
+     "quote": "Synthetic datasets such as RAGAS and ARES are specifically designed to evaluate the effectiveness of RAG systems"
+    },
+    {
+     "value": "precision",
+     "quote": "focusing on metrics such as precision and recall"
+    },
+    {
+     "value": "recall",
+     "quote": "focusing on metrics such as precision and recall"
+    },
+    {
+     "value": "Correctness",
+     "quote": "Correctness, Faithfulness, Context Relevance"
+    },
+    {
+     "value": "Faithfulness",
+     "quote": "Correctness, Faithfulness, Context Relevance"
+    },
+    {
+     "value": "Context Relevance",
+     "quote": "Correctness, Faithfulness, Context Relevance"
+    },
+    {
+     "value": "Answer Relevance",
+     "quote": "Answer Relevance, Citation Quality"
+    },
+    {
+     "value": "Citation Quality",
+     "quote": "Answer Relevance, Citation Quality"
+    },
+    {
+     "value": "Semantic Similarity",
+     "quote": "Semantic Similarity, LLM as a Judge"
+    },
+    {
+     "value": "LLM as a Judge",
+     "quote": "Semantic Similarity, LLM as a Judge"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

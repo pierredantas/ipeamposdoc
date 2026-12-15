@@ -1,0 +1,20 @@
+id,paper,design,n_included,scope_class,cites_of_my_7
+003,IEEE Access 2025 SLR hallucinations in LLMs,SLR PRISMA,125,hallucination_core,Ji;Huang
+011,Lamba 2026 lifecycle survey,narrative survey,not_reported,hallucination_core,Ji;Huang;Rawte;Zhang
+018,Bestetti 2026 detection SLR,SLR Kitchenham,50 (748 retrieved),hallucination_core,Ji;Huang
+019,Basu 2026 healthcare mitigation,SR PRISMA,44 (427 retrieved),hallucination_core,Ji;Tonmoy
+025,Abdullahi 2026 rise of hallucination,SLR,253,hallucination_core,Huang;Tonmoy;Rawte
+037,Kazlaris 2025 taxonomic survey mitigation,survey,>300,hallucination_core,Ji;Huang;Tonmoy;Rawte;Zhang
+041,Wagner 2025 KG mitigation,SLR,9,hallucination_core,none
+059,Nithin 2026 detection and trust,survey (PRISMA-inspired),215,hallucination_core,Ji;Huang;Tonmoy;Rawte
+071,Arevalo-Royo 2026 reasoning anomalies,SR descriptive,to_check,hallucination_core,Ji;Huang
+083,Ishadya 2025 bias and hallucination healthcare,SLR PRISMA,34 (3410 records),hallucination_core,Ji;Huang;Rawte
+057,Zhao 2026 RAG and GraphRAG evaluation in health,scoping review PRISMA-ScR,157,rag_evaluation,Huang
+088,Brown 2025 RAG SLR,SLR PRISMA 2020,128,rag_evaluation,none
+122,Knollmeyer 2024 RAG benchmarking,SLR,12,rag_evaluation,none
+065,Chang 2026 robustness testing in medicine,scoping review PRISMA-ScR,33 (5331 screened),adjacent,none
+062,IEEE Access 2026 adversarial prompt survey,survey,not_reported,adjacent,none
+074,Kumar 2025 robustness survey,survey,not_reported,adjacent,none
+085,Beyond the Leaderboard 2026,survey,not_reported,adjacent,Huang
+104,Agwan 2026 chatbot evaluation,hybrid survey,not_reported,adjacent,Huang
+116,Debnath 2026 prompt and context engineering,survey,not_reported,adjacent,Ji

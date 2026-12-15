@@ -1,0 +1,239 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/018 - Bestetti2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 39281,
+ "chars_body": 28093,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 50,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "summarization",
+    "quote": "in RAG, summarization, or translation"
+   },
+   {
+    "value": "machine_translation",
+    "quote": "in RAG, summarization, or translation"
+   }
+  ],
+  "metrics": [
+   {
+    "value": "LLM-as-a-judge",
+    "quote": "Prominent approaches include LLM-as-a-judge"
+   }
+  ],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The review synthesizes 50 peer-reviewed studies published between 2023 and 2025, classifying detection strategies according to hallucination type, i.e. factuality or faithfulness"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "LLM-as-a-judge",
+     "quote": "Prominent approaches include LLM-as-a-judge"
+    },
+    {
+     "value": "knowledge graph techniques",
+     "quote": "knowledge graph techniques"
+    },
+    {
+     "value": "fact-checking with external knowledge",
+     "quote": "fact-checking with external knowledge"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 50
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "post-hoc (summarization, translation, or RAG) verification"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "post-hoc (summarization, translation, or RAG) verification"
+    },
+    {
+     "value": "dialogue",
+     "quote": "given a dialogue history and its generated response"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "generally follow a fact-checking paradigm with external retrieval"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 50
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "given a dialogue history and its generated response"
+    },
+    {
+     "value": "open_generation",
+     "quote": "compare or grade responses on open-ended tasks"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "as used in RAG, translation or summarization"
+    },
+    {
+     "value": "summarization",
+     "quote": "as used in RAG, translation or summarization"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "LLM-as-a-judge",
+     "quote": "LLM-as-a-judge is the practice of using a large language model as an automatic evaluator"
+    },
+    {
+     "value": "NLI",
+     "quote": "improving base NLI detectors"
+    },
+    {
+     "value": "negative log-likelihood",
+     "quote": "computes token-level uncertainty using negative log-likelihood and entropy"
+    },
+    {
+     "value": "entropy",
+     "quote": "computes token-level uncertainty using negative log-likelihood and entropy"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "most capable proprietary models (GPT, Claude, Gemini)"
+    },
+    {
+     "value": "claude",
+     "quote": "most capable proprietary models (GPT, Claude, Gemini)"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "most capable proprietary models (GPT, Claude, Gemini)"
+    },
+    {
+     "value": "llama",
+     "quote": "limited to open-source models (for example, LLaMA and Mistral)"
+    },
+    {
+     "value": "mistral",
+     "quote": "limited to open-source models (for example, LLaMA and Mistral)"
+    },
+    {
+     "value": "deberta",
+     "quote": "fine-tune discriminative detectors such as DeBERTa/RoBERTa"
+    },
+    {
+     "value": "roberta",
+     "quote": "fine-tune discriminative detectors such as DeBERTa/RoBERTa"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 50
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "question answering datasets (TruthfulQA [40][16], FreshQA [28][40], TriviaQA [10][50] and SQuAD [10][17])"
+    },
+    {
+     "value": "summarization",
+     "quote": "summarisation corpora (xSum [49][32], SummEval [33])"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA [40][16]"
+    },
+    {
+     "value": "FreshQA",
+     "quote": "FreshQA [28][40]"
+    },
+    {
+     "value": "TriviaQA",
+     "quote": "TriviaQA [10][50]"
+    },
+    {
+     "value": "SQuAD",
+     "quote": "SQuAD [10][17]"
+    },
+    {
+     "value": "xSum",
+     "quote": "xSum [49][32]"
+    },
+    {
+     "value": "SummEval",
+     "quote": "SummEval [33]"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "HaluEval [8][55][26][11][27][29][30][31]"
+    },
+    {
+     "value": "SelfCheckGPT",
+     "quote": "SelfCheckGPT [49][23][8][55][12][40][30]"
+    },
+    {
+     "value": "SHROOM",
+     "quote": "SHROOM [51][53][41][46][44]"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "LLaMA"
+    },
+    {
+     "value": "mistral",
+     "quote": "Mistral"
+    },
+    {
+     "value": "claude",
+     "quote": "Anthropic Claude (Sonnet 4.5)"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

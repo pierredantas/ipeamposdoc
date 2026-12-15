@@ -1,0 +1,1268 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/116 - Debnath2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 389674,
+ "chars_body": 300172,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "reasoning",
+    "quote": "multi-step reasoning architectures (e.g., Tree-of-Thoughts, Graph-of Thoughts)"
+   }
+  ],
+  "metrics": [],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "Models like GPT, PaLM, and LLaMA"
+   },
+   {
+    "value": "llama",
+    "quote": "Models like GPT, PaLM, and LLaMA"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "advanced strategies including Chain-of-Thought (CoT), Retrieval-Augmented Generation (RAG), and multi-step reasoning architectures"
+    },
+    {
+     "value": "other",
+     "quote": "facilitating substantial progress in natural language comprehension, reasoning, and text generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Models like GPT, PaLM, and LLaMA have demonstrated remarkable capabili ties"
+    },
+    {
+     "value": "llama",
+     "quote": "Models like GPT, PaLM, and LLaMA have demonstrated remarkable capabili ties"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "incorporating a record of intermediate reasoning steps into the context significantly improves the robustness and explainability of model outputs."
+    },
+    {
+     "value": "other",
+     "quote": "The LLM alone is insufficient to provide a relevant, accurate, and up-to-date result in most situations."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "unifies reasoning, plan ning, retrieval, interaction, and optimization-based prompting"
+    },
+    {
+     "value": "other",
+     "quote": "retrieval-augmented gen eration"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "bias",
+     "quote": "and bias as core analytical dimensions"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "how reasoning and planning are induced"
+    },
+    {
+     "value": "other",
+     "quote": "how prompts interact with large language models (LLMs)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 47
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "improve reasoning quality."
+    },
+    {
+     "value": "open_generation",
+     "quote": "Write a short poem about autumn."
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "reduced reliability in multi-step reasoning tasks such as GSM8K"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Machine Translation: Translate these English sentences into Spanish."
+    },
+    {
+     "value": "code_generation",
+     "quote": "Code Generation: Complete the missing function given these input–out put pairs."
+    },
+    {
+     "value": "question_answering",
+     "quote": "Question Answering: Answer factual questions based on provided samples."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "GSM8K",
+     "quote": "reduced reliability in multi-step reasoning tasks such as GSM8K"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Question Answering: Answer factual questions based on provided samples."
+    },
+    {
+     "value": "reasoning",
+     "quote": "CoT is especially useful for jobs requiring multi-step reasoning, including mathematical problem-solving, logical analysis, and commonsense reasoning."
+    },
+    {
+     "value": "other",
+     "quote": "Mathematical Problem Solving: If a train travels 90 km in 1.5 hours, what is its speed?"
+    },
+    {
+     "value": "other",
+     "quote": "Logical Reasoning: All birds can fly. Penguins are birds. Can penguins fly?"
+    },
+    {
+     "value": "other",
+     "quote": "Commonsense Reasoning: If Sarah is taller than Mike and Mike is taller than John, who is the shortest?"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "Fact-Based Question Answering"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Logical Thinking (LoT) tasks encompass a variety of problem-solving scenarios that require structured reasoning and inference."
+    },
+    {
+     "value": "question_answering",
+     "quote": "showcasing its ef fectiveness in handling mathematical reasoning, logical deduction, and fact-based question answering."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "enhance spatial reasoning in LLMs"
+    },
+    {
+     "value": "reasoning",
+     "quote": "tackle intricate spatial environments with greater precision"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Brick World",
+     "quote": "benchmark tasks like Brick World"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "logical, mathematical, and planning challenges"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Write a program that sorts a list of numbers in ascending order."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Mathematical Reasoning: Game of 24"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Logical Deduction: Sudoku Solver"
+    },
+    {
+     "value": "other",
+     "quote": "Creative Writing: Coherent Paragraph Formation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "reasoning-based question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "enhancing logical reasoning and knowledge representation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Factual Question Answering Task"
+    },
+    {
+     "value": "reasoning",
+     "quote": "assignments requiring critical thinking, logical reasoning, and factual accuracy"
+    },
+    {
+     "value": "other",
+     "quote": "Mathematical Problem-Solving Task"
+    },
+    {
+     "value": "other",
+     "quote": "Argument Evaluation Task"
+    },
+    {
+     "value": "open_generation",
+     "quote": "Longform Generation In tasks requiring the generation of arguments"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "TriviaQA",
+     "quote": "In the modified TriviaQA dataset"
+    },
+    {
+     "value": "GSM-IC",
+     "quote": "In the GSM-IC task"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "This approach improves mathematical reasoning and reduces computational errors"
+    },
+    {
+     "value": "reasoning",
+     "quote": "This method improves decision-making by reinforcing causal logic"
+    },
+    {
+     "value": "reasoning",
+     "quote": "This structured reasoning ensures sound deductive logic"
+    },
+    {
+     "value": "reasoning",
+     "quote": "By enforcing structured reasoning, ThoT prompting enhances logical deduction"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Chain-of-Table facilitates question answering through iterative table adaptation."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Chain of Table Prompting can be applied to tasks involving struc tured data and complex reasoning."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Chain of Table Prompting encourages struc tured reasoning and problem-solving"
+    },
+    {
+     "value": "question_answering",
+     "quote": "in open-domain question answering, RAG can retrieve relevant passages"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "answering complex questions, summa rizing lengthy documents"
+    },
+    {
+     "value": "reasoning",
+     "quote": "tasks requiring broad knowledge and precise reasoning"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "RAG’s ability to verify claims by grounding its responses in credible external knowl edge"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "using pre-trained language models, such as BERT or T5"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "using pre-trained language models, such as BERT or T5"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "in open-domain question answering, RAG can retrieve relevant passages"
+    },
+    {
+     "value": "reasoning",
+     "quote": "tasks that require access to external knowledge, logical reasoning, and factual ver ification."
+    },
+    {
+     "value": "fact_checking",
+     "quote": "This capability makes RAG highly effective for tasks such as fact verification"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BM25",
+     "quote": "traditional sparse retrieval methods like BM25"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "RAG is poor at providing a summary of the entire document."
+    },
+    {
+     "value": "question_answering",
+     "quote": "The LLM brings ultimate knowledge graph question answering through its natural language processing abilities."
+    },
+    {
+     "value": "reasoning",
+     "quote": "ReAct prompting, short for “Reasoning and Acting,” is a prompting technique that combines reasoning and action"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "knowledge-intensive QA benchmarks",
+     "quote": "Empirical im provements are observed in knowledge-intensive QA benchmarks."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Question Answering: “What is the capital of France?”"
+    },
+    {
+     "value": "summarization",
+     "quote": "Summarization: “Summarize the following article about climate change.”"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Code Generation: “Write a Python function to calculate the factorial of a number.”"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "aims to enhance the reasoning capabilities of large language models (LLMs)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "can be applied to various tasks that require knowledge-intensive reasoning and inference"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "entropy",
+     "quote": "using metrics like entropy, disagreement"
+    },
+    {
+     "value": "disagreement",
+     "quote": "using metrics like entropy, disagreement"
+    },
+    {
+     "value": "variance",
+     "quote": "disagreement (e.g., among multiple sampled outputs from the LLM), and variance"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 24,
+   "start": 177600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Active-Prompt can be applied to various tasks that require complex reasoning"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Arithmetic reasoning involves solving math ematical problems that require logical steps."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Commonsense reasoning enables models to make logical decisions based on everyday human experiences."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Symbolic reasoning requires the ability to detect and apply logical patterns."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Scientific reasoning requires models to ap ply fundamental principles to explain natural phenomena."
+    },
+    {
+     "value": "reasoning",
+     "quote": "tasks requiring sequential reasoning"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "t (frequency of different answers)",
+     "quote": "t (frequency of different answers)"
+    },
+    {
+     "value": "entropy",
+     "quote": "entropy (a measure of response unpredictability)"
+    },
+    {
+     "value": "uncertainty scores",
+     "quote": "questions are ranked based on their uncertainty scores"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 25,
+   "start": 185000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Active Prompting improves reasoning through uncertainty-based sample selection"
+    },
+    {
+     "value": "other",
+     "quote": "Antonym Generation: The model is given a word and asked to gen erate its opposite"
+    },
+    {
+     "value": "other",
+     "quote": "Pluralization: The model converts singular words into their plural form"
+    },
+    {
+     "value": "other",
+     "quote": "Sentence Negation: The model rewrites a sentence in its negative form"
+    },
+    {
+     "value": "summarization",
+     "quote": "Summarization: The model summarizes a given paragraph into a shorter version."
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Translation: The model translates words or sentences into dif ferent languages"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Math Operations: The model performs arithmetic operations like addition or subtraction"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "entropy",
+     "quote": "Different uncer tainty metrics (e.g., entropy, disagreement)"
+    },
+    {
+     "value": "disagreement",
+     "quote": "Different uncer tainty metrics (e.g., entropy, disagreement)"
+    },
+    {
+     "value": "accuracy",
+     "quote": "The accuracy of the execution"
+    },
+    {
+     "value": "log probability",
+     "quote": "the log probability of the target output given the prompt"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 26,
+   "start": 192400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "The model translates words or sentences into dif ferent languages"
+    },
+    {
+     "value": "reasoning",
+     "quote": "This assesses the model’s ability to perform symbolic manipulation and numerical reasoning"
+    },
+    {
+     "value": "reasoning",
+     "quote": "This evaluates the model’s understanding of causal relationships and its ability to reason about events"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "log probability",
+     "quote": "log probability of the target output"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 27,
+   "start": 199800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Physics Question Answering (PQA): To solve a physics problem"
+    },
+    {
+     "value": "code_generation",
+     "quote": "the generated script is then executed to compute the final answer."
+    },
+    {
+     "value": "reasoning",
+     "quote": "ART can be applied to various tasks that require both reasoning and tool use"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Translation into Pig Latin"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BigBench",
+     "quote": "on benchmarks like BigBench and MMLU"
+    },
+    {
+     "value": "MMLU",
+     "quote": "on benchmarks like BigBench and MMLU"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 28,
+   "start": 207200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "ART selects reasoning demonstra tions from a predefined task library"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Experiments on reasoning benchmarks demonstrate significant improvements"
+    },
+    {
+     "value": "other",
+     "quote": "CCoT prompting can be applied to various tasks that benefit from contrastive reasoning and logical deduction"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 29,
+   "start": 214600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "factual QA tasks"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Bamboogle",
+     "quote": "Bamboogle (factual reasoning)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "when tested on GPT-3.5-Turbo"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 30,
+   "start": 222000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Dialogue Generation: “Generate a conversation between two friends who are discussing a difficult personal problem.”"
+    },
+    {
+     "value": "reasoning",
+     "quote": "tasks that require multi-step reasoning, planning, and decision-making"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Logical Reasoning: “If all men are mortal, and Socrates is a man, is Socrates mortal?”"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 31,
+   "start": 229400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "improve the reasoning capabilities of large language models (LLMs)"
+    },
+    {
+     "value": "other",
+     "quote": "Mathematical Problem Solving"
+    },
+    {
+     "value": "other",
+     "quote": "Planning and Decision-Making"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 32,
+   "start": 236800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "enhances reasoning by combining the strengths of code and natural language."
+    },
+    {
+     "value": "other",
+     "quote": "Object counting: In this task, the goal is to count how many fruits are in a list of mixed objects."
+    },
+    {
+     "value": "other",
+     "quote": "Robotics applications: For robotics, a common task is sorting objects into a compost bin and a recycle bin."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 33,
+   "start": 244200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "significantly improve performance on complex reason ing tasks"
+    },
+    {
+     "value": "other",
+     "quote": "various tasks and domains to enhance the performance of LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "mean squared error (MSE)",
+     "quote": "the mean squared error (MSE) on the provided data points"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 34,
+   "start": 251600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The “prompt” would include a description of the TSP, a list of cities"
+    },
+    {
+     "value": "other",
+     "quote": "Given a set of items, each with a weight and a value, determine the subset of items to include in a knapsack"
+    },
+    {
+     "value": "other",
+     "quote": "Find the optimal hyperparame ters such as dropout and learning rate"
+    },
+    {
+     "value": "other",
+     "quote": "Find the optimal values of the input of a function."
+    },
+    {
+     "value": "other",
+     "quote": "Prompt optimization uses an LLM (the “optimizer”) to automatically find the best in struction (prompt) for another LLM (the “scorer”)"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 35,
+   "start": 259000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "fact_checking",
+     "quote": "Fact-Checking and Knowledge Retrieval"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Mathematical and Logical Reasoning"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Language Translation and Interpretation"
+    },
+    {
+     "value": "other",
+     "quote": "Symbolic and Pattern Recognition Tasks"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Clarifying Temporal Reasoning"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "as interpreted by GPT-4"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 36,
+   "start": 266400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "enhances reasoning by first prompting the LLM to “step back” from a specific question"
+    },
+    {
+     "value": "question_answering",
+     "quote": "improves performance on fact-based question answering"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "within the MMLU benchmark"
+    },
+    {
+     "value": "TimeQA",
+     "quote": "TimeQA (Estella Leopold’s Education)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 37,
+   "start": 273800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Knowledge QA (TimeQA and SituatedQA) General: This ex tends the principle from the Estella Leopold example to broader knowledge-intensive QA tasks"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Multi-Hop Reasoning (General): This category applies the Step- Back Prompting technique to tasks that require multiple steps of inference"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "GSM8K",
+     "quote": "GSM8K: This section represents a point of contrast."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 38,
+   "start": 281200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "the reasoning capabilities of LLMs are still a major limitation"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Prompt engineering for text-to-image generation"
+    },
+    {
+     "value": "other",
+     "quote": "Researchers are also using RAG with image generation."
+    },
+    {
+     "value": "other",
+     "quote": "Traditional language-based prompts of ten struggle with structured data reasoning."
+    },
+    {
+     "value": "other",
+     "quote": "facilitating im proved numerical and relational inferences."
+    },
+    {
+     "value": "reasoning",
+     "quote": "enhance transparency by structuring reasoning steps"
+    },
+    {
+     "value": "other",
+     "quote": "Mathematical problem solving"
+    },
+    {
+     "value": "other",
+     "quote": "Fact-based question answering"
+    }
+   ],
+   "tasks_dropped": 12,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "accuracy and control"
+    },
+    {
+     "value": "effectiveness",
+     "quote": "effectiveness across different domains"
+    },
+    {
+     "value": "ease of implementation",
+     "quote": "ease of implementation"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 39,
+   "start": 288600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Complex Question Answering (QA)"
+    },
+    {
+     "value": "summarization",
+     "quote": "Data Interpretation & Summarization"
+    },
+    {
+     "value": "code_generation",
+     "quote": "AI-Assisted Code Synthesis"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Neural Machine Translation (NMT)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Mathematical Model Reasoning"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Symbolic & Logical Deduction"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Multi-Step Computational Reasoning"
+    },
+    {
+     "value": "other",
+     "quote": "Content Generation & Expansion"
+    },
+    {
+     "value": "other",
+     "quote": "Strategic Game Planning"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "downstream task accuracy"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 40,
+   "start": 296000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "reasoning-centric methods (CoT, Self-Consistency, ToT, GoT)"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "GSM8K",
+     "quote": "benchmarks such as GSM8K"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

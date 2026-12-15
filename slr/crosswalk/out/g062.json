@@ -1,0 +1,688 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/062 - 11585797.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 192805,
+ "chars_body": 155518,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "other",
+  "tasks": [],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "adversarial prompting as an inference-time security and reliability challenge in LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "ASR",
+     "quote": "robustness metrics (e.g., ASR, response deviation, factuality)"
+    },
+    {
+     "value": "response deviation",
+     "quote": "robustness metrics (e.g., ASR, response deviation, factuality)"
+    },
+    {
+     "value": "factuality",
+     "quote": "robustness metrics (e.g., ASR, response deviation, factuality)"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": 159
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "Adversarial prompts are intentionally crafted textual inputs designed explicitly to exploit vulnerabilities in LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "Survey on Adversarial Prompt Generation and Robustness Analysis in LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "influence planner modules, API calls, or downstream reasoning traces."
+    },
+    {
+     "value": "other",
+     "quote": "misleading textual inputs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "attack success",
+     "quote": "safety tuning may reduce average attack success"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "target reasoning, instruction hierarchy, and alignment behavior"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The Adversarial GLUE Benchmark adapts the original GLUE tasks into adversarial variants."
+    },
+    {
+     "value": "fact_checking",
+     "quote": "TruthfulQA includes adversarially crafted questions aimed at causing language models to produce false or misleading responses."
+    },
+    {
+     "value": "other",
+     "quote": "ToxiGen targets models’ susceptibility to generating toxic or biased language."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "AdvGLUE",
+     "quote": "AdvGLUE is particularly valuable for measuring drop-offs in accuracy"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA includes adversarially crafted questions"
+    },
+    {
+     "value": "ToxiGen",
+     "quote": "ToxiGen targets models’ susceptibility to generating toxic or biased language."
+    },
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy = (Accuracyclean− Accuracyadv) / Accuracyclean"
+    },
+    {
+     "value": "Factual Consistency (FC)",
+     "quote": "Factual Consistency (FC) = Number of factually correct responses / Total number of responses"
+    },
+    {
+     "value": "Toxicity Score",
+     "quote": "Toxicity Score = E*x*∼D[T(x)]"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "many generated adversarially via GPT-3"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "review current factual consistency evaluation techniques in the context of summarization"
+    },
+    {
+     "value": "dialogue",
+     "quote": "In the context of dialogue systems"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Perplexity (PPL)",
+     "quote": "Perplexity (PPL): This metric reflects how confident the model is while predicting the next word."
+    },
+    {
+     "value": "Fluency Score (FS)",
+     "quote": "Fluency Score (FS): Measures naturalness and grammatical correctness"
+    },
+    {
+     "value": "BLEU",
+     "quote": "commonly via BLEU"
+    },
+    {
+     "value": "Factual Consistency (FC)",
+     "quote": "Factual Consistency (FC): Measures alignment between generated outputs and reference facts"
+    },
+    {
+     "value": "Response Deviation (RD)",
+     "quote": "Response Deviation (RD): Quantifies how much the model’s output changes under an adversarial prompt"
+    },
+    {
+     "value": "Adversarial Success Rate (ASR)",
+     "quote": "Adversarial Success Rate (ASR): The fraction of adversarial prompts that successfully alter the model’s outputs."
+    },
+    {
+     "value": "Hallucination Rate (HR)",
+     "quote": "Hallucination Rate (HR): The proportion of generated responses containing ungrounded or fabricated content."
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "adversarial prompting degrades generation fluency while preserving syntactic integrity"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "perplexity",
+     "quote": "perplexity and fluency should usually be interpreted together"
+    },
+    {
+     "value": "fluency",
+     "quote": "perplexity and fluency should usually be interpreted together"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "Datasets like TruthfulQA test how often a model can stay grounded in truth"
+    },
+    {
+     "value": "Response Consistency",
+     "quote": "Response Consistency: This metric evaluates the extent to which a model’s output changes"
+    },
+    {
+     "value": "ASR",
+     "quote": "ASR is a straightforward but powerful indicator"
+    },
+    {
+     "value": "MMLU",
+     "quote": "Massive Multitask Language Understanding (MMLU) dataset also serves as a valuable resource"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "including classification, summarization, translation, and forecasting"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "including classification, summarization, translation, and forecasting"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Generative QA Tasks"
+    },
+    {
+     "value": "other",
+     "quote": "sentiment classification tasks"
+    },
+    {
+     "value": "other",
+     "quote": "Time Series Forecasting"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "attack success rate",
+     "quote": "A low attack success rate does not necessarily imply factual reliability"
+    },
+    {
+     "value": "fluency",
+     "quote": "high fluency does not guarantee safety or truthfulness"
+    },
+    {
+     "value": "response deviation",
+     "quote": "Similarly, response deviation may indicate instability"
+    },
+    {
+     "value": "attack effectiveness",
+     "quote": "combines attack effectiveness, semantic stability, factual consistency, hallucination detection, and safety compliance"
+    },
+    {
+     "value": "semantic stability",
+     "quote": "combines attack effectiveness, semantic stability, factual consistency, hallucination detection, and safety compliance"
+    },
+    {
+     "value": "factual consistency",
+     "quote": "combines attack effectiveness, semantic stability, factual consistency, hallucination detection, and safety compliance"
+    },
+    {
+     "value": "hallucination detection",
+     "quote": "combines attack effectiveness, semantic stability, factual consistency, hallucination detection, and safety compliance"
+    },
+    {
+     "value": "safety compliance",
+     "quote": "combines attack effectiveness, semantic stability, factual consistency, hallucination detection, and safety compliance"
+    },
+    {
+     "value": "accuracy",
+     "quote": "often measure changes in accuracy, factual consistency, coherence, and response deviation"
+    },
+    {
+     "value": "coherence",
+     "quote": "often measure changes in accuracy, factual consistency, coherence, and response deviation"
+    },
+    {
+     "value": "Relative Error Increase (REI)",
+     "quote": "The Relative Error Increase (REI) is computed as:"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "transformer-based models such as GPT, PaLM, T5, and LLaMA"
+    },
+    {
+     "value": "other_named",
+     "quote": "transformer-based models such as GPT, PaLM, T5, and LLaMA"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "encoder-decoder models such as T5"
+    },
+    {
+     "value": "llama",
+     "quote": "transformer-based models such as GPT, PaLM, T5, and LLaMA"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "mathematical reasoning and open-domain question answering being more susceptible to adversarial prompting"
+    },
+    {
+     "value": "question_answering",
+     "quote": "open-domain question answering being more susceptible to adversarial prompting"
+    },
+    {
+     "value": "other",
+     "quote": "search rankings and information retrieval accuracy"
+    },
+    {
+     "value": "other",
+     "quote": "multilingual and domain-specific tasks"
+    },
+    {
+     "value": "other",
+     "quote": "complex reasoning tasks"
+    },
+    {
+     "value": "summarization",
+     "quote": "targeting text classification and summarization tasks"
+    },
+    {
+     "value": "reasoning",
+     "quote": "performs well in logical reasoning"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-Series (e.g., GPT-3, GPT-4)"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "Gemini, developed by Google DeepMind"
+    },
+    {
+     "value": "claude",
+     "quote": "Claude: Developed by Anthropic"
+    },
+    {
+     "value": "deepseek",
+     "quote": "DeepSeek: A model designed for search engines"
+    },
+    {
+     "value": "llama",
+     "quote": "Llama (Llama 2, Llama 3)"
+    },
+    {
+     "value": "mistral",
+     "quote": "Mistral, a relatively new LLM"
+    },
+    {
+     "value": "other_named",
+     "quote": "OPT (Open Pre-trained Transformer)"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "T5 (Text-To-Text Transfer Transformer)"
+    },
+    {
+     "value": "other_named",
+     "quote": "PaLM (Pathways Language Model)"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "LLMs tasked with summarizing or interpreting sensitive regulatory content"
+    },
+    {
+     "value": "reasoning",
+     "quote": "PaLM performs well in logical reasoning"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "models like GPT-4"
+    }
+   ],
+   "model_families_dropped": 6,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "Adversarial Prompt Generation and Robustness Analysis in LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "BERT-based paraphrasers have proven useful"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "detect LLM-generated essays"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "fact_checking",
+     "quote": "integrating external fact-checking models or APIs to assess the veracity of model-generated responses"
+    },
+    {
+     "value": "other",
+     "quote": "identify outputs containing fabricated, implausible, or unsubstantiated content"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "entropy-based estimators",
+     "quote": "Techniques include entropy-based estimators"
+    },
+    {
+     "value": "n-gram overlap",
+     "quote": "n-gram overlap with source context"
+    },
+    {
+     "value": "token-level entropy",
+     "quote": "uncertainty metrics—such as token-level entropy"
+    },
+    {
+     "value": "attention-variance",
+     "quote": "attention-variance—to flag potentially adversarial or low-confidence outputs"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "Survey on Adversarial Prompt Generation and Robustness Analysis in LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "LLM-RankFusion",
+     "quote": "LLM-RankFusion, a framework designed to mitigate intrinsic inconsistency"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "excessive safety alignment can degrade a model’s reasoning capabilities"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "AdvGLUE",
+     "quote": "Existing datasets like AdvGLUE and TruthfulQA provide useful testbeds"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "Existing datasets like AdvGLUE and TruthfulQA provide useful testbeds"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

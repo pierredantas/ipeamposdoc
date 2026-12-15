@@ -1,0 +1,569 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Huang2025.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 279068,
+ "chars_body": 144652,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "other",
+    "quote": "hallucination in large vision-language models"
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "achieving unprecedented progress in language understanding [116, 124], generation [373, 393] and reasoning [57, 151, 250, 326, 354]."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "exemplified by LLaMA [299, 300]"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "Gemini [7, 259]"
+    }
+   ],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "hallucinations in large vision-language models"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 6,
+   "model_families": [],
+   "model_families_dropped": 4,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "The emergence of LLMs marks a significant shift from traditional task-specific toolkits to AI assistants that have a heightened focus on open-domain interactions."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "The user’s actual intention is translation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "the LLM erroneously deviated from the user’s instruction and performed a question-answering task instead"
+    },
+    {
+     "value": "summarization",
+     "quote": "Summarize the retrieval document above"
+    },
+    {
+     "value": "reasoning",
+     "quote": "often observed in reasoning tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "medical [179, 279] and legal [149, 353] questions"
+    },
+    {
+     "value": "reasoning",
+     "quote": "unpredictable reasoning hallucinations spanning both long-range and short-range dependencies"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "paradigm established by GPT [29, 251, 252]"
+    },
+    {
+     "value": "llama",
+     "quote": "and further developed by OPT[372], Falcon [243], and Llama-2 [300]"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "in multi-hop question-answering scenarios, even if the LLM possesses the necessary knowledge, it may struggle to produce accurate results"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "evaluating long-form text generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "FACTSCORE",
+     "quote": "developed FACTSCORE, a fine-grained factual metric tailored for evaluating long-form text generation"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "fact_checking",
+     "quote": "LLMs have been explored as factual knowledge sources for fact-checking."
+    },
+    {
+     "value": "dialogue",
+     "quote": "interactive dialogue systems"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Chain-of-Verification (CoVe)",
+     "quote": "introduced the Chain-of-Verification (CoVe)"
+    },
+    {
+     "value": "token probability",
+     "quote": "manifested through metrics like token probability or entropy."
+    },
+    {
+     "value": "entropy",
+     "quote": "token probability or entropy."
+    },
+    {
+     "value": "LMvLM",
+     "quote": "introduced the LMvLM approach."
+    },
+    {
+     "value": "n-gram",
+     "quote": "measured based on n-gram"
+    },
+    {
+     "value": "NLI Model",
+     "quote": "NLI Model Entailment"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "especially in the context of abstract summarization."
+    },
+    {
+     "value": "data_to_text",
+     "quote": "hallucination likelihood in data-to-text generation"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "uncertainty measure within neural machine translation."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BLEU",
+     "quote": "Traditional n-gram-based metrics, such as BLEU [239]"
+    },
+    {
+     "value": "entropy",
+     "quote": "typically characterized by entropy and log-probability."
+    },
+    {
+     "value": "log-probability",
+     "quote": "characterized by entropy and log-probability."
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 11,
+   "model_families": [],
+   "model_families_dropped": 4,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "abstractive summariza- tion [81, 102, 152, 208, 236, 310]"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "machine translation [389]"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "HaluEval 2.0",
+     "quote": "upgraded hallucination evaluation benchmark, HaluEval 2.0"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "HaluEval [169] combines automated generation with human annotation"
+    }
+   ],
+   "metrics_dropped": 9,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "generating synthetic Wikipedia articles with GPT-3"
+    }
+   ],
+   "model_families_dropped": 5,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "eliciting robust reasoning pathways"
+    },
+    {
+     "value": "question_answering",
+     "quote": "long-form question answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "leading to a significant reduction in reasoning hallucinations."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "Li et al. [180] introduced BATGPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "can introduce non-factual content into open-ended text generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "improve the consistency of intermediate rationales generated by LLMs, particularly in multi-step reasoning [61] and logical reasoning [18]."
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Complex user queries, characterized by requiring intensive reasoning [286]"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Shao et al. [272] concentrated on the demanding task of expository writing"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "rag_evaluation",
+     "quote": "Recent research [44] has explored the implications of progressively integrating LLM-generated content into RAG systems."
+    },
+    {
+     "value": "fact_checking",
+     "quote": "More seriously, the propensity of LLMs to produce factually inaccurate hallucinations exacerbates the reliability issues of retrieval sources."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "RAPTOR",
+     "quote": "Sarthi et al. [267] proposed RAPTOR, an indexing and retrieval system."
+    },
+    {
+     "value": "REPLUG",
+     "quote": "For example, REPLUG [277] utilizes language modeling scores of the answers as a proxy signal"
+    },
+    {
+     "value": "text-embedding-ada-002",
+     "quote": "high-performing yet inaccessible embedding models, such as OpenAI’s text-embedding-ada-002."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "encoder-based architecture (e.g. BERT [73], RoBERTa [191])"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "investigated knowledge conflicts in open-domain question answering"
+    },
+    {
+     "value": "summarization",
+     "quote": "demonstrated such a middle-curse also holds in abstractive summarization"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "LLMs can encounter a significant performance degradation due to insufficient utilization of the context"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "perplexity",
+     "quote": "compute self-information and perplexity for prompt compression"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "t5_bart",
+     "quote": "generative QA reader models (e.g., T5) tend to trust parametric memory"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "proposed hierarchical and incremental summarization"
+    },
+    {
+     "value": "other",
+     "quote": "source attribution in RAG systems"
+    },
+    {
+     "value": "other",
+     "quote": "faithful decoding within RAG systems"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "current LVLMs are prone to generate inconsistent responses with respect to the associated image"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "AGREE",
+     "quote": "Ye et al. [348] introduced AGREE"
+    },
+    {
+     "value": "pointwise mutual information (PMI)",
+     "quote": "modifies the model’s original output probability distribution into the pointwise mutual information (PMI) formulation"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "holistically evaluate multi-modal hallucination"
+    },
+    {
+     "value": "reasoning",
+     "quote": "LVLMs can generate flawed logical reasoning results"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "probability of a correct response",
+     "quote": "evaluating the probability of a correct response in a multiple-choice setting"
+    },
+    {
+     "value": "uncertainty",
+     "quote": "quantifying the model’s output uncertainty"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  }
+ ]
+}

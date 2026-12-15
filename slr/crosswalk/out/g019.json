@@ -1,0 +1,338 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/019 - Basu2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 85664,
+ "chars_body": 85664,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 44,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "summarization",
+    "quote": "inaccurate summaries of patient context"
+   }
+  ],
+  "metrics": [
+   {
+    "value": "Joanna Briggs Institute checklist",
+    "quote": "assessed for methodological quality using an adapted Joanna Briggs Institute checklist"
+   }
+  ],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "large language models like ChatGPT"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "inaccurate summaries of patient context"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "MediHall Score",
+     "quote": "Severity classification (MediHall Score):"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "large language models like ChatGPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 44
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "MediHall Score",
+     "quote": "Severity classification (MediHall Score):"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 44
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "General medicine; question an- swering; documentation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Complex medical queries; diagnos- tic reasoning"
+    },
+    {
+     "value": "other",
+     "quote": "Medical reporting; decision support"
+    },
+    {
+     "value": "other",
+     "quote": "Clinical documentation; diagnostic reasoning"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 44
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "medical documentation applications"
+    },
+    {
+     "value": "other",
+     "quote": "medical AI systems"
+    },
+    {
+     "value": "other",
+     "quote": "medical AI applications"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MedHallBench",
+     "quote": "MedHallBench, introduced by Zuo et al. [32]"
+    },
+    {
+     "value": "MediHall Score",
+     "quote": "The MediHall Score, proposed by Chen et al. [33]"
+    },
+    {
+     "value": "Med-HALT",
+     "quote": "Med-HALT, described by Pal et al. [34]"
+    },
+    {
+     "value": "Semantic Entropy",
+     "quote": "Semantic Entropy, as demonstrated by Penny-Dimri et al. [35]"
+    },
+    {
+     "value": "HaluCheck",
+     "quote": "Heo et al. [37] proposed HaluCheck"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "greater improvements for fact-based questions than reasoning-based questions"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "MediHall Score",
+     "quote": "as measured by the MediHall Score"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "large-scale medical red teaming exercise of ChatGPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "MediHall Score",
+     "quote": "as measured by the MediHall Score"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "reducing catastrophic hallucinations by 38% in medical report generation tasks."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Med-HALT",
+     "quote": "While efforts like Med-HALT [34] and MediHall [33] represent important steps"
+    },
+    {
+     "value": "MediHall",
+     "quote": "While efforts like Med-HALT [34] and MediHall [33] represent important steps"
+    }
+   ],
+   "metrics_dropped": 4,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Self-reflection frameworks showed promise for guiding models through clinical reasoning patterns"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Med-HALT",
+     "quote": "While efforts like Med-HALT [34] and MediHall [33] represent important steps"
+    },
+    {
+     "value": "MediHall",
+     "quote": "While efforts like Med-HALT [34] and MediHall [33] represent important steps"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "long-form consumer health question answering"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "medical report Generation"
+    },
+    {
+     "value": "other",
+     "quote": "detecting hallucinations in LLM responses"
+    },
+    {
+     "value": "other",
+     "quote": "hallucination in conversations"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "MedHallBench",
+     "quote": "MedHallBench: a new benchmark for assessing hallucination"
+    },
+    {
+     "value": "semantic Entropy",
+     "quote": "using semantic Entropy"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "insights from BioBERT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

@@ -1,0 +1,922 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Ji2023.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 257888,
+ "chars_body": 165324,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "generative question answering"
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "generative question answering (GQA)"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-2 [209], and GPT-3 [20]"
+    }
+   ],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "generative question answering"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 6,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 6,
+   "metrics": [
+    {
+     "value": "Area Under the ROC Curve (ROC AUC)",
+     "quote": "Area Under the ROC Curve (ROC AUC)"
+    }
+   ],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "reflects the accuracy of the table-to-text task."
+    },
+    {
+     "value": "dialogue",
+     "quote": "proposed for knowledge-grounded dialogue tasks"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "measuring sentence adequacy in machine translation"
+    },
+    {
+     "value": "summarization",
+     "quote": "evaluate hallucinations in many tasks, such as summarization"
+    },
+    {
+     "value": "dialogue",
+     "quote": "evaluate hallucinations in many tasks, such as summarization [54, 227, 264], dialogue [101]"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "and data2text generation [217]."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "ROC AUC",
+     "quote": "reports their Area Under the ROC Curve (ROC AUC)"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "traditional metrics leverage the target text as the ground-truth reference (e.g., ROUGE, BLEU, etc.)"
+    },
+    {
+     "value": "BLEU",
+     "quote": "traditional metrics leverage the target text as the ground-truth reference (e.g., ROUGE, BLEU, etc.)"
+    },
+    {
+     "value": "PARENT",
+     "quote": "propose PARENT (Precision And Recall of Entailed n-grams from the Table)"
+    },
+    {
+     "value": "PARENT-T",
+     "quote": "propose PARENT-T, which simplifies PARENT by only using table content as the reference."
+    },
+    {
+     "value": "Knowledge F1",
+     "quote": "Similarly, Knowledge F1 [233] – a variant of unigram F1"
+    },
+    {
+     "value": "BVSS",
+     "quote": "proposed a bag-of-vectors sentence similarity (BVSS) metric"
+    },
+    {
+     "value": "NLI",
+     "quote": "many works leverage the NLI dataset to tackle hallucinations."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "construct new corpora for faithfulness classification in dialogue responses"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "faithfulness",
+     "quote": "faithfulness [25, 32, 72, 177, 198, 214, 214, 239, 251, 286, 325]"
+    },
+    {
+     "value": "factual consistency",
+     "quote": "factual consistency [22, 23, 34, 226, 230, 285]"
+    },
+    {
+     "value": "factuality",
+     "quote": "factuality 4 [50]"
+    },
+    {
+     "value": "hallucination",
+     "quote": "hallucination [60, 102, 162, 226, 233]"
+    },
+    {
+     "value": "fact contradicting",
+     "quote": "fact contradicting [192]"
+    },
+    {
+     "value": "Correctness",
+     "quote": "Correctness [10, 15, 142, 269]"
+    },
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy [141, 297]"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "improve the faithfulness of summarization outputs."
+    },
+    {
+     "value": "question_answering",
+     "quote": "The cloze score is similar to the QA-based metric"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "incorporate a word alignment task into the translation model"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "The decoder is responsible for generating the final output in natural language"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "ROUGE",
+     "quote": "use a combination of ROUGE and the multiple-choice cloze score"
+    },
+    {
+     "value": "cloze score",
+     "quote": "use a combination of ROUGE and the multiple-choice cloze score"
+    },
+    {
+     "value": "NLI model",
+     "quote": "attain persona consistency sub-reward via an NLI model"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "generative question answering"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Fact-checking consists of the knowledge evidence selection and claim verification sub-tasks"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Reasoning. Misunderstanding facts in the source"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "Wikipedia",
+     "quote": "Most of the literature leverages Wikipedia as the knowledge source"
+    },
+    {
+     "value": "PageRank",
+     "quote": "web traffic, PageRank or URL structure"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "generative question answering"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "logical table-to-text generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "To help models understand the facts correctly requires reasoning"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "ROUGE",
+     "quote": "can achieve a high ROUGE [154] score"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "In the dialogue summarization field"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "FEQA",
+     "quote": "QA-based metrics such as FEQA [54]"
+    },
+    {
+     "value": "FactCC",
+     "quote": "Kryscinski et al. [126] propose a weakly supervised model named FactCC"
+    },
+    {
+     "value": "quantity hallucination score",
+     "quote": "According to the quantity hallucination score"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "hallucination in abstractive summarization."
+    },
+    {
+     "value": "dialogue",
+     "quote": "Dialogue generation is an NLG task that automatically generates responses according to user utterances."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "QMSum",
+     "quote": "74% of samples in the QMSum dataset consist of inconsistent facts."
+    },
+    {
+     "value": "PersonaChat",
+     "quote": "The PersonaChat datasets [47, 312] have accelerated research into persona consistency"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "knowledge graph-grounded dialogue task"
+    },
+    {
+     "value": "dialogue",
+     "quote": "task-oriented dialogue system"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "human evaluation",
+     "quote": "chatbots are usually evaluated by humans on factual consistency or factual correctness"
+    },
+    {
+     "value": "Knowledge F1 (KF1)",
+     "quote": "Knowledge F1 (KF1) measures the overlap between the generated responses and the gold knowledge sentences"
+    },
+    {
+     "value": "Rare F1 (RF1)",
+     "quote": "Shuster et al. [233] further propose Rare F1 (RF1)"
+    },
+    {
+     "value": "natural language inference (NLI)",
+     "quote": "using natural language inference (NLI) [58, 278]"
+    },
+    {
+     "value": "BEGIN benchmark",
+     "quote": "Dziri et al. [61] propose the BEGIN benchmark"
+    },
+    {
+     "value": "Conv-FEVER",
+     "quote": "The Conv-FEVER corpus [226] is a factual consistency detection dataset"
+    },
+    {
+     "value": "BLEU score",
+     "quote": "combine traditional metrics such as the BLEU score and human evaluation"
+    },
+    {
+     "value": "slot error rate",
+     "quote": "Li et al. [152] use the slot error rate"
+    },
+    {
+     "value": "tree accuracy",
+     "quote": "Balakrishnan et al. [10] introduce a novel metric called the tree accuracy"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "fact_checking",
+     "quote": "Fact-checking in dialogue systems."
+    },
+    {
+     "value": "question_answering",
+     "quote": "Generative question answering (GQA)"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "ROUGE score",
+     "quote": "automatic evaluation metrics such as ROUGE score and F1"
+    },
+    {
+     "value": "F1",
+     "quote": "automatic evaluation metrics such as ROUGE score and F1"
+    },
+    {
+     "value": "semantic overlap",
+     "quote": "Metrics such as semantic overlap [229]"
+    },
+    {
+     "value": "BERT",
+     "quote": "a learned evaluation metric based on BERT"
+    },
+    {
+     "value": "factual correctness",
+     "quote": "factual correctness can also be considered as a way to measure hallucination in GQA."
+    },
+    {
+     "value": "factual accuracy score",
+     "quote": "define and measure the factual accuracy score"
+    },
+    {
+     "value": "Factual consistency",
+     "quote": "Factual consistency, which measures the faithfulness of the generated answer"
+    },
+    {
+     "value": "zero-shot short answer recall",
+     "quote": "via zero-shot short answer recall on extractive QA datasets."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "a learned evaluation metric based on BERT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "generative QA to measure hallucinations in the generated long-form answer"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "zero-shot short answer recall",
+     "quote": "via zero-shot short answer recall on extractive QA datasets"
+    },
+    {
+     "value": "PARENT",
+     "quote": "Statistical. PARENT [45] measures the accuracy of table-to-text generation"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "investigates the performances of GPT-3 [20], GPT-Neo/J [266], GPT-2 [209]"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "and a T5-based model [210]"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "Hallucination Metrics in Data-to-Text Generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "PARENT",
+     "quote": "PARENT [45] measures the accuracy of table-to-text generation"
+    },
+    {
+     "value": "PARENT-T",
+     "quote": "Wang et al. [274] modify PARENT and denote this table-focused version as PARENT-T."
+    },
+    {
+     "value": "table record coverage",
+     "quote": "table record coverage (the ratio of covered records in a table)"
+    },
+    {
+     "value": "hallucinated ratio",
+     "quote": "hallucinated ratio (the ratio of hallucinated entities in text)"
+    },
+    {
+     "value": "Slot Error Rate (SER)",
+     "quote": "Slot Error Rate (SER) [291]"
+    },
+    {
+     "value": "Content Selection (CS)",
+     "quote": "Content Selection (CS)"
+    },
+    {
+     "value": "Relation Generation (RG)",
+     "quote": "Relation Generation (RG)"
+    },
+    {
+     "value": "Content Ordering (CO)",
+     "quote": "Content Ordering (CO) [268, 283]"
+    },
+    {
+     "value": "QuestEval",
+     "quote": "Data-QuestEval [217] adapt QuestEval [227]"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "BERTScore [314] measures the similarity"
+    },
+    {
+     "value": "NLI",
+     "quote": "with an NLI model"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "solve the hallucination problem in Data-to-Text generation."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "can also be applied to other tasks, such as image captioning."
+    },
+    {
+     "value": "reasoning",
+     "quote": "reasoning (including numerical reasoning), which is usually combined with graph structures"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "HALLUCINATIONS IN NEURAL MACHINE TRANSLATION"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "Hallucinations in MT are hard to discover"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "bag-of-vectors sentence similarity (BVSS)",
+     "quote": "identifying sentence adequacy using the bag-of-vectors sentence similarity (BVSS) metric"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "\"Faithfulness\" refers to the amount of source meaning that is faithfully expressed"
+    },
+    {
+     "value": "adequacy",
+     "quote": "is used interchangeably with the term \"adequacy\""
+    },
+    {
+     "value": "entropy measure",
+     "quote": "an entropy measure of the average attention distribution can be used"
+    },
+    {
+     "value": "Coverage Difference Ratio (CDR)",
+     "quote": "suggest the Coverage Difference Ratio (CDR) as the metric to evaluate adequacy"
+    },
+    {
+     "value": "Approximate Natural Hallucination (ANH)",
+     "quote": "propose Approximate Natural Hallucination (ANH) detection"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "The future work on hallucinations in NMT is to define hallucinations in a quantifiable manner"
+    },
+    {
+     "value": "summarization",
+     "quote": "the latter for full sentences in the summarization task"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Balakrishnan et al. [10] mention constrained decoding as a method to mitigate hallucinations in dialogue systems"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "perform vision grounded text generation tasks, such as image captioning and visual question answering (VQA)."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BLEU",
+     "quote": "Experimental results show both a translation quality improvement in terms of BLEU"
+    },
+    {
+     "value": "CHAIR",
+     "quote": "Rohrbach et al. [222] propose the CHAIR (Caption Hallucination Assessment with Image Relevance) metric"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "mitigate object hallucination in image captioning"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "hallucination has also been observed in other VL tasks"
+    },
+    {
+     "value": "question_answering",
+     "quote": "in open-ended visual question answering"
+    },
+    {
+     "value": "open_generation",
+     "quote": "LLMs are usually open-ended general-purpose systems"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "CHAIR",
+     "quote": "although CHAIR can automatically evaluate the degree of object hallucination"
+    },
+    {
+     "value": "FactualityPrompt",
+     "quote": "atomized decomposition (FactualityPrompt [136] and FActScore [184])"
+    },
+    {
+     "value": "FActScore",
+     "quote": "atomized decomposition (FactualityPrompt [136] and FActScore [184])"
+    },
+    {
+     "value": "GPT-4",
+     "quote": "GPT-4-based judgment [2]"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4-based judgment [2]"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Collecting human-verified QA samples to test the factual knowledge of LLMs"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "similar to automated fact checking [93, 248]"
+    },
+    {
+     "value": "summarization",
+     "quote": "factuality evaluation on summarization"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Known-Unknown",
+     "quote": "Known-Unknown [5, 7]"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "BERTScore [174, 211]"
+    }
+   ],
+   "metrics_dropped": 12,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4-based judgment [2]"
+    },
+    {
+     "value": "other_named",
+     "quote": "Falcon LLM [200]"
+    }
+   ],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "Survey of Hallucination in Natural Language Generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "encourage LLMs to reason prior to arriving at a final reply"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "hallucination rate",
+     "quote": "significantly reduces the hallucination rate from 41% to 21%"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "pretraining of GPT-3"
+    },
+    {
+     "value": "gpt",
+     "quote": "In the development of GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "OpenAI released a dataset, namely, PRM800K"
+    },
+    {
+     "value": "gpt",
+     "quote": "OpenAI collected real-world ChatGPT data"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "Gemini incorporates the search engine"
+    },
+    {
+     "value": "llama",
+     "quote": "Similarly, Llama2 [254] demonstrates"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "single-sentence captioning and short-answer VQA"
+    },
+    {
+     "value": "question_answering",
+     "quote": "improving QA task accuracy"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "calibration-based uncertainty estimation",
+     "quote": "calibration-based uncertainty estimation [113]"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "ChatGPT and GPT-4"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "Hallucination is relatively easy to detect in abstractive summarization"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "and in NMT against the evidence in the source."
+    },
+    {
+     "value": "dialogue",
+     "quote": "For dialogue systems, it is important to balance diversity vs consistency in dialogue responses."
+    },
+    {
+     "value": "data_to_text",
+     "quote": "For data-to-text generation, hallucination arises from the discrepancy between the input and output format."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

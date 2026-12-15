@@ -1,0 +1,445 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/003 - 11132297.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 127041,
+ "chars_body": 83224,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 125,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "Quantitative analysis shows that question answering and multimodal tasks account for 48% of all papers"
+   },
+   {
+    "value": "summarization",
+    "quote": "In summarization, models may fabricate facts not present in the source document"
+   },
+   {
+    "value": "question_answering",
+    "quote": "in question answering [9], they may con- fidently present incorrect responses [9]"
+   },
+   {
+    "value": "code_generation",
+    "quote": "code generation [4]"
+   },
+   {
+    "value": "dialogue",
+    "quote": "powering advancements in dialogue systems [5], [6]"
+   },
+   {
+    "value": "summarization",
+    "quote": "and summarization [7], [8]."
+   }
+  ],
+  "metrics": [],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "Large Language Models (LLMs) such as GPT-3, GPT-4, and PaLM"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Quantitative analysis shows that question answering and multimodal tasks account for 48% of all papers"
+    },
+    {
+     "value": "summarization",
+     "quote": "In summarization, models may fabricate facts not present in the source document"
+    },
+    {
+     "value": "code_generation",
+     "quote": "question answering [3], code generation [4]"
+    },
+    {
+     "value": "dialogue",
+     "quote": "powering advancements in dialogue systems [5], [6]"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Large Language Models (LLMs) such as GPT-3, GPT-4, and PaLM"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": 125
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "particularly in abstract summarization"
+    },
+    {
+     "value": "open_generation",
+     "quote": "eliminated hallucinations in open-ended text generation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Question Answering & Information Retrieval"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "QAGS",
+     "quote": "QA-based approaches (e.g., QAGS)"
+    },
+    {
+     "value": "SummaC",
+     "quote": "semantic methods such as SummaC"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": 125
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "hallucination remains unsolved, not only in open-domain generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Chain-of-Thought prompting showed promise in mathematical and commonsense reasoning tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 310
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Question Answering (QA) systems"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 125
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Software Engineering & Code Generation: Involves models generating or assisting with source code"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "addressing hallucinations through mechanisms like toxicity detection, fact-checking, or content verification"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Multimodal & Vision-Language Models: Covers models that integrate visual, textual, or multimodal data (e.g., image captioning"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "precision",
+     "quote": "Evaluation criteria for this architecture include the precision and recall of post-hoc detection mechanisms."
+    },
+    {
+     "value": "recall",
+     "quote": "Evaluation criteria for this architecture include the precision and recall of post-hoc detection mechanisms."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "The most prevalent domain is Question Answering & Information Retrieval"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Software Engineering & Code Generation"
+    },
+    {
+     "value": "other",
+     "quote": "Multimodal & Vision-Language Models"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "WorldBench",
+     "quote": "Moayeri et al. [33] developed WorldBench to probe the factual recall"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "ChatGPT’s ability to attribute its answers to credible sources"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 125
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "In Question Answering & Information Retrieval"
+    },
+    {
+     "value": "summarization",
+     "quote": "detects and localizes factual errors in summaries"
+    },
+    {
+     "value": "code_generation",
+     "quote": "high precision but very low recall (e.g., 0.02 for code generation)"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "CoT-TL translates natural language planning instructions into Linear Temporal Logic (LTL) formulas"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "precision",
+     "quote": "Evaluation often emphasizes the precision and recall of detection."
+    },
+    {
+     "value": "recall",
+     "quote": "Evaluation often emphasizes the precision and recall of detection."
+    },
+    {
+     "value": "F1 Score",
+     "quote": "achieving 90.3% accuracy and 0.8701 F1 Score on XSum"
+    },
+    {
+     "value": "accuracy",
+     "quote": "achieving 90.3% accuracy"
+    },
+    {
+     "value": "SPICE scores",
+     "quote": "improving SPICE scores to 86.61"
+    },
+    {
+     "value": "AUROC",
+     "quote": "achieving AUROC > 0.80"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Hallucination rates ranged from 24.7% (GPT-4)"
+    },
+    {
+     "value": "mistral",
+     "quote": "to 59.8% (Mistral-7B)"
+    },
+    {
+     "value": "bert",
+     "quote": "IC-BERT, a BERT-based instruction classifier"
+    },
+    {
+     "value": "other_named",
+     "quote": "ChatGPT’s self-verification is unreliable"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "In high-stakes domains like Software Engineering & Code Generation"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "GROUNDHOG achieves 22.6% lower object hallucination rates on Grounded Image Captioning (GIC) tasks"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "build success rate",
+     "quote": "TestGen-LLM achieved a 75% build success rate"
+    },
+    {
+     "value": "pass rate",
+     "quote": "57% pass rate"
+    },
+    {
+     "value": "coverage",
+     "quote": "25% of the test cases increased coverage"
+    },
+    {
+     "value": "object hallucination rate",
+     "quote": "RLHF-V reduced the object hallucination rate by 34.8%"
+    },
+    {
+     "value": "valid reasoning trajectories",
+     "quote": "achieved 75% valid reasoning trajectories in symbolic tasks"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Software Engineering & Code Generation"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "FAITHDIAL",
+     "quote": "Dziri et al. [152] created FAITHDIAL, a benchmark of hallucination-free dialogues"
+    },
+    {
+     "value": "TopicalChat",
+     "quote": "knowledge-grounded dialogue datasets like TopicalChat"
+    },
+    {
+     "value": "CMU-DoG",
+     "quote": "knowledge-grounded dialogue datasets like TopicalChat and CMU-DoG"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "outperformed general-purpose models like GPT-4"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Software Engineering & Code Generation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Domain-Specific Question Answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "LVLM-eHub",
+     "quote": "frameworks like LVLM-eHub [103] serve primarily as benchmarks"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Question Answering & Information Retrieval"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Software Engineering & Code Generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 125
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "hallucination behaviors in multimodal and conversational systems"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  }
+ ]
+}

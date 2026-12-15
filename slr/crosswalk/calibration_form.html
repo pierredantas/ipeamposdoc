@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Conferência de calibração</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;background:#f4f5f7;color:#1c1e21}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #d5d8dc;padding:10px 20px;z-index:5}
+header .bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+progress{width:220px;height:14px}
+button,select{font:inherit;padding:5px 12px;border:1px solid #aab;border-radius:5px;background:#fff;cursor:pointer}
+button.primary{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+main{max-width:960px;margin:0 auto;padding:16px 20px 80px}
+h2{margin:28px 0 6px;font-size:18px}
+.stats{font-size:13px;color:#555;margin:0 0 8px}
+.card{background:#fff;border:1px solid #d5d8dc;border-left:6px solid #c4c7cc;border-radius:6px;padding:10px 14px;margin:8px 0}
+.card.y{border-left-color:#16a34a}.card.n{border-left-color:#dc2626}.card.q{border-left-color:#d97706}
+.card.focus{outline:2px solid #1d4ed8}
+.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.field{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#555;background:#eceef1;border-radius:4px;padding:1px 7px}
+.value{font-weight:600;font-size:16px}
+.meta{font-size:13px;color:#555}
+.quote{margin:6px 0;padding:6px 10px;background:#f7f8fa;border-left:3px solid #c4c7cc;font-size:13.5px;color:#333}
+.none{font-style:italic;color:#777}
+.act{display:flex;gap:8px;align-items:center;margin-top:6px}
+.act button.on-y{background:#16a34a;color:#fff;border-color:#16a34a}
+.act button.on-n{background:#dc2626;color:#fff;border-color:#dc2626}
+.act button.on-q{background:#d97706;color:#fff;border-color:#d97706}
+.act input{flex:1;font:inherit;padding:4px 8px;border:1px solid #c4c7cc;border-radius:5px}
+.sum{background:#fff;border:1px solid #d5d8dc;border-radius:6px;padding:10px 14px;margin-top:20px}
+table{border-collapse:collapse}td,th{padding:3px 12px;text-align:left;border-bottom:1px solid #eee}
+kbd{background:#eceef1;border:1px solid #c4c7cc;border-radius:3px;padding:0 5px;font-size:12px}
+</style></head><body>
+<header><div class="bar">
+<strong>Conferência de calibração</strong>
+<progress id="prog" max="1" value="0"></progress><span id="count"></span>
+<label>Campo <select id="ffield"><option value="">todos</option></select></label>
+<label>Mostrar <select id="fstate"><option value="">todas</option><option value="open">sem resposta</option><option value="n">incorretas</option><option value="q">dúvidas</option></select></label>
+<button class="primary" id="export">Baixar CSV</button>
+<button id="reset">Limpar</button>
+</div>
+<div class="meta" style="margin-top:4px">Teclas na linha em foco: <kbd>y</kbd> correto, <kbd>n</kbd> incorreto, <kbd>?</kbd> dúvida, <kbd>↑</kbd><kbd>↓</kbd> navega, <kbd>0</kbd> limpa. Salva sozinho no navegador.</div>
+</header>
+<main id="main"></main>
+<script>
+const ROWS = [{"paper": "122 Knollmeyer 2024", "field": "design", "value": "systematic_review", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "n_included", "value": "12", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "scope", "value": "rag_evaluation", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "tasks", "value": "question_answering", "chunks": "4", "group": "", "quote": "particularly in long-tail knowledge questions", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "tasks", "value": "reasoning", "chunks": "2", "group": "", "quote": "single-hop and multi-hop reasoning tasks", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "faithfulness", "chunks": "5", "group": "faithfulness", "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality.", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "context relevance", "chunks": "3", "group": "retrieval", "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality.", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "answer relevance", "chunks": "3", "group": "informativeness_specificity", "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality.", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "correctness", "chunks": "3", "group": "factuality", "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality.", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "citation quality", "chunks": "2", "group": "faithfulness", "quote": "key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality.", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "Recall@k", "chunks": "2", "group": "retrieval", "quote": "Recall@k and MRR@k are key lexical metrics", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "MRR@k", "chunks": "2", "group": "retrieval", "quote": "MRR@k calculates context relevance", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "recall", "chunks": "2", "group": "lexical_overlap", "quote": "As a primary lexical metric Adlakha et al. (2023) propose using recall", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "RAGAS", "chunks": "2", "group": "llm_judge", "quote": "Synthetic datasets such as RAGAS and ARES", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "ARES", "chunks": "2", "group": "llm_judge", "quote": "Synthetic datasets such as RAGAS and ARES", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "Mean Reciprocal Rank (MRR)", "chunks": "1", "group": "retrieval", "quote": "position-based measures like Mean Reciprocal Rank (MRR)", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "k-precision", "chunks": "1", "group": "lexical_overlap", "quote": "Adlakha et al. (2023) propose k-precision to evaluate the degree of faithfulness", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "Exact Match (EM)", "chunks": "1", "group": "lexical_overlap", "quote": "Traditional metrics like Exact Match (EM), F1, and ROUGE", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "F1", "chunks": "1", "group": "lexical_overlap", "quote": "Traditional metrics like Exact Match (EM), F1, and ROUGE", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "ROUGE", "chunks": "1", "group": "lexical_overlap", "quote": "Traditional metrics like Exact Match (EM), F1, and ROUGE", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "BERTScore", "chunks": "1", "group": "lexical_overlap", "quote": "semantic similarity metrics like BERTScore", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "citation recall", "chunks": "1", "group": "faithfulness", "quote": "citation recall and citation precision", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "citation precision", "chunks": "1", "group": "faithfulness", "quote": "citation recall and citation precision", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "precision", "chunks": "1", "group": "lexical_overlap", "quote": "focusing on metrics such as precision and recall", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "Semantic Similarity", "chunks": "1", "group": "lexical_overlap", "quote": "Semantic Similarity, LLM as a Judge", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "metrics", "value": "LLM as a Judge", "chunks": "1", "group": "llm_judge", "quote": "Semantic Similarity, LLM as a Judge", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "model_families", "value": "gpt", "chunks": "5", "group": "", "quote": "Traditional pre-trained LLMs such as GPT and BERT", "correct (y/n)": ""}, {"paper": "122 Knollmeyer 2024", "field": "model_families", "value": "bert", "chunks": "1", "group": "", "quote": "Traditional pre-trained LLMs such as GPT and BERT", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "design", "value": "systematic_review", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "n_included", "value": "50", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "scope", "value": "hallucination", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "tasks", "value": "summarization", "chunks": "3", "group": "", "quote": "post-hoc (summarization, translation, or RAG) verification", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "tasks", "value": "machine_translation", "chunks": "2", "group": "", "quote": "post-hoc (summarization, translation, or RAG) verification", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "tasks", "value": "dialogue", "chunks": "2", "group": "", "quote": "given a dialogue history and its generated response", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "tasks", "value": "fact_checking", "chunks": "1", "group": "", "quote": "generally follow a fact-checking paradigm with external retrieval", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "tasks", "value": "open_generation", "chunks": "1", "group": "", "quote": "compare or grade responses on open-ended tasks", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "tasks", "value": "question_answering", "chunks": "1", "group": "", "quote": "question answering datasets (TruthfulQA [40][16], FreshQA [28][40], TriviaQA [10][50] and SQuAD [10][17])", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "metrics", "value": "LLM-as-a-judge", "chunks": "2", "group": "llm_judge", "quote": "Prominent approaches include LLM-as-a-judge", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "metrics", "value": "knowledge graph techniques", "chunks": "1", "group": "other", "quote": "knowledge graph techniques", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "metrics", "value": "fact-checking with external knowledge", "chunks": "1", "group": "factuality", "quote": "fact-checking with external knowledge", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "metrics", "value": "NLI", "chunks": "1", "group": "faithfulness", "quote": "improving base NLI detectors", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "metrics", "value": "negative log-likelihood", "chunks": "1", "group": "uncertainty_abstention", "quote": "computes token-level uncertainty using negative log-likelihood and entropy", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "metrics", "value": "entropy", "chunks": "1", "group": "uncertainty_abstention", "quote": "computes token-level uncertainty using negative log-likelihood and entropy", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "model_families", "value": "claude", "chunks": "2", "group": "", "quote": "most capable proprietary models (GPT, Claude, Gemini)", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "model_families", "value": "bert", "chunks": "2", "group": "", "quote": "fine-tune discriminative detectors such as DeBERTa/RoBERTa", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "model_families", "value": "gpt", "chunks": "1", "group": "", "quote": "most capable proprietary models (GPT, Claude, Gemini)", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "model_families", "value": "gemini_gemma", "chunks": "1", "group": "", "quote": "most capable proprietary models (GPT, Claude, Gemini)", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "model_families", "value": "llama", "chunks": "1", "group": "", "quote": "limited to open-source models (for example, LLaMA and Mistral)", "correct (y/n)": ""}, {"paper": "018 Bestetti 2026", "field": "model_families", "value": "mistral", "chunks": "1", "group": "", "quote": "limited to open-source models (for example, LLaMA and Mistral)", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "design", "value": "survey", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "n_included", "value": "32", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "scope", "value": "hallucination", "chunks": "", "group": "", "quote": "", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "tasks", "value": "reasoning", "chunks": "2", "group": "", "quote": "performs reasoning to form evidence chains", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "tasks", "value": "dialogue", "chunks": "2", "group": "", "quote": "information-seeking dialogue systems", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "tasks", "value": "question_answering", "chunks": "1", "group": "", "quote": "medical generative QA systems", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "tasks", "value": "summarization", "chunks": "1", "group": "", "quote": "low resource language summarization", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "tasks", "value": "fact_checking", "chunks": "1", "group": "", "quote": "Plug-and-play modules for fact-checking", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "metrics", "value": "TruthfulQA", "chunks": "1", "group": "factuality", "quote": "improves the performance of LLaMA models on the TruthfulQA benchmark.", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "metrics", "value": "UPRISE", "chunks": "1", "group": "other", "quote": "innovations like UPRISE", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "metrics", "value": "recall @ 5", "chunks": "1", "group": "lexical_overlap", "quote": "recall @ 5", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "metrics", "value": "MC acc. (%)", "chunks": "1", "group": "other", "quote": "MC acc. (%)", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "model_families", "value": "gpt", "chunks": "6", "group": "", "quote": "advanced models like GPT-4", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "model_families", "value": "llama", "chunks": "4", "group": "", "quote": "improves the performance of LLaMA models on the TruthfulQA benchmark.", "correct (y/n)": ""}, {"paper": "Tonmoy 2024 (own 7)", "field": "model_families", "value": "bert", "chunks": "1", "group": "", "quote": "Albert: A lite bert for self-supervised learning", "correct (y/n)": ""}];
+const KEY = "calib_v1";
+let st = JSON.parse(localStorage.getItem(KEY) || "{}");
+ROWS.forEach((r,i)=>{ if(!(i in st) && (r["correct (y/n)"]||"").trim()) st[i]={a:r["correct (y/n)"].trim(),note:""}; });
+let focus = 0;
+const save = ()=>localStorage.setItem(KEY, JSON.stringify(st));
+const ans = i => (st[i]||{}).a || "";
+const el = (t,c,x)=>{const e=document.createElement(t); if(c)e.className=c; if(x!==undefined)e.textContent=x; return e;};
+
+const fields=[...new Set(ROWS.map(r=>r.field))];
+const ff=document.getElementById("ffield");
+fields.forEach(f=>{const o=document.createElement("option");o.value=f;o.textContent=f;ff.appendChild(o);});
+
+function visible(i){
+  const r=ROWS[i], fs=document.getElementById("fstate").value, f=ff.value;
+  if(f && r.field!==f) return false;
+  if(fs==="open") return !ans(i);
+  if(fs==="n") return ans(i)==="n";
+  if(fs==="q") return ans(i)==="?";
+  return true;
+}
+function set(i,a){ st[i]=Object.assign(st[i]||{note:""},{a}); if(!a) delete st[i].a; save(); render(); }
+function render(){
+  const main=document.getElementById("main"); main.textContent="";
+  let last=null, done=0;
+  ROWS.forEach((r,i)=>{ if(ans(i)) done++; });
+  document.getElementById("prog").value=done/ROWS.length;
+  document.getElementById("count").textContent=done+" de "+ROWS.length;
+  ROWS.forEach((r,i)=>{
+    if(!visible(i)) return;
+    if(r.paper!==last){ last=r.paper; main.appendChild(el("h2",null,r.paper));
+      const rs=ROWS.map((x,j)=>[x,j]).filter(([x])=>x.paper===r.paper);
+      main.appendChild(el("div","stats",rs.filter(([,j])=>ans(j)).length+" de "+rs.length+" respondidas")); }
+    const a=ans(i), c=el("div","card "+(a==="y"?"y":a==="n"?"n":a==="?"?"q":"")+(i===focus?" focus":""));
+    c.id="c"+i; c.onclick=()=>{focus=i;render();};
+    const top=el("div","top"); top.append(el("span","field",r.field), el("span","value",r.value));
+    const meta=[r.group&&"grupo: "+r.group, r.chunks&&"blocos: "+r.chunks].filter(Boolean).join("  |  ");
+    if(meta) top.append(el("span","meta",meta));
+    c.appendChild(top);
+    c.appendChild(r.quote? el("div","quote","“"+r.quote+"”") : el("div","quote none","sem citação (campo do resumo ou do abstract)"));
+    const act=el("div","act");
+    [["y","Correto","on-y"],["n","Incorreto","on-n"],["?","Dúvida","on-q"]].forEach(([k,t,cl])=>{
+      const b=el("button",a===k?cl:"",t); b.onclick=e=>{e.stopPropagation();set(i,a===k?"":k);}; act.appendChild(b);});
+    const inp=el("input"); inp.placeholder="nota (opcional, por exemplo o valor certo)"; inp.value=(st[i]||{}).note||"";
+    inp.onclick=e=>e.stopPropagation(); inp.onkeydown=e=>e.stopPropagation();
+    inp.onchange=()=>{st[i]=Object.assign(st[i]||{},{note:inp.value});save();};
+    act.appendChild(inp); c.appendChild(act); main.appendChild(c);
+  });
+  main.appendChild(summary());
+}
+function summary(){
+  const box=el("div","sum"); box.appendChild(el("strong",null,"Precisão por campo (só linhas respondidas, dúvidas fora)"));
+  const t=document.createElement("table"); t.innerHTML="<tr><th>campo</th><th>corretas</th><th>incorretas</th><th>precisão</th></tr>";
+  fields.forEach(f=>{
+    let y=0,n=0; ROWS.forEach((r,i)=>{ if(r.field!==f) return; if(ans(i)==="y")y++; if(ans(i)==="n")n++; });
+    const p=y+n? Math.round(100*y/(y+n))+"%":"-";
+    const tr=document.createElement("tr"); tr.innerHTML="<td>"+f+"</td><td>"+y+"</td><td>"+n+"</td><td>"+p+"</td>"; t.appendChild(tr);
+  });
+  box.appendChild(t); return box;
+}
+function csvCell(s){ s=String(s==null?"":s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+document.getElementById("export").onclick=()=>{
+  const cols=["paper","field","value","chunks","group","quote","correct (y/n)","note"];
+  const out=[cols.join(",")];
+  ROWS.forEach((r,i)=>{ const a=ans(i); out.push(cols.map(c=>c==="correct (y/n)"?a:c==="note"?((st[i]||{}).note||""):r[c]).map(csvCell).join(",")); });
+  const b=new Blob([out.join("\n")+"\n"],{type:"text/csv"}), u=URL.createObjectURL(b), a=document.createElement("a");
+  a.href=u; a.download="calibration_sheet_filled.csv"; a.click(); URL.revokeObjectURL(u);
+};
+document.getElementById("reset").onclick=()=>{ if(confirm("Apagar todas as respostas salvas neste navegador?")){st={};save();render();} };
+["ffield","fstate"].forEach(id=>document.getElementById(id).onchange=render);
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="INPUT"||e.target.tagName==="SELECT") return;
+  const vis=ROWS.map((_,i)=>i).filter(visible); let p=vis.indexOf(focus); if(p<0)p=0;
+  const go=d=>{focus=vis[Math.max(0,Math.min(vis.length-1,p+d))];render();document.getElementById("c"+focus)?.scrollIntoView({block:"center"});};
+  if(e.key==="y"||e.key==="n"||e.key==="?"){set(focus,e.key);go(1);}
+  else if(e.key==="0"){set(focus,"");}
+  else if(e.key==="ArrowDown"){e.preventDefault();go(1);}
+  else if(e.key==="ArrowUp"){e.preventDefault();go(-1);}
+});
+render();
+</script></body></html>

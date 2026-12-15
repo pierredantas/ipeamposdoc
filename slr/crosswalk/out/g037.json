@@ -1,0 +1,1331 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/037 - Kazlaris2025.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 333414,
+ "chars_body": 220076,
+ "stage_a": {
+  "design": "survey",
+  "n_included": 300,
+  "scope": "hallucination",
+  "tasks": [],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Chain of Thought (CoT) [20], guide reasoning toward evidence-based conclusions"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 300
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "tasks such as poetry and storytelling"
+    },
+    {
+     "value": "other",
+     "quote": "tasks such as hypothesis generation or brainstorming"
+    },
+    {
+     "value": "other",
+     "quote": "multi-step reasoning tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The final set of 221 studies formed the basis of our taxonomy."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": 221
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "curated legal QA data"
+    },
+    {
+     "value": "dialogue",
+     "quote": "label data (dialogue history, knowledge sources, and corresponding responses)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "injecting hallucinations into correct reasoning steps"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "mFACT",
+     "quote": "mFACT—a metric for factual consistency"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "datasets such as HDMBENCH, TruthfulQA, and multilingual datasets"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "fine-tuning a LLaMA-2-7B model"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "uses BART and cross-lingual models"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "NLI-based reward functions evaluate whether summaries are entailed by source documents"
+    },
+    {
+     "value": "dialogue",
+     "quote": "MixCL reduces hallucinations in dialogue tasks"
+    },
+    {
+     "value": "other",
+     "quote": "ranking multi-step reasoning chains"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "FactScore",
+     "quote": "factuality-based signals such as FactScore"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "strong gains on TruthfulQA"
+    },
+    {
+     "value": "MT-Bench",
+     "quote": "outperformed RLHF counterparts on MT-Bench"
+    },
+    {
+     "value": "AlpacaEval",
+     "quote": "outperformed RLHF counterparts on MT-Bench and AlpacaEval"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "WizardLM fine-tunes LLaMA on generated instructions"
+    },
+    {
+     "value": "gpt",
+     "quote": "OpenAI’s GPT-4, which showed a 19% improvement"
+    },
+    {
+     "value": "gpt",
+     "quote": "models trained on GPT-4 critiques"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "In neural machine translation, contrastive pairs of hallucinated vs. non- hallucinated outputs have also been used"
+    },
+    {
+     "value": "summarization",
+     "quote": "particularly in tasks susceptible to hallucinations, such as summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "and question answering."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "exact match accuracy",
+     "quote": "yields significant improvements in exact match accuracy"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "Using the Flan-PaLM model"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "incorporating Chain-of-Thought (CoT) reasoning during training further strengthens reasoning capabilities"
+    },
+    {
+     "value": "other",
+     "quote": "improving performance, efficiency, and generation quality"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "FactScore",
+     "quote": "RAG raises FactScore from 17.5% to 42.1%"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "corroborated by independent observations from OpenAI in the GPT-4 “Technical Report”"
+    },
+    {
+     "value": "other_named",
+     "quote": "Using the Flan-PaLM model"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "pruning candidate summaries that fall below a factuality threshold"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "mFACT",
+     "quote": "mFACT integrates a faithfulness metric into decoding"
+    },
+    {
+     "value": "HaluEval-Wild",
+     "quote": "HaluEval-Wild constructs reference documents from the web using both dense and sparse retrievers to assess whether model outputs contain hallucinations"
+    },
+    {
+     "value": "HalluciNot",
+     "quote": "HalluciNot repurposes RAG for detection"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Retrieval systems may often strive to engage in complex or multi-hop reasoning"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Neural-retrieval-in-the-loop targets complex multi-turn dialogue"
+    },
+    {
+     "value": "code_generation",
+     "quote": "RAG-based methods retrieve relevant code snippets from repositories based on task similarity"
+    },
+    {
+     "value": "question_answering",
+     "quote": "ChitChatQA [109] assesses LLMs on complex, diverse questions"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Natural Language Inference (NLI)",
+     "quote": "harming performance of natural language inference (NLI) models"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "mistral",
+     "quote": "Mistral is modified to integrate a retrieval module"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "answered via a KG-based QA system to verify the extracted facts"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Rho improves open-domain dialogue by grounding parametric knowledge"
+    },
+    {
+     "value": "other",
+     "quote": "jointly models answer generation and machine reading"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "GPT-4",
+     "quote": "outperforming GPT-4 in several scenarios"
+    },
+    {
+     "value": "SparseGPT",
+     "quote": "evaluates layer-wise magnitude, SparseGPT, and Wanda"
+    },
+    {
+     "value": "Wanda",
+     "quote": "evaluates layer-wise magnitude, SparseGPT, and Wanda"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "outperforming GPT-4 in several scenarios"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "guiding the model's generation behavior, style and factual correctness"
+    },
+    {
+     "value": "other",
+     "quote": "improve factual extraction and recall"
+    },
+    {
+     "value": "other",
+     "quote": "KG completion tasks"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "lexical overlap",
+     "quote": "higher lexical overlap with the source"
+    },
+    {
+     "value": "predictive accuracy",
+     "quote": "greater predictive accuracy"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "mistral",
+     "quote": "a modified Mistral model"
+    },
+    {
+     "value": "gpt",
+     "quote": "instruct LLMs such as ChatGPT"
+    },
+    {
+     "value": "gpt",
+     "quote": "deliberately induce or surface hallucinations in GPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "create specific types of code hallucinations to test research methodologies"
+    },
+    {
+     "value": "reasoning",
+     "quote": "unlock LLMs’ reasoning abilities"
+    },
+    {
+     "value": "dialogue",
+     "quote": "exploit the dialog capabilities of LLMs"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "check and evaluate factual consistency between source and claims"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Chain of Thought (CoT)",
+     "quote": "Chain of Thought (CoT) prompting"
+    },
+    {
+     "value": "Chain of Natural Language Inference (CoNLI)",
+     "quote": "Chain of Natural Language Inference (CoNLI)"
+    },
+    {
+     "value": "Chain of Verification (CoVe)",
+     "quote": "Chain of Verification (CoVe)"
+    },
+    {
+     "value": "Tree of Thoughts (ToT)",
+     "quote": "Tree of Thoughts (ToT)"
+    },
+    {
+     "value": "Graph of Thoughts (GoT)",
+     "quote": "Graph of Thoughts (GoT)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "relational reasoning, and instruction following"
+    },
+    {
+     "value": "other",
+     "quote": "multi-turn dialectic to reduce hallucinations via iterative self-correction and critique"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "accuracy ≤ 52%"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "calibrate GPT-3’s responses"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "task-agnostic, structured scaffolds for reasoning and verification"
+    },
+    {
+     "value": "dialogue",
+     "quote": "steer ChatGPT-3.5 toward differentiated, domain-specific dialogues"
+    },
+    {
+     "value": "other",
+     "quote": "improve hallucination detection/mitigation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "uncertainty estimation",
+     "quote": "Uncertainty Estimation (quantifying the likelihood of claims)"
+    },
+    {
+     "value": "confidence scoring",
+     "quote": "Confidence Scoring (assigning an overall reliability score to the output)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "refines reasoning and exposes inconsistencies"
+    },
+    {
+     "value": "dialogue",
+     "quote": "during dialogue generation"
+    },
+    {
+     "value": "summarization",
+     "quote": "verifies quantity entities (e.g., dates, numbers) in summaries"
+    },
+    {
+     "value": "question_answering",
+     "quote": "ProbTree uses open-book QA"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BERTScore",
+     "quote": "using BERTScore to quantify semantic differences"
+    },
+    {
+     "value": "P(True)",
+     "quote": "introducing P(True) (probability the model’s sampled answer is correct)"
+    },
+    {
+     "value": "P(IK)",
+     "quote": "P(IK) (whether the model “knows” the answer pre-generation)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "LLMs can self-verify"
+    },
+    {
+     "value": "other_named",
+     "quote": "LaMDA employs a “Research” phase"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "ProbTree uses open-book QA to compare internal vs. retrieved evidence"
+    },
+    {
+     "value": "summarization",
+     "quote": "HERMAN verifies quantity entities (e.g., dates, numbers) in summaries"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "For translations, Ref. [272] measures source–hypothesis match"
+    },
+    {
+     "value": "open_generation",
+     "quote": "Ref. [116] improves open-ended generation by checking against Wikipedia"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Ref. [66] retrieves code snippets from a local repo"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "factacc",
+     "quote": "defines a factual accuracy (factacc) metric"
+    },
+    {
+     "value": "LaBSE",
+     "quote": "cross-lingual semantic similarity (LaBSE, LASER)"
+    },
+    {
+     "value": "LASER",
+     "quote": "cross-lingual semantic similarity (LaBSE, LASER)"
+    },
+    {
+     "value": "COMET-QE",
+     "quote": "quality estimation (COMET-QE)"
+    },
+    {
+     "value": "NEER",
+     "quote": "using NEER (Named Entity Error Rate)"
+    },
+    {
+     "value": "EntailR",
+     "quote": "and EntailR (entailment ratio)"
+    },
+    {
+     "value": "EigenScore",
+     "quote": "INSIDE computes an EigenScore"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4 retrieves context"
+    },
+    {
+     "value": "gpt",
+     "quote": "has GPT-4 extract standalone factual statements"
+    },
+    {
+     "value": "other_named",
+     "quote": "assess ChatGPT outputs"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "EigenScore",
+     "quote": "INSIDE computes an EigenScore—differential entropy in the sentence-embedding space"
+    },
+    {
+     "value": "PMI-based detector",
+     "quote": "A PMI-based detector measures “over- shadowing” via perturbations"
+    },
+    {
+     "value": "Semantic entropy",
+     "quote": "“Semantic entropy” clusters multiple sampled answers by meaning"
+    },
+    {
+     "value": "Semantic Entropy Probes (SEPs)",
+     "quote": "Semantic Entropy Probes (SEPs) infer a comparable signal"
+    },
+    {
+     "value": "sequence log-probability",
+     "quote": "Fundamental measures such as sequence log-probability and Monte-Carlo dropout dissimilarity"
+    },
+    {
+     "value": "Monte-Carlo dropout dissimilarity",
+     "quote": "Fundamental measures such as sequence log-probability and Monte-Carlo dropout dissimilarity"
+    },
+    {
+     "value": "ECE",
+     "quote": "evaluates calibration with ECE and AP"
+    },
+    {
+     "value": "AP",
+     "quote": "evaluates calibration with ECE and AP"
+    },
+    {
+     "value": "MSE",
+     "quote": "calibration is assessed with MSE and MAD"
+    },
+    {
+     "value": "MAD",
+     "quote": "calibration is assessed with MSE and MAD"
+    },
+    {
+     "value": "NLL",
+     "quote": "evaluating overconfidence via the NLL of incorrect answers"
+    },
+    {
+     "value": "semantic density",
+     "quote": "In [78], semantic density quantifies uncertainty"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "fine-tunes GPT-3 to output “verbalized probability”"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "analyzes confidence shifts in multi-turn dialogue"
+    },
+    {
+     "value": "reasoning",
+     "quote": "reasoning over structured data"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "HILL",
+     "quote": "HILL operationalizes confidence for users"
+    },
+    {
+     "value": "CRAG",
+     "quote": "CRAG uses a lightweight retrieval evaluator"
+    },
+    {
+     "value": "EVER",
+     "quote": "EVER validates generations against verified sources"
+    },
+    {
+     "value": "FAVA",
+     "quote": "FAVA conducts span- level hallucination detection and editing"
+    },
+    {
+     "value": "CRITIC",
+     "quote": "CRITIC [256] exploits CoT and few-shot prompting"
+    },
+    {
+     "value": "HaluEval-Wild",
+     "quote": "HaluEval-Wild [107] applies filtering, manual verification"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "In neural machine translation, a detect-then-rewrite pipeline [272]"
+    },
+    {
+     "value": "summarization",
+     "quote": "For abstractive summarization, HERMAN selects the best summary"
+    },
+    {
+     "value": "code_generation",
+     "quote": "In code generation, CRITIC separates validation from correction"
+    },
+    {
+     "value": "reasoning",
+     "quote": "In mathematical reasoning, FG-PRM ranks candidate solutions"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "COMET-QE",
+     "quote": "Dehallucinator flags suspect cases and scores them with COMET-QE"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "LaMDA uses a generate-then- rerank pipeline"
+    },
+    {
+     "value": "other_named",
+     "quote": "WizardLM such instructions are evolved"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "across abstractive summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "factual QA pairs"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "In neural machine translation"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "PCA",
+     "quote": "using tools like PCA"
+    },
+    {
+     "value": "regression analysis",
+     "quote": "Regression analysis and PCA"
+    },
+    {
+     "value": "lookback ratio",
+     "quote": "computes a lookback ratio"
+    },
+    {
+     "value": "EigenScore",
+     "quote": "It computes EigenScore"
+    },
+    {
+     "value": "Semantic Entropy Probes (SEPs)",
+     "quote": "Semantic Entropy Probes (SEPs)"
+    },
+    {
+     "value": "local intrinsic dimensions (LID)",
+     "quote": "analyzing local intrinsic dimensions (LID)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "In MT, ALTI+ [272] defines hallucinations as source-detached translations"
+    },
+    {
+     "value": "summarization",
+     "quote": "Pruning is an effective summarization-time mitigation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Controlled interventions on NLI further suggest many false entailments stem from memorization, not reasoning"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "local intrinsic dimensions (LID)",
+     "quote": "analyzing local intrinsic dimensions (LID) within these activations"
+    },
+    {
+     "value": "KL-divergence",
+     "quote": "Related work tracks KL-divergence between intermediate and final layers"
+    },
+    {
+     "value": "cross-layer entropy",
+     "quote": "uses cross-layer entropy to separate factual from hallucinated responses"
+    },
+    {
+     "value": "Logit Lens",
+     "quote": "Logit Lens and Tuned Lens map residual streams to the vocabulary space"
+    },
+    {
+     "value": "Tuned Lens",
+     "quote": "Logit Lens and Tuned Lens map residual streams to the vocabulary space"
+    },
+    {
+     "value": "PMI",
+     "quote": "Using PMI, authors pre-identify overshadowed conditions"
+    },
+    {
+     "value": "SVD",
+     "quote": "SVD is used to identify principal directions"
+    },
+    {
+     "value": "Grad-CAM",
+     "quote": "A Grad-CAM–style method [294] averages input-embedding gradients"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "decomposing QA tasks into Internal Fact Retrieval and Fact-Grounded QA"
+    },
+    {
+     "value": "reasoning",
+     "quote": "iterative reasoning, tool integration, and dynamic retrieval"
+    },
+    {
+     "value": "code_generation",
+     "quote": "decision-making, reasoning, and programming"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "entropy",
+     "quote": "encompass entropy as a metric for diagnosing and detecting factual errors"
+    },
+    {
+     "value": "ROC-AUC",
+     "quote": "ROC-AUC evaluations of entropy as a hallucination indicator"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "modular decomposition of reasoning tasks"
+    },
+    {
+     "value": "question_answering",
+     "quote": "decomposing questions and querying external KBs/tools"
+    },
+    {
+     "value": "dialogue",
+     "quote": "DiaHalu is introduced as the first dialogue-level hallucination evaluation benchmark"
+    },
+    {
+     "value": "summarization",
+     "quote": "Dialogue summarization presents additional challenges"
+    },
+    {
+     "value": "code_generation",
+     "quote": "grouped into Factual Verification, Domain-Specific, and Code Generation categories"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "significantly reducing hallucinations on biographies and MMLU"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA probes adversarial robustness"
+    },
+    {
+     "value": "METEOR",
+     "quote": "Traditional generation metrics (e.g., METEOR [303]"
+    },
+    {
+     "value": "O ANAH",
+     "quote": "O ANAH is a bilingual dataset for fine-grained hallucination annotation"
+    },
+    {
+     "value": "BoolQ",
+     "quote": "O BoolQ: A question answering dataset"
+    },
+    {
+     "value": "DiaHalu",
+     "quote": "O DiaHalu is introduced as the first dialogue-level hallucination evaluation benchmark"
+    },
+    {
+     "value": "FACTOR",
+     "quote": "O FACTOR (Factuality Assessment Corpus for Text and Reasoning)"
+    },
+    {
+     "value": "FACTSCORE",
+     "quote": "O FACTSCORE [255] is a fine-grained, atomic-level metric"
+    },
+    {
+     "value": "FELM",
+     "quote": "O FELM (Factuality Evaluation of Large Language Models)"
+    },
+    {
+     "value": "FEVER",
+     "quote": "O FEVER (Fact Extraction and Verification)"
+    },
+    {
+     "value": "FEWL",
+     "quote": "O FEWL (Factuality Evaluation Without Labels)"
+    },
+    {
+     "value": "FRANK",
+     "quote": "O The FRANK benchmark for abstractive summarization"
+    },
+    {
+     "value": "HADES",
+     "quote": "O HADES (HAllucination DEtection dataset)"
+    },
+    {
+     "value": "HalluEditBench",
+     "quote": "O HalluEditBench is a dataset comprising verified hallucinations"
+    },
+    {
+     "value": "HalluLens",
+     "quote": "O HalluLens is a hallucination-focused benchmark"
+    },
+    {
+     "value": "HALOGEN",
+     "quote": "O HALOGEN (Hallucinations of Generative Models)"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 24,
+   "start": 177600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Code Generation Benchmarks"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 10,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 25,
+   "start": 185000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "complex or multi-hop tasks"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "faithfulness",
+     "quote": "Report faithfulness and grounding alongside utility"
+    },
+    {
+     "value": "grounding",
+     "quote": "Report faithfulness and grounding alongside utility"
+    },
+    {
+     "value": "robustness",
+     "quote": "robustness to noisy inputs"
+    },
+    {
+     "value": "latency",
+     "quote": "balancing accuracy and safety against latency"
+    },
+    {
+     "value": "accuracy",
+     "quote": "not only accuracy but also a triplet of outcomes"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 26,
+   "start": 192400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The mitigation of hallucinations in large language models (LLMs) remains a multi- faceted challenge"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "faithfulness/grounding",
+     "quote": "reporting results as a three-part outcome—faithfulness/grounding, robustness to noisy or outdated inputs, and latency/compute"
+    },
+    {
+     "value": "robustness to noisy or outdated inputs",
+     "quote": "reporting results as a three-part outcome—faithfulness/grounding, robustness to noisy or outdated inputs, and latency/compute"
+    },
+    {
+     "value": "latency/compute",
+     "quote": "reporting results as a three-part outcome—faithfulness/grounding, robustness to noisy or outdated inputs, and latency/compute"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 300
+  },
+  {
+   "i": 27,
+   "start": 199800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "BoolQ Yes/no question-answering dataset"
+    },
+    {
+     "value": "summarization",
+     "quote": "FactPEGASUS Summarization variant emphasizing factual consistency"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "COMET-QE Reference-free MT quality estimation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "CCCL-XCoT Cross-lingual transfer of Chain of Thought traces to improve reasoning"
+    },
+    {
+     "value": "dialogue",
+     "quote": "DiaHalu Dialogue-level hallucination benchmark"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BBERTScore",
+     "quote": "BBERTScore Semantic similarity metric"
+    },
+    {
+     "value": "BLEU",
+     "quote": "BLEU N-gram overlap metric"
+    },
+    {
+     "value": "FactScore",
+     "quote": "FactScore Atomic, claim-level factuality scoring/benchmark"
+    },
+    {
+     "value": "FEVER",
+     "quote": "FEVER Large-scale fact verification dataset"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 28,
+   "start": 207200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "HHADES Reference-free hallucination detection dataset for QA."
+    },
+    {
+     "value": "code_generation",
+     "quote": "HumanEval Code generation benchmark often used in hallucination-sensitive program synthesis."
+    },
+    {
+     "value": "summarization",
+     "quote": "JJoint Entity and Summary Generation Summarization that jointly predicts entities and the abstract"
+    },
+    {
+     "value": "dialogue",
+     "quote": "MixCL Mixed contrastive learning (with hard negatives) to reduce dialog hallucinations."
+    },
+    {
+     "value": "reasoning",
+     "quote": "HALOGEN Structure-aware reasoning/verification pipeline to reduce unsupported claims."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "HaluBench",
+     "quote": "HaluBench Benchmark suite for evaluating hallucinations across tasks or RAG settings."
+    },
+    {
+     "value": "HaluEval",
+     "quote": "HaluEval Large-scale hallucination evaluation benchmark."
+    },
+    {
+     "value": "HumanEval",
+     "quote": "HumanEval Code generation benchmark often used in hallucination-sensitive program synthesis."
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR MT metric leveraging synonymy/stemming"
+    },
+    {
+     "value": "QQ2",
+     "quote": "QQ2 Factual consistency measure comparing outputs to retrieved references."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 29,
+   "start": 214600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "RAG-Turn Turn-aware retrieval for multi-turn tasks."
+    },
+    {
+     "value": "reasoning",
+     "quote": "RAP Reasoning viA Planning—Planning-style reasoning that structures problem solving before answering."
+    },
+    {
+     "value": "summarization",
+     "quote": "ROUGE Overlap-based summarization metric (e.g., ROUGE-L)."
+    },
+    {
+     "value": "reasoning",
+     "quote": "SSC2 Structured Comparative Reasoning—Compares structured alternatives and selects the most consistent one."
+    },
+    {
+     "value": "reasoning",
+     "quote": "SCOTT Self-Consistent Chain-of-Thought Distillation—Samples multiple CoTs and distills the consistent answer."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Self-Consistency Samples multiple reasoning paths and selects the majority-consistent result."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Self-Reflection The model reflects on its reasoning and revises responses accordingly."
+    },
+    {
+     "value": "reasoning",
+     "quote": "TToT Tree-of-Thought—Branch-and-evaluate reasoning over a tree of intermediate states."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE Overlap-based summarization metric (e.g., ROUGE-L)."
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA Benchmark evaluating resistance to common falsehoods."
+    },
+    {
+     "value": "UUHGEval",
+     "quote": "UUHGEval Hallucination evaluation benchmark for unconstrained generation in Chinese and related settings."
+    },
+    {
+     "value": "XNLI",
+     "quote": "XNLI Cross-lingual NLI benchmark commonly used for entailment-based verification."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

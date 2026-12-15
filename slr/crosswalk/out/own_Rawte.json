@@ -1,0 +1,163 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Rawte2023.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 41015,
+ "chars_body": 41015,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [],
+  "metrics": [],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "exemplified by GPT-3"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "text and image generation"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "conventional neural machine translation"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Visual Question Answering (VQA)"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "POPE",
+     "quote": "improved evaluation method called POPE"
+    },
+    {
+     "value": "FactVC",
+     "quote": "metric called FactVC"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "ChatGPT, a versatile LLM"
+    }
+   ],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 9,
+   "metrics": [
+    {
+     "value": "Manual F1 score",
+     "quote": "Manual F1 score"
+    }
+   ],
+   "metrics_dropped": 23,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "fact_checking",
+     "quote": "Fact-Checking and Verification Models"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "factual accuracy",
+     "quote": "may consider factors such as factual accuracy"
+    },
+    {
+     "value": "coherence",
+     "quote": "coherence, and consistency"
+    },
+    {
+     "value": "consistency",
+     "quote": "coherence, and consistency"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "object hallucination in image captioning"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Evaluating the factuality in video captioning"
+    },
+    {
+     "value": "other",
+     "quote": "detecting and mitigating hallucinations of llms"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

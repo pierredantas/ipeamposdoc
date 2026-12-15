@@ -1,0 +1,226 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/083 - 11407841.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 36608,
+ "chars_body": 32146,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 34,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "summarization",
+    "quote": "the summarization of lengthy patient records"
+   }
+  ],
+  "metrics": [],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "Even advanced models such as GPT-4"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "the summarization of lengthy patient records"
+    },
+    {
+     "value": "other",
+     "quote": "clinical decision support, patient communication, medical documentation, and research synthesis"
+    },
+    {
+     "value": "other",
+     "quote": "patient triage, treatment recommendations, mental health counselling, and clinical research data analysis"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Even advanced models such as GPT-4"
+    },
+    {
+     "value": "other_named",
+     "quote": "models such as ChatGPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 34
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "LLM-generated medical summary (based on patient records) includes false information"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "advanced generative models such as GPT-3 and GPT-4"
+    },
+    {
+     "value": "bert",
+     "quote": "models like BioBERT or ClinicalBERT"
+    },
+    {
+     "value": "other_named",
+     "quote": "PaLM at 560B"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": 34
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "encourage step-by-step reasoning"
+    },
+    {
+     "value": "question_answering",
+     "quote": "scientific QA tasks"
+    },
+    {
+     "value": "summarization",
+     "quote": "automatically summarizing patient records"
+    },
+    {
+     "value": "dialogue",
+     "quote": "chatbots for question-answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "FeQA",
+     "quote": "boosted a factual QA metric (FeQA)"
+    },
+    {
+     "value": "F1-score",
+     "quote": "Standard NLP metrics such as F1-score"
+    },
+    {
+     "value": "exact match (EM)",
+     "quote": "exact match (EM)"
+    },
+    {
+     "value": "Recall",
+     "quote": "and Recall are commonly applied"
+    },
+    {
+     "value": "PDQI-9",
+     "quote": "structured quality-assurance tools like the PDQI-9"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "many evaluations are based on question-answering benchmarks"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "F1-score",
+     "quote": "Standard NLP metrics such as F1-score"
+    },
+    {
+     "value": "exact match (EM)",
+     "quote": "exact match (EM)"
+    },
+    {
+     "value": "Recall",
+     "quote": "and Recall are commonly applied"
+    },
+    {
+     "value": "BLEU",
+     "quote": "reuse general NLP metrics (e.g., EM, F1, BLEU, ROUGE)"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "reuse general NLP metrics (e.g., EM, F1, BLEU, ROUGE)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "included literature was dominated by GPT-family models (e.g., GPT-3.5, GPT-4, ChatGPT)"
+    },
+    {
+     "value": "llama",
+     "quote": "alternative architectures such as PaLM, LLaMA, BioGPT, or Med-PaLM"
+    },
+    {
+     "value": "other_named",
+     "quote": "Both general-purpose LLMs (GPT-3.5, PaLM) and biomedical models (like BioBERT) are evaluated"
+    },
+    {
+     "value": "other_named",
+     "quote": "alternative architectures such as PaLM, LLaMA, BioGPT, or Med-PaLM"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "tasks in healthcare"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "alternative architectures such as PaLM, LLaMA, BioGPT, or Med-PaLM"
+    },
+    {
+     "value": "other_named",
+     "quote": "alternative architectures such as PaLM, LLaMA, BioGPT, or Med-PaLM"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": 34
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/065 - Chang2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 59604,
+ "chars_body": 33029,
+ "stage_a": {
+  "design": "scoping_review",
+  "n_included": 33,
+  "scope": "other",
+  "tasks": [],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": 33
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "responding to open-ended questions"
+    },
+    {
+     "value": "other",
+     "quote": "multiple-choice questions (MCQs)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 33
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "The most common task assigned to LLMs was responding to open-ended questions"
+    },
+    {
+     "value": "question_answering",
+     "quote": "followed by multiple-choice questions (MCQs) in 10 studies (30%)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 19
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "reveal- ing where understanding breaks down or decisions are made."
+    },
+    {
+     "value": "dialogue",
+     "quote": "evaluation frame- works that simulate multi-turn incomplete-information dia- logue"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

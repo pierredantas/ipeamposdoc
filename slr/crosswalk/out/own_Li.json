@@ -1,0 +1,625 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Alansari2025.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 196756,
+ "chars_body": 196756,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "reasoning",
+    "quote": "and even certain forms of reasoning [2], [3]."
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "even certain forms of reasoning [2], [3]."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 13,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "the theoretical causes of hallucinations in LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "when addressing open-ended tasks, LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "dialogues that traverse multiple themes and extended temporal"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "BLEU originated in machine translation"
+    },
+    {
+     "value": "summarization",
+     "quote": "ROUGE evaluates the quality of text summarization"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Recall",
+     "quote": "Recall measures the proportion of actual positive samples"
+    },
+    {
+     "value": "ECE",
+     "quote": "ECE evaluates confidence calibration"
+    }
+   ],
+   "metrics_dropped": 6,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "BERTScore leverages a pre-trained BERT model"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "ECE",
+     "quote": "ECE evaluates confidence calibration"
+    },
+    {
+     "value": "MACROCE",
+     "quote": "MACROCE provides a more balanced benchmark"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "Common benchmarks include HaluEval by Li et al."
+    },
+    {
+     "value": "HotpotQA",
+     "quote": "HotpotQA [164] involves retrieving information"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "translating English text into multiple languages"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "semantic entropy",
+     "quote": "demonstrating that semantic entropy provides a more accurate measure of the model’s uncertainty"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "enable an external GPT-4 model to function as a checker"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "especially those combining vision and language"
+    },
+    {
+     "value": "other",
+     "quote": "detecting hallucinations in black-box models"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "consistency",
+     "quote": "consistency- and confidence-based approaches"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "the LLM can function as a summarizer"
+    },
+    {
+     "value": "other",
+     "quote": "detecting hallucinations generated by LLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "confidence",
+     "quote": "achieving an optimal balance in the model’s confidence and reliability"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "combinatorial optimization scenarios"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "Transformer-based Neural Machine Translation"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "factual accuracy",
+     "quote": "rely on simple metrics, like factual accuracy or coherence"
+    },
+    {
+     "value": "coherence",
+     "quote": "rely on simple metrics, like factual accuracy or coherence"
+    },
+    {
+     "value": "BLEU",
+     "quote": "n-gram overlap metrics like BLEU"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "n-gram overlap metrics like BLEU or ROUGE"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "BERTScore",
+     "quote": "specialized training methods [118], [194] can help create mod- such as BERTScore"
+    },
+    {
+     "value": "BLEU",
+     "quote": "n-gram overlap metrics like BLEU"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "such as BERTScore"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "creative text generation"
+    }
+   ],
+   "tasks_dropped": 6,
+   "metrics": [
+    {
+     "value": "faithfulness metrics",
+     "quote": "Paired with faithfulness metrics"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Gpt-4 technical report"
+    },
+    {
+     "value": "deepseek",
+     "quote": "Deepseek-r1: Incentivizing reasoning capability"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "mitigating hallucinations in multilingual summarisation"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 4,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Hallucinations in chatgpt"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "reduce hallucinations in question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "enables complex reasoning in large language models"
+    },
+    {
+     "value": "reasoning",
+     "quote": "A reliable and efficient reasoning framework"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "uncertainty, and gpt-4"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "commonsense question answer-"
+    },
+    {
+     "value": "question_answering",
+     "quote": "multi-hop question answering"
+    },
+    {
+     "value": "question_answering",
+     "quote": "generative question answering"
+    },
+    {
+     "value": "summarization",
+     "quote": "Learning to summarize from human feedback"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Improving code generation of llms"
+    },
+    {
+     "value": "reasoning",
+     "quote": "reason with reinforcement learning"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 24,
+   "start": 177600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "Improving code generation of llms"
+    },
+    {
+     "value": "question_answering",
+     "quote": "The case of question answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "confidence calibration",
+     "quote": "finetuning for confidence calibration"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 25,
+   "start": 185000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "Lynx",
+     "quote": "Lynx: An open source hallucination evaluation model"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 26,
+   "start": 192400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Dynamic out-of-distribution evaluation for robust llm reasoning"
+    },
+    {
+     "value": "question_answering",
+     "quote": "a case study on open domain question answering"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Medhallbench",
+     "quote": "Medhallbench: A new benchmark for assessing hallucination in medical large language models"
+    },
+    {
+     "value": "Thinkbench",
+     "quote": "Thinkbench: Dynamic out-of-distribution evaluation for robust llm reasoning"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

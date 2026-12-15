@@ -1,0 +1,471 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Zhang2025_Siren.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 152181,
+ "chars_body": 152181,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "applied to various NLG tasks such as summarization"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 9,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "LLaMA 3.1 70B"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "SimpleQA",
+     "quote": "SimpleQA (Wei et al., 2024a) generates questions"
+    }
+   ],
+   "metrics_dropped": 5,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "utilizes a prompted ChatGPT classifier"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "knowledge-intensive question answering (QA)"
+    },
+    {
+     "value": "other",
+     "quote": "task instructions (TI)"
+    },
+    {
+     "value": "other",
+     "quote": "context prefixes for text completion (TC)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "FACTOR",
+     "quote": "FACTOR (Muhlgay et al., 2023)"
+    },
+    {
+     "value": "FActScore",
+     "quote": "FActScore (Min et al., 2023)"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "HaluEval (Li et al., 2023a)"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Lin, 2004)"
+    }
+   ],
+   "metrics_dropped": 4,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "trains a GPT-3-6.7B model"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "specific tasks such machine translation"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 7,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "the fine-tuned GPT-judge model achieves a ones."
+    },
+    {
+     "value": "other_named",
+     "quote": "LLM (e.g., ChatGPT OpenAI (2023a))"
+    }
+   ],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "HaluEval",
+     "quote": "HaluEval (Li et al., 2023a)"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "TruthfulQA (Lin et al., 2021)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "Llama 2 (Touvron et al., 2023b)"
+    },
+    {
+     "value": "other_named",
+     "quote": "Falcon (Penedo et al., 2023)"
+    },
+    {
+     "value": "other_named",
+     "quote": "GPT-3 (Brown et al., 2020)"
+    }
+   ],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "Llama Team (2024)"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "closed book QA"
+    },
+    {
+     "value": "other",
+     "quote": "long-form text generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "ChatGPT (OpenAI, 2023a)"
+    }
+   ],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "QA (Question Answering)"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "FV (Fact Verification)"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "n-gram metrics",
+     "quote": "and n-gram metrics."
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "investigate hallucination in these new scenarios."
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "LLMs such as ChatGPT"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT4 (OpenAI, 2023b)"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "palm",
+     "quote": "Palm: Scaling language modeling with pathways."
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 5,
+   "metrics": [
+    {
+     "value": "BEGIN",
+     "quote": "The BEGIN benchmark."
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "Hallucinations in neural machine translation."
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "Selfcheckgpt",
+     "quote": "Selfcheckgpt: Zero-resource generation."
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 4,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "Summarization is (almost) dead."
+    },
+    {
+     "value": "data_to_text",
+     "quote": "ToTTo: A controlled table-to-text generation dataset."
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Gpt-4 technical report."
+    }
+   ],
+   "model_families_dropped": 4,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 4,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "Evaluating text generation with bert."
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Why does chatgpt fall short"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

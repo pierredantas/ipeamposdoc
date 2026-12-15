@@ -1,0 +1,1116 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/025 - Abdullahi2026.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 254739,
+ "chars_body": 183460,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 253,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "summarization",
+    "quote": "performing exceptionally across diverse NLP tasks such as summarization"
+   },
+   {
+    "value": "dialogue",
+    "quote": "performing exceptionally across diverse NLP tasks such as summarization, dialogue generation"
+   },
+   {
+    "value": "question_answering",
+    "quote": "performing exceptionally across diverse NLP tasks such as summarization, dialogue generation, question answering (Q&A)"
+   },
+   {
+    "value": "machine_translation",
+    "quote": "performing exceptionally across diverse NLP tasks such as summarization, dialogue generation, question answering (Q&A), text generation, and machine translation"
+   },
+   {
+    "value": "reasoning",
+    "quote": "consistently achieve state-of-the-art results in language comprehension, generation, and reasoning"
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "performing exceptionally across diverse NLP tasks such as summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "question answering (Q&A)"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "and machine translation"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 12
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "grounding, reasoning, consistency"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "effective in tasks such as code generation"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+    },
+    {
+     "value": "question_answering",
+     "quote": "including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+    },
+    {
+     "value": "open_generation",
+     "quote": "including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+    },
+    {
+     "value": "dialogue",
+     "quote": "including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "QAFactEval",
+     "quote": "QAFactEval, FactCC, FActScore, TruthfulQA, FEVER, CounterFact"
+    },
+    {
+     "value": "FactCC",
+     "quote": "QAFactEval, FactCC, FActScore, TruthfulQA, FEVER, CounterFact"
+    },
+    {
+     "value": "FActScore",
+     "quote": "QAFactEval, FactCC, FActScore, TruthfulQA, FEVER, CounterFact"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "QAFactEval, FactCC, FActScore, TruthfulQA, FEVER, CounterFact"
+    },
+    {
+     "value": "FEVER",
+     "quote": "QAFactEval, FactCC, FActScore, TruthfulQA, FEVER, CounterFact"
+    },
+    {
+     "value": "CounterFact",
+     "quote": "QAFactEval, FactCC, FActScore, TruthfulQA, FEVER, CounterFact"
+    },
+    {
+     "value": "AlignScore",
+     "quote": "faithfulness or consistency scores such as AlignScore, DAE, and ROUGE-Lsum faithfulness variants"
+    },
+    {
+     "value": "DAE",
+     "quote": "faithfulness or consistency scores such as AlignScore, DAE, and ROUGE-Lsum faithfulness variants"
+    },
+    {
+     "value": "ROUGE-Lsum",
+     "quote": "faithfulness or consistency scores such as AlignScore, DAE, and ROUGE-Lsum faithfulness variants"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 115
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Q&A metrics are designed specifically to"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Multiple classification (MC) metrics",
+     "quote": "Multiple classification (MC) metrics test how accurately a language model can assign text to the correct label"
+    },
+    {
+     "value": "Token similarity metrics",
+     "quote": "Token similarity metrics measure how closely the LLM’s generated responses match the expected output"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 251
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": 253
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "Text generation is the most frequently studied task"
+    },
+    {
+     "value": "summarization",
+     "quote": "Text summarisation (12.3%) and Q&A (10.7%) follow"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Q&A (10.7%) follow"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Reasoning tasks appear in about 10% of studies"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Dialogue systems generation (13 studies, 5.1%)"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "machine translation (12 studies, 4.7%) are also well represented"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "RIPA (Reward Inflection Point Approximation)",
+     "quote": "the study proposes RIPA (Reward Inflection Point Approximation)"
+    },
+    {
+     "value": "OntoFact",
+     "quote": "OntoFact framework was proposed"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "develop a Q&A chatbot"
+    },
+    {
+     "value": "dialogue",
+     "quote": "reduce dialogue system hallucination"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "detect hallucinations in news headline generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "enhance LLM reasoning capabilities"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "fluency",
+     "quote": "evaluated based on the fluency and correctness"
+    },
+    {
+     "value": "correctness",
+     "quote": "evaluated based on the fluency and correctness"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "maximizing its faithfulness"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "identifying, analyzing, and minimizing hallucination in pre-trained GPT models"
+    }
+   ],
+   "model_families_dropped": 2,
+   "n_included": 253
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "educational content generation"
+    },
+    {
+     "value": "other",
+     "quote": "electric power domain"
+    },
+    {
+     "value": "reasoning",
+     "quote": "enhance LLM reasoning ability"
+    },
+    {
+     "value": "reasoning",
+     "quote": "improve LLM reasoning"
+    },
+    {
+     "value": "reasoning",
+     "quote": "improve LLM inference"
+    },
+    {
+     "value": "question_answering",
+     "quote": "complex Q&A approach"
+    },
+    {
+     "value": "question_answering",
+     "quote": "factual Q&A benchmarks"
+    },
+    {
+     "value": "other",
+     "quote": "extractive and abstractive keyword generation"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "truthfulness scores",
+     "quote": "achieving high truthfulness scores"
+    },
+    {
+     "value": "accuracy",
+     "quote": "demonstrates superior accuracy"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "unintended effects on core abilities such as reasoning"
+    },
+    {
+     "value": "question_answering",
+     "quote": "core abilities such as reasoning, NLI, and Q&A"
+    },
+    {
+     "value": "other",
+     "quote": "reduce hallucinations in text classification"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "Edit",
+     "quote": "Key evaluation criteria of model editing (Edit, Success, and Locality)"
+    },
+    {
+     "value": "Success",
+     "quote": "Key evaluation criteria of model editing (Edit, Success, and Locality)"
+    },
+    {
+     "value": "Locality",
+     "quote": "Key evaluation criteria of model editing (Edit, Success, and Locality)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "utilize the BioBERT token classification method"
+    },
+    {
+     "value": "gpt",
+     "quote": "using ChatGPT to rewrite captions"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "mitigate Q&A hallucination in medical LLMs"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "long-form speech translation that address speech translation hallucination"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "WoW Dialogue System"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "FLORES-101 Machine Translation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "improves LLM reasoning capabilities"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [
+    {
+     "value": "FACTOR",
+     "quote": "FACTOR Factuality Evaluation"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "improving reasoning and task performance"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "relevant demonstrations for translation"
+    },
+    {
+     "value": "summarization",
+     "quote": "mitigate hallucinations in LLM-generated summaries"
+    },
+    {
+     "value": "other",
+     "quote": "automated clinical assessments"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "LogicCheckGPT",
+     "quote": "LogicCheckGPT for detecting and mitigating object hallucinations"
+    },
+    {
+     "value": "MVP",
+     "quote": "MVP, a training-free framework"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "evaluate a GPT-based refinement approach"
+    },
+    {
+     "value": "other_named",
+     "quote": "applied to ChatGPT"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "mitigate factuality in domain knowledge and dialogue generation"
+    },
+    {
+     "value": "dialogue",
+     "quote": "address LLM hallucinations by retrieving and generating grounded dialogue responses"
+    },
+    {
+     "value": "dialogue",
+     "quote": "reducing hallucinations in dialogue generation"
+    },
+    {
+     "value": "summarization",
+     "quote": "dialogue summarisation approach to address hallucinations in low-resource dialogue summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "tasks like Q&A and coding assistance"
+    },
+    {
+     "value": "code_generation",
+     "quote": "tasks like Q&A and coding assistance"
+    },
+    {
+     "value": "reasoning",
+     "quote": "improves performance in low-resource languages"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "entity coverage precision",
+     "quote": "The method calculates entity coverage precision"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "based on GPT-3.5"
+    },
+    {
+     "value": "gpt",
+     "quote": "based on GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "Evaluation of Med-HALT using GPT"
+    },
+    {
+     "value": "llama",
+     "quote": "7-billion parameter LLaMA model"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "enable zero-shot summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "a Q&A framework"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "hallucinations in machine translation"
+    },
+    {
+     "value": "code_generation",
+     "quote": "hallucinations in abstractive summarization and code generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "evaluate the reasoning capabilities of MLLMs"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "Roe",
+     "quote": "proposed Roe method"
+    },
+    {
+     "value": "ReCaption",
+     "quote": "introduces ReCaption framework"
+    },
+    {
+     "value": "LLaVA-1.5",
+     "quote": "using the open-source LLaVA-1.5"
+    },
+    {
+     "value": "CDPG",
+     "quote": "The Distributional Projective Gradient (CDPG) approach"
+    },
+    {
+     "value": "UHGEval",
+     "quote": "(UHGEval) proposed a benchmark"
+    },
+    {
+     "value": "Hal-Eval",
+     "quote": "Hal-Eval evaluation benchmark was proposed"
+    },
+    {
+     "value": "BABYBLUE",
+     "quote": "proposed BABYBLUE benchmark"
+    },
+    {
+     "value": "MM-SAP",
+     "quote": "Self-Awareness in Perception for MLLMs (MM-SAP)"
+    },
+    {
+     "value": "GPT-4",
+     "quote": "The benchmark uses GPT-4 to evaluate reasoning performance"
+    }
+   ],
+   "metrics_dropped": 9,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "constructed using LLaMA architecture"
+    },
+    {
+     "value": "gpt",
+     "quote": "The benchmark uses GPT-4"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": 253
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "evaluate the reasoning capabilities of MLLMs over sequences of images"
+    },
+    {
+     "value": "dialogue",
+     "quote": "creates image-based adversarial dialogues"
+    },
+    {
+     "value": "question_answering",
+     "quote": "tests models with image-level and instance-level questions"
+    },
+    {
+     "value": "code_generation",
+     "quote": "evaluate the performance of LLMs in generating code at the class level"
+    },
+    {
+     "value": "other",
+     "quote": "assess knowledge graph generation capability"
+    },
+    {
+     "value": "summarization",
+     "quote": "evaluating LLMs’ factual consistency in topic-focused dialogue summarisation"
+    },
+    {
+     "value": "other",
+     "quote": "evaluate hallucinations in Chinese LLMs"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "enhances GPT-4’s visual interpretation through detailed captioning"
+    },
+    {
+     "value": "other",
+     "quote": "evaluate hallucination mitigation in MLLMs"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MHaluBench",
+     "quote": "a MHaluBench fine-grained benchmark dataset"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "developed HaluEval, a benchmark"
+    },
+    {
+     "value": "FAVABENCH",
+     "quote": "proposes the FAVABENCH benchmark"
+    },
+    {
+     "value": "Text2KGBench",
+     "quote": "developed a Text2KGBench evaluation benchmark"
+    },
+    {
+     "value": "TofuEval",
+     "quote": "a TofuEval benchmark was developed"
+    },
+    {
+     "value": "HELM",
+     "quote": "develop HELM benchmark"
+    },
+    {
+     "value": "UHGEval",
+     "quote": "proposed a framework named Unconstrained Generation Evaluation (UHGEval)"
+    },
+    {
+     "value": "RAmBLA",
+     "quote": "Reliability Assessment for Biomedical LLM Assistants (RAmBLA)"
+    },
+    {
+     "value": "ReEval",
+     "quote": "ReEval LLM-based framework was proposed"
+    },
+    {
+     "value": "INVITE",
+     "quote": "proposed INVITE testbed"
+    },
+    {
+     "value": "THRONE",
+     "quote": "proposed THRONE, an object-based system"
+    },
+    {
+     "value": "EFUF",
+     "quote": "EFUF A novel unlearning framework"
+    },
+    {
+     "value": "VisDiaHalBench",
+     "quote": "VisDiaHalBench, a novel visual dialogue hallucination evaluation benchmark"
+    },
+    {
+     "value": "EvLP",
+     "quote": "The Evaluation via LLMs Polishing (EvLP) approach"
+    }
+   ],
+   "metrics_dropped": 11,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "The benchmark uses GPT-4 to evaluate reasoning performance."
+    },
+    {
+     "value": "gpt",
+     "quote": "comparing GPT4 and Gemini Pro."
+    },
+    {
+     "value": "gpt",
+     "quote": "outperforms ChatGPT and GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "ChatGPT and Llama2-Chat suffer from hallucinations"
+    },
+    {
+     "value": "gpt",
+     "quote": "enhances GPT-4’s visual interpretation"
+    },
+    {
+     "value": "gpt",
+     "quote": "The study used ChatGPT for sample generation"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "comparing GPT4 and Gemini Pro."
+    },
+    {
+     "value": "llama",
+     "quote": "ChatGPT and Llama2-Chat suffer from hallucinations"
+    },
+    {
+     "value": "other_named",
+     "quote": "including GPT-4V and LLaVA-1.5."
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "evaluating hal-lucinations in multilingual summarization"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "evaluate hallucination in cross-lingual machine translation"
+    },
+    {
+     "value": "code_generation",
+     "quote": "detecting hallucinations during code generation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "LLM Q&A systems"
+    },
+    {
+     "value": "dialogue",
+     "quote": "topic-focused dialogue summarization"
+    },
+    {
+     "value": "reasoning",
+     "quote": "evaluate LLMs’ reasoning abilities"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "evaluate hallucinations in data-to-text generation tasks"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [
+    {
+     "value": "factual consistency",
+     "quote": "found factual consistency, relevance, and fluency to be important metrics"
+    },
+    {
+     "value": "relevance",
+     "quote": "found factual consistency, relevance, and fluency to be important metrics"
+    },
+    {
+     "value": "fluency",
+     "quote": "found factual consistency, relevance, and fluency to be important metrics"
+    },
+    {
+     "value": "mFACT",
+     "quote": "developed mFACT metric"
+    },
+    {
+     "value": "Faith-score",
+     "quote": "faithfulness to Atomic Image Facts Score (Faith-score)"
+    },
+    {
+     "value": "ALOHA",
+     "quote": "developed ALOHA evaluation met-ric"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "tests ChatGPT’s multilingual performance"
+    },
+    {
+     "value": "gpt",
+     "quote": "evaluating Q&A in ChatGPT prompts"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "Chart-to-text benchmark designed to evaluate hallucinations in data-to-text generation tasks."
+    },
+    {
+     "value": "dialogue",
+     "quote": "especially in dialogue and generation tasks."
+    },
+    {
+     "value": "reasoning",
+     "quote": "perform accurate reasoning in noisy environments"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "generates datasets based on existing fact-checking resources"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "Among these, accuracy was most common"
+    },
+    {
+     "value": "F1-score",
+     "quote": "followed by F1-score (86, 20%)"
+    },
+    {
+     "value": "recall",
+     "quote": "recall (60, 18%)"
+    },
+    {
+     "value": "precision",
+     "quote": "precision (57, 18%)"
+    },
+    {
+     "value": "AUC",
+     "quote": "and AUC (12, 4%)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "evaluated on ChatGPT"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": 187
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "They are widely used in tasks like machine translation and summarization"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "They are widely used in tasks like machine translation and summarization"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Dialogue generation is another key task for LLMs"
+    },
+    {
+     "value": "question_answering",
+     "quote": "making it suited for jobs such as multiple-choice or entity-based QA"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy measures overall relevance"
+    },
+    {
+     "value": "F1",
+     "quote": "F1 balances precision and recall"
+    },
+    {
+     "value": "Recall",
+     "quote": "Recall: evaluates an LLM’s ability to identify actual positive cases."
+    },
+    {
+     "value": "AUC",
+     "quote": "AUC (Area Under the Curve): measures a model’s ability to distinguish between classes"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR (measure for Evaluation of Translation with Explicit ORdering)"
+    },
+    {
+     "value": "Exact Match",
+     "quote": "Exact Match (EM) is a stringent binary metric"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "BERTScore evaluates text similarity by comparing the semantic meaning of tokens"
+    },
+    {
+     "value": "COMET",
+     "quote": "COMET is a neural-based evaluation metric"
+    },
+    {
+     "value": "FActScore",
+     "quote": "factuality and truthfulness measures FActScore were the most frequently used"
+    },
+    {
+     "value": "AlignScore",
+     "quote": "including AlignScore (2 studies)"
+    },
+    {
+     "value": "UniEval",
+     "quote": "and UniEval (2 studies)"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation)"
+    },
+    {
+     "value": "BLEU",
+     "quote": "BLEU (Bilingual Evaluation Understudy)"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "solutions to detect and mitigate hallucinations in dialogue generation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Q&A has been the most commonly researched task in PS"
+    },
+    {
+     "value": "summarization",
+     "quote": "Hallucinations remain prevalent across foundational NLP tasks such as summarization"
+    },
+    {
+     "value": "other",
+     "quote": "hallucinations in other tasks such as news headlines and literature review generation"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Summa*",
+     "quote": "Summa* emerged as the most frequently used metric (4 studies)"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 253
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 143
+  },
+  {
+   "i": 24,
+   "start": 177600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 74
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/041 - Wagner2025795.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 49548,
+ "chars_body": 32764,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 9,
+  "scope": "hallucination",
+  "tasks": [],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 9
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "use LLMs and KGs to generate a summarized patient report"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Reasoning on Graphs"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": 9
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "systems that answer questions in natural language using a knowledge base"
+    },
+    {
+     "value": "other",
+     "quote": "generate a patient report"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "WebQuestionsSP (WebQSP)",
+     "quote": "WebQuestionsSP (WebQSP) (Yih et al., 2016)"
+    },
+    {
+     "value": "MetaQA",
+     "quote": "MetaQA (Zhang et al., 2018)"
+    },
+    {
+     "value": "Mintaka",
+     "quote": "Mintaka (Sen et al., 2022)"
+    },
+    {
+     "value": "T-Rex",
+     "quote": "T-Rex (Elsahar et al., 2018)"
+    },
+    {
+     "value": "Zero-Shot RE",
+     "quote": "Zero-Shot RE (Petroni et a"
+    }
+   ],
+   "metrics_dropped": 4,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "ChatGPT 4o from OpenAI"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "answer questions in natural language using a knowledge base"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 4,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "LLaMA 2 Chat"
+    }
+   ],
+   "model_families_dropped": 3,
+   "n_included": 9
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "mostly conventional KBQA benchmarks such as WebQuestionsSP or ComplexWebQuestions were used."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "WebQuestionsSP",
+     "quote": "mostly conventional KBQA benchmarks such as WebQuestionsSP or ComplexWebQuestions were used."
+    },
+    {
+     "value": "ComplexWebQuestions",
+     "quote": "mostly conventional KBQA benchmarks such as WebQuestionsSP or ComplexWebQuestions were used."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "LLaMA 2 Chat"
+    }
+   ],
+   "model_families_dropped": 3,
+   "n_included": null
+  }
+ ]
+}

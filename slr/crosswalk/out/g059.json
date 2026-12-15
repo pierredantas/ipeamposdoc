@@ -1,0 +1,237 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/059 - Nithin20265085.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 36822,
+ "chars_body": 30575,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "competently answering questions"
+   },
+   {
+    "value": "reasoning",
+    "quote": "reasoning about scientific problems"
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "used it for summarization systems that generate statements that were not contained in the source."
+    },
+    {
+     "value": "question_answering",
+     "quote": "now capable of competently answering questions"
+    },
+    {
+     "value": "reasoning",
+     "quote": "reasoning about scientific problems."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 4,
+   "model_families": [],
+   "model_families_dropped": 4,
+   "n_included": 215
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "These are well-documented in summarizing and grounded questions."
+    },
+    {
+     "value": "question_answering",
+     "quote": "These are well-documented in summarizing and grounded questions."
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "BERTScore",
+     "quote": "compares them to BERTScore"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "achieved 78% precision using this approach with the TruthfulQA data set."
+    },
+    {
+     "value": "FActScore",
+     "quote": "FActScore [6] achieves 82.1% accuracy"
+    },
+    {
+     "value": "RAGAS",
+     "quote": "the RAGAS framework [23] combines together context precision, recall and faithfulness."
+    },
+    {
+     "value": "Krippendorff's α",
+     "quote": "interannotator agreement score between Krippendorff's α = 0.6–0.8"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "compares them to BERTScore"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "closed domain question answering (TruthfulQA, FEVER)"
+    },
+    {
+     "value": "summarization",
+     "quote": "summarization (XSum, FactCC)"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Multimodal coverage. Nearly no one provides any coverage of audio-text, video-text, or table-text hallucination."
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "precision",
+     "quote": "precision, recall, and F1."
+    },
+    {
+     "value": "recall",
+     "quote": "precision, recall, and F1."
+    },
+    {
+     "value": "F1",
+     "quote": "precision, recall, and F1."
+    },
+    {
+     "value": "Hallucination Rate (HR)",
+     "quote": "The Hallucination Rate (HR) is the proportion of hallucinated claims to all claims"
+    },
+    {
+     "value": "Atomic Fact Accuracy (AFA)",
+     "quote": "Atomic Fact Accuracy (AFA) is even more granular"
+    },
+    {
+     "value": "ECE",
+     "quote": "Essentially, ECE quantifies the accuracy of a model's confidence bands"
+    },
+    {
+     "value": "Reliability Score",
+     "quote": "The Reliability Score is calculated as the percentage of paraphrased response pairs"
+    },
+    {
+     "value": "BERTScore F1",
+     "quote": "BERTScore F1 similarity above 0.85."
+    }
+   ],
+   "metrics_dropped": 6,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4 with RAG on medical QA"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-3.5 on scientific citations"
+    },
+    {
+     "value": "bert",
+     "quote": "transformer classifiers, such as BERT, RoBERTa and DeBERTa"
+    },
+    {
+     "value": "other_named",
+     "quote": "BloombergGPT and FinGPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "a multi-turn dialogue"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "FActScore",
+     "quote": "based on the FActScore decomposition protocol"
+    },
+    {
+     "value": "Trustworthiness Index",
+     "quote": "incorporated into a document-level Trustworthiness Index"
+    },
+    {
+     "value": "AUC",
+     "quote": "progressed to AUCs of 0.80–0.90"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "hallucination, and for evaluation of trust"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "AUCs",
+     "quote": "have progressed to AUCs of 0.80–0.90"
+    },
+    {
+     "value": "Trustworthiness Index",
+     "quote": "the Trustworthiness Index and HATA architecture that we propose"
+    },
+    {
+     "value": "HATA architecture",
+     "quote": "the Trustworthiness Index and HATA architecture that we propose"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

@@ -1,0 +1,783 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/074 - Kumar2025.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 237219,
+ "chars_body": 155706,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "other",
+  "tasks": [
+   {
+    "value": "other",
+    "quote": "various AI tasks, from text generation to multimodal understanding"
+   }
+  ],
+  "metrics": [],
+  "model_families": [
+   {
+    "value": "gpt",
+    "quote": "GPT-4 [OpenAI et al. ](#47)([2024](#47))"
+   },
+   {
+    "value": "gpt",
+    "quote": "GPT-3 [Brown et al. ](#37)([2020](#37))"
+   },
+   {
+    "value": "qwen",
+    "quote": "Qwen 2.5-VL [Bai et al. ](#37)([2025a](#37))"
+   },
+   {
+    "value": "deepseek",
+    "quote": "Deepseek-V3 [DeepSeek-AI et al. ](#39)([2025](#39))"
+   },
+   {
+    "value": "llama",
+    "quote": "Meta (LLaMA-3, LLaMA-2 [Touvron et al. ](#50)([2023b](#50))"
+   },
+   {
+    "value": "llama",
+    "quote": "LLaMA-1 [Touvron et al. ](#50)([2023a](#50)))"
+   },
+   {
+    "value": "gemini_gemma",
+    "quote": "Gemini [DeepMind ](#39)([2023](#39))"
+   }
+  ]
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "accuracy is the most fundamental metric"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 7,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The difficulty in evaluating generative tasks robustly is frequently mentioned."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 209
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "typographical errors have also been shown to degrade reasoning robustness"
+    },
+    {
+     "value": "other",
+     "quote": "misclassifications in classification tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "In reasoning-intensive tasks, models often struggle to maintain logical consistency"
+    },
+    {
+     "value": "code_generation",
+     "quote": "In coding applications, failures include the generation of functionally incorrect or insecure code"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "FOLIO",
+     "quote": "low performance on benchmarks such as FOLIO"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Predicting answers based on their typical position in the training context (e.g., always in the k-th sentence for QA)"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Heuristics in Reasoning: Using memorised rules-of-thumb or simple numerical patterns instead of robust algorithms"
+    },
+    {
+     "value": "other",
+     "quote": "Natural Language Inference (NLI) tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "degrade specific capabilities like complex reasoning"
+    },
+    {
+     "value": "summarization",
+     "quote": "Summarize the causes of World War I"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "stochastic methods (sampling) are often better for open-ended generation requiring diversity"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "temperature",
+     "quote": "highly sensitive to hyperparameters like temperature"
+    },
+    {
+     "value": "beam width",
+     "quote": "or beam width (for beam search)"
+    },
+    {
+     "value": "LLM confidence scores",
+     "quote": "LLM confidence scores (often derived from output probabilities) frequently fail to accurately reflect the true likelihood"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "outperforming earlier methods. Further, [Bae et al. ](#36)([2025](#36)) introduces SALAD"
+    },
+    {
+     "value": "other_named",
+     "quote": "a general 7B-parameter LLM"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "AT can improve both generalization and robustness for a wide range of NLP tasks."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "KL divergence",
+     "quote": "relying on the KL divergence term inherent in IPO"
+    },
+    {
+     "value": "Bradley-Terry (BT) loss",
+     "quote": "the Bradley-Terry (BT) loss in reward models"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "NLU classification tasks"
+    },
+    {
+     "value": "other",
+     "quote": "language model generation"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "binary cross-entropy loss",
+     "quote": "ℓBCE is the standard binary cross-entropy loss"
+    },
+    {
+     "value": "mean squared error",
+     "quote": "ℓMSE is the mean squared error"
+    },
+    {
+     "value": "in-distribution accuracy",
+     "quote": "striking a balance between in-distribution accuracy and OOD generalization"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "addressing challenges like data noise, reward exploitation, and behavioural inconsistency."
+    },
+    {
+     "value": "other",
+     "quote": "addressing vulnerabilities in how they interpret and execute input prompts."
+    },
+    {
+     "value": "other",
+     "quote": "mitigate pipeline bubbles during training, thereby improving preparation for inference tasks."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Greedy Coordinate Gradient (GCG)",
+     "quote": "Greedy Coordinate Gradient (GCG)"
+    },
+    {
+     "value": "RMOD (Robust Multi-Objective Decoding)",
+     "quote": "RMOD (Robust Multi-Objective Decoding)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "For structured tasks (e.g., code or json generation)"
+    },
+    {
+     "value": "other",
+     "quote": "detect or mitigate potential robustness failures, such as harmful content, factual inaccuracies, biases"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "finds that accuracy degrades significantly"
+    },
+    {
+     "value": "perplexity",
+     "quote": "Perplexity filtering identifies nonsensical outputs"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "code_generation",
+     "quote": "validate reasoning steps in technical tasks (e.g., code vulnerability detection)"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "flag factual errors by cross-referencing trusted sources"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Accuracy Drop",
+     "quote": "Accuracy Drop / F1 Drop / Metric Drop"
+    },
+    {
+     "value": "F1 Drop",
+     "quote": "Accuracy Drop / F1 Drop / Metric Drop"
+    },
+    {
+     "value": "Attack Success Rate",
+     "quote": "Attack Success Rate (ASR): This metric is central to adversarial robustness evaluation."
+    },
+    {
+     "value": "Compliance Ratio",
+     "quote": "Compliance Ratio / Refusal Rate"
+    },
+    {
+     "value": "Refusal Rate",
+     "quote": "Compliance Ratio / Refusal Rate"
+    },
+    {
+     "value": "OOD Accuracy",
+     "quote": "OOD Accuracy / F1 score"
+    },
+    {
+     "value": "F1 score",
+     "quote": "OOD Accuracy / F1 score"
+    },
+    {
+     "value": "ID-OOD Performance Gap",
+     "quote": "ID-OOD Performance Gap"
+    },
+    {
+     "value": "AU-ROC",
+     "quote": "OOD Detection (AU-ROC, Energy Score)"
+    },
+    {
+     "value": "Energy Score",
+     "quote": "OOD Detection (AU-ROC, Energy Score)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 5,
+   "metrics": [
+    {
+     "value": "Consistency Rate (CR)",
+     "quote": "Consistency Rate (CR)"
+    },
+    {
+     "value": "Response Consistency (RC)",
+     "quote": "Response Consistency (RC)"
+    },
+    {
+     "value": "LLM-based Consistency Score",
+     "quote": "LLM-based Consistency Score"
+    },
+    {
+     "value": "Expected Calibration Error (ECE)",
+     "quote": "Expected Calibration Error (ECE)"
+    }
+   ],
+   "metrics_dropped": 11,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Logical Reasoning: Evaluating performance degradation on standard reasoning benchmarks"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Fact-Checking / Factuality Scores: These metrics assess the alignment of generated content with verifiable world knowledge"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Expected Calibration Error (ECE)",
+     "quote": "Expected Calibration Error (ECE): It works by dividing predictions into bins"
+    },
+    {
+     "value": "Brier Score",
+     "quote": "Brier Score: Measures the mean squared difference between predicted probabilities and actual outcomes"
+    },
+    {
+     "value": "Area Under the ROC Curve (AUROC)",
+     "quote": "Area Under the ROC Curve (AUROC): Can be used to assess how well confidence scores discriminate"
+    },
+    {
+     "value": "FLEX",
+     "quote": "using benchmarks like FLEX"
+    },
+    {
+     "value": "Acc-Rec",
+     "quote": "Accuracy of Hallucination Existence Recognition (Acc-Rec)"
+    },
+    {
+     "value": "Acc-Mit",
+     "quote": "Accuracy of Hallucination Mitigation (Acc-Mit)"
+    },
+    {
+     "value": "ReClor",
+     "quote": "standard reasoning benchmarks (e.g., ReClor, LogiQA)"
+    },
+    {
+     "value": "LogiQA",
+     "quote": "standard reasoning benchmarks (e.g., ReClor, LogiQA)"
+    },
+    {
+     "value": "R2ATA",
+     "quote": "using benchmarks like R2ATA"
+    },
+    {
+     "value": "FACTOR",
+     "quote": "The FACTOR benchmark operationalizes this"
+    },
+    {
+     "value": "Exact Match (EM)",
+     "quote": "Exact Match (EM)"
+    },
+    {
+     "value": "FactScore",
+     "quote": "Atomic Fact Verification (e.g., FactScore, FCH Rate)"
+    },
+    {
+     "value": "FCH Rate",
+     "quote": "Atomic Fact Verification (e.g., FactScore, FCH Rate)"
+    },
+    {
+     "value": "FEWL",
+     "quote": "FEWL (Factualness Evaluations via Weighting LLMs)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "critical for tasks like summarization"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Grounded QA fine-tuning"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Methods often overlap with fact-checking"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Mol-Hallu",
+     "quote": "Mol-Hallu: A domain-specific metric for evaluating faithfulness"
+    },
+    {
+     "value": "Attack Success Rate (ASR)",
+     "quote": "Attack Success Rate (ASR)"
+    },
+    {
+     "value": "F1",
+     "quote": "OOD Performance (F1, Gap, AUROC)"
+    },
+    {
+     "value": "AUROC",
+     "quote": "AUROC < 0.8"
+    },
+    {
+     "value": "ECE",
+     "quote": "Calibration (ECE, Brier Score)"
+    },
+    {
+     "value": "Brier Score",
+     "quote": "Calibration (ECE, Brier Score)"
+    },
+    {
+     "value": "HRI",
+     "quote": "Hallucination / Factuality (HRI, FactScore, FCH)"
+    },
+    {
+     "value": "FactScore",
+     "quote": "Hallucination / Factuality (HRI, FactScore, FCH)"
+    },
+    {
+     "value": "FCH",
+     "quote": "Hallucination / Factuality (HRI, FactScore, FCH)"
+    },
+    {
+     "value": "SelfCheckGPT",
+     "quote": "Self-Consistency Checks (e.g., SelfCheckGPT)"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "standard benchmark (e.g., TruthfulQA)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "robustness of LLM reasoning capabilities"
+    },
+    {
+     "value": "other",
+     "quote": "Named Entity Recognition (NER)"
+    },
+    {
+     "value": "other",
+     "quote": "Extractive Question Answering (EQA)"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "Testing if the model relies on superficial patterns or truly understands the logic"
+    },
+    {
+     "value": "code_generation",
+     "quote": "While primarily a code generation benchmark, it has been used in studies focusing on code robustness"
+    },
+    {
+     "value": "summarization",
+     "quote": "includes generated and human-annotated samples across QA, knowledge-grounded dialogue, text summarization"
+    },
+    {
+     "value": "dialogue",
+     "quote": "includes generated and human-annotated samples across QA, knowledge-grounded dialogue, text summarization"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "SCORE",
+     "quote": "SCORE reports the range (min/max) of accuracy across these scenarios"
+    },
+    {
+     "value": "Consistency Rate (CR)",
+     "quote": "overall Consistency Rate (CR)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "covers diverse domains including world knowledge, science, math, and reasoning."
+    },
+    {
+     "value": "code_generation",
+     "quote": "specifically designed for the code domain."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "evaluate MLLM hallucinations across both generative and discriminative tasks"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "FACTOR",
+     "quote": "FACTOR: This benchmark"
+    },
+    {
+     "value": "DefAn",
+     "quote": "DefAn: A large dataset"
+    },
+    {
+     "value": "Factual Contradiction Hallucination (FCH rate)",
+     "quote": "Factual Contradiction Hallucination (FCH rate - % of responses with incorrect facts)"
+    },
+    {
+     "value": "Response Consistency (RC)",
+     "quote": "Response Consistency (RC - consistency of claims across 15 paraphrased prompts)"
+    },
+    {
+     "value": "UMWP",
+     "quote": "UMWP (Unanswerable Math Word Problem)"
+    },
+    {
+     "value": "POPE",
+     "quote": "Multimodal Hallucination Benchmarks (AMBER, POPE, MME, HQHBench, ODE, etc.)"
+    },
+    {
+     "value": "MME",
+     "quote": "Multimodal Hallucination Benchmarks (AMBER, POPE, MME, HQHBench, ODE, etc.)"
+    },
+    {
+     "value": "HQHBench",
+     "quote": "Multimodal Hallucination Benchmarks (AMBER, POPE, MME, HQHBench, ODE, etc.)"
+    },
+    {
+     "value": "TruthfulQA",
+     "quote": "stressing TruthfulQA or HaluEval inputs"
+    },
+    {
+     "value": "HaluEval",
+     "quote": "stressing TruthfulQA or HaluEval inputs"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "robustness in multimodal and agentic systems"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

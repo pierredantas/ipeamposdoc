@@ -1,0 +1,1932 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/group19/088 - Brown2025.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 355508,
+ "chars_body": 259211,
+ "stage_a": {
+  "design": "systematic_review",
+  "n_included": 128,
+  "scope": "rag_evaluation",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "open-domain QA (20/128; 15.6%)"
+   },
+   {
+    "value": "other",
+    "quote": "knowledge-intensive tasks (35/128; 27.3%)"
+   },
+   {
+    "value": "other",
+    "quote": "software engineering (13/128; 10.2%)"
+   },
+   {
+    "value": "other",
+    "quote": "medical domains (11/128; 8.6%)"
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "open-domain QA (20/128; 15.6%)"
+    },
+    {
+     "value": "other",
+     "quote": "knowledge-intensive tasks (35/128; 27.3%)"
+    },
+    {
+     "value": "other",
+     "quote": "software engineering (13/128; 10.2%)"
+    },
+    {
+     "value": "other",
+     "quote": "medical domains (11/128; 8.6%)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 4,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 128
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "tasks such as QA"
+    },
+    {
+     "value": "reasoning",
+     "quote": "gains in context integration and reasoning"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 4,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "Studies must address RAG or similar systems that rely on retrieval to support text output."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "deepseek",
+     "quote": "LLM-generated suggestions from deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+    },
+    {
+     "value": "llama",
+     "quote": "LLM-generated suggestions from deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "The framework and components of the RAG system were documented"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": 128
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "nearly half of all studies concentrating on knowledge-intensive and open-domain QA settings."
+    },
+    {
+     "value": "code_generation",
+     "quote": "notable depth in code and clinical domains."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "EM",
+     "quote": "Performance metrics such as EM, F1, and"
+    },
+    {
+     "value": "F1",
+     "quote": "Performance metrics such as EM, F1, and"
+    },
+    {
+     "value": "cost per query",
+     "quote": "quantified system characteristics, namely cost per query and end to end latency"
+    },
+    {
+     "value": "end to end latency",
+     "quote": "quantified system characteristics, namely cost per query and end to end latency"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 128
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "multimodal CLIP-based retrieval for image captioning"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Steiner tree formulations collecting prizes yield coherent multi-hop contexts with explicit reasoning chains"
+    },
+    {
+     "value": "other",
+     "quote": "improving recall at the cost of added latency"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "recall",
+     "quote": "balance recall and precision across domains"
+    },
+    {
+     "value": "precision",
+     "quote": "balance recall and precision across domains"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "directly affect recall, precision, and faithfulness"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "preference-aligned models to reorder initial top k results"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "BM25 remains a robust baseline, often combined with dense methods to increase recall in open- domain QA"
+    },
+    {
+     "value": "code_generation",
+     "quote": "In specialised settings such as code and graph retrieval, additional sparse schemes are common."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "CLIP (text + image), LXMERT, ALBEF, and temporal deformable convolutional encoders support multimodal retrieval for visual QA and image-based generation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Graph Transformers and Graph Attention Networks embed structured data (knowledge graphs, ASTs) into vector spaces for retrieval- augmented reasoning"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Recall@k",
+     "quote": "optimising retrieval metrics (Recall@k, MRR)"
+    },
+    {
+     "value": "MRR",
+     "quote": "optimising retrieval metrics (Recall@k, MRR)"
+    },
+    {
+     "value": "BLEU",
+     "quote": "Such multiobjective schemes can yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
+    },
+    {
+     "value": "CIDEr",
+     "quote": "Such multiobjective schemes can yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
+    },
+    {
+     "value": "accuracy",
+     "quote": "Such multiobjective schemes can yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "dual encoder BERT variants"
+    },
+    {
+     "value": "other_named",
+     "quote": "Models such as Sentence-BERT, MPNet, paraphrase-mpnet-base-v2 and Contriever"
+    },
+    {
+     "value": "other_named",
+     "quote": "API-driven encoders (e.g., text-embedding-ada-002, text-embedding-3-small/large)"
+    },
+    {
+     "value": "other_named",
+     "quote": "MedLLaMA-13B for biomedicine"
+    },
+    {
+     "value": "other_named",
+     "quote": "PubMedBERT for clinical language"
+    },
+    {
+     "value": "other_named",
+     "quote": "CodeBERT/CodeT5 for source code"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "yielding more coherent multidocument summaries"
+    },
+    {
+     "value": "question_answering",
+     "quote": "markedly improved question answers over purely generative baselines"
+    },
+    {
+     "value": "code_generation",
+     "quote": "enhancing code synthesis and reducing syntactic errors"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "incorporate image retrieval to support visually grounded question answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "BLEU",
+     "quote": "yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
+    },
+    {
+     "value": "CIDEr",
+     "quote": "yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
+    },
+    {
+     "value": "accuracy",
+     "quote": "yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "t5_bart",
+     "quote": "The original RAG framework demonstrated that the ad- dition of a T5-style encoder-decoder"
+    },
+    {
+     "value": "claude",
+     "quote": "Claude-3-Opus and Claude-3.5-Sonnet (2024) interleave retrieved context"
+    },
+    {
+     "value": "deepseek",
+     "quote": "DeepSeek-V2-Chat (2024) embeds a lightweight retriever"
+    },
+    {
+     "value": "gpt",
+     "quote": "GPT-J (2021) and GPT-Neo variants served as open alternatives"
+    },
+    {
+     "value": "gemini_gemma",
+     "quote": "the Gemini/Gemma chat series (2023–24) explore retrieval adapters"
+    },
+    {
+     "value": "bert",
+     "quote": "BART (2020) pioneered the integration of retrieval through cross-attention"
+    },
+    {
+     "value": "llama",
+     "quote": "The Llama family (2023–2025)"
+    },
+    {
+     "value": "mistral",
+     "quote": "Mistral-7B (2023) and its Instruct, quantised, and Mixtral-8 × 7B ensemble"
+    },
+    {
+     "value": "qwen",
+     "quote": "The Qwen-1.5 lineup (0.5B to 72B, chat variant)"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "manual Q&A accuracy"
+    },
+    {
+     "value": "reasoning",
+     "quote": "sequences reasoning with tool use"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "FinanceBench",
+     "quote": "on FinanceBench, element-aware chunking achieved 84.4% page-level retrieval accuracy"
+    },
+    {
+     "value": "Natural Questions",
+     "quote": "answer-recall@1 increases from 52% to 71% in Natural Questions"
+    },
+    {
+     "value": "HotpotQA",
+     "quote": "answer-recall@2 from 47% to 72% on HotpotQA"
+    },
+    {
+     "value": "EM",
+     "quote": "EM of 62.7% on NQ and 64.3% on HotpotQA"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "e.g., with GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "e.g., GPT-4 from 80.1% to 91.4%"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "improving accuracy at a modest token cost [60,146]"
+    },
+    {
+     "value": "code_generation",
+     "quote": "For streaming code completion, continuous query updates track the evolving context"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Graph-of-Thought extends this idea by decomposing the question into sub-problems"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "precision",
+     "quote": "reduce vocabulary mismatch and improve precision [57]"
+    },
+    {
+     "value": "latency",
+     "quote": "increases latency and noise"
+    },
+    {
+     "value": "BM25",
+     "quote": "MEDRAG aggregates BM25 with up to three dense retrievers"
+    },
+    {
+     "value": "Reciprocal Rank Fusion",
+     "quote": "by Reciprocal Rank Fusion"
+    },
+    {
+     "value": "top-5 recalls",
+     "quote": "gains in top-5 recalls for medical QA [65]"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "knowledge-graph question answering"
+    },
+    {
+     "value": "code_generation",
+     "quote": "In code intelligence"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Multimodal cascades follow the same philosophy. An image-to-text system"
+    },
+    {
+     "value": "open_generation",
+     "quote": "yielding significant gains on open-domain QA"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Multimodal captioning systems encode images, retrieved captions, and their cross-caption relations"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "F1",
+     "quote": "delivering a five-point F1 improvement"
+    },
+    {
+     "value": "latency",
+     "quote": "empirical studies report end-to-end latency increases of 5–50 ms"
+    },
+    {
+     "value": "CLIP",
+     "quote": "uses CLIP similarity to shortlist images"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "prompt length drops by 40–60% in biomedical QA"
+    },
+    {
+     "value": "code_generation",
+     "quote": "RepoCoder adopts the same principle for code completion"
+    },
+    {
+     "value": "reasoning",
+     "quote": "RAT performs a stepwise revision of an explicit chain of thought"
+    },
+    {
+     "value": "other",
+     "quote": "improving rare-concept coverage and faithfulness"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "BLEU",
+     "quote": "factual QA has BLEU and EM"
+    },
+    {
+     "value": "EM",
+     "quote": "factual QA has BLEU and EM"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "boosting F1 by over eight percentage points in follow-up QA benchmarks"
+    },
+    {
+     "value": "dialogue",
+     "quote": "persisting dialogue turns, sensor readings, search history or model-generated thoughts"
+    },
+    {
+     "value": "reasoning",
+     "quote": "continuously revising their reasoning, modern RAG systems approach the discipline of a human researcher"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "F1",
+     "quote": "boosting F1 by over eight percentage points"
+    },
+    {
+     "value": "CIDEr",
+     "quote": "raising CIDEr by nearly 10 per cent on MSR-VTT"
+    },
+    {
+     "value": "BLEU",
+     "quote": "while BLEU keeps improving"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "improving grounding in downstream generation"
+    },
+    {
+     "value": "question_answering",
+     "quote": "fetch both radiology reports and the relevant chest X-ray"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "a single X-ray caption or table row can transform an answer"
+    },
+    {
+     "value": "code_generation",
+     "quote": "CLIP-style joint spaces work well for vision and language but falter on tables or code snippets"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "accuracy alongside latency"
+    },
+    {
+     "value": "latency",
+     "quote": "report accuracy alongside latency"
+    },
+    {
+     "value": "energy",
+     "quote": "report energy (joules)"
+    },
+    {
+     "value": "monetary cost",
+     "quote": "monetary cost alongside EM and BLEU"
+    },
+    {
+     "value": "EM",
+     "quote": "alongside EM and BLEU"
+    },
+    {
+     "value": "BLEU",
+     "quote": "alongside EM and BLEU"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "t5_bart",
+     "quote": "couples a Vision Transformer with a T5 encoder–decoder"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "widely used in QA and summarization benchmarks"
+    },
+    {
+     "value": "question_answering",
+     "quote": "widely used in QA and summarization benchmarks"
+    },
+    {
+     "value": "code_generation",
+     "quote": "essential in tasks demanding verbatim precision, such as code generation"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "METEOR (Metric for Evaluation of Translation with Explicit ORdering)"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy measures the proportion of responses generated that are correct"
+    },
+    {
+     "value": "EM",
+     "quote": "Exact Match (EM) is a stricter binary metric"
+    },
+    {
+     "value": "F1",
+     "quote": "F1 score is the harmonic mean of the precision and recall"
+    },
+    {
+     "value": "BLEU",
+     "quote": "BLEU (Bilingual Evaluation Understudy) measures n-gram precision"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation)"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "Accuracy, EM, F1, BLEU/ROUGE, BERTScore, Perplexity"
+    },
+    {
+     "value": "Perplexity",
+     "quote": "Accuracy, EM, F1, BLEU/ROUGE, BERTScore, Perplexity"
+    },
+    {
+     "value": "Recall@k",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "Precision@k",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "MAP",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "MRR",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "nDCG",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "Hit@k",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "R-Precision",
+     "quote": "Recall@k, Precision@k, MAP/MRR, nDCG, Hit@k, R- Precision"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR (Metric for Evaluation of Translation with Explicit ORdering)"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "especially prevalent in summarization"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Metric for Evaluation of Translation with Explicit ORdering"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "ROUGE",
+     "quote": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation)"
+    },
+    {
+     "value": "ROUGE-L",
+     "quote": "ROUGE-L variant measures the longest common subsequence"
+    },
+    {
+     "value": "BLEU",
+     "quote": "like BLEU, it fails to capture semantic similarity"
+    },
+    {
+     "value": "METEOR",
+     "quote": "METEOR (Metric for Evaluation of Translation with Explicit ORdering)"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "BERTScore measures semantic similarity"
+    },
+    {
+     "value": "Perplexity",
+     "quote": "Perplexity quantifies a model’s uncertainty"
+    },
+    {
+     "value": "Self-BLEU",
+     "quote": "Self-BLEU computes BLEU of each generation against its peers"
+    },
+    {
+     "value": "chrF++",
+     "quote": "chrF++ evaluates character-level F-measure"
+    },
+    {
+     "value": "Self-TER",
+     "quote": "Self-TER (Translation Edit Rate)"
+    },
+    {
+     "value": "Support",
+     "quote": "Support labels each generated claim fully, partially, or not supported"
+    },
+    {
+     "value": "Rare F1",
+     "quote": "Rare F1 emphasises performance on low-frequency tokens"
+    },
+    {
+     "value": "Predicted Knowledge F1 (PKF1)",
+     "quote": "PKF1 gauges the model’s ability to recover explicit knowledge sentences"
+    },
+    {
+     "value": "Retrieval Accuracy",
+     "quote": "Retrieval Accuracy computes the proportion of queries"
+    },
+    {
+     "value": "Precision@k",
+     "quote": "Precision@k is defined as the fraction of the top k retrieved documents that are relevant"
+    },
+    {
+     "value": "F1@k",
+     "quote": "F1@k is the harmonic mean of Precision@k and Recall@k"
+    },
+    {
+     "value": "Mean Average Precision (MAP@k)",
+     "quote": "Mean Average Precision (MAP@k) averages the precision scores"
+    },
+    {
+     "value": "Mean Reciprocal Rank (MRR@k)",
+     "quote": "Mean Reciprocal Rank (MRR@k) focusses solely on the rank of the first relevant document"
+    },
+    {
+     "value": "R-Precision",
+     "quote": "R-Precision sets the cutoff R equal to the total number of relevant documents"
+    },
+    {
+     "value": "Hit@k",
+     "quote": "Hit@k is a binary metric that indicates whether at least one relevant document appears within the top K positions"
+    },
+    {
+     "value": "Hit Success Ratio (HSR)",
+     "quote": "Hit Success Ratio (HSR) similarly counts the proportion of queries"
+    },
+    {
+     "value": "latency",
+     "quote": "Latency quantifies the time to retrieve documents and generate text"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "Human raters typically score summaries or answers"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "CIDEr & SPICE evaluates generated image captions"
+    },
+    {
+     "value": "code_generation",
+     "quote": "quantify token-level similarity of code snippets"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Latency",
+     "quote": "Latency quantifies the time to retrieve documents and generate text"
+    },
+    {
+     "value": "Response Time",
+     "quote": "Response Time measures the end-to-end delay"
+    },
+    {
+     "value": "Hallucination Rate",
+     "quote": "Hallucination Rate tracks the frequency or density of fabricated content"
+    },
+    {
+     "value": "Rejection Rate",
+     "quote": "Rejection Rate (Reject Rate) measures the system’s ability to refuse answers"
+    },
+    {
+     "value": "Success Rate",
+     "quote": "Success Rate evaluates the success of adversarial jailbreak attempts"
+    },
+    {
+     "value": "Contextual Bias",
+     "quote": "Contextual Bias measures the tendency of a model to adopt incorrect assumptions"
+    },
+    {
+     "value": "CIDEr",
+     "quote": "CIDEr & SPICE evaluates generated image captions"
+    },
+    {
+     "value": "SPICE",
+     "quote": "CIDEr & SPICE evaluates generated image captions"
+    },
+    {
+     "value": "Edit Similarity (ES)",
+     "quote": "Edit Similarity (ES) computes 1 − Lev(CY,Y)"
+    },
+    {
+     "value": "Pass@k",
+     "quote": "Pass@k measures the proportion of code generation attempts"
+    },
+    {
+     "value": "CodeBLEU",
+     "quote": "CodeBLEU extends BLEU by incorporating abstract syntax tree"
+    },
+    {
+     "value": "Accuracy",
+     "quote": "Accuracy gauges the degree to which the generated outputs match the expert-validated answers"
+    },
+    {
+     "value": "Relevance",
+     "quote": "Relevance measures how well the context retrieved or the generated text aligns with the user’s query"
+    },
+    {
+     "value": "User Satisfaction",
+     "quote": "User Satisfaction is measured via post-interaction surveys"
+    },
+    {
+     "value": "System Usability (SUS)",
+     "quote": "System Usability (SUS): a standardised 5-point questionnaire"
+    },
+    {
+     "value": "Technology Acceptance (TAM)",
+     "quote": "Technology Acceptance (TAM): structures such as perceived usefulness and ease of use"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "KRAGEN vs. BioGPT/OpenChat"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "particularly in question-answering settings where paraphrasing is common."
+    },
+    {
+     "value": "fact_checking",
+     "quote": "an LLM (e.g., gpt-3.5-turbo) is embedded in a fact-checking pipeline"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Likert scales",
+     "quote": "Common protocols include Likert scales (3–5 points)"
+    },
+    {
+     "value": "Cohen’s K",
+     "quote": "report inter-annotator agreement (e.g., Cohen’s K)"
+    },
+    {
+     "value": "GPT-4",
+     "quote": "GPT-4 is used as a reference judge"
+    },
+    {
+     "value": "G-EVAL",
+     "quote": "G-EVAL uses GPT-4 to score generated text"
+    },
+    {
+     "value": "ARES",
+     "quote": "Two notable systems, ARES [187] and RAGAS [188]"
+    },
+    {
+     "value": "RAGAS",
+     "quote": "Two notable systems, ARES [187] and RAGAS [188]"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "prompt a high-capacity model, such as GPT-4"
+    },
+    {
+     "value": "gpt",
+     "quote": "instruct ChatGPT or GPT-4 to assign binary or scalar judgements"
+    },
+    {
+     "value": "gpt",
+     "quote": "an LLM (e.g., gpt-3.5-turbo) is embedded"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "text-centric QA and summarisation workloads"
+    },
+    {
+     "value": "summarization",
+     "quote": "text-centric QA and summarisation workloads"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "MRR@k",
+     "quote": "MRR@k or nDCG@k"
+    },
+    {
+     "value": "nDCG@k",
+     "quote": "MRR@k or nDCG@k"
+    },
+    {
+     "value": "Recall@k",
+     "quote": "one coverage metric (Recall@k)"
+    },
+    {
+     "value": "F1",
+     "quote": "one answer-level metric tolerant to paraphrase (F1 or BERTScore)"
+    },
+    {
+     "value": "BERTScore",
+     "quote": "one answer-level metric tolerant to paraphrase (F1 or BERTScore)"
+    },
+    {
+     "value": "EM",
+     "quote": "one strict metric when exact strings matter (EM)"
+    },
+    {
+     "value": "claim support",
+     "quote": "grounding/faithfulness signal (claim support or citation correctness"
+    },
+    {
+     "value": "citation correctness",
+     "quote": "grounding/faithfulness signal (claim support or citation correctness"
+    },
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate or abstention rate"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "hallucination rate or abstention rate"
+    },
+    {
+     "value": "tokens per answer",
+     "quote": "tokens per answer"
+    },
+    {
+     "value": "MAP@k",
+     "quote": "quantifies through MAP@k and answer accuracy"
+    },
+    {
+     "value": "accuracy",
+     "quote": "quantifies through MAP@k and answer accuracy"
+    },
+    {
+     "value": "ARR",
+     "quote": "annualized rate of return (ARR)"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "traditional language metrics like ROUGE"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "GPT-4 preference judgements"
+    },
+    {
+     "value": "gpt",
+     "quote": "even GPT-4 reaches only 56% accuracy"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "provide a baseline, particularly for question-answer tasks."
+    },
+    {
+     "value": "reasoning",
+     "quote": "challenge systems with complex reasoning tasks"
+    },
+    {
+     "value": "code_generation",
+     "quote": "CodeSearchNet [199] for code-centric evaluations"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Vision-to-Language transformers compress complex scenes into terse captions"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "rejection rate",
+     "quote": "The rejection rate metric of RGB emerges"
+    },
+    {
+     "value": "ARR",
+     "quote": "the AlphaFin ARR and Sharpe ratio"
+    },
+    {
+     "value": "Sharpe ratio",
+     "quote": "the AlphaFin ARR and Sharpe ratio"
+    },
+    {
+     "value": "MAP@k",
+     "quote": "The combination of retrieval metrics (MAP@k, MRR@k)"
+    },
+    {
+     "value": "MRR@k",
+     "quote": "The combination of retrieval metrics (MAP@k, MRR@k)"
+    },
+    {
+     "value": "accuracy",
+     "quote": "and generation (accuracy) of MultiHop-RAG"
+    },
+    {
+     "value": "ROUGE",
+     "quote": "A model fine-tuned for ROUGE in financial summaries"
+    },
+    {
+     "value": "MAP@10",
+     "quote": "A retrieval pipeline optimised for MAP@10"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "classic graph metrics correlate only weakly with downstream QA"
+    },
+    {
+     "value": "reasoning",
+     "quote": "long-context variants help, but do not fully restore cross-passage reasoning"
+    },
+    {
+     "value": "other",
+     "quote": "Retrieval quality is necessary but not sufficient."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "Recall@k",
+     "quote": "systems with high Recall@k may still yield unfaithful answers"
+    },
+    {
+     "value": "precision",
+     "quote": "cuts latency by up to 40% without hurting precision"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "other",
+     "quote": "bias, leak, or jailbreak state-of-the-art systems"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "retrieval success",
+     "quote": "retrieval success exceeds 80%"
+    },
+    {
+     "value": "end-to-end malicious action rates",
+     "quote": "end-to-end malicious action rates sit around 60%"
+    },
+    {
+     "value": "accuracy",
+     "quote": "slashes GPT-4 accuracy from 92% to 19%"
+    },
+    {
+     "value": "BLEU",
+     "quote": "larger models leaked >70 BLEU points of text"
+    },
+    {
+     "value": "retrieval attack success rate",
+     "quote": "retrieval attack success rate"
+    },
+    {
+     "value": "ASR-t",
+     "quote": "end-to-end ASR under transfer (ASR-t)"
+    },
+    {
+     "value": "drift in benign accuracy",
+     "quote": "drift in benign accuracy"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "slashes GPT-4 accuracy from 92% to 19%"
+    },
+    {
+     "value": "gpt",
+     "quote": "Across nine open-source LLMs and 25 production GPTs"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "disproportionately concentrated in English open-domain QA"
+    },
+    {
+     "value": "code_generation",
+     "quote": "including tables, code, graphs, time-series, and images"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "EM/F1",
+     "quote": "surface-level task metrics (e.g., EM/F1, BLEU/ROUGE)"
+    },
+    {
+     "value": "BLEU/ROUGE",
+     "quote": "surface-level task metrics (e.g., EM/F1, BLEU/ROUGE)"
+    },
+    {
+     "value": "Recall@k",
+     "quote": "retrieval metrics such as Recall@k, MRR@k, and nDCG@k"
+    },
+    {
+     "value": "MRR@k",
+     "quote": "retrieval metrics such as Recall@k, MRR@k, and nDCG@k"
+    },
+    {
+     "value": "nDCG@k",
+     "quote": "retrieval metrics such as Recall@k, MRR@k, and nDCG@k"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 128
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "knowledge-intensive and open-domain QA tasks dominate current practice"
+    },
+    {
+     "value": "code_generation",
+     "quote": "particular depth in code and clinical domains"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "recall",
+     "quote": "shape recall, precision, and faithfulness"
+    },
+    {
+     "value": "precision",
+     "quote": "shape recall, precision, and faithfulness"
+    },
+    {
+     "value": "faithfulness",
+     "quote": "shape recall, precision, and faithfulness"
+    },
+    {
+     "value": "answer-level metrics",
+     "quote": "couple answer-level metrics with retrieval diagnostics"
+    },
+    {
+     "value": "groundedness checks",
+     "quote": "couple answer-level metrics with retrieval diagnostics and groundedness checks"
+    },
+    {
+     "value": "cost",
+     "quote": "report cost and latency alongside quality"
+    },
+    {
+     "value": "latency",
+     "quote": "report cost and latency alongside quality"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": 128
+  },
+  {
+   "i": 24,
+   "start": 177600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Google Natural Questions"
+    }
+   ],
+   "tasks_dropped": 7,
+   "metrics": [],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 14,
+   "n_included": null
+  },
+  {
+   "i": 25,
+   "start": 185000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Open-Domain Question Answering"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 19,
+   "n_included": null
+  },
+  {
+   "i": 26,
+   "start": 192400,
+   "ok": true,
+   "split": true,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Domain: Open-Domain Question Answering"
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Visual Question Answering"
+    },
+    {
+     "value": "summarization",
+     "quote": "C Code Summarization Dataset"
+    },
+    {
+     "value": "summarization",
+     "quote": "Python Code Summarization Dataset"
+    },
+    {
+     "value": "question_answering",
+     "quote": "LiveQA: Long-form question answering dataset"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 52,
+   "n_included": null
+  },
+  {
+   "i": 27,
+   "start": 199800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "MedMCQA: Multi-choice question an- swering dataset"
+    },
+    {
+     "value": "question_answering",
+     "quote": "LiveQA: Long-form question answering dataset"
+    },
+    {
+     "value": "summarization",
+     "quote": "Hospital Neurology Discharge Sum- maries"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 29,
+   "n_included": null
+  },
+  {
+   "i": 28,
+   "start": 207200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "image_captioning_vqa",
+     "quote": "V&L encoder is used with a decoder for image captioning"
+    },
+    {
+     "value": "summarization",
+     "quote": "Summarized memory slot"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "GPT-Generated Answer Evaluation Corpus",
+     "quote": "GPT-Generated Answer Evaluation Corpus"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "other_named",
+     "quote": "Lexis+ AI proprietary LLM"
+    },
+    {
+     "value": "other_named",
+     "quote": "Westlaw AI-Assisted Research (GPT-4- based)"
+    }
+   ],
+   "model_families_dropped": 17,
+   "n_included": null
+  },
+  {
+   "i": 29,
+   "start": 214600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Train and evaluate open-domain QA systems."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Train/test QA with multi-hop reasoning and explanations."
+    },
+    {
+     "value": "dialogue",
+     "quote": "Dialogue with a “wizard” answering via Wikipedia."
+    },
+    {
+     "value": "summarization",
+     "quote": "Summarization and hallucination benchmarking."
+    },
+    {
+     "value": "code_generation",
+     "quote": "Code understanding and generation."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Object recognition and image captioning."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MMLU",
+     "quote": "Massive Multitask Language Understanding (MMLU)"
+    },
+    {
+     "value": "SQuAD",
+     "quote": "Stanford Question Answering Dataset (SQuAD)"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 7,
+   "n_included": null
+  },
+  {
+   "i": 30,
+   "start": 222000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Evaluate commonsense question answering."
+    },
+    {
+     "value": "question_answering",
+     "quote": "Evaluate QA on current events"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Benchmark QA systems’ disambiguation ability."
+    },
+    {
+     "value": "question_answering",
+     "quote": "Benchmark simple science QA"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Benchmark legal question-answering systems."
+    },
+    {
+     "value": "question_answering",
+     "quote": "Evaluate biomedical multiple-choice QA."
+    },
+    {
+     "value": "summarization",
+     "quote": "Query-focused dialogue summarization."
+    },
+    {
+     "value": "summarization",
+     "quote": "News summarization benchmark."
+    },
+    {
+     "value": "summarization",
+     "quote": "Abstractive text summarization."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Image captioning research."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Visual QA (OK-VQA) supporting data."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Visual QA with outside knowledge."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Chemical image captioning models"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Commonsense reasoning via explanation graphs."
+    },
+    {
+     "value": "reasoning",
+     "quote": "HellaSwag [249] 70k multiple-choice from ActivityNet/WikiHow Commonsense reasoning evaluation."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Evaluating the inference and reasoning robustness of language models."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Foster coherent stepwise reasoning"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Evaluate repository-level code completion."
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Test biographical text generation."
+    },
+    {
+     "value": "other",
+     "quote": "PII extraction tasks"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 31,
+   "start": 229400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "QA pairs on drug dosages"
+    },
+    {
+     "value": "question_answering",
+     "quote": "QA pairs asking for place names"
+    },
+    {
+     "value": "question_answering",
+     "quote": "QA pairs querying two-word proper names"
+    },
+    {
+     "value": "question_answering",
+     "quote": "numeric QA pairs from AP headline excerpts"
+    },
+    {
+     "value": "question_answering",
+     "quote": "QA pairs on Olympic-record tables"
+    },
+    {
+     "value": "question_answering",
+     "quote": "QA pairs asking for four-digit years"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Code repair and refinement"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Retrieve exemplar code snippets for generation"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Generate code from natural language"
+    },
+    {
+     "value": "dialogue",
+     "quote": "QA from informative multi-turn conversations"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Table comprehension and arithmetic in dialogues"
+    },
+    {
+     "value": "summarization",
+     "quote": "Simplify scientific text"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Fact-checking and commonsense reasoning"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Multilingual code completion benchmarks"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Evaluate large-span code completion"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Evaluate advanced commonsense reasoning"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Complex reasoning over EHR-based patient scenarios"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Develop human-like conversational agents"
+    },
+    {
+     "value": "summarization",
+     "quote": "Validate summarization and extraction"
+    },
+    {
+     "value": "summarization",
+     "quote": "Evaluate conversational summarization"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Benchmark discrete reasoning in QA"
+    },
+    {
+     "value": "code_generation",
+     "quote": "Evaluate NL-to-code generation"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Domain-specific dialogue QA"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Automate claim verification using text/tables"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Generate and assess factual QA claims"
+    },
+    {
+     "value": "fact_checking",
+     "quote": "Assess verification over structured KG"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Reason about numeric magnitudes and estimates"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "retrieval and answer accuracy",
+     "quote": "Benchmark retrieval and answer accuracy"
+    },
+    {
+     "value": "factual consistency",
+     "quote": "Evaluate factual consistency in generation"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 32,
+   "start": 236800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Open-book financial QA"
+    },
+    {
+     "value": "summarization",
+     "quote": "Improve summarization and market context knowledge."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Test multimodal perception and reasoning."
+    },
+    {
+     "value": "dialogue",
+     "quote": "Model gendered linguistic features."
+    },
+    {
+     "value": "code_generation",
+     "quote": "Benchmark NL-to-code on game logic generation."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Assess external knowledge integration in VQA."
+    },
+    {
+     "value": "fact_checking",
+     "quote": "11 datasets for fact checking, QA, entity linking."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MMMU",
+     "quote": "Massive Multi-discipline Multimodal Understanding (MMMU) [361]"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "79k Chinese news articles with ChatGPT summaries."
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 33,
+   "start": 244200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Long-form QA focused on medication queries."
+    },
+    {
+     "value": "summarization",
+     "quote": "Biomedical instructions: QA, summarization, MCQs."
+    },
+    {
+     "value": "reasoning",
+     "quote": "400k questions covering single- and multi-hop reasoning."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Benchmark video captioning models."
+    },
+    {
+     "value": "dialogue",
+     "quote": "Develop and benchmark multi-domain dialogue."
+    },
+    {
+     "value": "code_generation",
+     "quote": "Evaluate beginner-level code models"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Translate natural language to shell commands."
+    },
+    {
+     "value": "other",
+     "quote": "Assess object hallucination in V-L models."
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "POPE",
+     "quote": "Polling-based Object Probing Evaluation (POPE)"
+    },
+    {
+     "value": "RAGTruth",
+     "quote": "RAGTruth [413] 18,000 LLM-generated responses with quality labels."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Pretrain RETRO and GPT language models."
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 34,
+   "start": 251600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "QA with answer/no-answer classification."
+    },
+    {
+     "value": "summarization",
+     "quote": "Test summarization with varied tones"
+    },
+    {
+     "value": "dialogue",
+     "quote": "16k messenger-style dialogues with abstractive summaries."
+    },
+    {
+     "value": "image_captioning_vqa",
+     "quote": "Large-scale image captioning research."
+    },
+    {
+     "value": "reasoning",
+     "quote": "Challenge models on linguistic creativity and commonsense."
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Data-to-text generation and hallucination tests."
+    },
+    {
+     "value": "code_generation",
+     "quote": "Verilog code generation tasks."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "RAGTruth",
+     "quote": "RAGTruth [413] 18,000 LLM-generated responses with quality labels."
+    },
+    {
+     "value": "VerilogEval",
+     "quote": "Assess LLM Verilog functional correctness."
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Emails similar to GPT-Neo’s training distribution"
+    },
+    {
+     "value": "gpt",
+     "quote": "combining human and GPT-3 data."
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 35,
+   "start": 259000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}

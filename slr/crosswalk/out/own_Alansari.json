@@ -1,0 +1,723 @@
+{
+ "file": "/private/tmp/claude-502/s/343556957718/scratchpad/own7/Li2025.txt",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars_total": 228112,
+ "chars_body": 228112,
+ "stage_a": {
+  "design": "survey",
+  "n_included": null,
+  "scope": "hallucination",
+  "tasks": [
+   {
+    "value": "question_answering",
+    "quote": "downstream tasks, such as question answering (QA)"
+   }
+  ],
+  "metrics": [],
+  "model_families": []
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "downstream tasks, such as question answering (QA),"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "such as ChatGPT [1]"
+    },
+    {
+     "value": "other_named",
+     "quote": "and Bard [3]"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "As GPT [6] and T5 [23]"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "As GPT [6] and T5 [23]"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "Generative QA is a type of QA system that generates"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "Abstractive text summarization is more within the response."
+    },
+    {
+     "value": "question_answering",
+     "quote": "Generative QA is a type of QA system"
+    },
+    {
+     "value": "data_to_text",
+     "quote": "Data to Text is a task that entails utilizing structured data"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "reasoning",
+     "quote": "degraded reasoning or factual inaccuracies"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "as adopted in models like GPT-3"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "healthcare reports summarization"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Autoregressive LLMs, such as GPT"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "and summarization tasks"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "F1-score",
+     "quote": "an F1-score of 83.05%"
+    },
+    {
+     "value": "Spearman correlation",
+     "quote": "increasing the Spearman correlation by 19.78%"
+    }
+   ],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "efficient and suitable for real-time QA systems."
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [
+    {
+     "value": "MTop-DivG",
+     "quote": "topological divergence score (MTop-DivG)"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "BERTScore",
+     "quote": "including BERTScore similarity"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "comparable to GPT-4’s"
+    },
+    {
+     "value": "bert",
+     "quote": "including BERTScore similarity"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "open_generation",
+     "quote": "useful in open-ended"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "self-consistency",
+     "quote": "self-consistency-based shared embedding space"
+    },
+    {
+     "value": "HaluCheck",
+     "quote": "HaluCheck [133] provided explainability"
+    },
+    {
+     "value": "SelfHaluMap",
+     "quote": "they further propose SelfHaluMap"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "decomposes summaries into subclaims"
+    }
+   ],
+   "tasks_dropped": 8,
+   "metrics": [
+    {
+     "value": "AUROC",
+     "quote": "Results are reported in AUROC metric"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "accuracy",
+     "quote": "ensuring factual accuracy"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 3,
+   "n_included": null
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [
+    {
+     "value": "conformal prediction",
+     "quote": "combines RAG with conformal prediction"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "guide GPT-4 in revising the RAG output"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 4,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 2,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "ChatGPT",
+     "quote": "The proposed method was evaluated using ChatGPT"
+    }
+   ],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "distill self-evaluation capabilities from the GPT-3.5-turbo"
+    },
+    {
+     "value": "gpt",
+     "quote": "in which GPT-4 provided detailed guidance"
+    },
+    {
+     "value": "t5_bart",
+     "quote": "into smaller models such as the T5-base"
+    },
+    {
+     "value": "other_named",
+     "quote": "LLMs such as BLOOM 7B"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "When applied to summarization tasks"
+    },
+    {
+     "value": "question_answering",
+     "quote": "Table 4 indicates that QA and summarization NLG tasks"
+    },
+    {
+     "value": "other",
+     "quote": "QA and summarization NLG tasks"
+    }
+   ],
+   "tasks_dropped": 0,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [
+    {
+     "value": "llama",
+     "quote": "Continual pre-training Llama-2-7B"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Dialogue ✓ ✓ ✓"
+    },
+    {
+     "value": "machine_translation",
+     "quote": "Machine translation ✓"
+    }
+   ],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 32,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 6,
+   "metrics": [],
+   "metrics_dropped": 10,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 3,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "data_to_text",
+     "quote": "faithful data-to-text generation"
+    },
+    {
+     "value": "code_generation",
+     "quote": "llm-powered code generation"
+    }
+   ],
+   "tasks_dropped": 2,
+   "metrics": [
+    {
+     "value": "LLM-as-a-judge",
+     "quote": "LLM-as-a-judge will remain a critical area of study"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Gpt-4 technical report"
+    },
+    {
+     "value": "claude",
+     "quote": "Claude (version 3)"
+    }
+   ],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Reducing hallucination in open-domain dialogues"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Reducing hallucination in dialogue systems"
+    }
+   ],
+   "tasks_dropped": 9,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 24,
+   "start": 177600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "Text summarization branches out"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [
+    {
+     "value": "Bertscore",
+     "quote": "Bertscore: Evaluating text generation with bert"
+    }
+   ],
+   "metrics_dropped": 2,
+   "model_families": [
+    {
+     "value": "bert",
+     "quote": "Evaluating text generation with bert"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 25,
+   "start": 185000,
+   "ok": true,
+   "split": false,
+   "tasks": [],
+   "tasks_dropped": 3,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 26,
+   "start": 192400,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "open domain question answering"
+    },
+    {
+     "value": "dialogue",
+     "quote": "Dialogue generation of gpt, by gpt, and for gpt"
+    },
+    {
+     "value": "reasoning",
+     "quote": "improving reasoning in large language models"
+    }
+   ],
+   "tasks_dropped": 1,
+   "metrics": [],
+   "metrics_dropped": 0,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Dialogue generation of gpt, by gpt, and for gpt"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 27,
+   "start": 199800,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "question_answering",
+     "quote": "complex question answering"
+    },
+    {
+     "value": "reasoning",
+     "quote": "reasoning on graphs"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [
+    {
+     "value": "factual consistency",
+     "quote": "Rectifying factual consistency and hallucination in llms"
+    }
+   ],
+   "metrics_dropped": 0,
+   "model_families": [],
+   "model_families_dropped": 2,
+   "n_included": null
+  },
+  {
+   "i": 28,
+   "start": 207200,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "machine_translation",
+     "quote": "reduces hallucinations in large multilingual machine translation"
+    },
+    {
+     "value": "reasoning",
+     "quote": "Making large language models better reasoners"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 1,
+   "model_families": [],
+   "model_families_dropped": 1,
+   "n_included": null
+  },
+  {
+   "i": 29,
+   "start": 214600,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "dialogue",
+     "quote": "Contrastive learning reduces hallucination in conversations"
+    }
+   ],
+   "tasks_dropped": 5,
+   "metrics": [],
+   "metrics_dropped": 5,
+   "model_families": [],
+   "model_families_dropped": 0,
+   "n_included": null
+  },
+  {
+   "i": 30,
+   "start": 222000,
+   "ok": true,
+   "split": false,
+   "tasks": [
+    {
+     "value": "summarization",
+     "quote": "inconsistency detection in news summaries"
+    }
+   ],
+   "tasks_dropped": 4,
+   "metrics": [
+    {
+     "value": "G-eval",
+     "quote": "G-eval: Nlg evaluation using gpt-4 with better human alignment"
+    }
+   ],
+   "metrics_dropped": 4,
+   "model_families": [
+    {
+     "value": "gpt",
+     "quote": "Nlg evaluation using gpt-4"
+    }
+   ],
+   "model_families_dropped": 0,
+   "n_included": null
+  }
+ ]
+}
