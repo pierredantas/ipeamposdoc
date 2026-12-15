@@ -41,7 +41,9 @@ pre += r"""
 \titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
 \setbeameroption{hide notes}
 \setbeamertemplate{frametitle continuation}{}
-\newcommand{\heat}[1]{\ifnum#1=0\relax\else\cellcolor{barhi!\the\numexpr 10+#1*7/10\relax}#1\fi}
+\newcommand{\bandA}{\cellcolor{barhi!75}\textcolor{white}{\textbf{A}}}
+\newcommand{\bandM}{\cellcolor{barhi!45}M}
+\newcommand{\bandB}{\cellcolor{barhi!18}B}
 \begin{document}
 """
 
@@ -121,10 +123,13 @@ frame("As 19 RSLs do grupo", f"""\\footnotesize\\setlength{{\\tabcolsep}}{{4pt}}
 \\vspace{{2pt}}\\scriptsize n = estudos que a RSL inclui na s\\'intese final, lido no abstract. n/i: n\\~ao informado.""")
 
 COVNOTE = "\n\n\\vspace{3pt}{\\scriptsize \\textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\\c{c}\\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\\'arios trechos. \\%: RSLs dividido por 19. A presen\\c{c}a indica que a RSL menciona o valor, n\\~ao que o avalia.}"
-NOTE = "\n\n\\vspace{2pt}{\\tiny Linha: uma RSL. Coluna: um valor. \\textbf{N\\'umero}: porcentagem dos blocos de texto da RSL (8000 caracteres cada) em que a Gemma extraiu o valor. Mede em que parte do texto o tema aparece, n\\~ao se a RSL o avalia. Vazio: n\\~ao encontrado. As RSLs t\\^em de 4 a 41 blocos. Cor proporcional \\`a porcentagem.}"
+NOTE = "\n\n\\vspace{2pt}{\\tiny Linha: uma RSL. Coluna: um valor. A faixa mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \\textbf{A} alta (40\\% ou mais), \\textbf{M} m\\'edia (15 a 39\\%), \\textbf{B} baixa (1 a 14\\%), vazio inexistente. Mede onde o tema aparece, n\\~ao se a RSL o avalia. As RSLs t\\^em de 4 a 41 blocos.}"
 def matrix(prefix, vals, title):
     hdr = "".join(f"& \\rotatebox{{90}}{{\\tiny {esc(v)}}}" for v in vals)
-    body = "".join(f"{label(r)} & " + " & ".join(f"\\heat{{{round(100 * int(MX[r['rsl']][prefix + ':' + v]) / int(r['blocks']))}}}" for v in vals) + " \\\\\n" for r in GR)
+    def band(r, prefix, v):
+        p = 100 * int(MX[r["rsl"]][prefix + ":" + v]) / int(r["blocks"])
+        return "" if p == 0 else "\\bandA" if p >= 40 else "\\bandM" if p >= 15 else "\\bandB"
+    body = "".join(f"{label(r)} & " + " & ".join(band(r, prefix, v) for v in vals) + " \\\\\n" for r in GR)
     frame(title, f"\\tiny\\setlength{{\\tabcolsep}}{{2pt}}\\renewcommand{{\\arraystretch}}{{0.95}}\n\\begin{{tabular}}{{@{{}}l{'c'*len(vals)}@{{}}}}\\toprule RSL {hdr} \\\\ \\midrule\n{body}\\bottomrule\\end{{tabular}}\n{NOTE}")
 
 top = cover("task", tasks)
