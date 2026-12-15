@@ -486,6 +486,124 @@ qwen & 1 & 5 \\
 
 \appendix
 
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (1/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\begin{block}{Nota\c{c}\~ao}\scriptsize
+$N$ exemplos; $x$ entrada; $\hat y$ sa\'ida do modelo; $y$ refer\^encia; $d$ texto de origem; $A(\hat y)=\{a_1,\dots,a_n\}$ afirma\c{c}\~oes at\^omicas de $\hat y$. Uma m\'etrica \'e uma fun\c{c}\~ao $m(x,\hat y,e)\in\mathbb{R}$, com $e$ a evid\^encia usada na compara\c{c}\~ao; o valor do corpus \'e a m\'edia sobre os $N$ exemplos.
+\end{block}
+\textbf{Factualidade (Factuality).} fra\c{c}\~ao das afirma\c{c}\~oes sustentadas por uma base de conhecimento $K$.
+\[\mathrm{Fact}(\hat y)=\frac1n\sum_{i=1}^{n}\mathbf{1}[a_i\ \text{\'e sustentada por}\ K]\]
+
+\textbf{Fidelidade \`a fonte (Faithfulness).} mesma forma, com $K$ trocada pelo texto de origem $d$.
+\[\mathrm{Faith}(\hat y,d)=\frac1n\sum_{i=1}^{n}\mathbf{1}[d\models a_i]\]
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (2/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Sobreposi\c{c}\~ao lexical (Lexical overlap).} $p_n$ \'e a precis\~ao modificada de $n$-gramas, $w_n$ o peso de cada ordem $n\le n_{\max}$ (em geral $1/n_{\max}$), BP penaliza sa\'idas curtas e $c_t(g)$ conta o $n$-grama $g$ no texto $t$.
+\[\mathrm{BLEU}=\mathrm{BP}\cdot\exp\Big(\sum_{n=1}^{n_{\max}}w_n\log p_n\Big),\qquad \mathrm{BP}=\min\big(1,e^{1-|y|/|\hat y|}\big)\]
+\[\mathrm{ROUGE\text{-}N}=\frac{\sum_g\min(c_{\hat y}(g),c_y(g))}{\sum_g c_y(g)}\]
+
+\textbf{Incerteza e absten\c{c}\~ao (Uncertainty and abstention).} o ECE soma, ponderada, a diferen\c{c}a entre acerto e confian\c{c}a nas $M$ faixas de confian\c{c}a $B_m$.
+\[\mathrm{ECE}=\sum_{m=1}^{M}\frac{|B_m|}{N}\,\big|\mathrm{acc}(B_m)-\mathrm{conf}(B_m)\big|\]
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (3/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{LLM como avaliador (LLM-as-a-judge).} um LLM $J$, guiado por um prompt de avalia\c{c}\~ao, atribui a cada sa\'ida uma nota em uma escala discreta $S$ (por exemplo, 1 a 5).
+\[s_i=J(x_i,\hat y_i)\in S,\qquad \mathrm{Nota}=\frac1N\sum_{i=1}^{N}s_i\]
+
+\textbf{Avalia\c{c}\~ao humana (Human evaluation).} m\'edia das notas $h_k$ de $K$ avaliadores; a concord\^ancia entre dois avaliadores usa o $\kappa$ de Cohen, com $p_o$ a concord\^ancia observada e $p_e$ a esperada ao acaso.
+\[s_i=\frac1K\sum_{k=1}^{K}h_k(x_i,\hat y_i),\qquad \kappa=\frac{p_o-p_e}{1-p_e}\]
+
+\textbf{Informatividade e especificidade (Informativeness and specificity).} n\~ao h\'a f\'ormula \'unica: \'e uma nota $s(x,\hat y)\in[0,1]$, ou ordinal, atribu\'ida por avaliadores humanos ou por um LLM ao grau de informa\c{c}\~ao espec\'ifica, e n\~ao gen\'erica, da resposta.
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (4/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Recupera\c{c}\~ao (Retrieval).} $R_k$ s\~ao os $k$ documentos mais bem ranqueados, $G$ os relevantes, $\mathrm{rank}_i$ a posi\c{c}\~ao do primeiro relevante na consulta $i$, $Q$ o conjunto de consultas e $\mathrm{rel}_i$ a relev\^ancia na posi\c{c}\~ao $i$.
+\[\mathrm{Recall@}k=\frac{|R_k\cap G|}{|G|},\qquad \mathrm{MRR}=\frac1{|Q|}\sum_{i=1}^{|Q|}\frac1{\mathrm{rank}_i}\]
+\[\mathrm{nDCG@}k=\frac{\mathrm{DCG@}k}{\mathrm{IDCG@}k},\qquad \mathrm{DCG@}k=\sum_{i=1}^{k}\frac{\mathrm{rel}_i}{\log_2(i+1)}\]
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (5/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Taxa de alucina\c{c}\~ao (Hallucination rate).} medida por sa\'ida ou por afirma\c{c}\~ao.
+\[\text{Por sa\'ida}=\frac{|\{i:\hat y_i\ \text{tem ao menos uma afirma\c{c}\~ao n\~ao sustentada}\}|}{N}\]
+\[\text{Por afirma\c{c}\~ao}=\frac{\text{afirma\c{c}\~oes n\~ao sustentadas}}{\text{afirma\c{c}\~oes totais}}\]
+
+\textbf{Discrimina\c{c}\~ao (Discrimination, AUC).} um detector $d(x,\hat y)$ atribui uma pontua\c{c}\~ao de alucina\c{c}\~ao; a AUROC \'e a probabilidade de uma sa\'ida alucinada ($h^{+}$) receber pontua\c{c}\~ao maior que uma correta ($h^{-}$), com empate valendo meio.
+\[\mathrm{AUROC}=P\big(d(h^{+})>d(h^{-})\big)+\tfrac12 P\big(d(h^{+})=d(h^{-})\big)\]
+
+\textbf{Qualidade e flu\^encia (Quality and fluency).} a perplexidade mede o quanto o modelo de linguagem estranha o texto $\hat y$ de $T$ tokens; valores menores indicam texto mais previs\'ivel.
+\[\mathrm{PPL}(\hat y)=\exp\Big(-\frac1T\sum_{t=1}^{T}\log p(y_t\mid y_{<t})\Big)\]
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (6/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Seguran\c{c}a e robustez (Safety and robustness).} a taxa de sucesso de ataque conta os ataques que produzem a sa\'ida indesejada; a robustez \'e a queda de desempenho quando a entrada $x$ sofre uma perturba\c{c}\~ao $x'$.
+\[\mathrm{ASR}=\frac{|\{\text{ataques bem-sucedidos}\}|}{|\{\text{ataques}\}|},\qquad \Delta=m(x,\hat y)-m(x',\hat y')\]
+
+\textbf{Efici\^encia e custo (Efficiency and cost).} n\~ao h\'a f\'ormula \'unica: \'e uma contagem de recurso, como tokens consumidos, chamadas ao LLM ou lat\^encia $t_{\mathrm{fim}}-t_{\mathrm{in\'icio}}$.
+
+\textbf{Sucesso na tarefa (Task success).} TP, FP e FN s\~ao verdadeiros positivos, falsos positivos e falsos negativos.
+\[\mathrm{Acur\'acia}=\frac1N\sum_{i=1}^{N}\mathbf{1}[\hat y_i=y_i],\qquad F_1=\frac{2PR}{P+R}\]
+\[P=\frac{TP}{TP+FP},\qquad R=\frac{TP}{TP+FN}\]
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: m\'etricas (7/7)}
+\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Conjunto de dados de avalia\c{c}\~ao (Benchmark dataset).} n\~ao \'e uma m\'etrica: \'e uma cole\c{c}\~ao $D=\{(x_i,y_i)\}_{i=1}^{N}$ com um protocolo de avalia\c{c}\~ao; os valores de m\'etrica citados para um benchmark v\^em do protocolo dele.
+
+\textbf{N\~ao classificado (Unclassified).} nomes que a regra de classifica\c{c}\~ao n\~ao soube encaixar; n\~ao tem defini\c{c}\~ao.
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: tarefas (1/2)}
+\footnotesize Cada tarefa \'e uma fun\c{c}\~ao $f$ que leva uma entrada a uma sa\'ida.
+\medskip
+\textbf{Perguntas e respostas (Question answering).} $f:(q,D)\mapsto a$, com $q$ a pergunta, $D$ um contexto opcional (documento ou base de conhecimento) e $a$ a resposta em linguagem natural.
+
+\textbf{Racioc\'inio (Reasoning).} $f:x\mapsto(r_1,\dots,r_k,a)$, com $r_1,\dots,r_k$ etapas intermedi\'arias de infer\^encia e $a$ a resposta final; a sa\'ida \'e correta quando $a=y$.
+
+\textbf{Sumariza\c{c}\~ao (Summarization).} $f:d\mapsto s$, com $s$ preservando a informa\c{c}\~ao principal de $d$ e $|s|<|d|$.
+
+\textbf{Di\'alogo (Dialogue).} $f:(u_1,a_1,\dots,u_t)\mapsto a_t$, com $u_i$ as falas do usu\'ario, $a_i$ as respostas anteriores e $a_t$ a resposta, que depende de todo o hist\'orico.
+
+\textbf{Verifica\c{c}\~ao de fatos (Fact checking).} $f:(c,E)\mapsto\{\text{sustentada},\text{refutada},\text{informa\c{c}\~ao insuficiente}\}$, com $c$ a afirma\c{c}\~ao e $E$ a evid\^encia recuperada.
+
+
+\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: tarefas (2/2)}
+\footnotesize
+\textbf{Tradu\c{c}\~ao autom\'atica (Machine translation).} $f:s\mapsto t$, com $s$ um texto na l\'ingua de origem e $t$ um texto na l\'ingua de destino com o mesmo significado.
+
+\textbf{Gera\c{c}\~ao aberta (Open-ended generation).} $f:p\mapsto y$, com $p$ um prompt e $y$ um texto livre; n\~ao h\'a uma resposta de refer\^encia \'unica.
+
+\textbf{Gera\c{c}\~ao de c\'odigo (Code generation).} $f:d\mapsto c$, com $d$ a descri\c{c}\~ao e $c$ um programa; a sa\'ida \'e correta quando $c$ passa em um conjunto de testes $T$.
+\[\forall\,(i,o)\in T:\ \mathrm{exec}(c,i)=o\]
+
+\textbf{Legenda de imagem e VQA (Image captioning and VQA).} $f:I\mapsto t$ na legenda e $f:(I,q)\mapsto a$ no VQA, com $I$ a imagem, $q$ a pergunta e $t$ ou $a$ o texto produzido.
+
+\textbf{Dados para texto (Data-to-text).} $f:S\mapsto t$, com $S$ dados estruturados (tabela ou grafo) e $t$ um texto que expressa o conte\'udo de $S$ sem acrescentar fatos.
+
+
+\end{frame}
+
 \begin{frame}{Como ler o ap\^endice}
 \scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo.
 \vspace{3pt}

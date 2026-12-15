@@ -234,6 +234,77 @@ frame("Pr\\'oximos passos", r"""\begin{enumerate}\large
 {\small Os CSV completos seguem anexos: por RSL, matriz, e todos os itens com cita\c{c}\~ao literal.}""")
 
 frames.append("\\appendix\n")
+
+# --- formal definitions (appendix) ---
+SK = r"\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}" + "\n"
+def item(name, text, *formulas):
+    return f"\\textbf{{{name}.}} {text}\n" + "".join(f"\\[{f}\\]\n" for f in formulas) + "\n"
+
+FORMAL = [
+("Defini\\c{c}\\~oes formais: m\\'etricas (1/7)", SK + r"""\begin{block}{Nota\c{c}\~ao}\scriptsize
+$N$ exemplos; $x$ entrada; $\hat y$ sa\'ida do modelo; $y$ refer\^encia; $d$ texto de origem; $A(\hat y)=\{a_1,\dots,a_n\}$ afirma\c{c}\~oes at\^omicas de $\hat y$. Uma m\'etrica \'e uma fun\c{c}\~ao $m(x,\hat y,e)\in\mathbb{R}$, com $e$ a evid\^encia usada na compara\c{c}\~ao; o valor do corpus \'e a m\'edia sobre os $N$ exemplos.
+\end{block}
+""" + item("Factualidade (Factuality)", r"fra\c{c}\~ao das afirma\c{c}\~oes sustentadas por uma base de conhecimento $K$.", r"\mathrm{Fact}(\hat y)=\frac1n\sum_{i=1}^{n}\mathbf{1}[a_i\ \text{\'e sustentada por}\ K]")
+ + item("Fidelidade \\`a fonte (Faithfulness)", r"mesma forma, com $K$ trocada pelo texto de origem $d$.", r"\mathrm{Faith}(\hat y,d)=\frac1n\sum_{i=1}^{n}\mathbf{1}[d\models a_i]")),
+
+("Defini\\c{c}\\~oes formais: m\\'etricas (2/7)", SK
+ + item("Sobreposi\\c{c}\\~ao lexical (Lexical overlap)", r"$p_n$ \'e a precis\~ao modificada de $n$-gramas, $w_n$ o peso de cada ordem $n\le n_{\max}$ (em geral $1/n_{\max}$), BP penaliza sa\'idas curtas e $c_t(g)$ conta o $n$-grama $g$ no texto $t$.",
+        r"\mathrm{BLEU}=\mathrm{BP}\cdot\exp\Big(\sum_{n=1}^{n_{\max}}w_n\log p_n\Big),\qquad \mathrm{BP}=\min\big(1,e^{1-|y|/|\hat y|}\big)",
+        r"\mathrm{ROUGE\text{-}N}=\frac{\sum_g\min(c_{\hat y}(g),c_y(g))}{\sum_g c_y(g)}")
+ + item("Incerteza e absten\\c{c}\\~ao (Uncertainty and abstention)", r"o ECE soma, ponderada, a diferen\c{c}a entre acerto e confian\c{c}a nas $M$ faixas de confian\c{c}a $B_m$.",
+        r"\mathrm{ECE}=\sum_{m=1}^{M}\frac{|B_m|}{N}\,\big|\mathrm{acc}(B_m)-\mathrm{conf}(B_m)\big|")),
+
+("Defini\\c{c}\\~oes formais: m\\'etricas (3/7)", SK
+ + item("LLM como avaliador (LLM-as-a-judge)", r"um LLM $J$, guiado por um prompt de avalia\c{c}\~ao, atribui a cada sa\'ida uma nota em uma escala discreta $S$ (por exemplo, 1 a 5).",
+        r"s_i=J(x_i,\hat y_i)\in S,\qquad \mathrm{Nota}=\frac1N\sum_{i=1}^{N}s_i")
+ + item("Avalia\\c{c}\\~ao humana (Human evaluation)", r"m\'edia das notas $h_k$ de $K$ avaliadores; a concord\^ancia entre dois avaliadores usa o $\kappa$ de Cohen, com $p_o$ a concord\^ancia observada e $p_e$ a esperada ao acaso.",
+        r"s_i=\frac1K\sum_{k=1}^{K}h_k(x_i,\hat y_i),\qquad \kappa=\frac{p_o-p_e}{1-p_e}")
+ + item("Informatividade e especificidade (Informativeness and specificity)", r"n\~ao h\'a f\'ormula \'unica: \'e uma nota $s(x,\hat y)\in[0,1]$, ou ordinal, atribu\'ida por avaliadores humanos ou por um LLM ao grau de informa\c{c}\~ao espec\'ifica, e n\~ao gen\'erica, da resposta.")),
+
+("Defini\\c{c}\\~oes formais: m\\'etricas (4/7)", SK
+ + item("Recupera\\c{c}\\~ao (Retrieval)", r"$R_k$ s\~ao os $k$ documentos mais bem ranqueados, $G$ os relevantes, $\mathrm{rank}_i$ a posi\c{c}\~ao do primeiro relevante na consulta $i$, $Q$ o conjunto de consultas e $\mathrm{rel}_i$ a relev\^ancia na posi\c{c}\~ao $i$.",
+        r"\mathrm{Recall@}k=\frac{|R_k\cap G|}{|G|},\qquad \mathrm{MRR}=\frac1{|Q|}\sum_{i=1}^{|Q|}\frac1{\mathrm{rank}_i}",
+        r"\mathrm{nDCG@}k=\frac{\mathrm{DCG@}k}{\mathrm{IDCG@}k},\qquad \mathrm{DCG@}k=\sum_{i=1}^{k}\frac{\mathrm{rel}_i}{\log_2(i+1)}")),
+
+("Defini\\c{c}\\~oes formais: m\\'etricas (5/7)", SK
+ + item("Taxa de alucina\\c{c}\\~ao (Hallucination rate)", r"medida por sa\'ida ou por afirma\c{c}\~ao.",
+        r"\text{Por sa\'ida}=\frac{|\{i:\hat y_i\ \text{tem ao menos uma afirma\c{c}\~ao n\~ao sustentada}\}|}{N}",
+        r"\text{Por afirma\c{c}\~ao}=\frac{\text{afirma\c{c}\~oes n\~ao sustentadas}}{\text{afirma\c{c}\~oes totais}}")
+ + item("Discrimina\\c{c}\\~ao (Discrimination, AUC)", r"um detector $d(x,\hat y)$ atribui uma pontua\c{c}\~ao de alucina\c{c}\~ao; a AUROC \'e a probabilidade de uma sa\'ida alucinada ($h^{+}$) receber pontua\c{c}\~ao maior que uma correta ($h^{-}$), com empate valendo meio.",
+        r"\mathrm{AUROC}=P\big(d(h^{+})>d(h^{-})\big)+\tfrac12 P\big(d(h^{+})=d(h^{-})\big)")
+ + item("Qualidade e flu\\^encia (Quality and fluency)", r"a perplexidade mede o quanto o modelo de linguagem estranha o texto $\hat y$ de $T$ tokens; valores menores indicam texto mais previs\'ivel.",
+        r"\mathrm{PPL}(\hat y)=\exp\Big(-\frac1T\sum_{t=1}^{T}\log p(y_t\mid y_{<t})\Big)")),
+
+("Defini\\c{c}\\~oes formais: m\\'etricas (6/7)", SK
+ + item("Seguran\\c{c}a e robustez (Safety and robustness)", r"a taxa de sucesso de ataque conta os ataques que produzem a sa\'ida indesejada; a robustez \'e a queda de desempenho quando a entrada $x$ sofre uma perturba\c{c}\~ao $x'$.",
+        r"\mathrm{ASR}=\frac{|\{\text{ataques bem-sucedidos}\}|}{|\{\text{ataques}\}|},\qquad \Delta=m(x,\hat y)-m(x',\hat y')")
+ + item("Efici\\^encia e custo (Efficiency and cost)", r"n\~ao h\'a f\'ormula \'unica: \'e uma contagem de recurso, como tokens consumidos, chamadas ao LLM ou lat\^encia $t_{\mathrm{fim}}-t_{\mathrm{in\'icio}}$.")
+ + item("Sucesso na tarefa (Task success)", r"TP, FP e FN s\~ao verdadeiros positivos, falsos positivos e falsos negativos.",
+        r"\mathrm{Acur\'acia}=\frac1N\sum_{i=1}^{N}\mathbf{1}[\hat y_i=y_i],\qquad F_1=\frac{2PR}{P+R}",
+        r"P=\frac{TP}{TP+FP},\qquad R=\frac{TP}{TP+FN}")),
+
+("Defini\\c{c}\\~oes formais: m\\'etricas (7/7)", SK
+ + item("Conjunto de dados de avalia\\c{c}\\~ao (Benchmark dataset)", r"n\~ao \'e uma m\'etrica: \'e uma cole\c{c}\~ao $D=\{(x_i,y_i)\}_{i=1}^{N}$ com um protocolo de avalia\c{c}\~ao; os valores de m\'etrica citados para um benchmark v\^em do protocolo dele.")
+ + item("N\\~ao classificado (Unclassified)", r"nomes que a regra de classifica\c{c}\~ao n\~ao soube encaixar; n\~ao tem defini\c{c}\~ao.")),
+
+("Defini\\c{c}\\~oes formais: tarefas (1/2)", r"""\footnotesize Cada tarefa \'e uma fun\c{c}\~ao $f$ que leva uma entrada a uma sa\'ida.
+\medskip
+""" + item("Perguntas e respostas (Question answering)", r"$f:(q,D)\mapsto a$, com $q$ a pergunta, $D$ um contexto opcional (documento ou base de conhecimento) e $a$ a resposta em linguagem natural.")
+ + item("Racioc\\'inio (Reasoning)", r"$f:x\mapsto(r_1,\dots,r_k,a)$, com $r_1,\dots,r_k$ etapas intermedi\'arias de infer\^encia e $a$ a resposta final; a sa\'ida \'e correta quando $a=y$.")
+ + item("Sumariza\\c{c}\\~ao (Summarization)", r"$f:d\mapsto s$, com $s$ preservando a informa\c{c}\~ao principal de $d$ e $|s|<|d|$.")
+ + item("Di\\'alogo (Dialogue)", r"$f:(u_1,a_1,\dots,u_t)\mapsto a_t$, com $u_i$ as falas do usu\'ario, $a_i$ as respostas anteriores e $a_t$ a resposta, que depende de todo o hist\'orico.")
+ + item("Verifica\\c{c}\\~ao de fatos (Fact checking)", r"$f:(c,E)\mapsto\{\text{sustentada},\text{refutada},\text{informa\c{c}\~ao insuficiente}\}$, com $c$ a afirma\c{c}\~ao e $E$ a evid\^encia recuperada.")),
+
+("Defini\\c{c}\\~oes formais: tarefas (2/2)", r"""\footnotesize
+""" + item("Tradu\\c{c}\\~ao autom\\'atica (Machine translation)", r"$f:s\mapsto t$, com $s$ um texto na l\'ingua de origem e $t$ um texto na l\'ingua de destino com o mesmo significado.")
+ + item("Gera\\c{c}\\~ao aberta (Open-ended generation)", r"$f:p\mapsto y$, com $p$ um prompt e $y$ um texto livre; n\~ao h\'a uma resposta de refer\^encia \'unica.")
+ + item("Gera\\c{c}\\~ao de c\\'odigo (Code generation)", r"$f:d\mapsto c$, com $d$ a descri\c{c}\~ao e $c$ um programa; a sa\'ida \'e correta quando $c$ passa em um conjunto de testes $T$.", r"\forall\,(i,o)\in T:\ \mathrm{exec}(c,i)=o")
+ + item("Legenda de imagem e VQA (Image captioning and VQA)", r"$f:I\mapsto t$ na legenda e $f:(I,q)\mapsto a$ no VQA, com $I$ a imagem, $q$ a pergunta e $t$ ou $a$ o texto produzido.")
+ + item("Dados para texto (Data-to-text)", r"$f:S\mapsto t$, com $S$ dados estruturados (tabela ou grafo) e $t$ um texto que expressa o conte\'udo de $S$ sem acrescentar fatos.")),
+]
+
+for _t, _b in FORMAL:
+    frame(_t, _b, "[t]")
 frame("Como ler o ap\\^endice", r"""\scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo.
 \vspace{3pt}
 \begin{block}{Linha de cabe\c{c}alho}\scriptsize design, n de estudos inclu\'idos, escopo, lidos do abstract. Um asterisco no n indica n\~ao confirmado no abstract: a unidade pode ser t\'ecnica ou registro.\end{block}
