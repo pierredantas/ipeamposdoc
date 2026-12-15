@@ -1,4 +1,5 @@
-import csv, collections, re, unicodedata
+import csv, collections, re, sys, unicodedata
+sys.path.insert(0, ".")
 
 DST = "../presentation_pt/cruzamento_rsl.tex"
 L = list(csv.DictReader(open("crosswalk_long.csv")))
@@ -41,9 +42,10 @@ pre += r"""
 \titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
 \setbeameroption{hide notes}
 \setbeamertemplate{frametitle continuation}{}
-\newcommand{\bandA}{\cellcolor{barhi!75}\textcolor{white}{\textbf{A}}}
-\newcommand{\bandM}{\cellcolor{barhi!45}M}
-\newcommand{\bandB}{\cellcolor{barhi!18}B}
+\newcommand{\bandA}{\cellcolor{barhi!85}}
+\newcommand{\bandM}{\cellcolor{barhi!55}}
+\newcommand{\bandB}{\cellcolor{barhi!28}}
+\newcommand{\chip}[1]{\colorbox{barhi!#1}{\phantom{xx}}}
 \begin{document}
 """
 
@@ -74,6 +76,36 @@ for r in CAL:
 cy = sum(v[0] for v in cal.values()); cn = sum(v[1] for v in cal.values())
 
 frames.append("\\begin{frame}[plain]\\titlepage\\end{frame}\n")
+
+import tree_data as td
+def mindmap_slide():
+    step, gap = 0.3, 0.45
+    blocks = [("M", -1, "M\\'etricas", "red!22", "red!60!black", td.metrics()),
+              ("F", 1, "Modelos", "orange!25", "orange!70!black", td.models()),
+              ("T", 1, "Tarefas", "cyan!22", "cyan!60!black", td.tasks())]
+    height = {sd: sum(len(b[5]) * step for b in blocks if b[1] == sd) + gap * (sum(1 for b in blocks if b[1] == sd) - 1) for sd in (-1, 1)}
+    top = {sd: height[sd] / 2 for sd in (-1, 1)}
+    out = ["\\begin{tikzpicture}[x=1cm,y=1cm,font=\\tiny,n/.style={rounded corners=3pt,inner sep=2pt,minimum height=0.25cm,align=center,draw=none}]",
+           "\\node[circle,fill=blue!80!black,text=white,inner sep=4pt,font=\\scriptsize\\bfseries] (root) at (0,0) {LLM};"]
+    for tag, sd, title, fill, line, items in blocks:
+        n = len(items)
+        y0 = top[sd]
+        mid = y0 - (n * step) / 2 + step / 2
+        top[sd] = y0 - n * step - gap
+        e, w = ("east", "west") if sd > 0 else ("west", "east")
+        o, i = (0, 180) if sd > 0 else (180, 0)
+        out.append(f"\\node[n,fill={fill},font=\\scriptsize\\bfseries] ({tag}) at ({sd * 2.6},{mid:.2f}) {{{title}}};")
+        out.append(f"\\draw[line width=3.4pt,{line}] (root.{e}) to[out={o},in={i}] ({tag}.{w});")
+        for k, (_, name) in enumerate(items):
+            y = y0 - k * step - step / 2
+            out.append(f"\\node[n,fill={fill}] ({tag}{k}) at ({sd * 5.6},{y:.2f}) {{{esc(name.replace('_', ' '))}}};")
+            out.append(f"\\draw[line width=1.2pt,{line}] ({tag}.{e}) to[out={o},in={i}] ({tag}{k}.{w});")
+    out.append("\\end{tikzpicture}")
+    return "\\resizebox{!}{5.6cm}{" + "\n".join(out) + "}"
+
+frame("Resultados: LLM, m\\'etricas, modelos e tarefas", mindmap_slide() + f"""
+
+\\vspace{{2pt}}{{\\tiny Valores que a Gemma extraiu de ao menos uma das {td.N_RSL} RSLs, com cita\\c{{c}}\\~ao literal conferida. Todos os grupos de m\\'etrica, fam\\'ilias de modelo e tarefas encontrados; ficam de fora o grupo \\texttt{{unclassified}} e a fam\\'ilia \\texttt{{unspecified}}. Mede o que a RSL menciona, n\\~ao o que ela avalia.}}""")
 
 frame("Objetivo e escopo", r"""\begin{block}{Objetivo}\large
 Extrair tarefas, m\'etricas e fam\'ilias de modelos das 19 RSLs da pasta ``01. Alta Relev\^ancia'' do grupo (10 de alucina\c{c}\~ao, 3 de avalia\c{c}\~ao de RAG, 6 adjacentes).
@@ -123,7 +155,7 @@ frame("As 19 RSLs do grupo", f"""\\footnotesize\\setlength{{\\tabcolsep}}{{4pt}}
 \\vspace{{2pt}}\\scriptsize n = estudos que a RSL inclui na s\\'intese final, lido no abstract. n/i: n\\~ao informado.""")
 
 COVNOTE = "\n\n\\vspace{3pt}{\\scriptsize \\textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\\c{c}\\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\\'arios trechos. \\%: RSLs dividido por 19. A presen\\c{c}a indica que a RSL menciona o valor, n\\~ao que o avalia.}"
-NOTE = "\n\n\\vspace{2pt}{\\tiny Linha: uma RSL. Coluna: um valor. A faixa mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \\textbf{A} alta (40\\% ou mais), \\textbf{M} m\\'edia (15 a 39\\%), \\textbf{B} baixa (1 a 14\\%), vazio inexistente. Mede onde o tema aparece, n\\~ao se a RSL o avalia. As RSLs t\\^em de 4 a 41 blocos.}"
+NOTE = "\n\n\\vspace{2pt}{\\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \\chip{85} alta (40\\% ou mais), \\chip{55} m\\'edia (15 a 39\\%), \\chip{28} baixa (1 a 14\\%), sem cor: inexistente. Mede onde o tema aparece, n\\~ao se a RSL o avalia. As RSLs t\\^em de 4 a 41 blocos.}"
 def matrix(prefix, vals, title):
     hdr = "".join(f"& \\rotatebox{{90}}{{\\tiny {esc(v)}}}" for v in vals)
     def band(r, prefix, v):

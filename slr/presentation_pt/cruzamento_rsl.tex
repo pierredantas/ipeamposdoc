@@ -77,11 +77,104 @@
 \titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
 \setbeameroption{hide notes}
 \setbeamertemplate{frametitle continuation}{}
-\newcommand{\bandA}{\cellcolor{barhi!75}\textcolor{white}{\textbf{A}}}
-\newcommand{\bandM}{\cellcolor{barhi!45}M}
-\newcommand{\bandB}{\cellcolor{barhi!18}B}
+\newcommand{\bandA}{\cellcolor{barhi!85}}
+\newcommand{\bandM}{\cellcolor{barhi!55}}
+\newcommand{\bandB}{\cellcolor{barhi!28}}
+\newcommand{\chip}[1]{\colorbox{barhi!#1}{\phantom{xx}}}
 \begin{document}
 \begin{frame}[plain]\titlepage\end{frame}
+
+\begin{frame}{Resultados: LLM, m\'etricas, modelos e tarefas}
+\resizebox{!}{5.6cm}{\begin{tikzpicture}[x=1cm,y=1cm,font=\tiny,n/.style={rounded corners=3pt,inner sep=2pt,minimum height=0.25cm,align=center,draw=none}]
+\node[circle,fill=blue!80!black,text=white,inner sep=4pt,font=\scriptsize\bfseries] (root) at (0,0) {LLM};
+\node[n,fill=red!22,font=\scriptsize\bfseries] (M) at (-2.6,0.15) {M\'etricas};
+\draw[line width=3.4pt,red!60!black] (root.west) to[out=180,in=0] (M.east);
+\node[n,fill=red!22] (M0) at (-5.6,2.10) {lexical overlap};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M0.east);
+\node[n,fill=red!22] (M1) at (-5.6,1.80) {benchmark dataset};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M1.east);
+\node[n,fill=red!22] (M2) at (-5.6,1.50) {factuality};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M2.east);
+\node[n,fill=red!22] (M3) at (-5.6,1.20) {quality fluency};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M3.east);
+\node[n,fill=red!22] (M4) at (-5.6,0.90) {uncertainty abstention};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M4.east);
+\node[n,fill=red!22] (M5) at (-5.6,0.60) {faithfulness};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M5.east);
+\node[n,fill=red!22] (M6) at (-5.6,0.30) {safety robustness};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M6.east);
+\node[n,fill=red!22] (M7) at (-5.6,-0.00) {human evaluation};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M7.east);
+\node[n,fill=red!22] (M8) at (-5.6,-0.30) {hallucination rate};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M8.east);
+\node[n,fill=red!22] (M9) at (-5.6,-0.60) {llm judge};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M9.east);
+\node[n,fill=red!22] (M10) at (-5.6,-0.90) {discrimination auc};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M10.east);
+\node[n,fill=red!22] (M11) at (-5.6,-1.20) {efficiency cost};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M11.east);
+\node[n,fill=red!22] (M12) at (-5.6,-1.50) {task success};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M12.east);
+\node[n,fill=red!22] (M13) at (-5.6,-1.80) {informativeness specificity};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M13.east);
+\node[n,fill=red!22] (M14) at (-5.6,-2.10) {retrieval};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M14.east);
+\node[n,fill=orange!25,font=\scriptsize\bfseries] (F) at (2.6,1.88) {Modelos};
+\draw[line width=3.4pt,orange!70!black] (root.east) to[out=0,in=180] (F.west);
+\node[n,fill=orange!25] (F0) at (5.6,3.68) {gpt};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F0.west);
+\node[n,fill=orange!25] (F1) at (5.6,3.38) {bert};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F1.west);
+\node[n,fill=orange!25] (F2) at (5.6,3.08) {llama};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F2.west);
+\node[n,fill=orange!25] (F3) at (5.6,2.78) {gemini gemma};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F3.west);
+\node[n,fill=orange!25] (F4) at (5.6,2.48) {claude};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F4.west);
+\node[n,fill=orange!25] (F5) at (5.6,2.18) {mistral};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F5.west);
+\node[n,fill=orange!25] (F6) at (5.6,1.88) {t5 bart};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F6.west);
+\node[n,fill=orange!25] (F7) at (5.6,1.58) {biomedical};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F7.west);
+\node[n,fill=orange!25] (F8) at (5.6,1.28) {deepseek};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F8.west);
+\node[n,fill=orange!25] (F9) at (5.6,0.98) {open other};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F9.west);
+\node[n,fill=orange!25] (F10) at (5.6,0.68) {palm lamda bard};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F10.west);
+\node[n,fill=orange!25] (F11) at (5.6,0.38) {vision language};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F11.west);
+\node[n,fill=orange!25] (F12) at (5.6,0.08) {embedding retriever};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F12.west);
+\node[n,fill=orange!25] (F13) at (5.6,-0.22) {qwen};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F13.west);
+\node[n,fill=cyan!22,font=\scriptsize\bfseries] (T) at (2.6,-2.18) {Tarefas};
+\draw[line width=3.4pt,cyan!60!black] (root.east) to[out=0,in=180] (T.west);
+\node[n,fill=cyan!22] (T0) at (5.6,-0.97) {question answering};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T0.west);
+\node[n,fill=cyan!22] (T1) at (5.6,-1.27) {reasoning};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T1.west);
+\node[n,fill=cyan!22] (T2) at (5.6,-1.57) {summarization};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T2.west);
+\node[n,fill=cyan!22] (T3) at (5.6,-1.87) {dialogue};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T3.west);
+\node[n,fill=cyan!22] (T4) at (5.6,-2.17) {fact checking};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T4.west);
+\node[n,fill=cyan!22] (T5) at (5.6,-2.48) {machine translation};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T5.west);
+\node[n,fill=cyan!22] (T6) at (5.6,-2.77) {open generation};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T6.west);
+\node[n,fill=cyan!22] (T7) at (5.6,-3.07) {code generation};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T7.west);
+\node[n,fill=cyan!22] (T8) at (5.6,-3.37) {image captioning vqa};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T8.west);
+\node[n,fill=cyan!22] (T9) at (5.6,-3.67) {data to text};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T9.west);
+\end{tikzpicture}}
+
+\vspace{2pt}{\tiny Valores que a Gemma extraiu de ao menos uma das 19 RSLs, com cita\c{c}\~ao literal conferida. Todos os grupos de m\'etrica, fam\'ilias de modelo e tarefas encontrados; ficam de fora o grupo \texttt{unclassified} e a fam\'ilia \texttt{unspecified}. Mede o que a RSL menciona, n\~ao o que ela avalia.}
+\end{frame}
 
 \begin{frame}{Objetivo e escopo}
 \begin{block}{Objetivo}\large
@@ -196,7 +289,7 @@ data\_to\_text & 4 & 21 \\
 \bottomrule\end{tabular}
 
 
-\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A faixa mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \textbf{A} alta (40\% ou mais), \textbf{M} m\'edia (15 a 39\%), \textbf{B} baixa (1 a 14\%), vazio inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \chip{85} alta (40\% ou mais), \chip{55} m\'edia (15 a 39\%), \chip{28} baixa (1 a 14\%), sem cor: inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
 \end{frame}
 
 \begin{frame}{Grupos de m\'etrica: como a regra classifica}
@@ -273,7 +366,7 @@ retrieval & 3 & 16 \\
 \bottomrule\end{tabular}
 
 
-\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A faixa mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \textbf{A} alta (40\% ou mais), \textbf{M} m\'edia (15 a 39\%), \textbf{B} baixa (1 a 14\%), vazio inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \chip{85} alta (40\% ou mais), \chip{55} m\'edia (15 a 39\%), \chip{28} baixa (1 a 14\%), sem cor: inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
 \end{frame}
 
 \begin{frame}{M\'etricas nomeadas mais frequentes (1 de 2)}
@@ -359,7 +452,7 @@ qwen & 1 & 5 \\
 \bottomrule\end{tabular}
 
 
-\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A faixa mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \textbf{A} alta (40\% ou mais), \textbf{M} m\'edia (15 a 39\%), \textbf{B} baixa (1 a 14\%), vazio inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \chip{85} alta (40\% ou mais), \chip{55} m\'edia (15 a 39\%), \chip{28} baixa (1 a 14\%), sem cor: inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
 \end{frame}
 
 \begin{frame}{Resumo}
