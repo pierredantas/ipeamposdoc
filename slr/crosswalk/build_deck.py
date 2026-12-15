@@ -73,25 +73,13 @@ cy = sum(v[0] for v in cal.values()); cn = sum(v[1] for v in cal.values())
 
 frames.append("\\begin{frame}[plain]\\titlepage\\end{frame}\n")
 
-frame("Objetivo e escopo", r"""\begin{columns}[T]\column{0.47\textwidth}\small
-\begin{block}{Objetivo}
+frame("Objetivo e escopo", r"""\begin{block}{Objetivo}\large
 Extrair tarefas, m\'etricas e fam\'ilias de modelos das 19 RSLs da pasta ``01. Alta Relev\^ancia'' do grupo (10 de alucina\c{c}\~ao, 3 de avalia\c{c}\~ao de RAG, 6 adjacentes).
 \end{block}
-\begin{block}{Escopo}
+\vspace{6pt}
+\begin{block}{Escopo}\large
 S\'o o que cada RSL relata sobre si. Os estudos prim\'arios que ela revisa ficam fora.
-\end{block}
-\column{0.53\textwidth}\scriptsize
-\begin{block}{Por que as 7 revis\~oes do mapeamento n\~ao entram}
-O grupo selecionou 122 de 7.503 registros (ACM, IEEE, Scopus e Web of Science), pelo corte de 75 pontos.
-\begin{itemize}\setlength\itemsep{1pt}
-\item Loki, Huang e Alansari e Luqman passaram o corte (6\textordmasculine, 9\textordmasculine\ e 10\textordmasculine), mas ficaram na pasta 04 como ``n\~ao SLR'', porque n\~ao declaram protocolo
-\item Tonmoy, Rawte e Zhang s\'o est\~ao no arXiv, fora das 4 bases
-\item Ji est\'a no ACM, mas fora dos 7.503; a causa n\~ao foi confirmada
-\item O ano pesa na pontua\c{c}\~ao: nenhum dos 122 \'e de 2023 e 6 s\~ao de 2024
-\end{itemize}
-Por isso a an\'alise cobre s\'o as 19.
-\end{block}
-\end{columns}""")
+\end{block}""")
 
 frame("M\\'etodo: extra\\c{c}\\~ao com LLM local", r"""\begin{enumerate}\large
 \item PDF para texto, sem a lista de refer\^encias
