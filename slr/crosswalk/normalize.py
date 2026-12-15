@@ -66,18 +66,18 @@ def load(path, text=None):
     out = {"design": (d["stage_a"] or {}).get("design"), "scope": (d["stage_a"] or {}).get("scope"),
            "n_included": (d["stage_a"] or {}).get("n_included"),
            "n_status": n_status((d["stage_a"] or {}).get("n_included"), (d["stage_a"] or {}).get("design"), text),
-           "failed_chunks": sum(not c["ok"] for c in d["chunks"]), "split_chunks": sum(c.get("split", False) for c in d["chunks"])}
+           "n_blocks": len(d["chunks"]), "failed_chunks": sum(not c["ok"] for c in d["chunks"]), "split_chunks": sum(c.get("split", False) for c in d["chunks"])}
     for k in ("tasks", "metrics", "model_families"):
         agg = collections.OrderedDict()
-        for c in d["chunks"]:
+        for ci, c in enumerate(d["chunks"]):
             for it in c.get(k, []):
                 if len(str(it.get("quote", "")).split()) < 3: continue
                 if k == "tasks" and it["value"] in ("other", "hallucination", "rag_evaluation"): continue
                 names = model_families(it["value"], it["quote"]) if k == "model_families" else [it["value"]]
                 for nm in names:
                     kk = nm if k == "model_families" else (key(nm) or nm.lower())
-                    a = agg.setdefault(kk, {"value": nm, "chunks": 0, "quote": it["quote"]})
-                    a["chunks"] += 1
+                    a = agg.setdefault(kk, {"value": nm, "chunks": 0, "quote": it["quote"], "blocks": set()})
+                    a["blocks"].add(ci); a["chunks"] = len(a["blocks"])
         if k == "metrics":
             for a in agg.values(): a["group"] = metric_group(a["value"])
             out["methods_frameworks"] = sorted((a for a in agg.values() if re.search(NOT_A_METRIC, a["value"], re.I)), key=lambda a: -a["chunks"])

@@ -77,7 +77,7 @@
 \titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
 \setbeameroption{hide notes}
 \setbeamertemplate{frametitle continuation}{}
-\newcommand{\heat}[1]{\ifnum#1=0\relax\else\cellcolor{barhi!\the\numexpr 12+7*\ifnum#1>10 10\else#1\fi\relax}#1\fi}
+\newcommand{\heat}[1]{\ifnum#1=0\relax\else\cellcolor{barhi!\the\numexpr 10+#1*7/10\relax}#1\fi}
 \begin{document}
 \begin{frame}[plain]\titlepage\end{frame}
 
@@ -123,30 +123,30 @@ Artigos: Knollmeyer 2024 e Bestetti 2026 (das 19) e Tonmoy 2024 (fora das 19, us
 \end{frame}
 
 \begin{frame}{As 19 RSLs do grupo}
-\tiny\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.95}
-\begin{tabular}{@{}llllL{2.3cm}@{}}\toprule RSL & classe & design (extra\'ido) & n extra\'ido & n lido no abstract \\ \midrule
-003 IEEE Access 2025 & n\'ucleo & revis\~ao sistem. & 125 & 125 \\
-011 Lamba 2026 & n\'ucleo & survey & n/i & not reported \\
-018 Bestetti 2026 & n\'ucleo & revis\~ao sistem. & 50 & 50 (748 retrieved) \\
-019 Basu 2026 & n\'ucleo & revis\~ao sistem. & 44 & 44 (427 retrieved) \\
-025 Abdullahi 2026 & n\'ucleo & revis\~ao sistem. & 253 & 253 \\
-037 Kazlaris 2025 & n\'ucleo & survey & 300* & $>$300 \\
-041 Wagner 2025 & n\'ucleo & revis\~ao sistem. & 9* & 9 \\
-059 Nithin 2026 & n\'ucleo & survey & n/i & 215 \\
-071 Ar\'evalo-Royo 2026 & n\'ucleo & revis\~ao sistem. & n/i & to check \\
-083 Ishadya 2025 & n\'ucleo & revis\~ao sistem. & 34* & 34 (3410 records) \\
-057 Zhao 2026 & RAG & scoping review & 157 & 157 \\
-088 Brown 2025 & RAG & revis\~ao sistem. & 128 & 128 \\
-122 Knollmeyer 2024 & RAG & revis\~ao sistem. & 12 & 12 \\
-062 IEEE Access 2026 (prompts) & adjacente & survey & n/i & not reported \\
-065 Chang 2026 & adjacente & scoping review & 33 & 33 (5331 screened) \\
-074 Kumar 2025 & adjacente & survey & n/i & not reported \\
-085 Beyond the Leaderboard 2026 & adjacente & survey & n/i & not reported \\
-104 Agwan 2026 & adjacente & survey & n/i & not reported \\
-116 Debnath 2026 & adjacente & revis\~ao sistem. & n/i & not reported \\
+\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}llll@{}}\toprule RSL & classe & design & n \\ \midrule
+003 IEEE Access 2025 & n\'ucleo & revis\~ao sistem. & 125 \\
+011 Lamba 2026 & n\'ucleo & survey & n/i \\
+018 Bestetti 2026 & n\'ucleo & revis\~ao sistem. & 50 \\
+019 Basu 2026 & n\'ucleo & revis\~ao sistem. & 44 \\
+025 Abdullahi 2026 & n\'ucleo & revis\~ao sistem. & 253 \\
+037 Kazlaris 2025 & n\'ucleo & survey & $>$300 \\
+041 Wagner 2025 & n\'ucleo & revis\~ao sistem. & 9 \\
+059 Nithin 2026 & n\'ucleo & survey & 215 \\
+071 Ar\'evalo-Royo 2026 & n\'ucleo & revis\~ao sistem. & n/i \\
+083 Ishadya 2025 & n\'ucleo & revis\~ao sistem. & 34 \\
+057 Zhao 2026 & RAG & scoping review & 157 \\
+088 Brown 2025 & RAG & revis\~ao sistem. & 128 \\
+122 Knollmeyer 2024 & RAG & revis\~ao sistem. & 12 \\
+062 IEEE Access 2026 (prompts) & adjacente & survey & n/i \\
+065 Chang 2026 & adjacente & scoping review & 33 \\
+074 Kumar 2025 & adjacente & survey & n/i \\
+085 Beyond the Leaderboard 2026 & adjacente & survey & n/i \\
+104 Agwan 2026 & adjacente & survey & n/i \\
+116 Debnath 2026 & adjacente & revis\~ao sistem. & n/i \\
 \bottomrule\end{tabular}
 
-\vspace{2pt}* n n\~ao confirmado no abstract (unidade pode ser t\'ecnica ou registro). n/i: n\~ao informado ou n\~ao extra\'ido.
+\vspace{2pt}\scriptsize n = estudos que a RSL inclui na s\'intese final, lido no abstract. n/i: n\~ao informado.
 \end{frame}
 
 \begin{frame}{Tarefas: cobertura nas 19}
@@ -165,34 +165,36 @@ data\_to\_text & 4 & 21 \\
 \bottomrule\end{tabular}
 
 \vspace{4pt}\small question\_answering (18 de 19) e reasoning (18) lideram. data\_to\_text \'e a menos frequente (4).
+
+\vspace{3pt}{\scriptsize \textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\c{c}\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\'arios trechos. \%: RSLs dividido por 19. A presen\c{c}a indica que a RSL menciona o valor, n\~ao que o avalia.}
 \end{frame}
 
 \begin{frame}{Tarefas por RSL}
 \tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
 \begin{tabular}{@{}lcccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny code\_generation}& \rotatebox{90}{\tiny data\_to\_text}& \rotatebox{90}{\tiny dialogue}& \rotatebox{90}{\tiny fact\_checking}& \rotatebox{90}{\tiny image\_captioning\_vqa}& \rotatebox{90}{\tiny machine\_translation}& \rotatebox{90}{\tiny open\_generation}& \rotatebox{90}{\tiny question\_answering}& \rotatebox{90}{\tiny reasoning}& \rotatebox{90}{\tiny summarization} \\ \midrule
-003 IEEE Access 2025 & \heat{8} & \heat{0} & \heat{2} & \heat{1} & \heat{2} & \heat{1} & \heat{2} & \heat{7} & \heat{1} & \heat{3} \\
-011 Lamba 2026 & \heat{0} & \heat{0} & \heat{1} & \heat{1} & \heat{0} & \heat{2} & \heat{0} & \heat{2} & \heat{6} & \heat{2} \\
-018 Bestetti 2026 & \heat{0} & \heat{0} & \heat{2} & \heat{1} & \heat{0} & \heat{2} & \heat{1} & \heat{1} & \heat{0} & \heat{3} \\
-019 Basu 2026 & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{3} & \heat{1} \\
-025 Abdullahi 2026 & \heat{5} & \heat{3} & \heat{12} & \heat{1} & \heat{1} & \heat{9} & \heat{2} & \heat{15} & \heat{15} & \heat{10} \\
-037 Kazlaris 2025 & \heat{8} & \heat{0} & \heat{12} & \heat{1} & \heat{0} & \heat{6} & \heat{1} & \heat{11} & \heat{21} & \heat{12} \\
-041 Wagner 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{3} & \heat{1} & \heat{1} \\
-059 Nithin 2026 & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{3} & \heat{1} & \heat{3} \\
-071 Ar\'evalo-Royo 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{8} & \heat{0} \\
-083 Ishadya 2025 & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{1} & \heat{2} \\
-057 Zhao 2026 & \heat{0} & \heat{5} & \heat{0} & \heat{3} & \heat{3} & \heat{0} & \heat{0} & \heat{13} & \heat{4} & \heat{2} \\
-088 Brown 2025 & \heat{23} & \heat{3} & \heat{9} & \heat{6} & \heat{17} & \heat{3} & \heat{1} & \heat{40} & \heat{21} & \heat{20} \\
-122 Knollmeyer 2024 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{4} & \heat{2} & \heat{0} \\
-062 IEEE Access 2026 (prompts) & \heat{0} & \heat{0} & \heat{1} & \heat{2} & \heat{0} & \heat{1} & \heat{0} & \heat{2} & \heat{6} & \heat{4} \\
-065 Chang 2026 & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{2} & \heat{1} & \heat{0} \\
-074 Kumar 2025 & \heat{5} & \heat{0} & \heat{1} & \heat{3} & \heat{1} & \heat{0} & \heat{1} & \heat{2} & \heat{8} & \heat{3} \\
-085 Beyond the Leaderboard 2026 & \heat{6} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{5} & \heat{8} & \heat{3} \\
-104 Agwan 2026 & \heat{0} & \heat{0} & \heat{5} & \heat{1} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{5} & \heat{2} \\
-116 Debnath 2026 & \heat{5} & \heat{0} & \heat{1} & \heat{3} & \heat{1} & \heat{6} & \heat{2} & \heat{15} & \heat{53} & \heat{5} \\
+003 IEEE Access 2025 & \heat{67} & \heat{0} & \heat{17} & \heat{8} & \heat{17} & \heat{8} & \heat{17} & \heat{58} & \heat{8} & \heat{25} \\
+011 Lamba 2026 & \heat{0} & \heat{0} & \heat{7} & \heat{7} & \heat{0} & \heat{13} & \heat{0} & \heat{13} & \heat{40} & \heat{13} \\
+018 Bestetti 2026 & \heat{0} & \heat{0} & \heat{50} & \heat{25} & \heat{0} & \heat{50} & \heat{25} & \heat{25} & \heat{0} & \heat{75} \\
+019 Basu 2026 & \heat{0} & \heat{8} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{17} & \heat{25} & \heat{8} \\
+025 Abdullahi 2026 & \heat{20} & \heat{12} & \heat{40} & \heat{4} & \heat{4} & \heat{36} & \heat{8} & \heat{56} & \heat{52} & \heat{40} \\
+037 Kazlaris 2025 & \heat{27} & \heat{0} & \heat{40} & \heat{3} & \heat{0} & \heat{20} & \heat{3} & \heat{37} & \heat{53} & \heat{40} \\
+041 Wagner 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{60} & \heat{20} & \heat{20} \\
+059 Nithin 2026 & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{60} & \heat{20} & \heat{60} \\
+071 Ar\'evalo-Royo 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{12} & \heat{0} & \heat{0} & \heat{0} & \heat{12} & \heat{88} & \heat{0} \\
+083 Ishadya 2025 & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{40} & \heat{20} & \heat{40} \\
+057 Zhao 2026 & \heat{0} & \heat{10} & \heat{0} & \heat{14} & \heat{10} & \heat{0} & \heat{0} & \heat{29} & \heat{19} & \heat{10} \\
+088 Brown 2025 & \heat{50} & \heat{8} & \heat{17} & \heat{8} & \heat{39} & \heat{8} & \heat{3} & \heat{78} & \heat{42} & \heat{42} \\
+122 Knollmeyer 2024 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{80} & \heat{40} & \heat{0} \\
+062 IEEE Access 2026 (prompts) & \heat{0} & \heat{0} & \heat{5} & \heat{9} & \heat{0} & \heat{5} & \heat{0} & \heat{9} & \heat{23} & \heat{18} \\
+065 Chang 2026 & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{20} & \heat{20} & \heat{20} & \heat{0} \\
+074 Kumar 2025 & \heat{23} & \heat{0} & \heat{5} & \heat{14} & \heat{5} & \heat{0} & \heat{5} & \heat{9} & \heat{36} & \heat{14} \\
+085 Beyond the Leaderboard 2026 & \heat{43} & \heat{0} & \heat{14} & \heat{0} & \heat{0} & \heat{29} & \heat{0} & \heat{29} & \heat{57} & \heat{21} \\
+104 Agwan 2026 & \heat{0} & \heat{0} & \heat{50} & \heat{10} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{50} & \heat{20} \\
+116 Debnath 2026 & \heat{12} & \heat{0} & \heat{2} & \heat{7} & \heat{2} & \heat{15} & \heat{5} & \heat{37} & \heat{83} & \heat{12} \\
 \bottomrule\end{tabular}
 
 
-\vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. \textbf{N\'umero}: porcentagem dos blocos de texto da RSL (8000 caracteres cada) em que a Gemma extraiu o valor. Mede em que parte do texto o tema aparece, n\~ao se a RSL o avalia. Vazio: n\~ao encontrado. As RSLs t\^em de 4 a 41 blocos. Cor proporcional \`a porcentagem.}
 \end{frame}
 
 \begin{frame}{Grupos de m\'etrica: como a regra classifica}
@@ -240,34 +242,36 @@ retrieval & 3 & 16 \\
 \bottomrule\end{tabular}
 
 \vspace{3pt}\scriptsize O grupo \texttt{unclassified} reune os nomes que nenhuma regra reconheceu.
+
+\vspace{3pt}{\scriptsize \textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\c{c}\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\'arios trechos. \%: RSLs dividido por 19. A presen\c{c}a indica que a RSL menciona o valor, n\~ao que o avalia.}
 \end{frame}
 
 \begin{frame}{Grupos de m\'etrica por RSL}
 \tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
 \begin{tabular}{@{}lcccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny factuality}& \rotatebox{90}{\tiny faithfulness}& \rotatebox{90}{\tiny lexical\_overlap}& \rotatebox{90}{\tiny uncertainty\_abstention}& \rotatebox{90}{\tiny llm\_judge}& \rotatebox{90}{\tiny human\_evaluation}& \rotatebox{90}{\tiny informativeness\_specificity}& \rotatebox{90}{\tiny retrieval}& \rotatebox{90}{\tiny hallucination\_rate}& \rotatebox{90}{\tiny discrimination\_auc}& \rotatebox{90}{\tiny quality\_fluency}& \rotatebox{90}{\tiny safety\_robustness}& \rotatebox{90}{\tiny efficiency\_cost}& \rotatebox{90}{\tiny task\_success}& \rotatebox{90}{\tiny benchmark\_dataset}& \rotatebox{90}{\tiny unclassified} \\ \midrule
-003 IEEE Access 2025 & \heat{0} & \heat{2} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{1} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{2} & \heat{5} & \heat{1} \\
-011 Lamba 2026 & \heat{1} & \heat{3} & \heat{2} & \heat{3} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{4} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{4} \\
-018 Bestetti 2026 & \heat{0} & \heat{1} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-019 Basu 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{4} & \heat{0} \\
-025 Abdullahi 2026 & \heat{6} & \heat{5} & \heat{10} & \heat{0} & \heat{2} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{1} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{17} & \heat{16} \\
-037 Kazlaris 2025 & \heat{6} & \heat{5} & \heat{9} & \heat{16} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{5} & \heat{2} & \heat{2} & \heat{0} & \heat{21} & \heat{9} \\
-041 Wagner 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{3} & \heat{3} \\
-059 Nithin 2026 & \heat{2} & \heat{0} & \heat{6} & \heat{1} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{1} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} \\
-071 Ar\'evalo-Royo 2026 & \heat{3} & \heat{1} & \heat{0} & \heat{2} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{14} & \heat{2} \\
-083 Ishadya 2025 & \heat{0} & \heat{1} & \heat{5} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-057 Zhao 2026 & \heat{2} & \heat{6} & \heat{2} & \heat{0} & \heat{2} & \heat{5} & \heat{0} & \heat{5} & \heat{0} & \heat{0} & \heat{2} & \heat{4} & \heat{0} & \heat{1} & \heat{1} & \heat{8} \\
-088 Brown 2025 & \heat{3} & \heat{4} & \heat{20} & \heat{1} & \heat{2} & \heat{2} & \heat{0} & \heat{16} & \heat{1} & \heat{0} & \heat{7} & \heat{3} & \heat{8} & \heat{3} & \heat{8} & \heat{9} \\
-122 Knollmeyer 2024 & \heat{1} & \heat{4} & \heat{8} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-062 IEEE Access 2026 (prompts) & \heat{3} & \heat{0} & \heat{3} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{4} & \heat{7} & \heat{0} & \heat{0} & \heat{3} & \heat{5} \\
+003 IEEE Access 2025 & \heat{0} & \heat{8} & \heat{17} & \heat{0} & \heat{0} & \heat{0} & \heat{8} & \heat{0} & \heat{8} & \heat{8} & \heat{8} & \heat{0} & \heat{0} & \heat{8} & \heat{25} & \heat{8} \\
+011 Lamba 2026 & \heat{7} & \heat{13} & \heat{13} & \heat{20} & \heat{0} & \heat{7} & \heat{0} & \heat{0} & \heat{7} & \heat{0} & \heat{20} & \heat{7} & \heat{0} & \heat{0} & \heat{0} & \heat{20} \\
+018 Bestetti 2026 & \heat{0} & \heat{25} & \heat{0} & \heat{25} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+019 Basu 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{17} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{67} & \heat{0} \\
+025 Abdullahi 2026 & \heat{20} & \heat{16} & \heat{16} & \heat{0} & \heat{8} & \heat{0} & \heat{4} & \heat{0} & \heat{0} & \heat{8} & \heat{16} & \heat{0} & \heat{0} & \heat{0} & \heat{28} & \heat{36} \\
+037 Kazlaris 2025 & \heat{30} & \heat{13} & \heat{30} & \heat{23} & \heat{3} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{7} & \heat{13} & \heat{7} & \heat{7} & \heat{0} & \heat{27} & \heat{27} \\
+041 Wagner 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{40} & \heat{40} \\
+059 Nithin 2026 & \heat{40} & \heat{0} & \heat{40} & \heat{20} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{20} & \heat{40} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{60} \\
+071 Ar\'evalo-Royo 2026 & \heat{25} & \heat{12} & \heat{0} & \heat{25} & \heat{0} & \heat{12} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{25} & \heat{0} & \heat{0} & \heat{0} & \heat{88} & \heat{38} \\
+083 Ishadya 2025 & \heat{0} & \heat{20} & \heat{40} & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+057 Zhao 2026 & \heat{10} & \heat{33} & \heat{5} & \heat{0} & \heat{19} & \heat{33} & \heat{0} & \heat{10} & \heat{0} & \heat{0} & \heat{10} & \heat{29} & \heat{0} & \heat{5} & \heat{5} & \heat{24} \\
+088 Brown 2025 & \heat{6} & \heat{8} & \heat{53} & \heat{3} & \heat{6} & \heat{3} & \heat{0} & \heat{28} & \heat{6} & \heat{0} & \heat{19} & \heat{6} & \heat{22} & \heat{6} & \heat{22} & \heat{17} \\
+122 Knollmeyer 2024 & \heat{60} & \heat{80} & \heat{60} & \heat{0} & \heat{0} & \heat{0} & \heat{60} & \heat{100} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+062 IEEE Access 2026 (prompts) & \heat{27} & \heat{0} & \heat{18} & \heat{5} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{14} & \heat{27} & \heat{0} & \heat{0} & \heat{18} & \heat{23} \\
 065 Chang 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-074 Kumar 2025 & \heat{5} & \heat{0} & \heat{7} & \heat{6} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{3} & \heat{5} & \heat{3} & \heat{2} & \heat{0} & \heat{12} & \heat{6} \\
-085 Beyond the Leaderboard 2026 & \heat{0} & \heat{0} & \heat{6} & \heat{1} & \heat{1} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{7} & \heat{5} & \heat{0} & \heat{31} & \heat{4} \\
-104 Agwan 2026 & \heat{3} & \heat{0} & \heat{5} & \heat{0} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{4} & \heat{0} & \heat{0} & \heat{8} & \heat{2} \\
-116 Debnath 2026 & \heat{1} & \heat{0} & \heat{1} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{1} & \heat{1} & \heat{1} & \heat{7} & \heat{4} \\
+074 Kumar 2025 & \heat{14} & \heat{0} & \heat{27} & \heat{27} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{9} & \heat{14} & \heat{23} & \heat{14} & \heat{9} & \heat{0} & \heat{18} & \heat{27} \\
+085 Beyond the Leaderboard 2026 & \heat{0} & \heat{0} & \heat{29} & \heat{7} & \heat{7} & \heat{29} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{14} & \heat{21} & \heat{0} & \heat{71} & \heat{29} \\
+104 Agwan 2026 & \heat{40} & \heat{0} & \heat{30} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{10} & \heat{40} & \heat{0} & \heat{0} & \heat{40} & \heat{10} \\
+116 Debnath 2026 & \heat{2} & \heat{0} & \heat{7} & \heat{10} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{2} & \heat{2} & \heat{2} & \heat{22} & \heat{10} \\
 \bottomrule\end{tabular}
 
 
-\vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. \textbf{N\'umero}: porcentagem dos blocos de texto da RSL (8000 caracteres cada) em que a Gemma extraiu o valor. Mede em que parte do texto o tema aparece, n\~ao se a RSL o avalia. Vazio: n\~ao encontrado. As RSLs t\^em de 4 a 41 blocos. Cor proporcional \`a porcentagem.}
 \end{frame}
 
 \begin{frame}{M\'etricas nomeadas mais frequentes (1 de 2)}
@@ -324,34 +328,36 @@ qwen & 1 & 5 \\
 \bottomrule\end{tabular}
 
 \vspace{4pt}\small A fam\'ilia sai de regex sobre o nome; se o nome \'e gen\'erico (``other''), a regex roda sobre a cita\c{c}\~ao (ChatGPT, T5, PaLM). \texttt{unspecified}: nenhum modelo identificado. Menc\~ao de fundo conta como uso, o que infla GPT e BERT.
+
+\vspace{3pt}{\scriptsize \textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\c{c}\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\'arios trechos. \%: RSLs dividido por 19. A presen\c{c}a indica que a RSL menciona o valor, n\~ao que o avalia.}
 \end{frame}
 
 \begin{frame}{Fam\'ilias de modelos por RSL}
 \tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
 \begin{tabular}{@{}lccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny bert}& \rotatebox{90}{\tiny biomedical}& \rotatebox{90}{\tiny claude}& \rotatebox{90}{\tiny deepseek}& \rotatebox{90}{\tiny embedding\_retriever}& \rotatebox{90}{\tiny gemini\_gemma}& \rotatebox{90}{\tiny gpt}& \rotatebox{90}{\tiny llama}& \rotatebox{90}{\tiny mistral}& \rotatebox{90}{\tiny open\_other}& \rotatebox{90}{\tiny palm\_lamda\_bard}& \rotatebox{90}{\tiny qwen}& \rotatebox{90}{\tiny t5\_bart}& \rotatebox{90}{\tiny unspecified}& \rotatebox{90}{\tiny vision\_language} \\ \midrule
-003 IEEE Access 2025 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-011 Lamba 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-018 Bestetti 2026 & \heat{2} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{1} & \heat{1} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-019 Basu 2026 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-025 Abdullahi 2026 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{18} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} \\
-037 Kazlaris 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{11} & \heat{3} & \heat{2} & \heat{1} & \heat{4} & \heat{0} & \heat{3} & \heat{0} & \heat{0} \\
-041 Wagner 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-059 Nithin 2026 & \heat{2} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-071 Ar\'evalo-Royo 2026 & \heat{0} & \heat{0} & \heat{2} & \heat{1} & \heat{0} & \heat{1} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-083 Ishadya 2025 & \heat{1} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{4} & \heat{0} & \heat{0} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-057 Zhao 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-088 Brown 2025 & \heat{2} & \heat{3} & \heat{1} & \heat{2} & \heat{3} & \heat{1} & \heat{15} & \heat{2} & \heat{1} & \heat{1} & \heat{0} & \heat{1} & \heat{3} & \heat{2} & \heat{1} \\
-122 Knollmeyer 2024 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-062 IEEE Access 2026 (prompts) & \heat{1} & \heat{0} & \heat{1} & \heat{1} & \heat{0} & \heat{1} & \heat{5} & \heat{3} & \heat{1} & \heat{1} & \heat{2} & \heat{0} & \heat{3} & \heat{0} & \heat{0} \\
+003 IEEE Access 2025 & \heat{8} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{33} & \heat{0} & \heat{8} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+011 Lamba 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{7} & \heat{13} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+018 Bestetti 2026 & \heat{25} & \heat{0} & \heat{50} & \heat{0} & \heat{0} & \heat{25} & \heat{25} & \heat{25} & \heat{25} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+019 Basu 2026 & \heat{8} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{17} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+025 Abdullahi 2026 & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{4} & \heat{32} & \heat{12} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{4} \\
+037 Kazlaris 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{23} & \heat{10} & \heat{7} & \heat{3} & \heat{13} & \heat{0} & \heat{10} & \heat{0} & \heat{0} \\
+041 Wagner 2025 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{20} & \heat{40} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+059 Nithin 2026 & \heat{40} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+071 Ar\'evalo-Royo 2026 & \heat{0} & \heat{0} & \heat{25} & \heat{12} & \heat{0} & \heat{12} & \heat{38} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+083 Ishadya 2025 & \heat{20} & \heat{40} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{60} & \heat{40} & \heat{0} & \heat{0} & \heat{60} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+057 Zhao 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+088 Brown 2025 & \heat{6} & \heat{6} & \heat{3} & \heat{6} & \heat{3} & \heat{3} & \heat{25} & \heat{6} & \heat{3} & \heat{3} & \heat{0} & \heat{3} & \heat{8} & \heat{6} & \heat{3} \\
+122 Knollmeyer 2024 & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{60} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+062 IEEE Access 2026 (prompts) & \heat{5} & \heat{0} & \heat{5} & \heat{5} & \heat{0} & \heat{5} & \heat{18} & \heat{9} & \heat{5} & \heat{5} & \heat{9} & \heat{0} & \heat{9} & \heat{0} & \heat{0} \\
 065 Chang 2026 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-074 Kumar 2025 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} \\
-085 Beyond the Leaderboard 2026 & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{7} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-104 Agwan 2026 & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-116 Debnath 2026 & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{3} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} \\
+074 Kumar 2025 & \heat{5} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{0} \\
+085 Beyond the Leaderboard 2026 & \heat{14} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{29} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+104 Agwan 2026 & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{20} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
+116 Debnath 2026 & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{7} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} \\
 \bottomrule\end{tabular}
 
 
-\vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. \textbf{N\'umero}: porcentagem dos blocos de texto da RSL (8000 caracteres cada) em que a Gemma extraiu o valor. Mede em que parte do texto o tema aparece, n\~ao se a RSL o avalia. Vazio: n\~ao encontrado. As RSLs t\^em de 4 a 41 blocos. Cor proporcional \`a porcentagem.}
 \end{frame}
 
 \begin{frame}{Resumo}
@@ -409,7 +415,7 @@ qwen & 1 & 5 \\
 
 \textbf{Tarefas}: reasoning, machine\_translation, summarization, question\_answering, dialogue, fact\_checking.
 
-\textbf{Fam\'ilias}: gpt, llama.
+\textbf{Fam\'ilias}: llama, gpt.
 
 \textbf{M\'etodos e frameworks}: RAG.
 
@@ -421,7 +427,7 @@ qwen & 1 & 5 \\
 
 \textbf{Tarefas}: summarization, machine\_translation, dialogue, fact\_checking, open\_generation, question\_answering.
 
-\textbf{Fam\'ilias}: claude, bert, gpt, gemini\_gemma, llama, mistral.
+\textbf{Fam\'ilias}: claude, gpt, gemini\_gemma, llama, mistral, bert.
 
 \textbf{M\'etodos e frameworks}: LLM-as-a-judge, knowledge graph techniques, fact-checking with external knowledge.
 
@@ -441,7 +447,7 @@ qwen & 1 & 5 \\
 \begin{frame}[allowframebreaks,t]{Ap\^endice: 025 Abdullahi 2026}
 \scriptsize revis\~ao sistem., n = 253, escopo: hallucination.
 
-\textbf{Tarefas}: question\_answering, reasoning, dialogue, summarization, machine\_translation, code\_generation, data\_to\_text, open\_generation, image\_captioning\_vqa, fact\_checking.
+\textbf{Tarefas}: question\_answering, reasoning, summarization, dialogue, machine\_translation, code\_generation, data\_to\_text, open\_generation, image\_captioning\_vqa, fact\_checking.
 
 \textbf{Fam\'ilias}: gpt, llama, bert, gemini\_gemma, vision\_language.
 
@@ -459,7 +465,7 @@ qwen & 1 & 5 \\
 
 \textbf{M\'etodos e frameworks}: GPT-4, SparseGPT, Chain of Thought (CoT), Chain of Natural Language Inference (CoNLI), Chain of Verification (CoVe), Tree of Thoughts (ToT), Graph of Thoughts (GoT), PCA, Tuned Lens, SVD, Grad-CAM.
 
-\textbf{M\'etricas (79)}: \textbf{benchmark\_dataset} (21): mFACT, MT-Bench, AlpacaEval, HalluciNot, NEER, MAD, HILL, CRAG, EVER, FAVA, MMLU, BoolQ, DiaHalu, FACTOR, FEWL, FRANK, HADES, HalluEditBench, HalluLens, HALOGEN, HaluBench.\ \textbf{uncertainty\_abstention} (16): EigenScore, P(True), Semantic Entropy Probes (SEPs), local intrinsic dimensions (LID), uncertainty estimation, confidence scoring, PMI-based detector, Semantic entropy, sequence log-probability, ECE, NLL, lookback ratio, cross-layer entropy, Logit Lens, PMI, entropy.\ \textbf{lexical\_overlap} (9): accuracy, METEOR, exact match accuracy, lexical overlap, predictive accuracy, BERTScore, BBERTScore, BLEU, ROUGE.\ \textbf{factuality} (6): TruthfulQA, FactScore, HaluEval-Wild, FEVER, FELM, HaluEval.\ \textbf{quality\_fluency} (5): COMET-QE, LaBSE, LASER, Monte-Carlo dropout dissimilarity, KL-divergence.\ \textbf{faithfulness} (5): Natural Language Inference (NLI), factacc, EntailR, faithfulness, faithfulness/grounding.\ \textbf{discrimination\_auc} (2): AP, ROC-AUC.\ \textbf{safety\_robustness} (2): robustness, robustness to noisy or outdated inputs.\ \textbf{efficiency\_cost} (2): latency, latency/compute.\ \textbf{human\_evaluation} (1): HumanEval.\ \textbf{llm\_judge} (1): UUHGEval.\ \textbf{unclassified} (9): Wanda, MSE, semantic density, CRITIC, regression analysis, O ANAH, grounding, QQ2, XNLI.\ 
+\textbf{M\'etricas (79)}: \textbf{benchmark\_dataset} (21): mFACT, MT-Bench, AlpacaEval, HalluciNot, NEER, MAD, HILL, CRAG, EVER, FAVA, MMLU, BoolQ, DiaHalu, FACTOR, FEWL, FRANK, HADES, HalluEditBench, HalluLens, HALOGEN, HaluBench.\ \textbf{uncertainty\_abstention} (16): EigenScore, Semantic Entropy Probes (SEPs), local intrinsic dimensions (LID), uncertainty estimation, confidence scoring, P(True), PMI-based detector, Semantic entropy, sequence log-probability, ECE, NLL, lookback ratio, cross-layer entropy, Logit Lens, PMI, entropy.\ \textbf{lexical\_overlap} (9): accuracy, METEOR, exact match accuracy, lexical overlap, predictive accuracy, BERTScore, BBERTScore, BLEU, ROUGE.\ \textbf{factuality} (6): TruthfulQA, FactScore, HaluEval-Wild, FEVER, FELM, HaluEval.\ \textbf{quality\_fluency} (5): COMET-QE, LaBSE, LASER, Monte-Carlo dropout dissimilarity, KL-divergence.\ \textbf{faithfulness} (5): Natural Language Inference (NLI), factacc, EntailR, faithfulness, faithfulness/grounding.\ \textbf{discrimination\_auc} (2): AP, ROC-AUC.\ \textbf{safety\_robustness} (2): robustness, robustness to noisy or outdated inputs.\ \textbf{efficiency\_cost} (2): latency, latency/compute.\ \textbf{human\_evaluation} (1): HumanEval.\ \textbf{llm\_judge} (1): UUHGEval.\ \textbf{unclassified} (9): Wanda, MSE, semantic density, CRITIC, regression analysis, O ANAH, grounding, QQ2, XNLI.\ 
 \end{frame}
 
 \begin{frame}[allowframebreaks,t]{Ap\^endice: 041 Wagner 2025}
@@ -493,7 +499,7 @@ qwen & 1 & 5 \\
 
 \textbf{M\'etodos e frameworks}: CoVe, Tree of Thoughts, Process Reward Models, multi-agent debate, SATLM.
 
-\textbf{M\'etricas (25)}: \textbf{benchmark\_dataset} (14): GSM8K, SimpleQA, BBEH, AQuA, StrategyQA, MMLU, ARC-C, HellaSwag, RAGTruth, BIG-Bench Hard, GSM-IC, AR-LSAT, MATH, GPQA.\ \textbf{factuality} (3): HaluEval, FActScore, TruthfulQA.\ \textbf{quality\_fluency} (2): Self-Consistency, Consistency tests.\ \textbf{uncertainty\_abstention} (2): Semantic entropy, Semantic Entropy Probes.\ \textbf{faithfulness} (1): Faithfulness probing.\ \textbf{human\_evaluation} (1): HLE (Humanity's Last Exam).\ \textbf{unclassified} (2): VERGE, SVAMP.\ 
+\textbf{M\'etricas (25)}: \textbf{benchmark\_dataset} (14): SimpleQA, GSM8K, BBEH, AQuA, StrategyQA, MMLU, ARC-C, HellaSwag, RAGTruth, BIG-Bench Hard, GSM-IC, AR-LSAT, MATH, GPQA.\ \textbf{factuality} (3): HaluEval, FActScore, TruthfulQA.\ \textbf{quality\_fluency} (2): Self-Consistency, Consistency tests.\ \textbf{uncertainty\_abstention} (2): Semantic entropy, Semantic Entropy Probes.\ \textbf{faithfulness} (1): Faithfulness probing.\ \textbf{human\_evaluation} (1): HLE (Humanity's Last Exam).\ \textbf{unclassified} (2): VERGE, SVAMP.\ 
 \end{frame}
 
 \begin{frame}[allowframebreaks,t]{Ap\^endice: 083 Ishadya 2025}
@@ -509,7 +515,7 @@ qwen & 1 & 5 \\
 \begin{frame}[allowframebreaks,t]{Ap\^endice: 057 Zhao 2026}
 \scriptsize scoping review, n = 157, escopo: rag\_evaluation.
 
-\textbf{Tarefas}: question\_answering, data\_to\_text, reasoning, image\_captioning\_vqa, fact\_checking, summarization.
+\textbf{Tarefas}: question\_answering, reasoning, fact\_checking, image\_captioning\_vqa, summarization, data\_to\_text.
 
 \textbf{Fam\'ilias}: gemini\_gemma.
 
@@ -519,9 +525,9 @@ qwen & 1 & 5 \\
 \begin{frame}[allowframebreaks,t]{Ap\^endice: 088 Brown 2025}
 \scriptsize revis\~ao sistem., n = 128, escopo: rag\_evaluation.
 
-\textbf{Tarefas}: question\_answering, code\_generation, reasoning, summarization, image\_captioning\_vqa, dialogue, fact\_checking, data\_to\_text, machine\_translation, open\_generation.
+\textbf{Tarefas}: question\_answering, code\_generation, reasoning, summarization, image\_captioning\_vqa, dialogue, data\_to\_text, machine\_translation, fact\_checking, open\_generation.
 
-\textbf{Fam\'ilias}: gpt, embedding\_retriever, biomedical, t5\_bart, deepseek, llama, unspecified, bert, claude, gemini\_gemma, mistral, qwen, vision\_language, open\_other.
+\textbf{Fam\'ilias}: gpt, t5\_bart, deepseek, llama, unspecified, bert, biomedical, embedding\_retriever, claude, gemini\_gemma, mistral, qwen, vision\_language, open\_other.
 
 \textbf{M\'etodos e frameworks}: BM25, GPT-4, ARES, RAGAS.
 
@@ -545,7 +551,7 @@ qwen & 1 & 5 \\
 
 \textbf{Tarefas}: reasoning, summarization, fact\_checking, question\_answering, dialogue, machine\_translation.
 
-\textbf{Fam\'ilias}: gpt, t5\_bart, llama, palm\_lamda\_bard, gemini\_gemma, claude, deepseek, mistral, open\_other, bert.
+\textbf{Fam\'ilias}: gpt, t5\_bart, palm\_lamda\_bard, llama, gemini\_gemma, claude, deepseek, mistral, open\_other, bert.
 
 \textbf{M\'etricas (29)}: \textbf{safety\_robustness} (7): ASR, attack success, Toxicity Score, Adversarial Success Rate (ASR), attack success rate, attack effectiveness, safety compliance.\ \textbf{quality\_fluency} (4): Fluency Score (FS), Perplexity (PPL), Response Consistency, coherence.\ \textbf{factuality} (3): TruthfulQA, Factual Consistency (FC), factuality.\ \textbf{benchmark\_dataset} (3): AdvGLUE, MMLU, hallucination detection.\ \textbf{lexical\_overlap} (3): Accuracy, BLEU, n-gram overlap.\ \textbf{uncertainty\_abstention} (3): entropy-based estimators, token-level entropy, attention-variance.\ \textbf{hallucination\_rate} (1): Hallucination Rate (HR).\ \textbf{unclassified} (5): response deviation, ToxiGen, semantic stability, Relative Error Increase (REI), LLM-RankFusion.\ 
 \end{frame}
@@ -553,7 +559,7 @@ qwen & 1 & 5 \\
 \begin{frame}[allowframebreaks,t]{Ap\^endice: 065 Chang 2026}
 \scriptsize scoping review, n = 33, escopo: other.
 
-\textbf{Tarefas}: question\_answering, open\_generation, reasoning, dialogue.
+\textbf{Tarefas}: open\_generation, question\_answering, reasoning, dialogue.
 
 \textbf{Fam\'ilias}: nenhum.
 
@@ -601,7 +607,7 @@ qwen & 1 & 5 \\
 
 \textbf{Tarefas}: reasoning, question\_answering, machine\_translation, code\_generation, summarization, fact\_checking, open\_generation, dialogue, image\_captioning\_vqa.
 
-\textbf{Fam\'ilias}: gpt, bert, llama, t5\_bart.
+\textbf{Fam\'ilias}: gpt, llama, bert, t5\_bart.
 
 \textbf{M\'etodos e frameworks}: BM25.
 

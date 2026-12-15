@@ -31,11 +31,11 @@ P = "crosswalk" if MODE == "group" else "own7_crosswalk"
 
 with open(f"{P}_rsl.csv", "w", newline="") as fh:
     w = csv.writer(fh)
-    w.writerow(["rsl", "class", "design", "n_included", "n_status", "scope",
+    w.writerow(["rsl", "class", "design", "n_included", "n_status", "scope", "blocks",
                 "tasks", "metric_groups", "metrics_top5", "model_families", "methods_frameworks", "failed_chunks"])
     for k, label, cls, cites, cite_n, r in items:
         grp = collections.Counter(a["group"] for a in r["metrics"])
-        w.writerow([label, cls, r["design"], r["n_included"] if r["n_included"] is not None else "", r["n_status"], r["scope"],
+        w.writerow([label, cls, r["design"], r["n_included"] if r["n_included"] is not None else "", r["n_status"], r["scope"], r["n_blocks"],
                     "; ".join(a["value"] for a in r["tasks"]),
                     "; ".join(f"{g}:{c}" for g, c in grp.most_common()),
                     "; ".join(a["value"] for a in r["metrics"][:5]),
@@ -57,7 +57,9 @@ with open(f"{P}_matrix.csv", "w", newline="") as fh:
     w.writerow(["rsl", "class"] + [f"task:{t}" for t in tasks] + [f"metric:{g}" for g in groups] + [f"model:{m}" for m in fams])
     for k, label, cls, *_, r in items:
         tc = {a["value"]: a["chunks"] for a in r["tasks"]}
-        gc = collections.Counter(a["group"] for a in r["metrics"])
+        gb = collections.defaultdict(set)
+        for a in r["metrics"]: gb[a["group"]] |= a["blocks"]
+        gc = {g: len(v) for g, v in gb.items()}
         fc = {a["value"]: a["chunks"] for a in r["model_families"]}
         w.writerow([label, cls] + [tc.get(t, 0) for t in tasks] + [gc.get(g, 0) for g in groups] + [fc.get(m, 0) for m in fams])
 

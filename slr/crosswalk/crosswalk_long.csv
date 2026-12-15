@@ -9,17 +9,17 @@ rsl,class,field,value,group,chunks,quote
 018 Bestetti 2026 detection SLR,hallucination_core,metrics,negative log-likelihood,uncertainty_abstention,1,computes token-level uncertainty using negative log-likelihood and entropy
 018 Bestetti 2026 detection SLR,hallucination_core,metrics,entropy,uncertainty_abstention,1,computes token-level uncertainty using negative log-likelihood and entropy
 018 Bestetti 2026 detection SLR,hallucination_core,model_families,claude,,2,"most capable proprietary models (GPT, Claude, Gemini)"
-018 Bestetti 2026 detection SLR,hallucination_core,model_families,bert,,2,fine-tune discriminative detectors such as DeBERTa/RoBERTa
 018 Bestetti 2026 detection SLR,hallucination_core,model_families,gpt,,1,"most capable proprietary models (GPT, Claude, Gemini)"
 018 Bestetti 2026 detection SLR,hallucination_core,model_families,gemini_gemma,,1,"most capable proprietary models (GPT, Claude, Gemini)"
 018 Bestetti 2026 detection SLR,hallucination_core,model_families,llama,,1,"limited to open-source models (for example, LLaMA and Mistral)"
 018 Bestetti 2026 detection SLR,hallucination_core,model_families,mistral,,1,"limited to open-source models (for example, LLaMA and Mistral)"
+018 Bestetti 2026 detection SLR,hallucination_core,model_families,bert,,1,fine-tune discriminative detectors such as DeBERTa/RoBERTa
 018 Bestetti 2026 detection SLR,hallucination_core,methods_frameworks,LLM-as-a-judge,llm_judge,2,Prominent approaches include LLM-as-a-judge
 018 Bestetti 2026 detection SLR,hallucination_core,methods_frameworks,knowledge graph techniques,unclassified,1,knowledge graph techniques
 018 Bestetti 2026 detection SLR,hallucination_core,methods_frameworks,fact-checking with external knowledge,factuality,1,fact-checking with external knowledge
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,tasks,question_answering,,4,particularly in long-tail knowledge questions
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,tasks,reasoning,,2,single-hop and multi-hop reasoning tasks
-122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,faithfulness,faithfulness,5,"key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
+122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,faithfulness,faithfulness,4,"key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,context relevance,retrieval,3,"key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,answer relevance,informativeness_specificity,3,"key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,correctness,factuality,3,"key evaluation dimensions such as context relevance, faithfulness, answer relevance, correctness, and citation quality."
@@ -37,7 +37,7 @@ rsl,class,field,value,group,chunks,quote
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,citation precision,faithfulness,1,citation recall and citation precision
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,precision,lexical_overlap,1,focusing on metrics such as precision and recall
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,metrics,Semantic Similarity,lexical_overlap,1,"Semantic Similarity, LLM as a Judge"
-122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,model_families,gpt,,5,Traditional pre-trained LLMs such as GPT and BERT
+122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,model_families,gpt,,3,Traditional pre-trained LLMs such as GPT and BERT
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,model_families,bert,,1,Traditional pre-trained LLMs such as GPT and BERT
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,methods_frameworks,RAGAS,llm_judge,2,Synthetic datasets such as RAGAS and ARES
 122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,methods_frameworks,ARES,llm_judge,2,Synthetic datasets such as RAGAS and ARES
@@ -69,7 +69,7 @@ rsl,class,field,value,group,chunks,quote
 003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,metrics,TopicalChat,benchmark_dataset,1,knowledge-grounded dialogue datasets like TopicalChat
 003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,metrics,CMU-DoG,benchmark_dataset,1,knowledge-grounded dialogue datasets like TopicalChat and CMU-DoG
 003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,metrics,LVLM-eHub,benchmark_dataset,1,frameworks like LVLM-eHub [103] serve primarily as benchmarks
-003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,model_families,gpt,,5,"Large Language Models (LLMs) such as GPT-3, GPT-4, and PaLM"
+003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,model_families,gpt,,4,"Large Language Models (LLMs) such as GPT-3, GPT-4, and PaLM"
 003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,model_families,mistral,,1,to 59.8% (Mistral-7B)
 003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,model_families,bert,,1,"IC-BERT, a BERT-based instruction classifier"
 011 Lamba 2026 lifecycle survey,hallucination_core,tasks,reasoning,,6,strong generative and reasoning capabilities
@@ -101,8 +101,8 @@ G
 P
 T"
 011 Lamba 2026 lifecycle survey,hallucination_core,metrics,Hallucination severity levels,hallucination_rate,1,Hallucination severity levels
-011 Lamba 2026 lifecycle survey,hallucination_core,model_families,gpt,,2,"GPT-3, when provided with incomplete clinical prompts"
 011 Lamba 2026 lifecycle survey,hallucination_core,model_families,llama,,2,LLaMA fine-tuned on small legal corpora
+011 Lamba 2026 lifecycle survey,hallucination_core,model_families,gpt,,1,"GPT-3, when provided with incomplete clinical prompts"
 011 Lamba 2026 lifecycle survey,hallucination_core,methods_frameworks,RAG,unclassified,1,the analysis of the effect of RAG wherein the external sources of knowledge are incorporated
 019 Basu 2026 healthcare mitigation,hallucination_core,tasks,reasoning,,3,Complex medical queries; diagnos- tic reasoning
 019 Basu 2026 healthcare mitigation,hallucination_core,tasks,question_answering,,2,General medicine; question an- swering; documentation
@@ -115,10 +115,10 @@ T"
 019 Basu 2026 healthcare mitigation,hallucination_core,metrics,HaluCheck,benchmark_dataset,1,Heo et al. [37] proposed HaluCheck
 019 Basu 2026 healthcare mitigation,hallucination_core,model_families,gpt,,2,large language models like ChatGPT
 019 Basu 2026 healthcare mitigation,hallucination_core,model_families,bert,,1,insights from BioBERT
-025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,question_answering,,15,question answering (Q&A)
-025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,reasoning,,15,"grounding, reasoning, consistency"
-025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,dialogue,,12,"including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
+025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,question_answering,,14,question answering (Q&A)
+025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,reasoning,,13,"grounding, reasoning, consistency"
 025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,summarization,,10,performing exceptionally across diverse NLP tasks such as summarization
+025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,dialogue,,10,"including summarisation, Q&A, text generation, machine translation, dialogue, reasoning, text classification, and named entity recognition (NER)"
 025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,machine_translation,,9,and machine translation
 025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,code_generation,,5,effective in tasks such as code generation
 025 Abdullahi 2026 rise of hallucination,hallucination_core,tasks,data_to_text,,3,detect hallucinations in news headline generation
@@ -187,14 +187,14 @@ T"
 025 Abdullahi 2026 rise of hallucination,hallucination_core,metrics,ROUGE,lexical_overlap,1,ROUGE (Recall-Oriented Understudy for Gisting Evaluation)
 025 Abdullahi 2026 rise of hallucination,hallucination_core,metrics,BLEU,lexical_overlap,1,BLEU (Bilingual Evaluation Understudy)
 025 Abdullahi 2026 rise of hallucination,hallucination_core,metrics,Summa*,unclassified,1,Summa* emerged as the most frequently used metric (4 studies)
-025 Abdullahi 2026 rise of hallucination,hallucination_core,model_families,gpt,,18,"identifying, analyzing, and minimizing hallucination in pre-trained GPT models"
+025 Abdullahi 2026 rise of hallucination,hallucination_core,model_families,gpt,,8,"identifying, analyzing, and minimizing hallucination in pre-trained GPT models"
 025 Abdullahi 2026 rise of hallucination,hallucination_core,model_families,llama,,3,7-billion parameter LLaMA model
 025 Abdullahi 2026 rise of hallucination,hallucination_core,model_families,bert,,1,utilize the BioBERT token classification method
 025 Abdullahi 2026 rise of hallucination,hallucination_core,model_families,gemini_gemma,,1,comparing GPT4 and Gemini Pro.
 025 Abdullahi 2026 rise of hallucination,hallucination_core,model_families,vision_language,,1,including GPT-4V and LLaVA-1.5.
 025 Abdullahi 2026 rise of hallucination,hallucination_core,methods_frameworks,LLaVA-1.5,unclassified,1,using the open-source LLaVA-1.5
 025 Abdullahi 2026 rise of hallucination,hallucination_core,methods_frameworks,GPT-4,unclassified,1,The benchmark uses GPT-4 to evaluate reasoning performance
-037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,tasks,reasoning,,21,"Chain of Thought (CoT) [20], guide reasoning toward evidence-based conclusions"
+037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,tasks,reasoning,,16,"Chain of Thought (CoT) [20], guide reasoning toward evidence-based conclusions"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,tasks,dialogue,,12,"label data (dialogue history, knowledge sources, and corresponding responses)"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,tasks,summarization,,12,NLI-based reward functions evaluate whether summaries are entailed by source documents
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,tasks,question_answering,,11,curated legal QA data
@@ -208,7 +208,6 @@ T"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,mFACT,benchmark_dataset,2,mFACT—a metric for factual consistency
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,HaluEval-Wild,factuality,2,HaluEval-Wild constructs reference documents from the web using both dense and sparse retrievers to assess whether model outputs contain hallucinations
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,accuracy,lexical_overlap,2,accuracy ≤ 52%
-037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,P(True),uncertainty_abstention,2,introducing P(True) (probability the model’s sampled answer is correct)
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,COMET-QE,quality_fluency,2,quality estimation (COMET-QE)
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,Semantic Entropy Probes (SEPs),uncertainty_abstention,2,Semantic Entropy Probes (SEPs) infer a comparable signal
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,local intrinsic dimensions (LID),uncertainty_abstention,2,analyzing local intrinsic dimensions (LID)
@@ -225,6 +224,7 @@ T"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,uncertainty estimation,uncertainty_abstention,1,Uncertainty Estimation (quantifying the likelihood of claims)
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,confidence scoring,uncertainty_abstention,1,Confidence Scoring (assigning an overall reliability score to the output)
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,BERTScore,lexical_overlap,1,using BERTScore to quantify semantic differences
+037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,P(True),uncertainty_abstention,1,introducing P(True) (probability the model’s sampled answer is correct)
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,factacc,faithfulness,1,defines a factual accuracy (factacc) metric
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,LaBSE,quality_fluency,1,"cross-lingual semantic similarity (LaBSE, LASER)"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,LASER,quality_fluency,1,"cross-lingual semantic similarity (LaBSE, LASER)"
@@ -281,7 +281,7 @@ T"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,ROUGE,lexical_overlap,1,"ROUGE Overlap-based summarization metric (e.g., ROUGE-L)."
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,UUHGEval,llm_judge,1,UUHGEval Hallucination evaluation benchmark for unconstrained generation in Chinese and related settings.
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,metrics,XNLI,unclassified,1,XNLI Cross-lingual NLI benchmark commonly used for entailment-based verification.
-037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,model_families,gpt,,11,"OpenAI’s GPT-4, which showed a 19% improvement"
+037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,model_families,gpt,,7,"OpenAI’s GPT-4, which showed a 19% improvement"
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,model_families,palm_lamda_bard,,4,Using the Flan-PaLM model
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,model_families,llama,,3,fine-tuning a LLaMA-2-7B model
 037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,model_families,t5_bart,,3,uses BART and cross-lingual models
@@ -309,12 +309,12 @@ T"
 041 Wagner 2025 KG mitigation,hallucination_core,metrics,ComplexWebQuestions,benchmark_dataset,1,mostly conventional KBQA benchmarks such as WebQuestionsSP or ComplexWebQuestions were used.
 041 Wagner 2025 KG mitigation,hallucination_core,model_families,llama,,2,LLaMA 2 Chat
 041 Wagner 2025 KG mitigation,hallucination_core,model_families,gpt,,1,ChatGPT 4o from OpenAI
-057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,question_answering,,13,Clinical question answering was the most frequently represented application
-057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,data_to_text,,5,automatic pediatric dental record understanding
+057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,question_answering,,6,Clinical question answering was the most frequently represented application
 057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,reasoning,,4,"reasoning, or generation, or public-mixed knowledge sources were reported in 119"
-057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,image_captioning_vqa,,3,Medical visual question answering
 057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,fact_checking,,3,Fact-checking or misinformation evaluation framed as public-health risk mitigation.
+057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,image_captioning_vqa,,2,Medical visual question answering
 057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,summarization,,2,summarize and extract key clinical information
+057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,tasks,data_to_text,,2,automatic pediatric dental record understanding
 057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,metrics,grounding,unclassified,3,Grounding and faithfulness evaluation was reported in 41/157
 057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,metrics,faithfulness,faithfulness,3,Grounding and faithfulness evaluation was reported in 41/157
 057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,metrics,human evaluation,human_evaluation,3,Human evaluation was reported in 94/157
@@ -375,11 +375,11 @@ T"
 059 Nithin 2026 detection and trust,hallucination_core,metrics,AUC,discrimination_auc,1,progressed to AUCs of 0.80–0.90
 059 Nithin 2026 detection and trust,hallucination_core,metrics,AUCs,discrimination_auc,1,have progressed to AUCs of 0.80–0.90
 059 Nithin 2026 detection and trust,hallucination_core,model_families,bert,,2,compares them to BERTScore
-059 Nithin 2026 detection and trust,hallucination_core,model_families,gpt,,2,GPT-4 with RAG on medical QA
+059 Nithin 2026 detection and trust,hallucination_core,model_families,gpt,,1,GPT-4 with RAG on medical QA
 059 Nithin 2026 detection and trust,hallucination_core,model_families,biomedical,,1,BloombergGPT and FinGPT
 059 Nithin 2026 detection and trust,hallucination_core,methods_frameworks,RAGAS,llm_judge,1,"the RAGAS framework [23] combines together context precision, recall and faithfulness."
 059 Nithin 2026 detection and trust,hallucination_core,methods_frameworks,HATA architecture,benchmark_dataset,1,the Trustworthiness Index and HATA architecture that we propose
-062 IEEE Access 2026 adversarial prompt survey,adjacent,tasks,reasoning,,6,"influence planner modules, API calls, or downstream reasoning traces."
+062 IEEE Access 2026 adversarial prompt survey,adjacent,tasks,reasoning,,5,"influence planner modules, API calls, or downstream reasoning traces."
 062 IEEE Access 2026 adversarial prompt survey,adjacent,tasks,summarization,,4,review current factual consistency evaluation techniques in the context of summarization
 062 IEEE Access 2026 adversarial prompt survey,adjacent,tasks,fact_checking,,2,TruthfulQA includes adversarially crafted questions aimed at causing language models to produce false or misleading responses.
 062 IEEE Access 2026 adversarial prompt survey,adjacent,tasks,question_answering,,2,Generative QA Tasks
@@ -414,25 +414,25 @@ T"
 062 IEEE Access 2026 adversarial prompt survey,adjacent,metrics,token-level entropy,uncertainty_abstention,1,uncertainty metrics—such as token-level entropy
 062 IEEE Access 2026 adversarial prompt survey,adjacent,metrics,attention-variance,uncertainty_abstention,1,attention-variance—to flag potentially adversarial or low-confidence outputs
 062 IEEE Access 2026 adversarial prompt survey,adjacent,metrics,LLM-RankFusion,unclassified,1,"LLM-RankFusion, a framework designed to mitigate intrinsic inconsistency"
-062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,gpt,,5,many generated adversarially via GPT-3
-062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,t5_bart,,3,"transformer-based models such as GPT, PaLM, T5, and LLaMA"
-062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,llama,,3,"transformer-based models such as GPT, PaLM, T5, and LLaMA"
+062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,gpt,,4,many generated adversarially via GPT-3
+062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,t5_bart,,2,"transformer-based models such as GPT, PaLM, T5, and LLaMA"
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,palm_lamda_bard,,2,"transformer-based models such as GPT, PaLM, T5, and LLaMA"
+062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,llama,,2,"transformer-based models such as GPT, PaLM, T5, and LLaMA"
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,gemini_gemma,,1,"Gemini, developed by Google DeepMind"
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,claude,,1,Claude: Developed by Anthropic
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,deepseek,,1,DeepSeek: A model designed for search engines
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,mistral,,1,"Mistral, a relatively new LLM"
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,open_other,,1,OPT (Open Pre-trained Transformer)
 062 IEEE Access 2026 adversarial prompt survey,adjacent,model_families,bert,,1,BERT-based paraphrasers have proven useful
-065 Chang 2026 robustness testing in medicine,adjacent,tasks,question_answering,,2,The most common task assigned to LLMs was responding to open-ended questions
 065 Chang 2026 robustness testing in medicine,adjacent,tasks,open_generation,,1,responding to open-ended questions
+065 Chang 2026 robustness testing in medicine,adjacent,tasks,question_answering,,1,The most common task assigned to LLMs was responding to open-ended questions
 065 Chang 2026 robustness testing in medicine,adjacent,tasks,reasoning,,1,reveal- ing where understanding breaks down or decisions are made.
 065 Chang 2026 robustness testing in medicine,adjacent,tasks,dialogue,,1,evaluation frame- works that simulate multi-turn incomplete-information dia- logue
-071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,tasks,reasoning,,8,published evidence on reasoning anomalies in LLMs
+071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,tasks,reasoning,,7,published evidence on reasoning anomalies in LLMs
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,tasks,question_answering,,1,reduce hallucination and error propagation in question answering
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,tasks,fact_checking,,1,fact verification tasks
-071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,GSM8K,benchmark_dataset,5,based on GSM-IC [11] and GSM8K [28]
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,SimpleQA,benchmark_dataset,4,According to the SimpleQA benchmark
+071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,GSM8K,benchmark_dataset,4,based on GSM-IC [11] and GSM8K [28]
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,BBEH,benchmark_dataset,3,"Five classic benchmarks (GSM8K, MMLU, ARC-C, HellaSwag, BBEH)"
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,VERGE,unclassified,2,VERGE on AR-LSAT
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,SVAMP,unclassified,2,+11.0 on SVAMP
@@ -456,7 +456,7 @@ T"
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,TruthfulQA,factuality,1,TruthfulQA [37] reveals a particularly concerning phenomenon
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,GPQA,benchmark_dataset,1,"evaluate the framework on benchmarks such as BBEH [38], GPQA [52]"
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,metrics,Semantic Entropy Probes,uncertainty_abstention,1,Semantic Entropy Probes [46]
-071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,model_families,gpt,,4,Models such as GPT [2]
+071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,model_families,gpt,,3,Models such as GPT [2]
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,model_families,claude,,2,"Claude, and Gemini have been proven"
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,model_families,gemini_gemma,,1,"Claude, and Gemini have been proven"
 071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,model_families,deepseek,,1,DeepSeek-R1 only 39.7%
@@ -541,15 +541,15 @@ T"
 083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,metrics,PDQI-9,human_evaluation,1,structured quality-assurance tools like the PDQI-9
 083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,metrics,BLEU,lexical_overlap,1,"reuse general NLP metrics (e.g., EM, F1, BLEU, ROUGE)"
 083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,metrics,ROUGE,lexical_overlap,1,"reuse general NLP metrics (e.g., EM, F1, BLEU, ROUGE)"
-083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,gpt,,5,Even advanced models such as GPT-4
-083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,palm_lamda_bard,,4,PaLM at 560B
-083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,llama,,4,"alternative architectures such as PaLM, LLaMA, BioGPT, or Med-PaLM"
-083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,biomedical,,3,"Both general-purpose LLMs (GPT-3.5, PaLM) and biomedical models (like BioBERT) are evaluated"
+083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,gpt,,3,Even advanced models such as GPT-4
+083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,palm_lamda_bard,,3,PaLM at 560B
+083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,llama,,2,"alternative architectures such as PaLM, LLaMA, BioGPT, or Med-PaLM"
+083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,biomedical,,2,"Both general-purpose LLMs (GPT-3.5, PaLM) and biomedical models (like BioBERT) are evaluated"
 083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,model_families,bert,,1,models like BioBERT or ClinicalBERT
 085 Beyond the Leaderboard 2026,adjacent,tasks,reasoning,,8,"fail at simple, real-world reasoning tasks that a child could solve [42]"
 085 Beyond the Leaderboard 2026,adjacent,tasks,code_generation,,6,domain-specific benchmarks for code (HumanEval)
-085 Beyond the Leaderboard 2026,adjacent,tasks,machine_translation,,5,Metrics like BLEU (Bilin- gual Evaluation Understudy) for machine translation [38]
-085 Beyond the Leaderboard 2026,adjacent,tasks,question_answering,,5,A model may achieve a near-perfect score on a multiple-choice question-answering dataset
+085 Beyond the Leaderboard 2026,adjacent,tasks,machine_translation,,4,Metrics like BLEU (Bilin- gual Evaluation Understudy) for machine translation [38]
+085 Beyond the Leaderboard 2026,adjacent,tasks,question_answering,,4,A model may achieve a near-perfect score on a multiple-choice question-answering dataset
 085 Beyond the Leaderboard 2026,adjacent,tasks,summarization,,3,ROUGE (Recall-Oriented Understudy for Gisting Evaluation) for summarization [31]
 085 Beyond the Leaderboard 2026,adjacent,tasks,dialogue,,2,"Evaluating conversational agents requires assessing not just the quality of a single response but the coherence, consistency, and helpfulness of an entire dialogue."
 085 Beyond the Leaderboard 2026,adjacent,metrics,MMLU,benchmark_dataset,6,MMLU (Measuring Massive Multitask Language Understanding) set a new standard for difficulty
@@ -609,18 +609,18 @@ T"
 085 Beyond the Leaderboard 2026,adjacent,metrics,tokens per second,efficiency_cost,1,and tokens per second (the overall generation speed)
 085 Beyond the Leaderboard 2026,adjacent,metrics,latency,efficiency_cost,1,"efficiency (e.g., latency, cost)"
 085 Beyond the Leaderboard 2026,adjacent,metrics,cost,efficiency_cost,1,"efficiency (e.g., latency, cost)"
-085 Beyond the Leaderboard 2026,adjacent,model_families,gpt,,7,Models like GPT-2 and GPT-3 demonstrated a shocking degree of generalization
+085 Beyond the Leaderboard 2026,adjacent,model_families,gpt,,4,Models like GPT-2 and GPT-3 demonstrated a shocking degree of generalization
 085 Beyond the Leaderboard 2026,adjacent,model_families,bert,,2,"creating a single-number metric that galvanized the community and incentivized the development of models with transferable knowledge, most notably BERT [15]."
 085 Beyond the Leaderboard 2026,adjacent,methods_frameworks,AI Risk Management Framework,unclassified,1,"NIST are already playing a key role in developing frameworks, such as the AI Risk Management Frame- work"
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,question_answering,,40,open-domain QA (20/128; 15.6%)
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,code_generation,,23,notable depth in code and clinical domains.
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,reasoning,,21,gains in context integration and reasoning
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,summarization,,20,yielding more coherent multidocument summaries
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,image_captioning_vqa,,17,multimodal CLIP-based retrieval for image captioning
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,dialogue,,9,"persisting dialogue turns, sensor readings, search history or model-generated thoughts"
-088 Brown 2025 RAG SLR,rag_evaluation,tasks,fact_checking,,6,"an LLM (e.g., gpt-3.5-turbo) is embedded in a fact-checking pipeline"
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,question_answering,,28,open-domain QA (20/128; 15.6%)
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,code_generation,,18,notable depth in code and clinical domains.
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,reasoning,,15,gains in context integration and reasoning
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,summarization,,15,yielding more coherent multidocument summaries
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,image_captioning_vqa,,14,multimodal CLIP-based retrieval for image captioning
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,dialogue,,6,"persisting dialogue turns, sensor readings, search history or model-generated thoughts"
 088 Brown 2025 RAG SLR,rag_evaluation,tasks,data_to_text,,3,"Multimodal captioning systems encode images, retrieved captions, and their cross-caption relations"
 088 Brown 2025 RAG SLR,rag_evaluation,tasks,machine_translation,,3,METEOR (Metric for Evaluation of Translation with Explicit ORdering)
+088 Brown 2025 RAG SLR,rag_evaluation,tasks,fact_checking,,3,"an LLM (e.g., gpt-3.5-turbo) is embedded in a fact-checking pipeline"
 088 Brown 2025 RAG SLR,rag_evaluation,tasks,open_generation,,1,yielding significant gains on open-domain QA
 088 Brown 2025 RAG SLR,rag_evaluation,metrics,BLEU,lexical_overlap,8,"Such multiobjective schemes can yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
 088 Brown 2025 RAG SLR,rag_evaluation,metrics,accuracy,lexical_overlap,8,"Such multiobjective schemes can yield significant gains in task-specific metrics (BLEU, CIDEr, accuracy)"
@@ -709,14 +709,14 @@ T"
 088 Brown 2025 RAG SLR,rag_evaluation,metrics,MMMU,benchmark_dataset,1,Massive Multi-discipline Multimodal Understanding (MMMU) [361]
 088 Brown 2025 RAG SLR,rag_evaluation,metrics,POPE,benchmark_dataset,1,Polling-based Object Probing Evaluation (POPE)
 088 Brown 2025 RAG SLR,rag_evaluation,metrics,VerilogEval,llm_judge,1,Assess LLM Verilog functional correctness.
-088 Brown 2025 RAG SLR,rag_evaluation,model_families,gpt,,15,GPT-J (2021) and GPT-Neo variants served as open alternatives
-088 Brown 2025 RAG SLR,rag_evaluation,model_families,embedding_retriever,,3,"Models such as Sentence-BERT, MPNet, paraphrase-mpnet-base-v2 and Contriever"
-088 Brown 2025 RAG SLR,rag_evaluation,model_families,biomedical,,3,MedLLaMA-13B for biomedicine
+088 Brown 2025 RAG SLR,rag_evaluation,model_families,gpt,,9,GPT-J (2021) and GPT-Neo variants served as open alternatives
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,t5_bart,,3,CodeBERT/CodeT5 for source code
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,deepseek,,2,LLM-generated suggestions from deepseek-ai/DeepSeek-R1-Distill-Llama-70B
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,llama,,2,LLM-generated suggestions from deepseek-ai/DeepSeek-R1-Distill-Llama-70B
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,unspecified,,2,preference-aligned models to reorder initial top k results
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,bert,,2,dual encoder BERT variants
+088 Brown 2025 RAG SLR,rag_evaluation,model_families,biomedical,,2,MedLLaMA-13B for biomedicine
+088 Brown 2025 RAG SLR,rag_evaluation,model_families,embedding_retriever,,1,"Models such as Sentence-BERT, MPNet, paraphrase-mpnet-base-v2 and Contriever"
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,claude,,1,Claude-3-Opus and Claude-3.5-Sonnet (2024) interleave retrieved context
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,gemini_gemma,,1,the Gemini/Gemma chat series (2023–24) explore retrieval adapters
 088 Brown 2025 RAG SLR,rag_evaluation,model_families,mistral,,1,"Mistral-7B (2023) and its Instruct, quantised, and Mixtral-8 × 7B ensemble"
@@ -763,7 +763,7 @@ T"
 104 Agwan 2026 chatbot evaluation,adjacent,methods_frameworks,Ragas,llm_judge,2,Ragas: A toolkit for retrieval-augmented system evalua- tion
 104 Agwan 2026 chatbot evaluation,adjacent,methods_frameworks,Promptfoo,llm_judge,2,Promptfoo: A flexible CLI tool for large-scale prompt experiments
 104 Agwan 2026 chatbot evaluation,adjacent,methods_frameworks,LM Evaluation Harness,benchmark_dataset,2,LM Evaluation Harness: A standardized suite support- ing numerous tasks
-116 Debnath 2026 prompt and context engineering,adjacent,tasks,reasoning,,53,"advanced strategies including Chain-of-Thought (CoT), Retrieval-Augmented Generation (RAG), and multi-step reasoning architectures"
+116 Debnath 2026 prompt and context engineering,adjacent,tasks,reasoning,,34,"advanced strategies including Chain-of-Thought (CoT), Retrieval-Augmented Generation (RAG), and multi-step reasoning architectures"
 116 Debnath 2026 prompt and context engineering,adjacent,tasks,question_answering,,15,Question Answering: Answer factual questions based on provided samples.
 116 Debnath 2026 prompt and context engineering,adjacent,tasks,machine_translation,,6,Machine Translation: Translate these English sentences into Spanish.
 116 Debnath 2026 prompt and context engineering,adjacent,tasks,code_generation,,5,Code Generation: Complete the missing function given these input–out put pairs.
@@ -793,7 +793,7 @@ T"
 116 Debnath 2026 prompt and context engineering,adjacent,metrics,effectiveness,task_success,1,effectiveness across different domains
 116 Debnath 2026 prompt and context engineering,adjacent,metrics,ease of implementation,efficiency_cost,1,ease of implementation
 116 Debnath 2026 prompt and context engineering,adjacent,model_families,gpt,,3,"Models like GPT, PaLM, and LLaMA have demonstrated remarkable capabili ties"
-116 Debnath 2026 prompt and context engineering,adjacent,model_families,bert,,2,"using pre-trained language models, such as BERT or T5"
 116 Debnath 2026 prompt and context engineering,adjacent,model_families,llama,,1,"Models like GPT, PaLM, and LLaMA have demonstrated remarkable capabili ties"
+116 Debnath 2026 prompt and context engineering,adjacent,model_families,bert,,1,"using pre-trained language models, such as BERT or T5"
 116 Debnath 2026 prompt and context engineering,adjacent,model_families,t5_bart,,1,"using pre-trained language models, such as BERT or T5"
 116 Debnath 2026 prompt and context engineering,adjacent,methods_frameworks,BM25,unclassified,1,traditional sparse retrieval methods like BM25

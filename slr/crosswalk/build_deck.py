@@ -41,7 +41,7 @@ pre += r"""
 \titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
 \setbeameroption{hide notes}
 \setbeamertemplate{frametitle continuation}{}
-\newcommand{\heat}[1]{\ifnum#1=0\relax\else\cellcolor{barhi!\the\numexpr 12+7*\ifnum#1>10 10\else#1\fi\relax}#1\fi}
+\newcommand{\heat}[1]{\ifnum#1=0\relax\else\cellcolor{barhi!\the\numexpr 10+#1*7/10\relax}#1\fi}
 \begin{document}
 """
 
@@ -103,6 +103,9 @@ Artigos: Knollmeyer 2024 e Bestetti 2026 (das 19) e Tonmoy 2024 (fora das 19, us
 \\medskip Regra adicionada depois: frameworks e m\\'etodos saem das m\\'etricas. Ela nasceu dos 5 erros, ent\\~ao o acerto nos 3 artigos n\\~ao estima a precis\\~ao nos outros 17 das 19.
 \\end{{columns}}""")
 
+def n_read(v):
+    m = re.match(r">?\d+", v)
+    return m.group(0).replace(">", "$>$") if m else "n/i"
 def n_cell(r):
     n = r["n_included"]
     if not n: return "n/i"
@@ -110,23 +113,24 @@ def n_cell(r):
 rows = ""
 for r in GR:
     gid = r["rsl"][:3]
-    rows += f"{gid} {SHORT[gid]} & {CLS[r['class']]} & {DES.get(r['design'], r['design'])} & {n_cell(r)} & {esc(PROF[gid]['n_included'].replace('_', ' '))} \\\\\n"
-frame("As 19 RSLs do grupo", f"""\\tiny\\setlength{{\\tabcolsep}}{{3pt}}\\renewcommand{{\\arraystretch}}{{0.95}}
-\\begin{{tabular}}{{@{{}}llllL{{2.3cm}}@{{}}}}\\toprule RSL & classe & design (extra\\'ido) & n extra\\'ido & n lido no abstract \\\\ \\midrule
+    rows += f"{gid} {SHORT[gid]} & {CLS[r['class']]} & {DES.get(r['design'], r['design'])} & {n_read(PROF[gid]['n_included'])} \\\\\n"
+frame("As 19 RSLs do grupo", f"""\\footnotesize\\setlength{{\\tabcolsep}}{{4pt}}\\renewcommand{{\\arraystretch}}{{0.95}}
+\\begin{{tabular}}{{@{{}}llll@{{}}}}\\toprule RSL & classe & design & n \\\\ \\midrule
 {rows}\\bottomrule\\end{{tabular}}
 
-\\vspace{{2pt}}* n n\\~ao confirmado no abstract (unidade pode ser t\\'ecnica ou registro). n/i: n\\~ao informado ou n\\~ao extra\\'ido.""")
+\\vspace{{2pt}}\\scriptsize n = estudos que a RSL inclui na s\\'intese final, lido no abstract. n/i: n\\~ao informado.""")
 
-NOTE = "\n\n\\vspace{3pt}{\\tiny N\\'umero = blocos de texto que sustentam o valor (m\\'aximo de cor em 10)}"
+COVNOTE = "\n\n\\vspace{3pt}{\\scriptsize \\textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\\c{c}\\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\\'arios trechos. \\%: RSLs dividido por 19. A presen\\c{c}a indica que a RSL menciona o valor, n\\~ao que o avalia.}"
+NOTE = "\n\n\\vspace{2pt}{\\tiny Linha: uma RSL. Coluna: um valor. \\textbf{N\\'umero}: porcentagem dos blocos de texto da RSL (8000 caracteres cada) em que a Gemma extraiu o valor. Mede em que parte do texto o tema aparece, n\\~ao se a RSL o avalia. Vazio: n\\~ao encontrado. As RSLs t\\^em de 4 a 41 blocos. Cor proporcional \\`a porcentagem.}"
 def matrix(prefix, vals, title):
     hdr = "".join(f"& \\rotatebox{{90}}{{\\tiny {esc(v)}}}" for v in vals)
-    body = "".join(f"{label(r)} & " + " & ".join(f"\\heat{{{int(MX[r['rsl']][prefix + ':' + v])}}}" for v in vals) + " \\\\\n" for r in GR)
+    body = "".join(f"{label(r)} & " + " & ".join(f"\\heat{{{round(100 * int(MX[r['rsl']][prefix + ':' + v]) / int(r['blocks']))}}}" for v in vals) + " \\\\\n" for r in GR)
     frame(title, f"\\tiny\\setlength{{\\tabcolsep}}{{2pt}}\\renewcommand{{\\arraystretch}}{{0.95}}\n\\begin{{tabular}}{{@{{}}l{'c'*len(vals)}@{{}}}}\\toprule RSL {hdr} \\\\ \\midrule\n{body}\\bottomrule\\end{{tabular}}\n{NOTE}")
 
 top = cover("task", tasks)
 frame("Tarefas: cobertura nas 19", f"""\\scriptsize{cover_table('task', tasks, 'tarefa')}
 
-\\vspace{{4pt}}\\small {esc(top[0][0])} ({top[0][1]} de {NG}) e {esc(top[1][0])} ({top[1][1]}) lideram. {esc(top[-1][0])} \\'e a menos frequente ({top[-1][1]}).""")
+\\vspace{{4pt}}\\small {esc(top[0][0])} ({top[0][1]} de {NG}) e {esc(top[1][0])} ({top[1][1]}) lideram. {esc(top[-1][0])} \\'e a menos frequente ({top[-1][1]}).{COVNOTE}""")
 matrix("task", tasks, "Tarefas por RSL")
 
 GDEF = {"factuality": "FactScore, TruthfulQA, FEVER, HaluEval", "faithfulness": "NLI, FactCC, SummaC, QAFactEval, cita\\c{c}\\~ao",
@@ -142,7 +146,7 @@ frame("Grupos de m\\'etrica: como a regra classifica", f"\\tiny\\setlength{{\\ta
 
 frame("M\\'etricas: cobertura por grupo", f"""\\tiny\\setlength{{\\tabcolsep}}{{3pt}}\\renewcommand{{\\arraystretch}}{{0.93}}{cover_table('metric', groups, 'grupo')}
 
-\\vspace{{3pt}}\\scriptsize O grupo \\texttt{{unclassified}} reune os nomes que nenhuma regra reconheceu.""")
+\\vspace{{3pt}}\\scriptsize O grupo \\texttt{{unclassified}} reune os nomes que nenhuma regra reconheceu.{COVNOTE}""")
 matrix("metric", groups, "Grupos de m\\'etrica por RSL")
 
 mm = [r for r in L if r["field"] == "metrics"]
@@ -164,7 +168,7 @@ frame(f"Sem classe: {nun} nomes de {ntot}", f"\\scriptsize Os mais frequentes: {
 FAMT = cover_table("model", fams, "fam\\'ilia")
 frame("Fam\\'ilias de modelos: cobertura", f"""\\scriptsize{FAMT}
 
-\\vspace{{4pt}}\\small A fam\\'ilia sai de regex sobre o nome; se o nome \\'e gen\\'erico (``other''), a regex roda sobre a cita\\c{{c}}\\~ao (ChatGPT, T5, PaLM). \\texttt{{unspecified}}: nenhum modelo identificado. Menc\\~ao de fundo conta como uso, o que infla GPT e BERT.""")
+\\vspace{{4pt}}\\small A fam\\'ilia sai de regex sobre o nome; se o nome \\'e gen\\'erico (``other''), a regex roda sobre a cita\\c{{c}}\\~ao (ChatGPT, T5, PaLM). \\texttt{{unspecified}}: nenhum modelo identificado. Menc\\~ao de fundo conta como uso, o que infla GPT e BERT.{COVNOTE}""")
 matrix("model", fams, "Fam\\'ilias de modelos por RSL")
 
 def share(prefix, vals, thr):

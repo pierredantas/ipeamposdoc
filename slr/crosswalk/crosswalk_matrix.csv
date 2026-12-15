@@ -1,20 +1,20 @@
 rsl,class,task:code_generation,task:data_to_text,task:dialogue,task:fact_checking,task:image_captioning_vqa,task:machine_translation,task:open_generation,task:question_answering,task:reasoning,task:summarization,metric:benchmark_dataset,metric:discrimination_auc,metric:efficiency_cost,metric:factuality,metric:faithfulness,metric:hallucination_rate,metric:human_evaluation,metric:informativeness_specificity,metric:lexical_overlap,metric:llm_judge,metric:quality_fluency,metric:retrieval,metric:safety_robustness,metric:task_success,metric:uncertainty_abstention,metric:unclassified,model:bert,model:biomedical,model:claude,model:deepseek,model:embedding_retriever,model:gemini_gemma,model:gpt,model:llama,model:mistral,model:open_other,model:palm_lamda_bard,model:qwen,model:t5_bart,model:unspecified,model:vision_language
-018 Bestetti 2026 detection SLR,hallucination_core,0,0,2,1,0,2,1,1,0,3,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2,0,2,0,2,0,0,1,1,1,1,0,0,0,0,0,0
-122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,0,0,0,0,0,0,0,4,2,0,0,0,0,1,4,0,0,1,8,0,0,4,0,0,0,0,1,0,0,0,0,0,5,0,0,0,0,0,0,0,0
-003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,8,0,2,1,2,1,2,7,1,3,5,1,0,0,2,1,0,1,4,0,1,0,0,2,0,1,1,0,0,0,0,0,5,0,1,0,0,0,0,0,0
-011 Lamba 2026 lifecycle survey,hallucination_core,0,0,1,1,0,2,0,2,6,2,0,0,0,1,3,1,1,0,2,0,4,0,1,0,3,4,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0
-019 Basu 2026 healthcare mitigation,hallucination_core,0,1,0,0,0,0,0,2,3,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,2,0,0,0,0,0,0,0,0
-025 Abdullahi 2026 rise of hallucination,hallucination_core,5,3,12,1,1,9,2,15,15,10,17,1,0,6,5,0,0,1,10,2,4,0,0,0,0,16,1,0,0,0,0,1,18,3,0,0,0,0,0,0,1
-037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,8,0,12,1,0,6,1,11,21,12,21,2,2,6,5,0,1,0,9,1,5,0,2,0,16,9,0,0,0,0,0,0,11,3,2,1,4,0,3,0,0
-041 Wagner 2025 KG mitigation,hallucination_core,0,0,0,0,0,0,0,3,1,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
-057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,0,5,0,3,3,0,0,13,4,2,1,0,0,2,6,0,5,0,2,2,2,5,4,1,0,8,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-059 Nithin 2026 detection and trust,hallucination_core,0,0,1,0,1,0,0,3,1,3,0,2,0,2,0,1,1,0,6,0,0,0,0,0,1,2,2,1,0,0,0,0,2,0,0,0,0,0,0,0,0
-062 IEEE Access 2026 adversarial prompt survey,adjacent,0,0,1,2,0,1,0,2,6,4,3,0,0,3,0,1,0,0,3,0,4,0,7,0,3,5,1,0,1,1,0,1,5,3,1,1,2,0,3,0,0
-065 Chang 2026 robustness testing in medicine,adjacent,0,0,1,0,0,0,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,0,0,0,1,0,0,0,1,8,0,14,0,0,3,1,0,1,0,0,0,2,0,0,0,2,2,0,0,2,1,0,1,4,0,0,0,0,0,0,0,0
-074 Kumar 2025 robustness survey,adjacent,5,0,1,3,1,0,1,2,8,3,12,3,2,5,0,5,0,0,7,0,5,0,3,0,6,6,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,0,0,1,0,0,0,0,2,1,2,0,0,0,0,1,0,1,0,5,0,0,0,0,0,0,0,1,3,0,0,0,0,5,4,0,0,4,0,0,0,0
-085 Beyond the Leaderboard 2026,adjacent,6,0,2,0,0,5,0,5,8,3,31,0,5,0,0,0,2,0,6,1,0,0,7,0,1,4,2,0,0,0,0,0,7,0,0,0,0,0,0,0,0
-088 Brown 2025 RAG SLR,rag_evaluation,23,3,9,6,17,3,1,40,21,20,8,0,8,3,4,1,2,0,20,2,7,16,3,3,1,9,2,3,1,2,3,1,15,2,1,1,0,1,3,2,1
-104 Agwan 2026 chatbot evaluation,adjacent,0,0,5,1,0,2,0,0,5,2,8,0,0,3,0,0,0,0,5,3,1,0,4,0,0,2,0,0,2,0,0,0,2,0,0,0,0,0,0,0,0
-116 Debnath 2026 prompt and context engineering,adjacent,5,0,1,3,1,6,2,15,53,5,7,0,1,1,0,0,0,0,1,0,1,0,1,1,3,4,2,0,0,0,0,0,3,1,0,0,0,0,1,0,0
+018 Bestetti 2026 detection SLR,hallucination_core,0,0,2,1,0,2,1,1,0,3,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,0,1,1,1,1,0,0,0,0,0,0
+122 Knollmeyer 2024 RAG benchmarking,rag_evaluation,0,0,0,0,0,0,0,4,2,0,0,0,0,3,4,0,0,3,3,0,0,5,0,0,0,0,1,0,0,0,0,0,3,0,0,0,0,0,0,0,0
+003 IEEE Access 2025 SLR hallucinations in LLMs,hallucination_core,8,0,2,1,2,1,2,7,1,3,3,1,0,0,1,1,0,1,2,0,1,0,0,1,0,1,1,0,0,0,0,0,4,0,1,0,0,0,0,0,0
+011 Lamba 2026 lifecycle survey,hallucination_core,0,0,1,1,0,2,0,2,6,2,0,0,0,1,2,1,1,0,2,0,3,0,1,0,3,3,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+019 Basu 2026 healthcare mitigation,hallucination_core,0,1,0,0,0,0,0,2,3,1,8,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+025 Abdullahi 2026 rise of hallucination,hallucination_core,5,3,10,1,1,9,2,14,13,10,7,2,0,5,4,0,0,1,4,2,4,0,0,0,0,9,1,0,0,0,0,1,8,3,0,0,0,0,0,0,1
+037 Kazlaris 2025 taxonomic survey mitigation,hallucination_core,8,0,12,1,0,6,1,11,16,12,8,2,2,9,4,0,1,0,9,1,4,0,2,0,7,8,0,0,0,0,0,0,7,3,2,1,4,0,3,0,0
+041 Wagner 2025 KG mitigation,hallucination_core,0,0,0,0,0,0,0,3,1,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+057 Zhao 2026 RAG and GraphRAG evaluation in health,rag_evaluation,0,2,0,3,2,0,0,6,4,2,1,0,0,2,7,0,7,0,1,4,2,2,6,1,0,5,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+059 Nithin 2026 detection and trust,hallucination_core,0,0,1,0,1,0,0,3,1,3,0,2,0,2,0,1,1,0,2,0,0,0,0,0,1,3,2,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+062 IEEE Access 2026 adversarial prompt survey,adjacent,0,0,1,2,0,1,0,2,5,4,4,0,0,6,0,1,0,0,4,0,3,0,6,0,1,5,1,0,1,1,0,1,4,2,1,1,2,0,2,0,0
+065 Chang 2026 robustness testing in medicine,adjacent,0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+071 Arevalo-Royo 2026 reasoning anomalies,hallucination_core,0,0,0,1,0,0,0,1,7,0,7,0,0,2,1,0,1,0,0,0,2,0,0,0,2,3,0,0,2,1,0,1,3,0,0,0,0,0,0,0,0
+074 Kumar 2025 robustness survey,adjacent,5,0,1,3,1,0,1,2,8,3,4,3,2,3,0,2,0,0,6,0,5,0,3,0,6,6,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+083 Ishadya 2025 bias and hallucination healthcare,hallucination_core,0,0,1,0,0,0,0,2,1,2,0,0,0,0,1,0,1,0,2,0,0,0,0,0,0,0,1,2,0,0,0,0,3,2,0,0,3,0,0,0,0
+085 Beyond the Leaderboard 2026,adjacent,6,0,2,0,0,4,0,4,8,3,10,0,3,0,0,0,4,0,4,1,0,0,2,0,1,4,2,0,0,0,0,0,4,0,0,0,0,0,0,0,0
+088 Brown 2025 RAG SLR,rag_evaluation,18,3,6,3,14,3,1,28,15,15,8,0,8,2,3,2,1,0,19,2,7,10,2,2,1,6,2,2,1,2,1,1,9,2,1,1,0,1,3,2,1
+104 Agwan 2026 chatbot evaluation,adjacent,0,0,5,1,0,2,0,0,5,2,4,0,0,4,0,0,0,0,3,2,1,0,4,0,0,1,0,0,2,0,0,0,2,0,0,0,0,0,0,0,0
+116 Debnath 2026 prompt and context engineering,adjacent,5,0,1,3,1,6,2,15,34,5,9,0,1,1,0,0,0,0,3,0,2,0,1,1,4,4,1,0,0,0,0,0,3,1,0,0,0,0,1,0,0
