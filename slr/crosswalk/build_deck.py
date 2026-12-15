@@ -237,8 +237,18 @@ frames.append("\\appendix\n")
 
 # --- formal definitions (appendix) ---
 SK = r"\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}" + "\n"
+from examples import EXAMPLES
+def tex_example(t):
+    t = re.sub(r'"([^"]*)"', "``\\1''", t)
+    for a, b in [("\\", "/"), ("&", "\\&"), ("%", "\\%"), ("#", "\\#"), ("{", "\\{"), ("}", "\\}")]: t = t.replace(a, b)
+    t = re.sub(r"\b([A-Za-z])_(\w+)", r"$\1_{\2}$", t)
+    t = t.replace("^(1/3)", "$^{1/3}$")
+    for a, b in [("×", "$\\times$"), ("−", "$-$"), ("≈", "$\\approx$"), ("→", "$\\to$"), ("κ", "$\\kappa$"), ("Δ", "$\\Delta$"), (" > ", " $>$ ")]: t = t.replace(a, b)
+    return t
 def item(name, text, *formulas):
-    return f"\\textbf{{{name}.}} {text}\n" + "".join(f"\\[{f}\\]\n" for f in formulas) + "\n"
+    key = re.search(r"\(([^()]+)\)$", name.replace("\\", "\\")).group(1)
+    ex = f"\\textit{{Exemplo.}} {tex_example(EXAMPLES[key])}\n" if key in EXAMPLES else ""
+    return f"\\textbf{{{name}.}} {text}\n" + "".join(f"\\[{f}\\]\n" for f in formulas) + ex + "\n"
 
 FORMAL = [
 ("Defini\\c{c}\\~oes formais: m\\'etricas (1/7)", SK + r"""\begin{block}{Nota\c{c}\~ao}\scriptsize
@@ -289,6 +299,7 @@ $N$ exemplos; $x$ entrada; $\hat y$ sa\'ida do modelo; $y$ refer\^encia; $d$ tex
 
 ("Defini\\c{c}\\~oes formais: tarefas (1/2)", r"""\footnotesize Cada tarefa \'e uma fun\c{c}\~ao $f$ que leva uma entrada a uma sa\'ida.
 \medskip
+
 """ + item("Perguntas e respostas (Question answering)", r"$f:(q,D)\mapsto a$, com $q$ a pergunta, $D$ um contexto opcional (documento ou base de conhecimento) e $a$ a resposta em linguagem natural.")
  + item("Racioc\\'inio (Reasoning)", r"$f:x\mapsto(r_1,\dots,r_k,a)$, com $r_1,\dots,r_k$ etapas intermedi\'arias de infer\^encia e $a$ a resposta final; a sa\'ida \'e correta quando $a=y$.")
  + item("Sumariza\\c{c}\\~ao (Summarization)", r"$f:d\mapsto s$, com $s$ preservando a informa\c{c}\~ao principal de $d$ e $|s|<|d|$.")
@@ -303,7 +314,13 @@ $N$ exemplos; $x$ entrada; $\hat y$ sa\'ida do modelo; $y$ refer\^encia; $d$ tex
  + item("Dados para texto (Data-to-text)", r"$f:S\mapsto t$, com $S$ dados estruturados (tabela ou grafo) e $t$ um texto que expressa o conte\'udo de $S$ sem acrescentar fatos.")),
 ]
 
-for _t, _b in FORMAL:
+_chunks = []
+for _t, _b in FORMAL[4:7]:
+    _chunks += [c for c in re.split(r"(?=\\textbf\{)", _b[len(SK):]) if c.strip()]
+assert len(_chunks) == 8, len(_chunks)
+_regrouped = [(f"Defini\\c{{c}}\\~oes formais: m\\'etricas ({5 + i}/8)", SK + "".join(_chunks[2 * i:2 * i + 2])) for i in range(4)]
+_all = [(t.replace("/7)", "/8)"), b) for t, b in FORMAL[:4]] + _regrouped + FORMAL[7:]
+for _t, _b in _all:
     frame(_t, _b, "[t]")
 frame("Como ler o ap\\^endice", r"""\scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo.
 \vspace{3pt}
