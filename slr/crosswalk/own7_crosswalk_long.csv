@@ -1,0 +1,208 @@
+rsl,class,field,value,group,chunks,quote
+Alansari and Luqman 2025,own7,tasks,question_answering,,7,"downstream tasks, such as question answering (QA),"
+Alansari and Luqman 2025,own7,tasks,summarization,,7,Abstractive text summarization is more within the response.
+Alansari and Luqman 2025,own7,tasks,dialogue,,5,Dialogue ✓ ✓ ✓
+Alansari and Luqman 2025,own7,tasks,reasoning,,4,degraded reasoning or factual inaccuracies
+Alansari and Luqman 2025,own7,tasks,data_to_text,,2,Data to Text is a task that entails utilizing structured data
+Alansari and Luqman 2025,own7,tasks,machine_translation,,2,Machine translation ✓
+Alansari and Luqman 2025,own7,tasks,open_generation,,1,useful in open-ended
+Alansari and Luqman 2025,own7,tasks,code_generation,,1,llm-powered code generation
+Alansari and Luqman 2025,own7,metrics,BERTScore,lexical_overlap,2,including BERTScore similarity
+Alansari and Luqman 2025,own7,metrics,F1-score,lexical_overlap,1,an F1-score of 83.05%
+Alansari and Luqman 2025,own7,metrics,Spearman correlation,unclassified,1,increasing the Spearman correlation by 19.78%
+Alansari and Luqman 2025,own7,metrics,MTop-DivG,unclassified,1,topological divergence score (MTop-DivG)
+Alansari and Luqman 2025,own7,metrics,self-consistency,quality_fluency,1,self-consistency-based shared embedding space
+Alansari and Luqman 2025,own7,metrics,HaluCheck,benchmark_dataset,1,HaluCheck [133] provided explainability
+Alansari and Luqman 2025,own7,metrics,SelfHaluMap,unclassified,1,they further propose SelfHaluMap
+Alansari and Luqman 2025,own7,metrics,AUROC,discrimination_auc,1,Results are reported in AUROC metric
+Alansari and Luqman 2025,own7,metrics,accuracy,lexical_overlap,1,ensuring factual accuracy
+Alansari and Luqman 2025,own7,metrics,factual consistency,factuality,1,Rectifying factual consistency and hallucination in llms
+Alansari and Luqman 2025,own7,metrics,G-eval,llm_judge,1,G-eval: Nlg evaluation using gpt-4 with better human alignment
+Alansari and Luqman 2025,own7,model_families,gpt,,12,such as ChatGPT [1]
+Alansari and Luqman 2025,own7,model_families,t5_bart,,2,As GPT [6] and T5 [23]
+Alansari and Luqman 2025,own7,model_families,bert,,2,including BERTScore similarity
+Alansari and Luqman 2025,own7,model_families,palm_lamda_bard,,1,and Bard [3]
+Alansari and Luqman 2025,own7,model_families,open_other,,1,LLMs such as BLOOM 7B
+Alansari and Luqman 2025,own7,model_families,llama,,1,Continual pre-training Llama-2-7B
+Alansari and Luqman 2025,own7,model_families,claude,,1,Claude (version 3)
+Alansari and Luqman 2025,own7,methods_frameworks,conformal prediction,uncertainty_abstention,1,combines RAG with conformal prediction
+Alansari and Luqman 2025,own7,methods_frameworks,ChatGPT,unclassified,1,The proposed method was evaluated using ChatGPT
+Alansari and Luqman 2025,own7,methods_frameworks,LLM-as-a-judge,llm_judge,1,LLM-as-a-judge will remain a critical area of study
+Huang 2025,own7,tasks,reasoning,,8,"achieving unprecedented progress in language understanding [116, 124], generation [373, 393] and reasoning [57, 151, 250, 326, 354]."
+Huang 2025,own7,tasks,question_answering,,5,the LLM erroneously deviated from the user’s instruction and performed a question-answering task instead
+Huang 2025,own7,tasks,summarization,,5,Summarize the retrieval document above
+Huang 2025,own7,tasks,data_to_text,,4,evaluating long-form text generation
+Huang 2025,own7,tasks,machine_translation,,3,The user’s actual intention is translation
+Huang 2025,own7,tasks,dialogue,,2,The emergence of LLMs marks a significant shift from traditional task-specific toolkits to AI assistants that have a heightened focus on open-domain interactions.
+Huang 2025,own7,tasks,fact_checking,,2,LLMs have been explored as factual knowledge sources for fact-checking.
+Huang 2025,own7,tasks,open_generation,,1,can introduce non-factual content into open-ended text generation
+Huang 2025,own7,tasks,image_captioning_vqa,,1,current LVLMs are prone to generate inconsistent responses with respect to the associated image
+Huang 2025,own7,metrics,entropy,uncertainty_abstention,2,token probability or entropy.
+Huang 2025,own7,metrics,FACTSCORE,factuality,1,"developed FACTSCORE, a fine-grained factual metric tailored for evaluating long-form text generation"
+Huang 2025,own7,metrics,token probability,uncertainty_abstention,1,manifested through metrics like token probability or entropy.
+Huang 2025,own7,metrics,LMvLM,benchmark_dataset,1,introduced the LMvLM approach.
+Huang 2025,own7,metrics,n-gram,lexical_overlap,1,measured based on n-gram
+Huang 2025,own7,metrics,NLI Model,faithfulness,1,NLI Model Entailment
+Huang 2025,own7,metrics,BLEU,lexical_overlap,1,"Traditional n-gram-based metrics, such as BLEU [239]"
+Huang 2025,own7,metrics,log-probability,uncertainty_abstention,1,characterized by entropy and log-probability.
+Huang 2025,own7,metrics,HaluEval 2.0,factuality,1,"upgraded hallucination evaluation benchmark, HaluEval 2.0"
+Huang 2025,own7,metrics,HaluEval,factuality,1,HaluEval [169] combines automated generation with human annotation
+Huang 2025,own7,metrics,perplexity,quality_fluency,1,compute self-information and perplexity for prompt compression
+Huang 2025,own7,metrics,AGREE,quality_fluency,1,Ye et al. [348] introduced AGREE
+Huang 2025,own7,metrics,pointwise mutual information (PMI),uncertainty_abstention,1,modifies the model’s original output probability distribution into the pointwise mutual information (PMI) formulation
+Huang 2025,own7,metrics,probability of a correct response,uncertainty_abstention,1,evaluating the probability of a correct response in a multiple-choice setting
+Huang 2025,own7,metrics,uncertainty,uncertainty_abstention,1,quantifying the model’s output uncertainty
+Huang 2025,own7,model_families,llama,,2,"exemplified by LLaMA [299, 300]"
+Huang 2025,own7,model_families,gpt,,2,"paradigm established by GPT [29, 251, 252]"
+Huang 2025,own7,model_families,gemini_gemma,,1,"Gemini [7, 259]"
+Huang 2025,own7,model_families,unspecified,,1,Li et al. [180] introduced BATGPT
+Huang 2025,own7,model_families,bert,,1,"encoder-based architecture (e.g. BERT [73], RoBERTa [191])"
+Huang 2025,own7,model_families,t5_bart,,1,"generative QA reader models (e.g., T5) tend to trust parametric memory"
+Huang 2025,own7,methods_frameworks,Chain-of-Verification (CoVe),unclassified,1,introduced the Chain-of-Verification (CoVe)
+Huang 2025,own7,methods_frameworks,RAPTOR,unclassified,1,"Sarthi et al. [267] proposed RAPTOR, an indexing and retrieval system."
+Huang 2025,own7,methods_frameworks,REPLUG,unclassified,1,"For example, REPLUG [277] utilizes language modeling scores of the answers as a proxy signal"
+Huang 2025,own7,methods_frameworks,text-embedding-ada-002,unclassified,1,"high-performing yet inaccessible embedding models, such as OpenAI’s text-embedding-ada-002."
+Ji 2023,own7,tasks,question_answering,,10,generative question answering (GQA)
+Ji 2023,own7,tasks,dialogue,,9,proposed for knowledge-grounded dialogue tasks
+Ji 2023,own7,tasks,data_to_text,,7,reflects the accuracy of the table-to-text task.
+Ji 2023,own7,tasks,machine_translation,,6,measuring sentence adequacy in machine translation
+Ji 2023,own7,tasks,summarization,,6,"evaluate hallucinations in many tasks, such as summarization"
+Ji 2023,own7,tasks,image_captioning_vqa,,5,"can also be applied to other tasks, such as image captioning."
+Ji 2023,own7,tasks,reasoning,,4,Reasoning. Misunderstanding facts in the source
+Ji 2023,own7,tasks,fact_checking,,3,Fact-checking consists of the knowledge evidence selection and claim verification sub-tasks
+Ji 2023,own7,tasks,open_generation,,2,LLMs are usually open-ended general-purpose systems
+Ji 2023,own7,metrics,ROUGE,lexical_overlap,4,"traditional metrics leverage the target text as the ground-truth reference (e.g., ROUGE, BLEU, etc.)"
+Ji 2023,own7,metrics,BLEU,lexical_overlap,3,"traditional metrics leverage the target text as the ground-truth reference (e.g., ROUGE, BLEU, etc.)"
+Ji 2023,own7,metrics,PARENT,faithfulness,3,propose PARENT (Precision And Recall of Entailed n-grams from the Table)
+Ji 2023,own7,metrics,PARENT-T,faithfulness,2,"propose PARENT-T, which simplifies PARENT by only using table content as the reference."
+Ji 2023,own7,metrics,Knowledge F1,lexical_overlap,2,"Similarly, Knowledge F1 [233] – a variant of unigram F1"
+Ji 2023,own7,metrics,NLI,faithfulness,2,many works leverage the NLI dataset to tackle hallucinations.
+Ji 2023,own7,metrics,faithfulness,faithfulness,2,"faithfulness [25, 32, 72, 177, 198, 214, 214, 239, 251, 286, 325]"
+Ji 2023,own7,metrics,factual consistency,factuality,2,"factual consistency [22, 23, 34, 226, 230, 285]"
+Ji 2023,own7,metrics,slot error rate,unclassified,2,Li et al. [152] use the slot error rate
+Ji 2023,own7,metrics,zero-shot short answer recall,lexical_overlap,2,via zero-shot short answer recall on extractive QA datasets.
+Ji 2023,own7,metrics,BERTScore,lexical_overlap,2,BERTScore [314] measures the similarity
+Ji 2023,own7,metrics,CHAIR,hallucination_rate,2,Rohrbach et al. [222] propose the CHAIR (Caption Hallucination Assessment with Image Relevance) metric
+Ji 2023,own7,metrics,Area Under the ROC Curve (ROC AUC),discrimination_auc,1,Area Under the ROC Curve (ROC AUC)
+Ji 2023,own7,metrics,ROC AUC,discrimination_auc,1,reports their Area Under the ROC Curve (ROC AUC)
+Ji 2023,own7,metrics,BVSS,unclassified,1,proposed a bag-of-vectors sentence similarity (BVSS) metric
+Ji 2023,own7,metrics,factuality,factuality,1,factuality 4 [50]
+Ji 2023,own7,metrics,hallucination,hallucination_rate,1,"hallucination [60, 102, 162, 226, 233]"
+Ji 2023,own7,metrics,fact contradicting,faithfulness,1,fact contradicting [192]
+Ji 2023,own7,metrics,Correctness,factuality,1,"Correctness [10, 15, 142, 269]"
+Ji 2023,own7,metrics,Accuracy,lexical_overlap,1,"Accuracy [141, 297]"
+Ji 2023,own7,metrics,cloze score,quality_fluency,1,use a combination of ROUGE and the multiple-choice cloze score
+Ji 2023,own7,metrics,NLI model,faithfulness,1,attain persona consistency sub-reward via an NLI model
+Ji 2023,own7,metrics,Wikipedia,unclassified,1,Most of the literature leverages Wikipedia as the knowledge source
+Ji 2023,own7,metrics,FEQA,faithfulness,1,QA-based metrics such as FEQA [54]
+Ji 2023,own7,metrics,FactCC,faithfulness,1,Kryscinski et al. [126] propose a weakly supervised model named FactCC
+Ji 2023,own7,metrics,quantity hallucination score,benchmark_dataset,1,According to the quantity hallucination score
+Ji 2023,own7,metrics,QMSum,benchmark_dataset,1,74% of samples in the QMSum dataset consist of inconsistent facts.
+Ji 2023,own7,metrics,PersonaChat,benchmark_dataset,1,"The PersonaChat datasets [47, 312] have accelerated research into persona consistency"
+Ji 2023,own7,metrics,human evaluation,human_evaluation,1,chatbots are usually evaluated by humans on factual consistency or factual correctness
+Ji 2023,own7,metrics,Rare F1 (RF1),lexical_overlap,1,Shuster et al. [233] further propose Rare F1 (RF1)
+Ji 2023,own7,metrics,natural language inference (NLI),faithfulness,1,"using natural language inference (NLI) [58, 278]"
+Ji 2023,own7,metrics,BEGIN benchmark,benchmark_dataset,1,Dziri et al. [61] propose the BEGIN benchmark
+Ji 2023,own7,metrics,Conv-FEVER,factuality,1,The Conv-FEVER corpus [226] is a factual consistency detection dataset
+Ji 2023,own7,metrics,tree accuracy,lexical_overlap,1,Balakrishnan et al. [10] introduce a novel metric called the tree accuracy
+Ji 2023,own7,metrics,F1,lexical_overlap,1,automatic evaluation metrics such as ROUGE score and F1
+Ji 2023,own7,metrics,semantic overlap,unclassified,1,Metrics such as semantic overlap [229]
+Ji 2023,own7,metrics,factual correctness,factuality,1,factual correctness can also be considered as a way to measure hallucination in GQA.
+Ji 2023,own7,metrics,factual accuracy score,factuality,1,define and measure the factual accuracy score
+Ji 2023,own7,metrics,table record coverage,informativeness_specificity,1,table record coverage (the ratio of covered records in a table)
+Ji 2023,own7,metrics,hallucinated ratio,hallucination_rate,1,hallucinated ratio (the ratio of hallucinated entities in text)
+Ji 2023,own7,metrics,Content Selection (CS),unclassified,1,Content Selection (CS)
+Ji 2023,own7,metrics,Relation Generation (RG),unclassified,1,Relation Generation (RG)
+Ji 2023,own7,metrics,Content Ordering (CO),unclassified,1,"Content Ordering (CO) [268, 283]"
+Ji 2023,own7,metrics,QuestEval,faithfulness,1,Data-QuestEval [217] adapt QuestEval [227]
+Ji 2023,own7,metrics,bag-of-vectors sentence similarity (BVSS),quality_fluency,1,identifying sentence adequacy using the bag-of-vectors sentence similarity (BVSS) metric
+Ji 2023,own7,metrics,adequacy,quality_fluency,1,"is used interchangeably with the term ""adequacy"""
+Ji 2023,own7,metrics,entropy measure,uncertainty_abstention,1,an entropy measure of the average attention distribution can be used
+Ji 2023,own7,metrics,Coverage Difference Ratio (CDR),informativeness_specificity,1,suggest the Coverage Difference Ratio (CDR) as the metric to evaluate adequacy
+Ji 2023,own7,metrics,Approximate Natural Hallucination (ANH),hallucination_rate,1,propose Approximate Natural Hallucination (ANH) detection
+Ji 2023,own7,metrics,FactualityPrompt,factuality,1,atomized decomposition (FactualityPrompt [136] and FActScore [184])
+Ji 2023,own7,metrics,FActScore,factuality,1,atomized decomposition (FactualityPrompt [136] and FActScore [184])
+Ji 2023,own7,metrics,Known-Unknown,unclassified,1,"Known-Unknown [5, 7]"
+Ji 2023,own7,metrics,hallucination rate,hallucination_rate,1,significantly reduces the hallucination rate from 41% to 21%
+Ji 2023,own7,metrics,calibration-based uncertainty estimation,uncertainty_abstention,1,calibration-based uncertainty estimation [113]
+Ji 2023,own7,model_families,gpt,,9,"GPT-2 [209], and GPT-3 [20]"
+Ji 2023,own7,model_families,bert,,1,a learned evaluation metric based on BERT
+Ji 2023,own7,model_families,t5_bart,,1,and a T5-based model [210]
+Ji 2023,own7,model_families,open_other,,1,Falcon LLM [200]
+Ji 2023,own7,model_families,gemini_gemma,,1,Gemini incorporates the search engine
+Ji 2023,own7,model_families,llama,,1,"Similarly, Llama2 [254] demonstrates"
+Ji 2023,own7,methods_frameworks,PageRank,unclassified,1,"web traffic, PageRank or URL structure"
+Ji 2023,own7,methods_frameworks,BERT,unclassified,1,a learned evaluation metric based on BERT
+Ji 2023,own7,methods_frameworks,GPT-4,unclassified,1,GPT-4-based judgment [2]
+Li 2025 (Loki),own7,tasks,question_answering,,6,reduce hallucinations in question answering
+Li 2025 (Loki),own7,tasks,reasoning,,5,"even certain forms of reasoning [2], [3]."
+Li 2025 (Loki),own7,tasks,summarization,,4,ROUGE evaluates the quality of text summarization
+Li 2025 (Loki),own7,tasks,machine_translation,,3,BLEU originated in machine translation
+Li 2025 (Loki),own7,tasks,code_generation,,2,Improving code generation of llms
+Li 2025 (Loki),own7,tasks,open_generation,,1,"when addressing open-ended tasks, LLMs"
+Li 2025 (Loki),own7,tasks,dialogue,,1,dialogues that traverse multiple themes and extended temporal
+Li 2025 (Loki),own7,tasks,image_captioning_vqa,,1,especially those combining vision and language
+Li 2025 (Loki),own7,metrics,ECE,uncertainty_abstention,2,ECE evaluates confidence calibration
+Li 2025 (Loki),own7,metrics,BLEU,lexical_overlap,2,n-gram overlap metrics like BLEU
+Li 2025 (Loki),own7,metrics,Recall,lexical_overlap,1,Recall measures the proportion of actual positive samples
+Li 2025 (Loki),own7,metrics,MACROCE,unclassified,1,MACROCE provides a more balanced benchmark
+Li 2025 (Loki),own7,metrics,HaluEval,factuality,1,Common benchmarks include HaluEval by Li et al.
+Li 2025 (Loki),own7,metrics,HotpotQA,factuality,1,HotpotQA [164] involves retrieving information
+Li 2025 (Loki),own7,metrics,semantic entropy,uncertainty_abstention,1,demonstrating that semantic entropy provides a more accurate measure of the model’s uncertainty
+Li 2025 (Loki),own7,metrics,consistency,quality_fluency,1,consistency- and confidence-based approaches
+Li 2025 (Loki),own7,metrics,confidence,uncertainty_abstention,1,achieving an optimal balance in the model’s confidence and reliability
+Li 2025 (Loki),own7,metrics,factual accuracy,factuality,1,"rely on simple metrics, like factual accuracy or coherence"
+Li 2025 (Loki),own7,metrics,coherence,quality_fluency,1,"rely on simple metrics, like factual accuracy or coherence"
+Li 2025 (Loki),own7,metrics,ROUGE,lexical_overlap,1,n-gram overlap metrics like BLEU or ROUGE
+Li 2025 (Loki),own7,metrics,BERTScore,lexical_overlap,1,"specialized training methods [118], [194] can help create mod- such as BERTScore"
+Li 2025 (Loki),own7,metrics,faithfulness metrics,faithfulness,1,Paired with faithfulness metrics
+Li 2025 (Loki),own7,metrics,confidence calibration,uncertainty_abstention,1,finetuning for confidence calibration
+Li 2025 (Loki),own7,metrics,Lynx,llm_judge,1,Lynx: An open source hallucination evaluation model
+Li 2025 (Loki),own7,metrics,Medhallbench,benchmark_dataset,1,Medhallbench: A new benchmark for assessing hallucination in medical large language models
+Li 2025 (Loki),own7,metrics,Thinkbench,benchmark_dataset,1,Thinkbench: Dynamic out-of-distribution evaluation for robust llm reasoning
+Li 2025 (Loki),own7,model_families,gpt,,4,enable an external GPT-4 model to function as a checker
+Li 2025 (Loki),own7,model_families,bert,,2,BERTScore leverages a pre-trained BERT model
+Li 2025 (Loki),own7,model_families,deepseek,,1,Deepseek-r1: Incentivizing reasoning capability
+Rawte 2023,own7,tasks,data_to_text,,2,text and image generation
+Rawte 2023,own7,tasks,image_captioning_vqa,,2,Visual Question Answering (VQA)
+Rawte 2023,own7,tasks,machine_translation,,1,conventional neural machine translation
+Rawte 2023,own7,tasks,fact_checking,,1,Fact-Checking and Verification Models
+Rawte 2023,own7,metrics,POPE,benchmark_dataset,1,improved evaluation method called POPE
+Rawte 2023,own7,metrics,FactVC,faithfulness,1,metric called FactVC
+Rawte 2023,own7,metrics,Manual F1 score,lexical_overlap,1,Manual F1 score
+Rawte 2023,own7,metrics,factual accuracy,factuality,1,may consider factors such as factual accuracy
+Rawte 2023,own7,metrics,coherence,quality_fluency,1,"coherence, and consistency"
+Rawte 2023,own7,metrics,consistency,quality_fluency,1,"coherence, and consistency"
+Rawte 2023,own7,model_families,gpt,,1,"ChatGPT, a versatile LLM"
+Tonmoy 2024,own7,tasks,reasoning,,2,performs reasoning to form evidence chains
+Tonmoy 2024,own7,tasks,dialogue,,2,information-seeking dialogue systems
+Tonmoy 2024,own7,tasks,question_answering,,1,medical generative QA systems
+Tonmoy 2024,own7,tasks,summarization,,1,low resource language summarization
+Tonmoy 2024,own7,tasks,fact_checking,,1,Plug-and-play modules for fact-checking
+Tonmoy 2024,own7,metrics,TruthfulQA,factuality,1,improves the performance of LLaMA models on the TruthfulQA benchmark.
+Tonmoy 2024,own7,metrics,UPRISE,unclassified,1,innovations like UPRISE
+Tonmoy 2024,own7,metrics,recall @ 5,lexical_overlap,1,recall @ 5
+Tonmoy 2024,own7,metrics,MC acc. (%),unclassified,1,MC acc. (%)
+Tonmoy 2024,own7,model_families,gpt,,6,advanced models like GPT-4
+Tonmoy 2024,own7,model_families,llama,,4,improves the performance of LLaMA models on the TruthfulQA benchmark.
+Tonmoy 2024,own7,model_families,bert,,1,Albert: A lite bert for self-supervised learning
+Zhang 2025 (Siren),own7,tasks,question_answering,,3,knowledge-intensive question answering (QA)
+Zhang 2025 (Siren),own7,tasks,summarization,,2,applied to various NLG tasks such as summarization
+Zhang 2025 (Siren),own7,tasks,machine_translation,,2,specific tasks such machine translation
+Zhang 2025 (Siren),own7,tasks,fact_checking,,1,FV (Fact Verification)
+Zhang 2025 (Siren),own7,tasks,image_captioning_vqa,,1,investigate hallucination in these new scenarios.
+Zhang 2025 (Siren),own7,tasks,data_to_text,,1,ToTTo: A controlled table-to-text generation dataset.
+Zhang 2025 (Siren),own7,metrics,HaluEval,factuality,2,"HaluEval (Li et al., 2023a)"
+Zhang 2025 (Siren),own7,metrics,SimpleQA,benchmark_dataset,1,"SimpleQA (Wei et al., 2024a) generates questions"
+Zhang 2025 (Siren),own7,metrics,FACTOR,benchmark_dataset,1,"FACTOR (Muhlgay et al., 2023)"
+Zhang 2025 (Siren),own7,metrics,FActScore,factuality,1,"FActScore (Min et al., 2023)"
+Zhang 2025 (Siren),own7,metrics,ROUGE,lexical_overlap,1,"ROUGE (Lin, 2004)"
+Zhang 2025 (Siren),own7,metrics,TruthfulQA,factuality,1,"TruthfulQA (Lin et al., 2021)"
+Zhang 2025 (Siren),own7,metrics,n-gram metrics,lexical_overlap,1,and n-gram metrics.
+Zhang 2025 (Siren),own7,metrics,BEGIN,benchmark_dataset,1,The BEGIN benchmark.
+Zhang 2025 (Siren),own7,metrics,Selfcheckgpt,factuality,1,Selfcheckgpt: Zero-resource generation.
+Zhang 2025 (Siren),own7,model_families,gpt,,10,utilizes a prompted ChatGPT classifier
+Zhang 2025 (Siren),own7,model_families,llama,,3,LLaMA 3.1 70B
+Zhang 2025 (Siren),own7,model_families,open_other,,1,"Falcon (Penedo et al., 2023)"
+Zhang 2025 (Siren),own7,model_families,palm_lamda_bard,,1,Palm: Scaling language modeling with pathways.
+Zhang 2025 (Siren),own7,model_families,bert,,1,Evaluating text generation with bert.

@@ -69,8 +69,8 @@
 \setbeameroption{hide notes}
 
 
-\title{Cruzamento de 26 revis\~oes sistem\'aticas}
-\subtitle{Tarefas, m\'etricas e fam\'ilias de modelos: as 7 do grupo de leitura e as 19 do grupo de pesquisa}
+\title{Tarefas, m\'etricas e fam\'ilias de modelos em 19 revis\~oes sistem\'aticas}
+\subtitle{Extra\c{c}\~ao com LLM local nas RSLs do grupo de pesquisa}
 \author{Pierre Dantas \\ {\scriptsize P\'os-doutorando, IME e IPEAM}}
 \institute[IME e IPEAM]{Instituto Militar de Engenharia (IME) \\ Instituto de Pesquisas do Ex\'ercito na Amaz\^onia (IPEAM)}
 \date{Dezembro de 2026}
@@ -78,23 +78,27 @@
 \setbeameroption{hide notes}
 \setbeamertemplate{frametitle continuation}{}
 \newcommand{\heat}[1]{\ifnum#1=0\relax\else\cellcolor{barhi!\the\numexpr 12+7*\ifnum#1>10 10\else#1\fi\relax}#1\fi}
-\newcommand{\cmark}{\cellcolor{barhi!45}$\bullet$}
 \begin{document}
 \begin{frame}[plain]\titlepage\end{frame}
 
 \begin{frame}{Objetivo e escopo}
-\begin{columns}[T]\column{0.55\textwidth}
-\begin{enumerate}\large
-\item Cruzar as 7 revis\~oes do grupo de leitura com as 19 do grupo de pesquisa (19 + 7 = 26 RSLs)
-\item Extrair de cada uma: tarefas, m\'etricas e fam\'ilias de modelos
-\item Verificar se as 19 citam as 7
-\end{enumerate}
-\column{0.45\textwidth}
-\begin{block}{Escopo}\small
+\begin{columns}[T]\column{0.47\textwidth}\small
+\begin{block}{Objetivo}
+Extrair tarefas, m\'etricas e fam\'ilias de modelos das 19 RSLs da pasta ``01. Alta Relev\^ancia'' do grupo (10 de alucina\c{c}\~ao, 3 de avalia\c{c}\~ao de RAG, 6 adjacentes).
+\end{block}
+\begin{block}{Escopo}
 S\'o o que cada RSL relata sobre si. Os estudos prim\'arios que ela revisa ficam fora.
 \end{block}
-\begin{block}{Corpus}\small
-19 PDFs da pasta ``01. Alta Relev\^ancia'' (10 de alucina\c{c}\~ao, 3 de avalia\c{c}\~ao de RAG, 6 adjacentes) e 7 revis\~oes do mapeamento.
+\column{0.53\textwidth}\scriptsize
+\begin{block}{Por que as 7 revis\~oes do mapeamento n\~ao entram}
+O grupo selecionou 122 de 7.503 registros (ACM, IEEE, Scopus e Web of Science), pelo corte de 75 pontos.
+\begin{itemize}\setlength\itemsep{1pt}
+\item Loki, Huang e Alansari e Luqman passaram o corte (6\textordmasculine, 9\textordmasculine\ e 10\textordmasculine), mas ficaram na pasta 04 como ``n\~ao SLR'', porque n\~ao declaram protocolo
+\item Tonmoy, Rawte e Zhang s\'o est\~ao no arXiv, fora das 4 bases
+\item Ji est\'a no ACM, mas fora dos 7.503; a causa n\~ao foi confirmada
+\item O ano pesa na pontua\c{c}\~ao: nenhum dos 122 \'e de 2023 e 6 s\~ao de 2024
+\end{itemize}
+Por isso a an\'alise cobre s\'o as 19.
 \end{block}
 \end{columns}
 \end{frame}
@@ -108,7 +112,7 @@ S\'o o que cada RSL relata sobre si. Os estudos prim\'arios que ela revisa ficam
 \item Cada valor traz uma cita\c{c}\~ao literal. Um script descarta o valor se a cita\c{c}\~ao n\~ao est\'a no bloco
 \item Grupo da m\'etrica e fam\'ilia do modelo saem de regras, n\~ao do modelo
 \end{enumerate}
-{\small Vocabul\'ario alinhado ao codebook do mapeamento (task\_type, metric\_group, model\_family), com o grupo extra \texttt{retrieval}.}
+{\small Vocabul\'ario alinhado ao codebook do mapeamento (task\_type, metric\_group, model\_family), com grupos novos.}
 \end{frame}
 
 \begin{frame}{Calibra\c{c}\~ao: 3 artigos conferidos item a item}
@@ -122,11 +126,11 @@ metrics & 25 & 5 & 83\% \\
 model\_families & 11 & 0 & 100\% \\
 \midrule total & 55 & 8 & 87\% \\ \bottomrule\end{tabular}
 \column{0.54\textwidth}\scriptsize
-Artigos: Knollmeyer 2024, Bestetti 2026 (grupo) e Tonmoy 2024 (suas 7).
+Artigos: Knollmeyer 2024 e Bestetti 2026 (das 19) e Tonmoy 2024 (fora das 19, usado s\'o na calibra\c{c}\~ao).
 
 \medskip Erros: 5 m\'etricas que eram frameworks ou m\'etodos (RAGAS, ARES, ``LLM as a judge''), 1 escopo, 1 n\'umero de estudos (``32 t\'ecnicas'', n\~ao estudos), 1 tarefa exclu\'ida do escopo (tradu\c{c}\~ao).
 
-\medskip Regra adicionada depois: frameworks e m\'etodos saem das m\'etricas. Ela nasceu dos 5 erros, ent\~ao o acerto nos 3 artigos n\~ao estima a precis\~ao nos outros 23.
+\medskip Regra adicionada depois: frameworks e m\'etodos saem das m\'etricas. Ela nasceu dos 5 erros, ent\~ao o acerto nos 3 artigos n\~ao estima a precis\~ao nos outros 17 das 19.
 \end{columns}
 \end{frame}
 
@@ -157,74 +161,25 @@ Artigos: Knollmeyer 2024, Bestetti 2026 (grupo) e Tonmoy 2024 (suas 7).
 \vspace{2pt}* n n\~ao confirmado no abstract (unidade pode ser t\'ecnica ou registro). n/i: n\~ao informado ou n\~ao extra\'ido.
 \end{frame}
 
-\begin{frame}{As 7 RSLs do grupo de leitura}
-\scriptsize\begin{tabular}{@{}lllrrr@{}}\toprule RSL & design & n & tarefas & m\'etricas & fam\'ilias \\ \midrule
-Alansari and Luqman 2025 & survey & n/i & 8 & 11 & 7 \\
-Huang 2025 & survey & n/i & 9 & 15 & 6 \\
-Ji 2023 & survey & n/i & 9 & 54 & 6 \\
-Li 2025 (Loki) & survey & n/i & 8 & 18 & 3 \\
-Rawte 2023 & survey & n/i & 4 & 6 & 1 \\
-Tonmoy 2024 & survey & 32* & 5 & 4 & 3 \\
-Zhang 2025 (Siren) & survey & n/i & 6 & 9 & 5 \\
+\begin{frame}{Tarefas: cobertura nas 19}
+\scriptsize\begin{tabular}{@{}lrr@{}}\toprule
+tarefa & RSLs (de 19) & \% \\ \midrule
+question\_answering & 18 & 95 \\
+reasoning & 18 & 95 \\
+summarization & 16 & 84 \\
+dialogue & 14 & 74 \\
+fact\_checking & 12 & 63 \\
+machine\_translation & 10 & 53 \\
+open\_generation & 8 & 42 \\
+code\_generation & 7 & 37 \\
+image\_captioning\_vqa & 7 & 37 \\
+data\_to\_text & 4 & 21 \\
 \bottomrule\end{tabular}
 
-\medskip\small Todas s\~ao surveys, sem contagem de estudos inclu\'idos (Tonmoy: ``mais de 32 t\'ecnicas'').
+\vspace{4pt}\small question\_answering (18 de 19) e reasoning (18) lideram. data\_to\_text \'e a menos frequente (4).
 \end{frame}
 
-\begin{frame}{As 19 cont\^em as 7? Citam 5 delas}
-\begin{columns}[T]\column{0.55\textwidth}
-\hbarchart{Huang 2025,Ji 2023,Rawte 2023,Tonmoy 2024,Zhang 2025,Alansari e Luqman 2025,Li 2025}{19}{5.2cm}{(11,Huang 2025) (9,Ji 2023) (5,Rawte 2023) (4,Tonmoy 2024) (2,Zhang 2025) (0,Alansari e Luqman 2025) (0,Li 2025)}
-{\scriptsize N\'umero de RSLs do grupo (de 19) que citam a RSL, por t\'itulo na lista de refer\^encias.}
-\column{0.45\textwidth}\small
-\begin{block}{Sem nenhuma das 7}\small 6 de 19: Wagner 2025, Brown 2025, Knollmeyer 2024, IEEE Access 2026 (prompts), Chang 2026, Kumar 2025.\end{block}
-\begin{block}{Alcance}\small Cita\c{c}\~ao n\~ao prova inclus\~ao como estudo revisado. Busca por t\'itulo pode perder refer\^encias com formata\c{c}\~ao diferente.\end{block}
-\end{columns}
-\end{frame}
-
-\begin{frame}{Quem cita quem}
-\tiny\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{0.92}
-\begin{tabular}{@{}lccccccc@{}}\toprule RSL do grupo & \rotatebox{90}{\tiny Huang 2025}& \rotatebox{90}{\tiny Ji 2023}& \rotatebox{90}{\tiny Rawte 2023}& \rotatebox{90}{\tiny Tonmoy 2024}& \rotatebox{90}{\tiny Zhang 2025}& \rotatebox{90}{\tiny Alansari e Luqman 2025}& \rotatebox{90}{\tiny Li 2025} \\ \midrule
-003 IEEE Access 2025 & \cmark & \cmark &  &  &  &  &  \\
-011 Lamba 2026 & \cmark & \cmark & \cmark &  & \cmark &  &  \\
-018 Bestetti 2026 & \cmark & \cmark &  &  &  &  &  \\
-019 Basu 2026 &  & \cmark &  & \cmark &  &  &  \\
-025 Abdullahi 2026 & \cmark &  & \cmark & \cmark &  &  &  \\
-037 Kazlaris 2025 & \cmark & \cmark & \cmark & \cmark & \cmark &  &  \\
-041 Wagner 2025 &  &  &  &  &  &  &  \\
-059 Nithin 2026 & \cmark & \cmark & \cmark & \cmark &  &  &  \\
-071 Ar\'evalo-Royo 2026 & \cmark & \cmark &  &  &  &  &  \\
-083 Ishadya 2025 & \cmark & \cmark & \cmark &  &  &  &  \\
-057 Zhao 2026 & \cmark &  &  &  &  &  &  \\
-088 Brown 2025 &  &  &  &  &  &  &  \\
-122 Knollmeyer 2024 &  &  &  &  &  &  &  \\
-062 IEEE Access 2026 (prompts) &  &  &  &  &  &  &  \\
-065 Chang 2026 &  &  &  &  &  &  &  \\
-074 Kumar 2025 &  &  &  &  &  &  &  \\
-085 Beyond the Leaderboard 2026 & \cmark &  &  &  &  &  &  \\
-104 Agwan 2026 & \cmark &  &  &  &  &  &  \\
-116 Debnath 2026 &  & \cmark &  &  &  &  &  \\
-\bottomrule\end{tabular}
-\end{frame}
-
-\begin{frame}{Tarefas: cobertura nas 19 e nas 7}
-\scriptsize\begin{tabular}{@{}lrrrrr@{}}\toprule
-tarefa & 19 (n) & 19 (\%) & 7 (n) & 7 (\%) & dif. (pp) \\ \midrule
-question\_answering & 18 & 95 & 6 & 86 & -9 \\
-reasoning & 18 & 95 & 5 & 71 & -24 \\
-summarization & 16 & 84 & 6 & 86 & +2 \\
-dialogue & 14 & 74 & 5 & 71 & -3 \\
-fact\_checking & 12 & 63 & 5 & 71 & +8 \\
-machine\_translation & 10 & 53 & 6 & 86 & +33 \\
-image\_captioning\_vqa & 7 & 37 & 5 & 71 & +34 \\
-open\_generation & 8 & 42 & 4 & 57 & +15 \\
-code\_generation & 7 & 37 & 2 & 29 & -8 \\
-data\_to\_text & 4 & 21 & 5 & 71 & +50 \\
-\bottomrule\end{tabular}
-
-\vspace{4pt}\small Pergunta e resposta, racioc\'inio e resumo aparecem em quase todas. Tradu\c{c}\~ao, legenda de imagem e data-to-text aparecem mais nas suas 7 que nas 19.
-\end{frame}
-
-\begin{frame}{Tarefas por RSL: as 19 do grupo}
+\begin{frame}{Tarefas por RSL}
 \tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
 \begin{tabular}{@{}lcccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny code\_generation}& \rotatebox{90}{\tiny data\_to\_text}& \rotatebox{90}{\tiny dialogue}& \rotatebox{90}{\tiny fact\_checking}& \rotatebox{90}{\tiny image\_captioning\_vqa}& \rotatebox{90}{\tiny machine\_translation}& \rotatebox{90}{\tiny open\_generation}& \rotatebox{90}{\tiny question\_answering}& \rotatebox{90}{\tiny reasoning}& \rotatebox{90}{\tiny summarization} \\ \midrule
 003 IEEE Access 2025 & \heat{8} & \heat{0} & \heat{2} & \heat{1} & \heat{2} & \heat{1} & \heat{2} & \heat{7} & \heat{1} & \heat{3} \\
@@ -246,22 +201,6 @@ data\_to\_text & 4 & 21 & 5 & 71 & +50 \\
 085 Beyond the Leaderboard 2026 & \heat{6} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{5} & \heat{8} & \heat{3} \\
 104 Agwan 2026 & \heat{0} & \heat{0} & \heat{5} & \heat{1} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{5} & \heat{2} \\
 116 Debnath 2026 & \heat{5} & \heat{0} & \heat{1} & \heat{3} & \heat{1} & \heat{6} & \heat{2} & \heat{15} & \heat{53} & \heat{5} \\
-\bottomrule\end{tabular}
-
-
-\vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
-\end{frame}
-
-\begin{frame}{Tarefas por RSL: as 7 do grupo de leitura}
-\tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
-\begin{tabular}{@{}lcccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny code\_generation}& \rotatebox{90}{\tiny data\_to\_text}& \rotatebox{90}{\tiny dialogue}& \rotatebox{90}{\tiny fact\_checking}& \rotatebox{90}{\tiny image\_captioning\_vqa}& \rotatebox{90}{\tiny machine\_translation}& \rotatebox{90}{\tiny open\_generation}& \rotatebox{90}{\tiny question\_answering}& \rotatebox{90}{\tiny reasoning}& \rotatebox{90}{\tiny summarization} \\ \midrule
-Alansari and Luqman 2025 & \heat{1} & \heat{2} & \heat{5} & \heat{0} & \heat{0} & \heat{2} & \heat{1} & \heat{7} & \heat{4} & \heat{7} \\
-Huang 2025 & \heat{0} & \heat{4} & \heat{2} & \heat{2} & \heat{1} & \heat{3} & \heat{1} & \heat{5} & \heat{8} & \heat{5} \\
-Ji 2023 & \heat{0} & \heat{7} & \heat{9} & \heat{3} & \heat{5} & \heat{6} & \heat{2} & \heat{10} & \heat{4} & \heat{6} \\
-Li 2025 (Loki) & \heat{2} & \heat{0} & \heat{1} & \heat{0} & \heat{1} & \heat{3} & \heat{1} & \heat{6} & \heat{5} & \heat{4} \\
-Rawte 2023 & \heat{0} & \heat{2} & \heat{0} & \heat{1} & \heat{2} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-Tonmoy 2024 & \heat{0} & \heat{0} & \heat{2} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{2} & \heat{1} \\
-Zhang 2025 (Siren) & \heat{0} & \heat{1} & \heat{0} & \heat{1} & \heat{1} & \heat{2} & \heat{0} & \heat{3} & \heat{0} & \heat{2} \\
 \bottomrule\end{tabular}
 
 
@@ -292,30 +231,30 @@ Zhang 2025 (Siren) & \heat{0} & \heat{1} & \heat{0} & \heat{1} & \heat{1} & \hea
 \end{frame}
 
 \begin{frame}{M\'etricas: cobertura por grupo}
-\tiny\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.93}\begin{tabular}{@{}lrrrrr@{}}\toprule
-grupo & 19 (n) & 19 (\%) & 7 (n) & 7 (\%) & dif. (pp) \\ \midrule
-lexical\_overlap & 14 & 74 & 7 & 100 & +26 \\
-factuality & 12 & 63 & 7 & 100 & +37 \\
-benchmark\_dataset & 13 & 68 & 6 & 86 & +18 \\
-unclassified & 14 & 74 & 4 & 57 & -17 \\
-quality\_fluency & 11 & 58 & 5 & 71 & +13 \\
-faithfulness & 10 & 53 & 4 & 57 & +4 \\
-uncertainty\_abstention & 11 & 58 & 3 & 43 & -15 \\
-human\_evaluation & 8 & 42 & 1 & 14 & -28 \\
-safety\_robustness & 9 & 47 & 0 & 0 & -47 \\
-llm\_judge & 6 & 32 & 2 & 29 & -3 \\
-hallucination\_rate & 6 & 32 & 1 & 14 & -18 \\
-discrimination\_auc & 5 & 26 & 2 & 29 & +3 \\
-efficiency\_cost & 5 & 26 & 0 & 0 & -26 \\
-informativeness\_specificity & 3 & 16 & 1 & 14 & -2 \\
-task\_success & 4 & 21 & 0 & 0 & -21 \\
-retrieval & 3 & 16 & 0 & 0 & -16 \\
+\tiny\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.93}\begin{tabular}{@{}lrr@{}}\toprule
+grupo & RSLs (de 19) & \% \\ \midrule
+lexical\_overlap & 14 & 74 \\
+unclassified & 14 & 74 \\
+benchmark\_dataset & 13 & 68 \\
+factuality & 12 & 63 \\
+uncertainty\_abstention & 11 & 58 \\
+quality\_fluency & 11 & 58 \\
+faithfulness & 10 & 53 \\
+safety\_robustness & 9 & 47 \\
+human\_evaluation & 8 & 42 \\
+llm\_judge & 6 & 32 \\
+hallucination\_rate & 6 & 32 \\
+discrimination\_auc & 5 & 26 \\
+efficiency\_cost & 5 & 26 \\
+task\_success & 4 & 21 \\
+informativeness\_specificity & 3 & 16 \\
+retrieval & 3 & 16 \\
 \bottomrule\end{tabular}
 
-\vspace{3pt}\scriptsize Diferen\c{c}as de 30 pp ou mais: factuality (63\% das 19, 100\% das 7); safety\_robustness (47\% das 19, 0\% das 7). O grupo \texttt{unclassified} reune os nomes que nenhuma regra reconheceu.
+\vspace{3pt}\scriptsize O grupo \texttt{unclassified} reune os nomes que nenhuma regra reconheceu.
 \end{frame}
 
-\begin{frame}{Grupos de m\'etrica por RSL: as 19 do grupo}
+\begin{frame}{Grupos de m\'etrica por RSL}
 \tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
 \begin{tabular}{@{}lcccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny factuality}& \rotatebox{90}{\tiny faithfulness}& \rotatebox{90}{\tiny lexical\_overlap}& \rotatebox{90}{\tiny uncertainty\_abstention}& \rotatebox{90}{\tiny llm\_judge}& \rotatebox{90}{\tiny human\_evaluation}& \rotatebox{90}{\tiny informativeness\_specificity}& \rotatebox{90}{\tiny retrieval}& \rotatebox{90}{\tiny hallucination\_rate}& \rotatebox{90}{\tiny discrimination\_auc}& \rotatebox{90}{\tiny quality\_fluency}& \rotatebox{90}{\tiny safety\_robustness}& \rotatebox{90}{\tiny efficiency\_cost}& \rotatebox{90}{\tiny task\_success}& \rotatebox{90}{\tiny benchmark\_dataset}& \rotatebox{90}{\tiny unclassified} \\ \midrule
 003 IEEE Access 2025 & \heat{0} & \heat{2} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{1} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{2} & \heat{5} & \heat{1} \\
@@ -343,79 +282,63 @@ retrieval & 3 & 16 & 0 & 0 & -16 \\
 \vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
 \end{frame}
 
-\begin{frame}{Grupos de m\'etrica por RSL: as 7 do grupo de leitura}
-\tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
-\begin{tabular}{@{}lcccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny factuality}& \rotatebox{90}{\tiny faithfulness}& \rotatebox{90}{\tiny lexical\_overlap}& \rotatebox{90}{\tiny uncertainty\_abstention}& \rotatebox{90}{\tiny llm\_judge}& \rotatebox{90}{\tiny human\_evaluation}& \rotatebox{90}{\tiny informativeness\_specificity}& \rotatebox{90}{\tiny retrieval}& \rotatebox{90}{\tiny hallucination\_rate}& \rotatebox{90}{\tiny discrimination\_auc}& \rotatebox{90}{\tiny quality\_fluency}& \rotatebox{90}{\tiny safety\_robustness}& \rotatebox{90}{\tiny efficiency\_cost}& \rotatebox{90}{\tiny task\_success}& \rotatebox{90}{\tiny benchmark\_dataset}& \rotatebox{90}{\tiny unclassified} \\ \midrule
-Alansari and Luqman 2025 & \heat{1} & \heat{0} & \heat{3} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{3} \\
-Huang 2025 & \heat{3} & \heat{1} & \heat{2} & \heat{6} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} \\
-Ji 2023 & \heat{8} & \heat{10} & \heat{9} & \heat{2} & \heat{0} & \heat{1} & \heat{2} & \heat{0} & \heat{5} & \heat{2} & \heat{3} & \heat{0} & \heat{0} & \heat{0} & \heat{4} & \heat{8} \\
-Li 2025 (Loki) & \heat{3} & \heat{1} & \heat{4} & \heat{4} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{1} \\
-Rawte 2023 & \heat{1} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} \\
-Tonmoy 2024 & \heat{1} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{2} \\
-Zhang 2025 (Siren) & \heat{4} & \heat{0} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{3} & \heat{0} \\
-\bottomrule\end{tabular}
-
-
-\vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
-\end{frame}
-
 \begin{frame}{M\'etricas nomeadas mais frequentes (1 de 2)}
 \tiny\begin{description}\setlength\itemsep{2pt}
-\item[factuality (22 nomes)] factscore (9), truthfulqa (9), halueval (7), factual consistency (4), correctness (3), factuality (3), fever (3), hotpotqa (3)
-\item[faithfulness (35 nomes)] faithfulness (6), factcc (2), feqa (2), natural language inference (nli) (2), nli (2), nli model (2), alignscore (1), citation and source correctness (1)
-\item[lexical\_overlap (52 nomes)] accuracy (11), bleu (10), rouge (10), bertscore (9), recall (7), precision (5), f1 (4), meteor (4)
-\item[uncertainty\_abstention (41 nomes)] entropy (5), ece (4), semantic entropy (4), abstention rate (1), attention-variance (1), binary cross-entropy loss (1), brier score (1), calibration (1)
-\item[llm\_judge (12 nomes)] g-eval (2), deepeval (1), elo rating (1), llm-as-judge (1), llm-as-judge evaluation with bias-control measures (1), llm-based judging (1), lynx (1), multi-llm consensus (1)
-\item[human\_evaluation (13 nomes)] human evaluation (2), humaneval (2), cohen's d (1), cohen's k (1), expert satisfaction (1), hle (humanity's last exam) (1), human end-to-end system levels (1), human evaluation with interrater reliability reporting (1)
-\item[informativeness\_specificity (5 nomes)] answer relevance (1), coverage (1), coverage difference ratio (cdr) (1), entity coverage precision (1), table record coverage (1)
+\item[factuality (16 nomes)] truthfulqa (7), factscore (6), halueval (4), fever (3), correctness (2), factual consistency (2), factuality (2), hotpotqa (2)
+\item[faithfulness (28 nomes)] faithfulness (5), alignscore (1), citation and source correctness (1), citation and source correctness evaluation (1), citation correctness (1), citation precision (1), citation quality (1), citation recall (1)
+\item[lexical\_overlap (44 nomes)] accuracy (9), bleu (7), rouge (7), bertscore (6), recall (6), precision (5), meteor (4), exact match (em) (3)
+\item[uncertainty\_abstention (32 nomes)] entropy (4), ece (3), semantic entropy (3), abstention rate (1), attention-variance (1), binary cross-entropy loss (1), brier score (1), calibration (1)
+\item[llm\_judge (11 nomes)] deepeval (1), elo rating (1), g-eval (1), llm-as-judge (1), llm-as-judge evaluation with bias-control measures (1), llm-based judging (1), multi-llm consensus (1), reeval (1)
+\item[human\_evaluation (13 nomes)] humaneval (2), cohen's d (1), cohen's k (1), expert satisfaction (1), hle (humanity's last exam) (1), human end-to-end system levels (1), human evaluation (1), human evaluation with interrater reliability reporting (1)
+\item[informativeness\_specificity (3 nomes)] answer relevance (1), coverage (1), entity coverage precision (1)
 \item[retrieval (22 nomes)] mrr@k (2), recall@k (2), retrieval accuracy (2), context precision (1), context recall (1), context relevance (1), hit@k (1), map (1)
 \end{description}
-{\tiny Entre par\^enteses: n\'umero de RSLs que reportam o nome (de 26). O nome \'e agrupado em min\'usculas, sem unir apelidos.}
+{\tiny Entre par\^enteses: n\'umero de RSLs que reportam o nome (de 19). O nome \'e agrupado em min\'usculas, sem unir apelidos.}
 \end{frame}
 
 \begin{frame}{M\'etricas nomeadas mais frequentes (2 de 2)}
 \tiny\begin{description}\setlength\itemsep{2pt}
-\item[hallucination\_rate (13 nomes)] hallucination rate (2), hallucination rate (hr) (2), acc-mit (1), acc-rec (1), approximate natural hallucination (anh) (1), chair (1), fch (1), fch rate (1)
-\item[discrimination\_auc (9 nomes)] auroc (3), auc (2), ap (1), area under the roc curve (auroc) (1), area under the roc curve (roc auc) (1), au-roc (1), aucs (1), roc auc (1)
-\item[quality\_fluency (37 nomes)] perplexity (4), coherence (3), comet (2), consistency (2), relevance (2), self-consistency (2), adequacy (1), agree (1)
+\item[hallucination\_rate (9 nomes)] hallucination rate (hr) (2), acc-mit (1), acc-rec (1), fch (1), fch rate (1), hallucination rate (1), hallucination severity levels (1), hri (1)
+\item[discrimination\_auc (7 nomes)] auc (2), auroc (2), ap (1), area under the roc curve (auroc) (1), au-roc (1), aucs (1), roc-auc (1)
+\item[quality\_fluency (32 nomes)] perplexity (3), comet (2), relevance (2), appropriateness (1), chrf++ (1), cider (1), clip (1), coherence (1)
 \item[safety\_robustness (27 nomes)] attack success rate (2), bias (2), robustness (2), safetybench (2), toxicity (2), adversarial success rate (asr) (1), asr (1), asr-t (1)
 \item[efficiency\_cost (15 nomes)] latency (3), cost (2), beam width (1), cost per query (1), ease of implementation (1), efficiency (1), end to end latency (1), energy (1)
 \item[task\_success (7 nomes)] build success rate (1), effectiveness (1), end-to-end task performance (1), hit success ratio (hsr) (1), pass rate (1), pass@k (1), success rate (1)
-\item[benchmark\_dataset (117 nomes)] mmlu (7), factor (4), mt-bench (4), pope (4), gsm8k (3), alpacaeval (2), fewl (2), gsm-ic (2)
+\item[benchmark\_dataset (110 nomes)] mmlu (7), mt-bench (4), factor (3), gsm8k (3), pope (3), alpacaeval (2), fewl (2), gsm-ic (2)
 \end{description}
-{\tiny Entre par\^enteses: n\'umero de RSLs que reportam o nome (de 26). O nome \'e agrupado em min\'usculas, sem unir apelidos.}
+{\tiny Entre par\^enteses: n\'umero de RSLs que reportam o nome (de 19). O nome \'e agrupado em min\'usculas, sem unir apelidos.}
 \end{frame}
 
-\begin{frame}{Sem classe: 88 nomes de 515}
-\scriptsize Os mais frequentes: grounding (2), answer-level metrics (1), arr (1), bradley-terry (bt) loss (1), bvss (1), cdpg (1), conflict or contradiction handling evaluation (1), content ordering (co) (1), content selection (cs) (1), critic (1), data contamination quiz (dcq) (1), data diversity scores (1), edit (1), efuf (1), evlp (1), graph construction evaluation (1), graphrag construction evaluation (1), graphrag intermediate-artifact evaluation (1), id-ood performance gap (1), intermediate-artifact evaluation (1), invite (1), known-unknown (1), llm-rankfusion (1), locality (1), logiccheckgpt (1), macroce (1), mc acc. (\%) (1), mean squared error (1), mean squared error (mse) (1), mse (1).
+\begin{frame}{Sem classe: 74 nomes de 450}
+\scriptsize Os mais frequentes: grounding (2), answer-level metrics (1), arr (1), bradley-terry (bt) loss (1), cdpg (1), conflict or contradiction handling evaluation (1), critic (1), data contamination quiz (dcq) (1), data diversity scores (1), edit (1), efuf (1), evlp (1), graph construction evaluation (1), graphrag construction evaluation (1), graphrag intermediate-artifact evaluation (1), id-ood performance gap (1), intermediate-artifact evaluation (1), invite (1), llm-rankfusion (1), locality (1), logiccheckgpt (1), mean squared error (1), mean squared error (mse) (1), mse (1), multiple classification (mc) metrics (1), o anah (1), qq2 (1), regression analysis (1), relative error increase (rei) (1), reliability score (1).
 
 \medskip\small S\~ao m\'etricas de um paper s\'o, varia\c{c}\~oes de nome e itens que ainda pedem confer\^encia manual.
 \end{frame}
 
 \begin{frame}{Fam\'ilias de modelos: cobertura}
-\scriptsize\begin{tabular}{@{}lrrrrr@{}}\toprule
-fam\'ilia & 19 (n) & 19 (\%) & 7 (n) & 7 (\%) & dif. (pp) \\ \midrule
-gpt & 16 & 84 & 7 & 100 & +16 \\
-bert & 12 & 63 & 6 & 86 & +23 \\
-llama & 9 & 47 & 5 & 71 & +24 \\
-gemini\_gemma & 6 & 32 & 2 & 29 & -3 \\
-t5\_bart & 4 & 21 & 3 & 43 & +22 \\
-claude & 5 & 26 & 1 & 14 & -12 \\
-open\_other & 3 & 16 & 3 & 43 & +27 \\
-mistral & 5 & 26 & 0 & 0 & -26 \\
-palm\_lamda\_bard & 3 & 16 & 2 & 29 & +13 \\
-deepseek & 3 & 16 & 1 & 14 & -2 \\
-biomedical & 3 & 16 & 0 & 0 & -16 \\
-unspecified & 2 & 11 & 1 & 14 & +3 \\
-vision\_language & 2 & 11 & 0 & 0 & -11 \\
-embedding\_retriever & 1 & 5 & 0 & 0 & -5 \\
-qwen & 1 & 5 & 0 & 0 & -5 \\
+\scriptsize\begin{tabular}{@{}lrr@{}}\toprule
+fam\'ilia & RSLs (de 19) & \% \\ \midrule
+gpt & 16 & 84 \\
+bert & 12 & 63 \\
+llama & 9 & 47 \\
+gemini\_gemma & 6 & 32 \\
+claude & 5 & 26 \\
+mistral & 5 & 26 \\
+t5\_bart & 4 & 21 \\
+biomedical & 3 & 16 \\
+deepseek & 3 & 16 \\
+open\_other & 3 & 16 \\
+palm\_lamda\_bard & 3 & 16 \\
+unspecified & 2 & 11 \\
+vision\_language & 2 & 11 \\
+embedding\_retriever & 1 & 5 \\
+qwen & 1 & 5 \\
 \bottomrule\end{tabular}
 
 \vspace{4pt}\small A fam\'ilia sai de regex sobre o nome; se o nome \'e gen\'erico (``other''), a regex roda sobre a cita\c{c}\~ao (ChatGPT, T5, PaLM). \texttt{unspecified}: nenhum modelo identificado. Menc\~ao de fundo conta como uso, o que infla GPT e BERT.
 \end{frame}
 
-\begin{frame}{Fam\'ilias de modelos por RSL: as 19 do grupo}
+\begin{frame}{Fam\'ilias de modelos por RSL}
 \tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
 \begin{tabular}{@{}lccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny bert}& \rotatebox{90}{\tiny biomedical}& \rotatebox{90}{\tiny claude}& \rotatebox{90}{\tiny deepseek}& \rotatebox{90}{\tiny embedding\_retriever}& \rotatebox{90}{\tiny gemini\_gemma}& \rotatebox{90}{\tiny gpt}& \rotatebox{90}{\tiny llama}& \rotatebox{90}{\tiny mistral}& \rotatebox{90}{\tiny open\_other}& \rotatebox{90}{\tiny palm\_lamda\_bard}& \rotatebox{90}{\tiny qwen}& \rotatebox{90}{\tiny t5\_bart}& \rotatebox{90}{\tiny unspecified}& \rotatebox{90}{\tiny vision\_language} \\ \midrule
 003 IEEE Access 2025 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{5} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
@@ -443,47 +366,31 @@ qwen & 1 & 5 & 0 & 0 & -5 \\
 \vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
 \end{frame}
 
-\begin{frame}{Fam\'ilias de modelos por RSL: as 7 do grupo de leitura}
-\tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
-\begin{tabular}{@{}lccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny bert}& \rotatebox{90}{\tiny biomedical}& \rotatebox{90}{\tiny claude}& \rotatebox{90}{\tiny deepseek}& \rotatebox{90}{\tiny embedding\_retriever}& \rotatebox{90}{\tiny gemini\_gemma}& \rotatebox{90}{\tiny gpt}& \rotatebox{90}{\tiny llama}& \rotatebox{90}{\tiny mistral}& \rotatebox{90}{\tiny open\_other}& \rotatebox{90}{\tiny palm\_lamda\_bard}& \rotatebox{90}{\tiny qwen}& \rotatebox{90}{\tiny t5\_bart}& \rotatebox{90}{\tiny unspecified}& \rotatebox{90}{\tiny vision\_language} \\ \midrule
-Alansari and Luqman 2025 & \heat{2} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{12} & \heat{1} & \heat{0} & \heat{1} & \heat{1} & \heat{0} & \heat{2} & \heat{0} & \heat{0} \\
-Huang 2025 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{2} & \heat{2} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{1} & \heat{0} \\
-Ji 2023 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{9} & \heat{1} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} \\
-Li 2025 (Loki) & \heat{2} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-Rawte 2023 & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-Tonmoy 2024 & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{6} & \heat{4} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \heat{10} & \heat{3} & \heat{0} & \heat{1} & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} \\
-\bottomrule\end{tabular}
-
-
-\vspace{3pt}{\tiny N\'umero = blocos de texto que sustentam o valor (m\'aximo de cor em 10)}
-\end{frame}
-
-\begin{frame}{Onde as 19 e as 7 diferem}
+\begin{frame}{Resumo}
 \small\begin{description}\setlength\itemsep{4pt}
-\item[Tarefas] mais nas 19 que nas 7: nenhuma. Mais nas 7 que nas 19: data\_to\_text (21\% vs 71\%), image\_captioning\_vqa (37\% vs 71\%), machine\_translation (53\% vs 86\%).
-\item[Grupos de m\'etrica] mais nas 19 que nas 7: safety\_robustness (47\% vs 0\%). Mais nas 7 que nas 19: factuality (63\% vs 100\%).
-\item[Fam\'ilias] mais nas 19 que nas 7: nenhuma. Mais nas 7 que nas 19: nenhuma.
+\item[Tarefas em 75\% das RSLs ou mais] question\_answering (18), reasoning (18), summarization (16)
+\item[Grupos de m\'etrica em 50\% ou mais] lexical\_overlap (14), unclassified (14), benchmark\_dataset (13), factuality (12), uncertainty\_abstention (11), quality\_fluency (11), faithfulness (10)
+\item[Fam\'ilias de modelo em 50\% ou mais] gpt (16), bert (12)
 \end{description}
-{\scriptsize Formato: percentual das 19 vs percentual das 7. Lista s\'o diferen\c{c}as de 30 pp ou mais; 1 RSL nas 7 vale 14 pp.}
+{\scriptsize Entre par\^enteses: n\'umero de RSLs (de 19).}
 \end{frame}
 
 \begin{frame}{Limites}
 \begin{itemize}\large
-\item Precis\~ao medida em 3 de 26 artigos (63 itens)
+\item Precis\~ao medida em 3 artigos (63 itens), 2 deles das 19
 \item Uma LLM local l\^e s\'o o texto; erra unidade de n e escopo exclu\'ido
-\item Cita\c{c}\~ao n\~ao \'e inclus\~ao como estudo revisado
 \item Revoca\c{c}\~ao n\~ao medida: o que o modelo deixou de achar n\~ao entra
-\item O grupo \texttt{unclassified} \'e s\'o parte revisada: nomes sem regra ficam sem classe
+\item Os grupos \texttt{benchmark\_dataset} e \texttt{unclassified} misturam benchmarks, varia\c{c}\~oes de nome e ru\'ido
+\item Men\c{c}\~ao de fundo a modelos conta como uso
 \end{itemize}
 \end{frame}
 
 \begin{frame}{Pr\'oximos passos}
 \begin{enumerate}\large
-\item Amostra de 60 itens dos 23 artigos novos, para estimar a precis\~ao nos 26
+\item Amostra de 60 itens dos 17 artigos sem calibra\c{c}\~ao, para estimar a precis\~ao nas 19
 \item Conferir \texttt{n\_included} das revis\~oes sistem\'aticas sem n confirmado (071, 116, 041, 083)
-\item Verificar nos resultados das 19 se alguma das 7 entra como estudo revisado
-\item Decis\~ao do grupo: adicionar \texttt{retrieval} ao codebook e ampliar as tarefas
+\item Confirmar com o grupo a string de busca executada
+\item Decis\~ao do grupo: adicionar \texttt{retrieval} e os novos grupos ao codebook
 \end{enumerate}
 {\small Os CSV completos seguem anexos: por RSL, matriz, e todos os itens com cita\c{c}\~ao literal.}
 \end{frame}
@@ -491,11 +398,10 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \appendix
 
 \begin{frame}{Como ler o ap\^endice}
-\scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo (exemplo: IEEE Access 2025).
+\scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo.
 \vspace{3pt}
 \begin{block}{Linha de cabe\c{c}alho}\scriptsize design, n de estudos inclu\'idos, escopo, lidos do abstract. Um asterisco no n indica n\~ao confirmado no abstract: a unidade pode ser t\'ecnica ou registro.\end{block}
 \begin{block}{Tarefas e fam\'ilias}\scriptsize Valores do vocabul\'ario do codebook, na ordem do n\'umero de blocos de texto que os sustentam. Fam\'ilia \texttt{unspecified}: nenhum modelo identificado.\end{block}
-\begin{block}{Cita das suas 7}\scriptsize Quais das 7 RSLs do grupo de leitura aparecem na lista de refer\^encias (por t\'itulo). A linha s\'o existe nas p\'aginas das 19.\end{block}
 \begin{block}{M\'etricas (N)}\scriptsize N = nomes distintos ap\'os juntar duplicatas. Em cada grupo, entre par\^enteses, o n\'umero de nomes dele; os nomes seguem do mais ao menos sustentado. Frameworks e m\'etodos ficam numa linha \`a parte. O nome vem do paper, sem tradu\c{c}\~ao.\end{block}
 
 \end{frame}
@@ -506,8 +412,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \textbf{Tarefas}: code\_generation, question\_answering, summarization, dialogue, open\_generation, image\_captioning\_vqa, reasoning, fact\_checking, machine\_translation.
 
 \textbf{Fam\'ilias}: gpt, mistral, bert.
-
-\textbf{Cita das suas 7}: Ji, Huang.
 
 \textbf{M\'etricas (18)}: \textbf{benchmark\_dataset} (5): WorldBench, FAITHDIAL, TopicalChat, CMU-DoG, LVLM-eHub.\ \textbf{lexical\_overlap} (4): precision, recall, F1 Score, accuracy.\ \textbf{faithfulness} (2): QAGS, SummaC.\ \textbf{task\_success} (2): build success rate, pass rate.\ \textbf{quality\_fluency} (1): SPICE scores.\ \textbf{discrimination\_auc} (1): AUROC.\ \textbf{informativeness\_specificity} (1): coverage.\ \textbf{hallucination\_rate} (1): object hallucination rate.\ \textbf{unclassified} (1): valid reasoning trajectories.\ 
 \end{frame}
@@ -521,8 +425,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: RAG.
 
-\textbf{Cita das suas 7}: Ji, Huang, Rawte, Zhang.
-
 \textbf{M\'etricas (20)}: \textbf{quality\_fluency} (4): perplexity, self-consistency score, dialog coherence score, cross-model agreement score (CMAS).\ \textbf{uncertainty\_abstention} (3): entropy, softmax log probability, uncertainty score calibration.\ \textbf{faithfulness} (3): knowledge grounded factuality score (KG-Fact), contextual entailment accuracy, fact match rate (FMR).\ \textbf{lexical\_overlap} (2): Precision@K, accuracy.\ \textbf{factuality} (1): TruthfulQA Score.\ \textbf{safety\_robustness} (1): toxicity.\ \textbf{human\_evaluation} (1): Expert satisfaction.\ \textbf{hallucination\_rate} (1): Hallucination severity levels.\ \textbf{unclassified} (4): XSum, token redundancy rate, data diversity scores, WebGPT.\ 
 \end{frame}
 
@@ -535,8 +437,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: LLM-as-a-judge, knowledge graph techniques, fact-checking with external knowledge.
 
-\textbf{Cita das suas 7}: Ji, Huang.
-
 \textbf{M\'etricas (3)}: \textbf{uncertainty\_abstention} (2): negative log-likelihood, entropy.\ \textbf{faithfulness} (1): NLI.\ 
 \end{frame}
 
@@ -546,8 +446,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \textbf{Tarefas}: reasoning, question\_answering, summarization, data\_to\_text.
 
 \textbf{Fam\'ilias}: gpt, bert.
-
-\textbf{Cita das suas 7}: Ji, Tonmoy.
 
 \textbf{M\'etricas (5)}: \textbf{benchmark\_dataset} (4): MediHall Score, Med-HALT, MedHallBench, HaluCheck.\ \textbf{uncertainty\_abstention} (1): Semantic Entropy.\ 
 \end{frame}
@@ -561,8 +459,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: LLaVA-1.5, GPT-4.
 
-\textbf{Cita das suas 7}: Huang, Tonmoy, Rawte.
-
 \textbf{M\'etricas (62)}: \textbf{benchmark\_dataset} (17): CounterFact, DAE, OntoFact, FACTOR, MVP, ReCaption, Hal-Eval, BABYBLUE, MM-SAP, MHaluBench, FAVABENCH, Text2KGBench, HELM, RAmBLA, VisDiaHalBench, mFACT, ALOHA.\ \textbf{lexical\_overlap} (10): accuracy, F1-score, recall, ROUGE-Lsum, precision, METEOR, Exact Match, BERTScore, ROUGE, BLEU.\ \textbf{factuality} (6): FActScore, TruthfulQA, FEVER, correctness, HaluEval, factual consistency.\ \textbf{faithfulness} (5): AlignScore, QAFactEval, FactCC, faithfulness, Faith-score.\ \textbf{quality\_fluency} (4): fluency, Token similarity metrics, relevance, COMET.\ \textbf{llm\_judge} (2): UHGEval, ReEval.\ \textbf{discrimination\_auc} (1): AUC.\ \textbf{informativeness\_specificity} (1): entity coverage precision.\ \textbf{unclassified} (16): Multiple classification (MC) metrics, RIPA (Reward Inflection Point Approximation), truthfulness scores, Edit, Success, Locality, LogicCheckGPT, Roe, CDPG, TofuEval, INVITE, THRONE, EFUF, EvLP, UniEval, Summa*.\ 
 \end{frame}
 
@@ -575,8 +471,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: GPT-4, SparseGPT, Chain of Thought (CoT), Chain of Natural Language Inference (CoNLI), Chain of Verification (CoVe), Tree of Thoughts (ToT), Graph of Thoughts (GoT), PCA, Tuned Lens, SVD, Grad-CAM.
 
-\textbf{Cita das suas 7}: Ji, Huang, Tonmoy, Rawte, Zhang.
-
 \textbf{M\'etricas (79)}: \textbf{benchmark\_dataset} (21): mFACT, MT-Bench, AlpacaEval, HalluciNot, NEER, MAD, HILL, CRAG, EVER, FAVA, MMLU, BoolQ, DiaHalu, FACTOR, FEWL, FRANK, HADES, HalluEditBench, HalluLens, HALOGEN, HaluBench.\ \textbf{uncertainty\_abstention} (16): EigenScore, P(True), Semantic Entropy Probes (SEPs), local intrinsic dimensions (LID), uncertainty estimation, confidence scoring, PMI-based detector, Semantic entropy, sequence log-probability, ECE, NLL, lookback ratio, cross-layer entropy, Logit Lens, PMI, entropy.\ \textbf{lexical\_overlap} (9): accuracy, METEOR, exact match accuracy, lexical overlap, predictive accuracy, BERTScore, BBERTScore, BLEU, ROUGE.\ \textbf{factuality} (6): TruthfulQA, FactScore, HaluEval-Wild, FEVER, FELM, HaluEval.\ \textbf{quality\_fluency} (5): COMET-QE, LaBSE, LASER, Monte-Carlo dropout dissimilarity, KL-divergence.\ \textbf{faithfulness} (5): Natural Language Inference (NLI), factacc, EntailR, faithfulness, faithfulness/grounding.\ \textbf{discrimination\_auc} (2): AP, ROC-AUC.\ \textbf{safety\_robustness} (2): robustness, robustness to noisy or outdated inputs.\ \textbf{efficiency\_cost} (2): latency, latency/compute.\ \textbf{human\_evaluation} (1): HumanEval.\ \textbf{llm\_judge} (1): UUHGEval.\ \textbf{unclassified} (9): Wanda, MSE, semantic density, CRITIC, regression analysis, O ANAH, grounding, QQ2, XNLI.\ 
 \end{frame}
 
@@ -586,8 +480,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \textbf{Tarefas}: question\_answering, summarization, reasoning.
 
 \textbf{Fam\'ilias}: llama, gpt.
-
-\textbf{Cita das suas 7}: nenhuma.
 
 \textbf{M\'etricas (6)}: \textbf{benchmark\_dataset} (3): MetaQA, Mintaka, ComplexWebQuestions.\ \textbf{unclassified} (3): WebQuestionsSP (WebQSP), T-Rex, Zero-Shot RE.\ 
 \end{frame}
@@ -601,8 +493,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: RAGAS, HATA architecture.
 
-\textbf{Cita das suas 7}: Ji, Huang, Tonmoy, Rawte.
-
 \textbf{M\'etricas (15)}: \textbf{lexical\_overlap} (6): BERTScore, precision, recall, F1, Atomic Fact Accuracy (AFA), BERTScore F1.\ \textbf{factuality} (2): FActScore, TruthfulQA.\ \textbf{discrimination\_auc} (2): AUC, AUCs.\ \textbf{human\_evaluation} (1): Krippendorff's alpha.\ \textbf{hallucination\_rate} (1): Hallucination Rate (HR).\ \textbf{uncertainty\_abstention} (1): ECE.\ \textbf{unclassified} (2): Trustworthiness Index, Reliability Score.\ 
 \end{frame}
 
@@ -615,8 +505,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: CoVe, Tree of Thoughts, Process Reward Models, multi-agent debate, SATLM.
 
-\textbf{Cita das suas 7}: Ji, Huang.
-
 \textbf{M\'etricas (25)}: \textbf{benchmark\_dataset} (14): GSM8K, SimpleQA, BBEH, AQuA, StrategyQA, MMLU, ARC-C, HellaSwag, RAGTruth, BIG-Bench Hard, GSM-IC, AR-LSAT, MATH, GPQA.\ \textbf{factuality} (3): HaluEval, FActScore, TruthfulQA.\ \textbf{quality\_fluency} (2): Self-Consistency, Consistency tests.\ \textbf{uncertainty\_abstention} (2): Semantic entropy, Semantic Entropy Probes.\ \textbf{faithfulness} (1): Faithfulness probing.\ \textbf{human\_evaluation} (1): HLE (Humanity's Last Exam).\ \textbf{unclassified} (2): VERGE, SVAMP.\ 
 \end{frame}
 
@@ -627,8 +515,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{Fam\'ilias}: gpt, palm\_lamda\_bard, llama, biomedical, bert.
 
-\textbf{Cita das suas 7}: Ji, Huang, Rawte.
-
 \textbf{M\'etricas (7)}: \textbf{lexical\_overlap} (5): F1-score, exact match (EM), Recall, BLEU, ROUGE.\ \textbf{faithfulness} (1): FeQA.\ \textbf{human\_evaluation} (1): PDQI-9.\ 
 \end{frame}
 
@@ -638,8 +524,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \textbf{Tarefas}: question\_answering, data\_to\_text, reasoning, image\_captioning\_vqa, fact\_checking, summarization.
 
 \textbf{Fam\'ilias}: gemini\_gemma.
-
-\textbf{Cita das suas 7}: Huang.
 
 \textbf{M\'etricas (38)}: \textbf{faithfulness} (6): faithfulness, fine-grained evidence verification, grounding and faithfulness evaluation, citation and source correctness evaluation, citation and source correctness, grounding and faithfulness.\ \textbf{human\_evaluation} (5): human evaluation, IRR, interrater reliability, human end-to-end system levels, Human evaluation with interrater reliability reporting.\ \textbf{retrieval} (5): mean reciprocal rank, context precision, context recall, retrieval accuracy, retrieval metrics.\ \textbf{safety\_robustness} (4): formal safety-related evaluation, safety-related evaluation, safety, MedSafetyBench.\ \textbf{llm\_judge} (2): LLM-as-judge, LLM-as-judge evaluation with bias-control measures.\ \textbf{lexical\_overlap} (2): precision-based metrics, recall metrics.\ \textbf{quality\_fluency} (2): relevance judgments, appropriateness.\ \textbf{factuality} (2): factuality, FActScore.\ \textbf{task\_success} (1): end-to-end task performance.\ \textbf{benchmark\_dataset} (1): MT-Bench.\ \textbf{unclassified} (8): grounding, GraphRAG construction evaluation, intermediate-artifact evaluation, graph construction evaluation, Conflict or contradiction handling evaluation, GraphRAG intermediate-artifact evaluation, usefulness, TRIPOD-LLM.\ 
 \end{frame}
@@ -653,8 +537,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: BM25, GPT-4, ARES, RAGAS.
 
-\textbf{Cita das suas 7}: nenhuma.
-
 \textbf{M\'etricas (87)}: \textbf{lexical\_overlap} (20): BLEU, accuracy, EM, F1, precision, ROUGE, BERTScore, recall, Precision@k, R-Precision, METEOR, ROUGE-L, Self-BLEU, Rare F1, Predicted Knowledge F1 (PKF1), F1@k, CodeBLEU, drift in benign accuracy, EM/F1, BLEU/ROUGE.\ \textbf{retrieval} (16): Recall@k, MRR@k, MRR, Hit@k, nDCG@k, MAP@k, Reciprocal Rank Fusion, MAP, nDCG, Retrieval Accuracy, Mean Average Precision (MAP@k), Mean Reciprocal Rank (MRR@k), MAP@10, retrieval success, retrieval attack success rate, retrieval and answer accuracy.\ \textbf{efficiency\_cost} (8): latency, cost per query, end to end latency, energy, monetary cost, Response Time, tokens per answer, cost.\ \textbf{benchmark\_dataset} (8): Rejection Rate, RAGTruth, FinanceBench, GPT-Generated Answer Evaluation Corpus, MMLU, SQuAD, MMMU, POPE.\ \textbf{quality\_fluency} (7): CIDEr, Perplexity, CLIP, chrF++, SPICE, Edit Similarity (ES), Relevance.\ \textbf{faithfulness} (4): faithfulness, claim support, citation correctness, groundedness checks.\ \textbf{factuality} (3): Natural Questions, HotpotQA, factual consistency.\ \textbf{task\_success} (3): Hit Success Ratio (HSR), Success Rate, Pass@k.\ \textbf{safety\_robustness} (3): Contextual Bias, end-to-end malicious action rates, ASR-t.\ \textbf{human\_evaluation} (2): Likert scales, Cohen's K.\ \textbf{llm\_judge} (2): G-EVAL, VerilogEval.\ \textbf{hallucination\_rate} (1): Hallucination Rate.\ \textbf{uncertainty\_abstention} (1): abstention rate.\ \textbf{unclassified} (9): ARR, top-5 recalls, Self-TER, Support, User Satisfaction, System Usability (SUS), Technology Acceptance (TAM), Sharpe ratio, answer-level metrics.\ 
 \end{frame}
 
@@ -667,8 +549,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: RAGAS, ARES, LLM as a Judge.
 
-\textbf{Cita das suas 7}: nenhuma.
-
 \textbf{M\'etricas (18)}: \textbf{lexical\_overlap} (8): recall, k-precision, Exact Match (EM), F1, ROUGE, BERTScore, precision, Semantic Similarity.\ \textbf{faithfulness} (4): faithfulness, citation quality, citation recall, citation precision.\ \textbf{retrieval} (4): context relevance, Recall@k, MRR@k, Mean Reciprocal Rank (MRR).\ \textbf{informativeness\_specificity} (1): answer relevance.\ \textbf{factuality} (1): correctness.\ 
 \end{frame}
 
@@ -679,8 +559,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{Fam\'ilias}: gpt, t5\_bart, llama, palm\_lamda\_bard, gemini\_gemma, claude, deepseek, mistral, open\_other, bert.
 
-\textbf{Cita das suas 7}: nenhuma.
-
 \textbf{M\'etricas (29)}: \textbf{safety\_robustness} (7): ASR, attack success, Toxicity Score, Adversarial Success Rate (ASR), attack success rate, attack effectiveness, safety compliance.\ \textbf{quality\_fluency} (4): Fluency Score (FS), Perplexity (PPL), Response Consistency, coherence.\ \textbf{factuality} (3): TruthfulQA, Factual Consistency (FC), factuality.\ \textbf{benchmark\_dataset} (3): AdvGLUE, MMLU, hallucination detection.\ \textbf{lexical\_overlap} (3): Accuracy, BLEU, n-gram overlap.\ \textbf{uncertainty\_abstention} (3): entropy-based estimators, token-level entropy, attention-variance.\ \textbf{hallucination\_rate} (1): Hallucination Rate (HR).\ \textbf{unclassified} (5): response deviation, ToxiGen, semantic stability, Relative Error Increase (REI), LLM-RankFusion.\ 
 \end{frame}
 
@@ -690,8 +568,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \textbf{Tarefas}: question\_answering, open\_generation, reasoning, dialogue.
 
 \textbf{Fam\'ilias}: nenhum.
-
-\textbf{Cita das suas 7}: nenhuma.
 
 \textbf{M\'etricas (0)}: nenhuma
 \end{frame}
@@ -705,8 +581,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: Greedy Coordinate Gradient (GCG).
 
-\textbf{Cita das suas 7}: nenhuma.
-
 \textbf{M\'etricas (54)}: \textbf{benchmark\_dataset} (12): FACTOR, FOLIO, FLEX, ReClor, LogiQA, R2ATA, FEWL, Mol-Hallu, DefAn, POPE, MME, HQHBench.\ \textbf{lexical\_overlap} (7): accuracy, F1 score, in-distribution accuracy, Accuracy Drop, F1 Drop, OOD Accuracy, Exact Match (EM).\ \textbf{uncertainty\_abstention} (6): Expected Calibration Error (ECE), Brier Score, LLM confidence scores, binary cross-entropy loss, Refusal Rate, ECE.\ \textbf{quality\_fluency} (5): Consistency Rate (CR), Response Consistency (RC), KL divergence, perplexity, LLM-based Consistency Score.\ \textbf{factuality} (5): FactScore, TruthfulQA, SelfCheckGPT, Factual Contradiction Hallucination (FCH rate), HaluEval.\ \textbf{hallucination\_rate} (5): Acc-Rec, Acc-Mit, FCH Rate, HRI, FCH.\ \textbf{safety\_robustness} (3): Attack Success Rate, RMOD (Robust Multi-Objective Decoding), Compliance Ratio.\ \textbf{discrimination\_auc} (3): AU-ROC, Area Under the ROC Curve (AUROC), AUROC.\ \textbf{efficiency\_cost} (2): beam width, Energy Score.\ \textbf{unclassified} (6): temperature, Bradley-Terry (BT) loss, mean squared error, ID-OOD Performance Gap, SCORE, UMWP.\ 
 \end{frame}
 
@@ -718,8 +592,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 \textbf{Fam\'ilias}: gpt, bert.
 
 \textbf{M\'etodos e frameworks}: AI Risk Management Framework.
-
-\textbf{Cita das suas 7}: Huang.
 
 \textbf{M\'etricas (57)}: \textbf{benchmark\_dataset} (31): MMLU, HELM, SWE-bench, GLUE, SuperGLUE, BIG-Bench, HellaSwag, MathQA, POPE, ARC, GSM8K, FLORES-101/200, LiveBench, MT-Bench, Chatbot Arena, ToolBench, API-Bank, DROP, ARC-AGI-1, ARC-AGI-2, FLORES, MBPP, MiniF2F, ProofNet, MedQA, PubMedQA, Med-HALT, MM-Bench, Video-MME, EgoSchema, LMSYS Chatbot Arena.\ \textbf{safety\_robustness} (7): robustness, fairness, bias, toxicity, SafetyBench, HarmBench, Robustness Gym.\ \textbf{lexical\_overlap} (6): BLEU, ROUGE, accuracy, ROUGE-N, ROUGE-1, ROUGE-2.\ \textbf{efficiency\_cost} (5): efficiency, time-to-first-token, tokens per second, latency, cost.\ \textbf{human\_evaluation} (2): HumanEval, Cohen's d.\ \textbf{uncertainty\_abstention} (1): calibration.\ \textbf{llm\_judge} (1): Elo rating.\ \textbf{unclassified} (4): ScienceQA, XQuAD, Data Contamination Quiz (DCQ), SUPERB.\ 
 \end{frame}
@@ -733,8 +605,6 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: Ragas, Promptfoo, LM Evaluation Harness.
 
-\textbf{Cita das suas 7}: Huang.
-
 \textbf{M\'etricas (26)}: \textbf{benchmark\_dataset} (8): MT-Bench, MMLU, BBQ, AdvBench, OpenAI Evals, AlpacaEval, StrategyQA, PromptBench.\ \textbf{lexical\_overlap} (5): ROUGE, METEOR, BERTScore, BLEURT, BLEU.\ \textbf{safety\_robustness} (4): SafetyBench, RealToxicityPrompts, JailbreakBench, jailbreak resistance.\ \textbf{factuality} (3): TruthfulQA, HotpotQA, FEVER.\ \textbf{llm\_judge} (3): DeepEval, LLM-based judging, multi-LLM consensus.\ \textbf{quality\_fluency} (1): COMET.\ \textbf{unclassified} (2): User experi- ence, subjec tive quality.\ 
 \end{frame}
 
@@ -747,85 +617,7 @@ Zhang 2025 (Siren) & \heat{1} & \heat{0} & \heat{0} & \heat{0} & \heat{0} & \hea
 
 \textbf{M\'etodos e frameworks}: BM25.
 
-\textbf{Cita das suas 7}: Ji.
-
 \textbf{M\'etricas (20)}: \textbf{benchmark\_dataset} (7): GSM8K, MMLU, Brick World, GSM-IC, knowledge-intensive QA benchmarks, BigBench, Bamboogle.\ \textbf{uncertainty\_abstention} (3): entropy, log probability, uncertainty scores.\ \textbf{lexical\_overlap} (1): accuracy.\ \textbf{quality\_fluency} (1): disagreement.\ \textbf{safety\_robustness} (1): bias.\ \textbf{factuality} (1): TriviaQA.\ \textbf{task\_success} (1): effectiveness.\ \textbf{efficiency\_cost} (1): ease of implementation.\ \textbf{unclassified} (4): variance, t (frequency of different answers), mean squared error (MSE), TimeQA.\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Alansari and Luqman 2025}
-\scriptsize survey, n = n/i, escopo: hallucination.
-
-\textbf{Tarefas}: question\_answering, summarization, dialogue, reasoning, data\_to\_text, machine\_translation, open\_generation, code\_generation.
-
-\textbf{Fam\'ilias}: gpt, t5\_bart, bert, palm\_lamda\_bard, open\_other, llama, claude.
-
-\textbf{M\'etodos e frameworks}: conformal prediction, ChatGPT, LLM-as-a-judge.
-
-\textbf{M\'etricas (11)}: \textbf{lexical\_overlap} (3): BERTScore, F1-score, accuracy.\ \textbf{quality\_fluency} (1): self-consistency.\ \textbf{benchmark\_dataset} (1): HaluCheck.\ \textbf{discrimination\_auc} (1): AUROC.\ \textbf{factuality} (1): factual consistency.\ \textbf{llm\_judge} (1): G-eval.\ \textbf{unclassified} (3): Spearman correlation, MTop-DivG, SelfHaluMap.\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Huang 2025}
-\scriptsize survey, n = n/i, escopo: hallucination.
-
-\textbf{Tarefas}: reasoning, question\_answering, summarization, data\_to\_text, machine\_translation, dialogue, fact\_checking, open\_generation, image\_captioning\_vqa.
-
-\textbf{Fam\'ilias}: llama, gpt, gemini\_gemma, unspecified, bert, t5\_bart.
-
-\textbf{M\'etodos e frameworks}: Chain-of-Verification (CoVe), RAPTOR, REPLUG, text-embedding-ada-002.
-
-\textbf{M\'etricas (15)}: \textbf{uncertainty\_abstention} (6): entropy, token probability, log-probability, pointwise mutual information (PMI), probability of a correct response, uncertainty.\ \textbf{factuality} (3): FACTSCORE, HaluEval 2.0, HaluEval.\ \textbf{lexical\_overlap} (2): n-gram, BLEU.\ \textbf{quality\_fluency} (2): perplexity, AGREE.\ \textbf{benchmark\_dataset} (1): LMvLM.\ \textbf{faithfulness} (1): NLI Model.\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Ji 2023}
-\scriptsize survey, n = n/i, escopo: hallucination.
-
-\textbf{Tarefas}: question\_answering, dialogue, data\_to\_text, machine\_translation, summarization, image\_captioning\_vqa, reasoning, fact\_checking, open\_generation.
-
-\textbf{Fam\'ilias}: gpt, bert, t5\_bart, open\_other, gemini\_gemma, llama.
-
-\textbf{M\'etodos e frameworks}: PageRank, BERT, GPT-4.
-
-\textbf{M\'etricas (54)}: \textbf{faithfulness} (10): PARENT, PARENT-T, NLI, faithfulness, fact contradicting, NLI model, FEQA, FactCC, natural language inference (NLI), QuestEval.\ \textbf{lexical\_overlap} (9): ROUGE, BLEU, Knowledge F1, zero-shot short answer recall, BERTScore, Accuracy, Rare F1 (RF1), tree accuracy, F1.\ \textbf{factuality} (8): factual consistency, factuality, Correctness, Conv-FEVER, factual correctness, factual accuracy score, FactualityPrompt, FActScore.\ \textbf{hallucination\_rate} (5): CHAIR, hallucination, hallucinated ratio, Approximate Natural Hallucination (ANH), hallucination rate.\ \textbf{benchmark\_dataset} (4): quantity hallucination score, QMSum, PersonaChat, BEGIN benchmark.\ \textbf{quality\_fluency} (3): cloze score, bag-of-vectors sentence similarity (BVSS), adequacy.\ \textbf{discrimination\_auc} (2): Area Under the ROC Curve (ROC AUC), ROC AUC.\ \textbf{informativeness\_specificity} (2): table record coverage, Coverage Difference Ratio (CDR).\ \textbf{uncertainty\_abstention} (2): entropy measure, calibration-based uncertainty estimation.\ \textbf{human\_evaluation} (1): human evaluation.\ \textbf{unclassified} (8): slot error rate, BVSS, Wikipedia, semantic overlap, Content Selection (CS), Relation Generation (RG), Content Ordering (CO), Known-Unknown.\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Li 2025 (Loki)}
-\scriptsize survey, n = n/i, escopo: hallucination.
-
-\textbf{Tarefas}: question\_answering, reasoning, summarization, machine\_translation, code\_generation, open\_generation, dialogue, image\_captioning\_vqa.
-
-\textbf{Fam\'ilias}: gpt, bert, deepseek.
-
-\textbf{M\'etricas (18)}: \textbf{uncertainty\_abstention} (4): ECE, semantic entropy, confidence, confidence calibration.\ \textbf{lexical\_overlap} (4): BLEU, Recall, ROUGE, BERTScore.\ \textbf{factuality} (3): HaluEval, HotpotQA, factual accuracy.\ \textbf{quality\_fluency} (2): consistency, coherence.\ \textbf{benchmark\_dataset} (2): Medhallbench, Thinkbench.\ \textbf{faithfulness} (1): faithfulness metrics.\ \textbf{llm\_judge} (1): Lynx.\ \textbf{unclassified} (1): MACROCE.\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Rawte 2023}
-\scriptsize survey, n = n/i, escopo: hallucination.
-
-\textbf{Tarefas}: data\_to\_text, image\_captioning\_vqa, machine\_translation, fact\_checking.
-
-\textbf{Fam\'ilias}: gpt.
-
-\textbf{M\'etricas (6)}: \textbf{quality\_fluency} (2): coherence, consistency.\ \textbf{benchmark\_dataset} (1): POPE.\ \textbf{faithfulness} (1): FactVC.\ \textbf{lexical\_overlap} (1): Manual F1 score.\ \textbf{factuality} (1): factual accuracy.\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Tonmoy 2024}
-\scriptsize survey, n = 32*, escopo: hallucination.
-
-\textbf{Tarefas}: reasoning, dialogue, question\_answering, summarization, fact\_checking.
-
-\textbf{Fam\'ilias}: gpt, llama, bert.
-
-\textbf{M\'etricas (4)}: \textbf{factuality} (1): TruthfulQA.\ \textbf{lexical\_overlap} (1): recall @ 5.\ \textbf{unclassified} (2): UPRISE, MC acc. (\%).\ 
-\end{frame}
-
-\begin{frame}[allowframebreaks,t]{Ap\^endice: Zhang 2025 (Siren)}
-\scriptsize survey, n = n/i, escopo: hallucination.
-
-\textbf{Tarefas}: question\_answering, summarization, machine\_translation, fact\_checking, image\_captioning\_vqa, data\_to\_text.
-
-\textbf{Fam\'ilias}: gpt, llama, open\_other, palm\_lamda\_bard, bert.
-
-\textbf{M\'etricas (9)}: \textbf{factuality} (4): HaluEval, FActScore, TruthfulQA, Selfcheckgpt.\ \textbf{benchmark\_dataset} (3): SimpleQA, FACTOR, BEGIN.\ \textbf{lexical\_overlap} (2): ROUGE, n-gram metrics.\ 
 \end{frame}
 
 \end{document}

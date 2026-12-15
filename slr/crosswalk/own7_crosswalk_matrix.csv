@@ -1,0 +1,8 @@
+rsl,class,task:code_generation,task:data_to_text,task:dialogue,task:fact_checking,task:image_captioning_vqa,task:machine_translation,task:open_generation,task:question_answering,task:reasoning,task:summarization,metric:benchmark_dataset,metric:discrimination_auc,metric:factuality,metric:faithfulness,metric:hallucination_rate,metric:human_evaluation,metric:informativeness_specificity,metric:lexical_overlap,metric:llm_judge,metric:quality_fluency,metric:uncertainty_abstention,metric:unclassified,model:bert,model:claude,model:deepseek,model:gemini_gemma,model:gpt,model:llama,model:open_other,model:palm_lamda_bard,model:t5_bart,model:unspecified
+Alansari and Luqman 2025,own7,1,2,5,0,0,2,1,7,4,7,1,1,1,0,0,0,0,3,1,1,0,3,2,1,0,0,12,1,1,1,2,0
+Huang 2025,own7,0,4,2,2,1,3,1,5,8,5,1,0,3,1,0,0,0,2,0,2,6,0,1,0,0,1,2,2,0,0,1,1
+Ji 2023,own7,0,7,9,3,5,6,2,10,4,6,4,2,8,10,5,1,2,9,0,3,2,8,1,0,0,1,9,1,1,0,1,0
+Li 2025 (Loki),own7,2,0,1,0,1,3,1,6,5,4,2,0,3,1,0,0,0,4,1,2,4,1,2,0,1,0,4,0,0,0,0,0
+Rawte 2023,own7,0,2,0,1,2,1,0,0,0,0,1,0,1,1,0,0,0,1,0,2,0,0,0,0,0,0,1,0,0,0,0,0
+Tonmoy 2024,own7,0,0,2,1,0,0,0,1,2,1,0,0,1,0,0,0,0,1,0,0,0,2,1,0,0,0,6,4,0,0,0,0
+Zhang 2025 (Siren),own7,0,1,0,1,1,2,0,3,0,2,3,0,4,0,0,0,0,2,0,0,0,0,1,0,0,0,10,3,1,1,0,0
