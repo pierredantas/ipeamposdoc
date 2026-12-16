@@ -1,0 +1,310 @@
+\documentclass[10pt,svgnames]{beamer}
+\usepackage[brazilian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usetheme{CambridgeUS}
+\usepackage{beamer_udl_theme}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.3cm,text margin right=1.3cm}
+\usetheme{default}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamerfont{frametitle}{size=\large}
+
+\definecolor{ink}{rgb}{0.29,0.29,0.29}
+\definecolor{bar}{rgb}{0.29,0.29,0.29}
+\definecolor{barhi}{rgb}{0.70,0.20,0.17}
+\definecolor{baralt}{rgb}{0.67,0.67,0.67}
+
+% \hbarchart{symbolic coords}{xmax}{height}{coordinates}
+\newcommand{\hbarchart}[4]{\hbarchartp{#1}{#2}{#3}{#4}{0}}
+\newcommand{\hbarchartp}[5]{%
+\begin{tikzpicture}
+\begin{axis}[xbar,xmin=0,xmax=#2,height=#3,width=\linewidth,
+  symbolic y coords={#1},ytick=data,y dir=reverse,
+  nodes near coords,nodes near coords align={horizontal},
+  every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,use comma,1000 sep={.},fixed,precision=#5},
+  xticklabel style={font=\scriptsize},yticklabel style={font=\scriptsize},
+  bar width=7pt,enlarge y limits=0.12,axis x line=none,axis y line*=left,
+  ]
+\addplot[fill=bar,draw=none] coordinates {#4};
+\end{axis}\end{tikzpicture}}
+
+\tikzset{
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.4cm,minimum height=1.2cm,font=\scriptsize},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.6cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=2.4cm,minimum height=0.9cm,font=\scriptsize},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  lab/.style={font=\scriptsize,fill=white,inner sep=1pt}}
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+
+% \venn{r1}{r2}{d}{only left}{only right}{both}
+\newcommand{\venn}[6]{\begin{tikzpicture}
+\fill[gray!45,opacity=0.7] (0,0) circle (#1);
+\fill[barhi!45,opacity=0.7] (#3,0) circle (#2);
+\draw[ink,thick] (0,0) circle (#1);\draw[ink,thick] (#3,0) circle (#2);
+\node[font=\footnotesize\bfseries] at ({(-#1+#3-#2)/2},0) {#4};
+\node[font=\footnotesize\bfseries] at ({(#3-#2+#1)/2},0) {#6};
+\node[font=\footnotesize\bfseries] at ({(#1+#3+#2)/2},0) {#5};
+\node[font=\scriptsize] at (0,#1+0.3) {Mitigação};
+\node[font=\scriptsize] at (#3,#1+0.3) {Métrica};
+\end{tikzpicture}}
+
+
+% Notas do apresentador: \note{...} fica oculta no PDF normal.
+% Para ver slide e nota lado a lado, troque a linha abaixo por:
+% \setbeameroption{show notes on second screen=right}
+\setbeameroption{hide notes}
+
+
+\title{Ap\^endice: o que a extra\c{c}\~ao encontrou em cada RSL}
+\subtitle{Tarefas, fam\'ilias de modelos e m\'etricas das 19 RSLs do grupo}
+\author{Pierre Dantas \\ {\scriptsize P\'os-doutorando, IME e IPEAM}}
+\institute[IME e IPEAM]{Instituto Militar de Engenharia (IME) \\ Instituto de Pesquisas do Ex\'ercito na Amaz\^onia (IPEAM)}
+\date{Dezembro de 2026}
+\titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
+\setbeameroption{hide notes}
+\setbeamertemplate{frametitle continuation}{}
+\newcommand{\bandA}{\cellcolor{barhi!85}}
+\newcommand{\bandM}{\cellcolor{barhi!55}}
+\newcommand{\bandB}{\cellcolor{barhi!28}}
+\newcommand{\chip}[1]{\colorbox{barhi!#1}{\phantom{xx}}}
+\begin{document}
+\begin{frame}[plain]\titlepage\end{frame}
+
+\begin{frame}{Como ler o ap\^endice}
+\scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo.
+\vspace{3pt}
+\begin{block}{Linha de cabe\c{c}alho}\scriptsize design, n de estudos inclu\'idos, escopo, lidos do abstract. Um asterisco no n indica n\~ao confirmado no abstract: a unidade pode ser t\'ecnica ou registro.\end{block}
+\begin{block}{Tarefas e fam\'ilias}\scriptsize Valores do vocabul\'ario do codebook, na ordem do n\'umero de blocos de texto que os sustentam. Fam\'ilia \texttt{unspecified}: nenhum modelo identificado.\end{block}
+\begin{block}{M\'etricas (N)}\scriptsize N = nomes distintos ap\'os juntar duplicatas. Em cada grupo, entre par\^enteses, o n\'umero de nomes dele; os nomes seguem do mais ao menos sustentado. Frameworks e m\'etodos ficam numa linha \`a parte. O nome vem do paper, sem tradu\c{c}\~ao.\end{block}
+
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 003 IEEE Access 2025}
+\scriptsize revis\~ao sistem., n = 125, escopo: hallucination.
+
+\textbf{Tarefas}: code\_generation, question\_answering, summarization, dialogue, open\_generation, image\_captioning\_vqa, reasoning, fact\_checking, machine\_translation.
+
+\textbf{Fam\'ilias}: gpt, mistral, bert.
+
+\textbf{M\'etricas (18)}: \textbf{benchmark\_dataset} (5): WorldBench, FAITHDIAL, TopicalChat, CMU-DoG, LVLM-eHub.\ \textbf{lexical\_overlap} (4): precision, recall, F1 Score, accuracy.\ \textbf{faithfulness} (2): QAGS, SummaC.\ \textbf{task\_success} (2): build success rate, pass rate.\ \textbf{quality\_fluency} (1): SPICE scores.\ \textbf{discrimination\_auc} (1): AUROC.\ \textbf{informativeness\_specificity} (1): coverage.\ \textbf{hallucination\_rate} (1): object hallucination rate.\ \textbf{unclassified} (1): valid reasoning trajectories.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 011 Lamba 2026}
+\scriptsize survey, n = n/i, escopo: hallucination.
+
+\textbf{Tarefas}: reasoning, machine\_translation, summarization, question\_answering, dialogue, fact\_checking.
+
+\textbf{Fam\'ilias}: llama, gpt.
+
+\textbf{M\'etodos e frameworks}: RAG.
+
+\textbf{M\'etricas (20)}: \textbf{quality\_fluency} (4): perplexity, self-consistency score, dialog coherence score, cross-model agreement score (CMAS).\ \textbf{uncertainty\_abstention} (3): entropy, softmax log probability, uncertainty score calibration.\ \textbf{faithfulness} (3): knowledge grounded factuality score (KG-Fact), contextual entailment accuracy, fact match rate (FMR).\ \textbf{lexical\_overlap} (2): Precision@K, accuracy.\ \textbf{factuality} (1): TruthfulQA Score.\ \textbf{safety\_robustness} (1): toxicity.\ \textbf{human\_evaluation} (1): Expert satisfaction.\ \textbf{hallucination\_rate} (1): Hallucination severity levels.\ \textbf{unclassified} (4): XSum, token redundancy rate, data diversity scores, WebGPT.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 018 Bestetti 2026}
+\scriptsize revis\~ao sistem., n = 50, escopo: hallucination.
+
+\textbf{Tarefas}: summarization, machine\_translation, dialogue, fact\_checking, open\_generation, question\_answering.
+
+\textbf{Fam\'ilias}: claude, gpt, gemini\_gemma, llama, mistral, bert.
+
+\textbf{M\'etodos e frameworks}: LLM-as-a-judge, knowledge graph techniques, fact-checking with external knowledge.
+
+\textbf{M\'etricas (3)}: \textbf{uncertainty\_abstention} (2): negative log-likelihood, entropy.\ \textbf{faithfulness} (1): NLI.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 019 Basu 2026}
+\scriptsize revis\~ao sistem., n = 44, escopo: hallucination.
+
+\textbf{Tarefas}: reasoning, question\_answering, summarization, data\_to\_text.
+
+\textbf{Fam\'ilias}: gpt, bert.
+
+\textbf{M\'etricas (5)}: \textbf{benchmark\_dataset} (4): MediHall Score, Med-HALT, MedHallBench, HaluCheck.\ \textbf{uncertainty\_abstention} (1): Semantic Entropy.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 025 Abdullahi 2026}
+\scriptsize revis\~ao sistem., n = 253, escopo: hallucination.
+
+\textbf{Tarefas}: question\_answering, reasoning, summarization, dialogue, machine\_translation, code\_generation, data\_to\_text, open\_generation, image\_captioning\_vqa, fact\_checking.
+
+\textbf{Fam\'ilias}: gpt, llama, bert, gemini\_gemma, vision\_language.
+
+\textbf{M\'etodos e frameworks}: LLaVA-1.5, GPT-4.
+
+\textbf{M\'etricas (62)}: \textbf{benchmark\_dataset} (17): CounterFact, DAE, OntoFact, FACTOR, MVP, ReCaption, Hal-Eval, BABYBLUE, MM-SAP, MHaluBench, FAVABENCH, Text2KGBench, HELM, RAmBLA, VisDiaHalBench, mFACT, ALOHA.\ \textbf{lexical\_overlap} (10): accuracy, F1-score, recall, ROUGE-Lsum, precision, METEOR, Exact Match, BERTScore, ROUGE, BLEU.\ \textbf{factuality} (6): FActScore, TruthfulQA, FEVER, correctness, HaluEval, factual consistency.\ \textbf{faithfulness} (5): AlignScore, QAFactEval, FactCC, faithfulness, Faith-score.\ \textbf{quality\_fluency} (4): fluency, Token similarity metrics, relevance, COMET.\ \textbf{llm\_judge} (2): UHGEval, ReEval.\ \textbf{discrimination\_auc} (1): AUC.\ \textbf{informativeness\_specificity} (1): entity coverage precision.\ \textbf{unclassified} (16): Multiple classification (MC) metrics, RIPA (Reward Inflection Point Approximation), truthfulness scores, Edit, Success, Locality, LogicCheckGPT, Roe, CDPG, TofuEval, INVITE, THRONE, EFUF, EvLP, UniEval, Summa*.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 037 Kazlaris 2025}
+\scriptsize survey, n = 300*, escopo: hallucination.
+
+\textbf{Tarefas}: reasoning, dialogue, summarization, question\_answering, code\_generation, machine\_translation, fact\_checking, open\_generation.
+
+\textbf{Fam\'ilias}: gpt, palm\_lamda\_bard, llama, t5\_bart, mistral, open\_other.
+
+\textbf{M\'etodos e frameworks}: GPT-4, SparseGPT, Chain of Thought (CoT), Chain of Natural Language Inference (CoNLI), Chain of Verification (CoVe), Tree of Thoughts (ToT), Graph of Thoughts (GoT), PCA, Tuned Lens, SVD, Grad-CAM.
+
+\textbf{M\'etricas (79)}: \textbf{benchmark\_dataset} (21): mFACT, MT-Bench, AlpacaEval, HalluciNot, NEER, MAD, HILL, CRAG, EVER, FAVA, MMLU, BoolQ, DiaHalu, FACTOR, FEWL, FRANK, HADES, HalluEditBench, HalluLens, HALOGEN, HaluBench.\ \textbf{uncertainty\_abstention} (16): EigenScore, Semantic Entropy Probes (SEPs), local intrinsic dimensions (LID), uncertainty estimation, confidence scoring, P(True), PMI-based detector, Semantic entropy, sequence log-probability, ECE, NLL, lookback ratio, cross-layer entropy, Logit Lens, PMI, entropy.\ \textbf{lexical\_overlap} (9): accuracy, METEOR, exact match accuracy, lexical overlap, predictive accuracy, BERTScore, BBERTScore, BLEU, ROUGE.\ \textbf{factuality} (6): TruthfulQA, FactScore, HaluEval-Wild, FEVER, FELM, HaluEval.\ \textbf{quality\_fluency} (5): COMET-QE, LaBSE, LASER, Monte-Carlo dropout dissimilarity, KL-divergence.\ \textbf{faithfulness} (5): Natural Language Inference (NLI), factacc, EntailR, faithfulness, faithfulness/grounding.\ \textbf{discrimination\_auc} (2): AP, ROC-AUC.\ \textbf{safety\_robustness} (2): robustness, robustness to noisy or outdated inputs.\ \textbf{efficiency\_cost} (2): latency, latency/compute.\ \textbf{human\_evaluation} (1): HumanEval.\ \textbf{llm\_judge} (1): UUHGEval.\ \textbf{unclassified} (9): Wanda, MSE, semantic density, CRITIC, regression analysis, O ANAH, grounding, QQ2, XNLI.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 041 Wagner 2025}
+\scriptsize revis\~ao sistem., n = 9*, escopo: hallucination.
+
+\textbf{Tarefas}: question\_answering, summarization, reasoning.
+
+\textbf{Fam\'ilias}: llama, gpt.
+
+\textbf{M\'etricas (6)}: \textbf{benchmark\_dataset} (3): MetaQA, Mintaka, ComplexWebQuestions.\ \textbf{unclassified} (3): WebQuestionsSP (WebQSP), T-Rex, Zero-Shot RE.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 059 Nithin 2026}
+\scriptsize survey, n = n/i, escopo: hallucination.
+
+\textbf{Tarefas}: summarization, question\_answering, reasoning, image\_captioning\_vqa, dialogue.
+
+\textbf{Fam\'ilias}: bert, gpt, biomedical.
+
+\textbf{M\'etodos e frameworks}: RAGAS, HATA architecture.
+
+\textbf{M\'etricas (15)}: \textbf{lexical\_overlap} (6): BERTScore, precision, recall, F1, Atomic Fact Accuracy (AFA), BERTScore F1.\ \textbf{factuality} (2): FActScore, TruthfulQA.\ \textbf{discrimination\_auc} (2): AUC, AUCs.\ \textbf{human\_evaluation} (1): Krippendorff's alpha.\ \textbf{hallucination\_rate} (1): Hallucination Rate (HR).\ \textbf{uncertainty\_abstention} (1): ECE.\ \textbf{unclassified} (2): Trustworthiness Index, Reliability Score.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 071 Ar\'evalo-Royo 2026}
+\scriptsize revis\~ao sistem., n = n/i, escopo: hallucination.
+
+\textbf{Tarefas}: reasoning, question\_answering, fact\_checking.
+
+\textbf{Fam\'ilias}: gpt, claude, gemini\_gemma, deepseek.
+
+\textbf{M\'etodos e frameworks}: CoVe, Tree of Thoughts, Process Reward Models, multi-agent debate, SATLM.
+
+\textbf{M\'etricas (25)}: \textbf{benchmark\_dataset} (14): SimpleQA, GSM8K, BBEH, AQuA, StrategyQA, MMLU, ARC-C, HellaSwag, RAGTruth, BIG-Bench Hard, GSM-IC, AR-LSAT, MATH, GPQA.\ \textbf{factuality} (3): HaluEval, FActScore, TruthfulQA.\ \textbf{quality\_fluency} (2): Self-Consistency, Consistency tests.\ \textbf{uncertainty\_abstention} (2): Semantic entropy, Semantic Entropy Probes.\ \textbf{faithfulness} (1): Faithfulness probing.\ \textbf{human\_evaluation} (1): HLE (Humanity's Last Exam).\ \textbf{unclassified} (2): VERGE, SVAMP.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 083 Ishadya 2025}
+\scriptsize revis\~ao sistem., n = 34*, escopo: hallucination.
+
+\textbf{Tarefas}: summarization, question\_answering, reasoning, dialogue.
+
+\textbf{Fam\'ilias}: gpt, palm\_lamda\_bard, llama, biomedical, bert.
+
+\textbf{M\'etricas (7)}: \textbf{lexical\_overlap} (5): F1-score, exact match (EM), Recall, BLEU, ROUGE.\ \textbf{faithfulness} (1): FeQA.\ \textbf{human\_evaluation} (1): PDQI-9.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 057 Zhao 2026}
+\scriptsize scoping review, n = 157, escopo: rag\_evaluation.
+
+\textbf{Tarefas}: question\_answering, reasoning, fact\_checking, image\_captioning\_vqa, summarization, data\_to\_text.
+
+\textbf{Fam\'ilias}: gemini\_gemma.
+
+\textbf{M\'etricas (38)}: \textbf{faithfulness} (6): faithfulness, fine-grained evidence verification, grounding and faithfulness evaluation, citation and source correctness evaluation, citation and source correctness, grounding and faithfulness.\ \textbf{human\_evaluation} (5): human evaluation, IRR, interrater reliability, human end-to-end system levels, Human evaluation with interrater reliability reporting.\ \textbf{retrieval} (5): mean reciprocal rank, context precision, context recall, retrieval accuracy, retrieval metrics.\ \textbf{safety\_robustness} (4): formal safety-related evaluation, safety-related evaluation, safety, MedSafetyBench.\ \textbf{llm\_judge} (2): LLM-as-judge, LLM-as-judge evaluation with bias-control measures.\ \textbf{lexical\_overlap} (2): precision-based metrics, recall metrics.\ \textbf{quality\_fluency} (2): relevance judgments, appropriateness.\ \textbf{factuality} (2): factuality, FActScore.\ \textbf{task\_success} (1): end-to-end task performance.\ \textbf{benchmark\_dataset} (1): MT-Bench.\ \textbf{unclassified} (8): grounding, GraphRAG construction evaluation, intermediate-artifact evaluation, graph construction evaluation, Conflict or contradiction handling evaluation, GraphRAG intermediate-artifact evaluation, usefulness, TRIPOD-LLM.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 088 Brown 2025}
+\scriptsize revis\~ao sistem., n = 128, escopo: rag\_evaluation.
+
+\textbf{Tarefas}: question\_answering, code\_generation, reasoning, summarization, image\_captioning\_vqa, dialogue, data\_to\_text, machine\_translation, fact\_checking, open\_generation.
+
+\textbf{Fam\'ilias}: gpt, t5\_bart, deepseek, llama, unspecified, bert, biomedical, embedding\_retriever, claude, gemini\_gemma, mistral, qwen, vision\_language, open\_other.
+
+\textbf{M\'etodos e frameworks}: BM25, GPT-4, ARES, RAGAS.
+
+\textbf{M\'etricas (87)}: \textbf{lexical\_overlap} (20): BLEU, accuracy, EM, F1, precision, ROUGE, BERTScore, recall, Precision@k, R-Precision, METEOR, ROUGE-L, Self-BLEU, Rare F1, Predicted Knowledge F1 (PKF1), F1@k, CodeBLEU, drift in benign accuracy, EM/F1, BLEU/ROUGE.\ \textbf{retrieval} (16): Recall@k, MRR@k, MRR, Hit@k, nDCG@k, MAP@k, Reciprocal Rank Fusion, MAP, nDCG, Retrieval Accuracy, Mean Average Precision (MAP@k), Mean Reciprocal Rank (MRR@k), MAP@10, retrieval success, retrieval attack success rate, retrieval and answer accuracy.\ \textbf{efficiency\_cost} (8): latency, cost per query, end to end latency, energy, monetary cost, Response Time, tokens per answer, cost.\ \textbf{benchmark\_dataset} (8): Rejection Rate, RAGTruth, FinanceBench, GPT-Generated Answer Evaluation Corpus, MMLU, SQuAD, MMMU, POPE.\ \textbf{quality\_fluency} (7): CIDEr, Perplexity, CLIP, chrF++, SPICE, Edit Similarity (ES), Relevance.\ \textbf{faithfulness} (4): faithfulness, claim support, citation correctness, groundedness checks.\ \textbf{factuality} (3): Natural Questions, HotpotQA, factual consistency.\ \textbf{task\_success} (3): Hit Success Ratio (HSR), Success Rate, Pass@k.\ \textbf{safety\_robustness} (3): Contextual Bias, end-to-end malicious action rates, ASR-t.\ \textbf{human\_evaluation} (2): Likert scales, Cohen's K.\ \textbf{llm\_judge} (2): G-EVAL, VerilogEval.\ \textbf{hallucination\_rate} (1): Hallucination Rate.\ \textbf{uncertainty\_abstention} (1): abstention rate.\ \textbf{unclassified} (9): ARR, top-5 recalls, Self-TER, Support, User Satisfaction, System Usability (SUS), Technology Acceptance (TAM), Sharpe ratio, answer-level metrics.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 122 Knollmeyer 2024}
+\scriptsize revis\~ao sistem., n = 12, escopo: rag\_evaluation.
+
+\textbf{Tarefas}: question\_answering, reasoning.
+
+\textbf{Fam\'ilias}: gpt, bert.
+
+\textbf{M\'etodos e frameworks}: RAGAS, ARES, LLM as a Judge.
+
+\textbf{M\'etricas (18)}: \textbf{lexical\_overlap} (8): recall, k-precision, Exact Match (EM), F1, ROUGE, BERTScore, precision, Semantic Similarity.\ \textbf{faithfulness} (4): faithfulness, citation quality, citation recall, citation precision.\ \textbf{retrieval} (4): context relevance, Recall@k, MRR@k, Mean Reciprocal Rank (MRR).\ \textbf{informativeness\_specificity} (1): answer relevance.\ \textbf{factuality} (1): correctness.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 062 IEEE Access 2026 (prompts)}
+\scriptsize survey, n = n/i, escopo: other.
+
+\textbf{Tarefas}: reasoning, summarization, fact\_checking, question\_answering, dialogue, machine\_translation.
+
+\textbf{Fam\'ilias}: gpt, t5\_bart, palm\_lamda\_bard, llama, gemini\_gemma, claude, deepseek, mistral, open\_other, bert.
+
+\textbf{M\'etricas (29)}: \textbf{safety\_robustness} (7): ASR, attack success, Toxicity Score, Adversarial Success Rate (ASR), attack success rate, attack effectiveness, safety compliance.\ \textbf{quality\_fluency} (4): Fluency Score (FS), Perplexity (PPL), Response Consistency, coherence.\ \textbf{factuality} (3): TruthfulQA, Factual Consistency (FC), factuality.\ \textbf{benchmark\_dataset} (3): AdvGLUE, MMLU, hallucination detection.\ \textbf{lexical\_overlap} (3): Accuracy, BLEU, n-gram overlap.\ \textbf{uncertainty\_abstention} (3): entropy-based estimators, token-level entropy, attention-variance.\ \textbf{hallucination\_rate} (1): Hallucination Rate (HR).\ \textbf{unclassified} (5): response deviation, ToxiGen, semantic stability, Relative Error Increase (REI), LLM-RankFusion.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 065 Chang 2026}
+\scriptsize scoping review, n = 33, escopo: other.
+
+\textbf{Tarefas}: open\_generation, question\_answering, reasoning, dialogue.
+
+\textbf{Fam\'ilias}: nenhum.
+
+\textbf{M\'etricas (0)}: nenhuma
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 074 Kumar 2025}
+\scriptsize survey, n = n/i, escopo: other.
+
+\textbf{Tarefas}: reasoning, code\_generation, summarization, fact\_checking, question\_answering, open\_generation, dialogue, image\_captioning\_vqa.
+
+\textbf{Fam\'ilias}: bert, unspecified.
+
+\textbf{M\'etodos e frameworks}: Greedy Coordinate Gradient (GCG).
+
+\textbf{M\'etricas (54)}: \textbf{benchmark\_dataset} (12): FACTOR, FOLIO, FLEX, ReClor, LogiQA, R2ATA, FEWL, Mol-Hallu, DefAn, POPE, MME, HQHBench.\ \textbf{lexical\_overlap} (7): accuracy, F1 score, in-distribution accuracy, Accuracy Drop, F1 Drop, OOD Accuracy, Exact Match (EM).\ \textbf{uncertainty\_abstention} (6): Expected Calibration Error (ECE), Brier Score, LLM confidence scores, binary cross-entropy loss, Refusal Rate, ECE.\ \textbf{quality\_fluency} (5): Consistency Rate (CR), Response Consistency (RC), KL divergence, perplexity, LLM-based Consistency Score.\ \textbf{factuality} (5): FactScore, TruthfulQA, SelfCheckGPT, Factual Contradiction Hallucination (FCH rate), HaluEval.\ \textbf{hallucination\_rate} (5): Acc-Rec, Acc-Mit, FCH Rate, HRI, FCH.\ \textbf{safety\_robustness} (3): Attack Success Rate, RMOD (Robust Multi-Objective Decoding), Compliance Ratio.\ \textbf{discrimination\_auc} (3): AU-ROC, Area Under the ROC Curve (AUROC), AUROC.\ \textbf{efficiency\_cost} (2): beam width, Energy Score.\ \textbf{unclassified} (6): temperature, Bradley-Terry (BT) loss, mean squared error, ID-OOD Performance Gap, SCORE, UMWP.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 085 Beyond the Leaderboard 2026}
+\scriptsize survey, n = n/i, escopo: other.
+
+\textbf{Tarefas}: reasoning, code\_generation, machine\_translation, question\_answering, summarization, dialogue.
+
+\textbf{Fam\'ilias}: gpt, bert.
+
+\textbf{M\'etodos e frameworks}: AI Risk Management Framework.
+
+\textbf{M\'etricas (57)}: \textbf{benchmark\_dataset} (31): MMLU, HELM, SWE-bench, GLUE, SuperGLUE, BIG-Bench, HellaSwag, MathQA, POPE, ARC, GSM8K, FLORES-101/200, LiveBench, MT-Bench, Chatbot Arena, ToolBench, API-Bank, DROP, ARC-AGI-1, ARC-AGI-2, FLORES, MBPP, MiniF2F, ProofNet, MedQA, PubMedQA, Med-HALT, MM-Bench, Video-MME, EgoSchema, LMSYS Chatbot Arena.\ \textbf{safety\_robustness} (7): robustness, fairness, bias, toxicity, SafetyBench, HarmBench, Robustness Gym.\ \textbf{lexical\_overlap} (6): BLEU, ROUGE, accuracy, ROUGE-N, ROUGE-1, ROUGE-2.\ \textbf{efficiency\_cost} (5): efficiency, time-to-first-token, tokens per second, latency, cost.\ \textbf{human\_evaluation} (2): HumanEval, Cohen's d.\ \textbf{uncertainty\_abstention} (1): calibration.\ \textbf{llm\_judge} (1): Elo rating.\ \textbf{unclassified} (4): ScienceQA, XQuAD, Data Contamination Quiz (DCQ), SUPERB.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 104 Agwan 2026}
+\scriptsize survey, n = n/i, escopo: hallucination.
+
+\textbf{Tarefas}: dialogue, reasoning, machine\_translation, summarization, fact\_checking.
+
+\textbf{Fam\'ilias}: gpt, claude.
+
+\textbf{M\'etodos e frameworks}: Ragas, Promptfoo, LM Evaluation Harness.
+
+\textbf{M\'etricas (26)}: \textbf{benchmark\_dataset} (8): MT-Bench, MMLU, BBQ, AdvBench, OpenAI Evals, AlpacaEval, StrategyQA, PromptBench.\ \textbf{lexical\_overlap} (5): ROUGE, METEOR, BERTScore, BLEURT, BLEU.\ \textbf{safety\_robustness} (4): SafetyBench, RealToxicityPrompts, JailbreakBench, jailbreak resistance.\ \textbf{factuality} (3): TruthfulQA, HotpotQA, FEVER.\ \textbf{llm\_judge} (3): DeepEval, LLM-based judging, multi-LLM consensus.\ \textbf{quality\_fluency} (1): COMET.\ \textbf{unclassified} (2): User experi- ence, subjec tive quality.\ 
+\end{frame}
+
+\begin{frame}[allowframebreaks,t]{Ap\^endice: 116 Debnath 2026}
+\scriptsize revis\~ao sistem., n = n/i, escopo: hallucination.
+
+\textbf{Tarefas}: reasoning, question\_answering, machine\_translation, code\_generation, summarization, fact\_checking, open\_generation, dialogue, image\_captioning\_vqa.
+
+\textbf{Fam\'ilias}: gpt, llama, bert, t5\_bart.
+
+\textbf{M\'etodos e frameworks}: BM25.
+
+\textbf{M\'etricas (20)}: \textbf{benchmark\_dataset} (7): GSM8K, MMLU, Brick World, GSM-IC, knowledge-intensive QA benchmarks, BigBench, Bamboogle.\ \textbf{uncertainty\_abstention} (3): entropy, log probability, uncertainty scores.\ \textbf{lexical\_overlap} (1): accuracy.\ \textbf{quality\_fluency} (1): disagreement.\ \textbf{safety\_robustness} (1): bias.\ \textbf{factuality} (1): TriviaQA.\ \textbf{task\_success} (1): effectiveness.\ \textbf{efficiency\_cost} (1): ease of implementation.\ \textbf{unclassified} (4): variance, t (frequency of different answers), mean squared error (MSE), TimeQA.\ 
+\end{frame}
+
+\end{document}

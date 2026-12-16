@@ -237,18 +237,19 @@ frames.append("\\appendix\n")
 
 # --- formal definitions (appendix) ---
 SK = r"\footnotesize\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}" + "\n"
-from examples import EXAMPLES
+from examples import EXAMPLES, READING
 def tex_example(t):
     t = re.sub(r'"([^"]*)"', "``\\1''", t)
     for a, b in [("\\", "/"), ("&", "\\&"), ("%", "\\%"), ("#", "\\#"), ("{", "\\{"), ("}", "\\}")]: t = t.replace(a, b)
     t = re.sub(r"\b([A-Za-z])_(\w+)", r"$\1_{\2}$", t)
     t = t.replace("^(1/3)", "$^{1/3}$")
-    for a, b in [("×", "$\\times$"), ("−", "$-$"), ("≈", "$\\approx$"), ("→", "$\\to$"), ("κ", "$\\kappa$"), ("Δ", "$\\Delta$"), (" > ", " $>$ ")]: t = t.replace(a, b)
+    for a, b in [("×", "$\\times$"), ("−", "$-$"), ("≈", "$\\approx$"), ("→", "$\\to$"), ("κ", "$\\kappa$"), ("Δ", "$\\Delta$"), (" > ", " $>$ "), ("≤", "$\\le$"), ("≥", "$\\ge$"), ("|G|", "$|G|$")]: t = t.replace(a, b)
     return t
 def item(name, text, *formulas):
     key = re.search(r"\(([^()]+)\)$", name.replace("\\", "\\")).group(1)
-    ex = f"\\textit{{Exemplo.}} {tex_example(EXAMPLES[key])}\n" if key in EXAMPLES else ""
-    return f"\\textbf{{{name}.}} {text}\n" + "".join(f"\\[{f}\\]\n" for f in formulas) + ex + "\n"
+    ex = f"\\par\\smallskip\\textit{{Exemplo.}} {tex_example(EXAMPLES[key])}\n" if key in EXAMPLES else ""
+    rd = f"\\par\\smallskip\\textit{{Como ler.}} {tex_example(READING[key])}\n" if key in READING else ""
+    return f"\\textbf{{{name}.}} {text}\n" + "".join(f"\\[{f}\\]\n" for f in formulas) + ex + rd + "\n"
 
 FORMAL = [
 ("Defini\\c{c}\\~oes formais: m\\'etricas (1/7)", SK + r"""\begin{block}{Nota\c{c}\~ao}\scriptsize
@@ -314,14 +315,21 @@ $N$ exemplos; $x$ entrada; $\hat y$ sa\'ida do modelo; $y$ refer\^encia; $d$ tex
  + item("Dados para texto (Data-to-text)", r"$f:S\mapsto t$, com $S$ dados estruturados (tabela ou grafo) e $t$ um texto que expressa o conte\'udo de $S$ sem acrescentar fatos.")),
 ]
 
-_chunks = []
-for _t, _b in FORMAL[4:7]:
-    _chunks += [c for c in re.split(r"(?=\\textbf\{)", _b[len(SK):]) if c.strip()]
-assert len(_chunks) == 8, len(_chunks)
-_regrouped = [(f"Defini\\c{{c}}\\~oes formais: m\\'etricas ({5 + i}/8)", SK + "".join(_chunks[2 * i:2 * i + 2])) for i in range(4)]
-_all = [(t.replace("/7)", "/8)"), b) for t, b in FORMAL[:4]] + _regrouped + FORMAL[7:]
-for _t, _b in _all:
-    frame(_t, _b, "[t]")
+def _items(frames_):
+    return [p for _t, _b in frames_ for p in re.split(r"(?=\\textbf\{)", _b) if p.startswith("\\textbf{")]
+_notation = re.split(r"(?=\\textbf\{)", FORMAL[0][1][len(SK):])[0]
+_met, _tsk = _items(FORMAL[:7]), _items(FORMAL[7:])
+assert (len(_met), len(_tsk)) == (16, 10), (len(_met), len(_tsk))
+BODY = SK.replace("\\footnotesize", "\\small")
+frame("Defini\\c{c}\\~oes formais: nota\\c{c}\\~ao", BODY + _notation + r"""
+\begin{block}{Tarefas}\scriptsize
+Cada tarefa \'e uma fun\c{c}\~ao $f$ que leva uma entrada a uma sa\'ida.
+\end{block}
+""", "[t]")
+for _kind, _list in (("M\\'etrica", _met), ("Tarefa", _tsk)):
+    for _c in _list:
+        _name = re.match(r"\\textbf\{(.*?) \(", _c).group(1)
+        frame(f"{_kind}: {_name}", BODY + _c, "[t]")
 frame("Como ler o ap\\^endice", r"""\scriptsize Cada p\'agina do ap\^endice \'e uma RSL, no formato abaixo.
 \vspace{3pt}
 \begin{block}{Linha de cabe\c{c}alho}\scriptsize design, n de estudos inclu\'idos, escopo, lidos do abstract. Um asterisco no n indica n\~ao confirmado no abstract: a unidade pode ser t\'ecnica ou registro.\end{block}
@@ -342,3 +350,17 @@ for r in GR:
 
 open(DST, "w", encoding="utf-8").write(pre + "\n".join(frames) + "\n\\end{document}\n")
 print("frames", len(frames))
+
+i_app = frames.index("\\appendix\n")
+i_how = next(i for i, f in enumerate(frames) if "Como ler o ap" in f)
+PARTS = {
+    "estudo_rsl19": (frames[:i_app], "Tarefas, m\\'etricas e fam\\'ilias de modelos em 19 revis\\~oes sistem\\'aticas", "Extra\\c{c}\\~ao com LLM local nas RSLs do grupo de pesquisa"),
+    "glossario_rsl19": ([frames[0]] + frames[i_app + 1:i_how], "Gloss\\'ario de m\\'etricas, tarefas e modelos", "Defini\\c{c}\\~oes formais, exemplos e leitura de cada valor"),
+    "apendice_rsl19": ([frames[0]] + frames[i_how:], "Ap\\^endice: o que a extra\\c{c}\\~ao encontrou em cada RSL", "Tarefas, fam\\'ilias de modelos e m\\'etricas das 19 RSLs do grupo"),
+}
+for name, (fr, title, sub) in PARTS.items():
+    p = re.sub(r"\\title\{.*?\}\n", lambda m: "\\title{" + title + "}\n", pre, count=1)
+    p = re.sub(r"\\subtitle\{.*?\}\n", lambda m: "\\subtitle{" + sub + "}\n", p, count=1)
+    open(f"../presentation_pt/{name}.tex", "w", encoding="utf-8").write(p + "\n".join(fr) + "\n\\end{document}\n")
+    print(name, len(fr))
+

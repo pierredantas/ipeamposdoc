@@ -1,0 +1,487 @@
+\documentclass[10pt,svgnames]{beamer}
+\usepackage[brazilian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usetheme{CambridgeUS}
+\usepackage{beamer_udl_theme}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.3cm,text margin right=1.3cm}
+\usetheme{default}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamerfont{frametitle}{size=\large}
+
+\definecolor{ink}{rgb}{0.29,0.29,0.29}
+\definecolor{bar}{rgb}{0.29,0.29,0.29}
+\definecolor{barhi}{rgb}{0.70,0.20,0.17}
+\definecolor{baralt}{rgb}{0.67,0.67,0.67}
+
+% \hbarchart{symbolic coords}{xmax}{height}{coordinates}
+\newcommand{\hbarchart}[4]{\hbarchartp{#1}{#2}{#3}{#4}{0}}
+\newcommand{\hbarchartp}[5]{%
+\begin{tikzpicture}
+\begin{axis}[xbar,xmin=0,xmax=#2,height=#3,width=\linewidth,
+  symbolic y coords={#1},ytick=data,y dir=reverse,
+  nodes near coords,nodes near coords align={horizontal},
+  every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,use comma,1000 sep={.},fixed,precision=#5},
+  xticklabel style={font=\scriptsize},yticklabel style={font=\scriptsize},
+  bar width=7pt,enlarge y limits=0.12,axis x line=none,axis y line*=left,
+  ]
+\addplot[fill=bar,draw=none] coordinates {#4};
+\end{axis}\end{tikzpicture}}
+
+\tikzset{
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.4cm,minimum height=1.2cm,font=\scriptsize},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.6cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=2.4cm,minimum height=0.9cm,font=\scriptsize},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  lab/.style={font=\scriptsize,fill=white,inner sep=1pt}}
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+
+% \venn{r1}{r2}{d}{only left}{only right}{both}
+\newcommand{\venn}[6]{\begin{tikzpicture}
+\fill[gray!45,opacity=0.7] (0,0) circle (#1);
+\fill[barhi!45,opacity=0.7] (#3,0) circle (#2);
+\draw[ink,thick] (0,0) circle (#1);\draw[ink,thick] (#3,0) circle (#2);
+\node[font=\footnotesize\bfseries] at ({(-#1+#3-#2)/2},0) {#4};
+\node[font=\footnotesize\bfseries] at ({(#3-#2+#1)/2},0) {#6};
+\node[font=\footnotesize\bfseries] at ({(#1+#3+#2)/2},0) {#5};
+\node[font=\scriptsize] at (0,#1+0.3) {Mitigação};
+\node[font=\scriptsize] at (#3,#1+0.3) {Métrica};
+\end{tikzpicture}}
+
+
+% Notas do apresentador: \note{...} fica oculta no PDF normal.
+% Para ver slide e nota lado a lado, troque a linha abaixo por:
+% \setbeameroption{show notes on second screen=right}
+\setbeameroption{hide notes}
+
+
+\title{Tarefas, m\'etricas e fam\'ilias de modelos em 19 revis\~oes sistem\'aticas}
+\subtitle{Extra\c{c}\~ao com LLM local nas RSLs do grupo de pesquisa}
+\author{Pierre Dantas \\ {\scriptsize P\'os-doutorando, IME e IPEAM}}
+\institute[IME e IPEAM]{Instituto Militar de Engenharia (IME) \\ Instituto de Pesquisas do Ex\'ercito na Amaz\^onia (IPEAM)}
+\date{Dezembro de 2026}
+\titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
+\setbeameroption{hide notes}
+\setbeamertemplate{frametitle continuation}{}
+\newcommand{\bandA}{\cellcolor{barhi!85}}
+\newcommand{\bandM}{\cellcolor{barhi!55}}
+\newcommand{\bandB}{\cellcolor{barhi!28}}
+\newcommand{\chip}[1]{\colorbox{barhi!#1}{\phantom{xx}}}
+\begin{document}
+\begin{frame}[plain]\titlepage\end{frame}
+
+\begin{frame}{Resultados: LLM, m\'etricas, modelos e tarefas}
+\resizebox{!}{5.6cm}{\begin{tikzpicture}[x=1cm,y=1cm,font=\tiny,n/.style={rounded corners=3pt,inner sep=2pt,minimum height=0.25cm,align=center,draw=none}]
+\node[circle,fill=blue!80!black,text=white,inner sep=4pt,font=\scriptsize\bfseries] (root) at (0,0) {LLM};
+\node[n,fill=red!22,font=\scriptsize\bfseries] (M) at (-2.6,0.15) {M\'etricas};
+\draw[line width=3.4pt,red!60!black] (root.west) to[out=180,in=0] (M.east);
+\node[n,fill=red!22] (M0) at (-5.6,2.10) {lexical overlap};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M0.east);
+\node[n,fill=red!22] (M1) at (-5.6,1.80) {benchmark dataset};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M1.east);
+\node[n,fill=red!22] (M2) at (-5.6,1.50) {factuality};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M2.east);
+\node[n,fill=red!22] (M3) at (-5.6,1.20) {quality fluency};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M3.east);
+\node[n,fill=red!22] (M4) at (-5.6,0.90) {uncertainty abstention};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M4.east);
+\node[n,fill=red!22] (M5) at (-5.6,0.60) {faithfulness};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M5.east);
+\node[n,fill=red!22] (M6) at (-5.6,0.30) {safety robustness};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M6.east);
+\node[n,fill=red!22] (M7) at (-5.6,-0.00) {human evaluation};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M7.east);
+\node[n,fill=red!22] (M8) at (-5.6,-0.30) {hallucination rate};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M8.east);
+\node[n,fill=red!22] (M9) at (-5.6,-0.60) {llm judge};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M9.east);
+\node[n,fill=red!22] (M10) at (-5.6,-0.90) {discrimination auc};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M10.east);
+\node[n,fill=red!22] (M11) at (-5.6,-1.20) {efficiency cost};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M11.east);
+\node[n,fill=red!22] (M12) at (-5.6,-1.50) {task success};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M12.east);
+\node[n,fill=red!22] (M13) at (-5.6,-1.80) {informativeness specificity};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M13.east);
+\node[n,fill=red!22] (M14) at (-5.6,-2.10) {retrieval};
+\draw[line width=1.2pt,red!60!black] (M.west) to[out=180,in=0] (M14.east);
+\node[n,fill=orange!25,font=\scriptsize\bfseries] (F) at (2.6,1.88) {Modelos};
+\draw[line width=3.4pt,orange!70!black] (root.east) to[out=0,in=180] (F.west);
+\node[n,fill=orange!25] (F0) at (5.6,3.68) {gpt};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F0.west);
+\node[n,fill=orange!25] (F1) at (5.6,3.38) {bert};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F1.west);
+\node[n,fill=orange!25] (F2) at (5.6,3.08) {llama};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F2.west);
+\node[n,fill=orange!25] (F3) at (5.6,2.78) {gemini gemma};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F3.west);
+\node[n,fill=orange!25] (F4) at (5.6,2.48) {claude};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F4.west);
+\node[n,fill=orange!25] (F5) at (5.6,2.18) {mistral};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F5.west);
+\node[n,fill=orange!25] (F6) at (5.6,1.88) {t5 bart};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F6.west);
+\node[n,fill=orange!25] (F7) at (5.6,1.58) {biomedical};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F7.west);
+\node[n,fill=orange!25] (F8) at (5.6,1.28) {deepseek};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F8.west);
+\node[n,fill=orange!25] (F9) at (5.6,0.98) {open other};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F9.west);
+\node[n,fill=orange!25] (F10) at (5.6,0.68) {palm lamda bard};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F10.west);
+\node[n,fill=orange!25] (F11) at (5.6,0.38) {vision language};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F11.west);
+\node[n,fill=orange!25] (F12) at (5.6,0.08) {embedding retriever};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F12.west);
+\node[n,fill=orange!25] (F13) at (5.6,-0.22) {qwen};
+\draw[line width=1.2pt,orange!70!black] (F.east) to[out=0,in=180] (F13.west);
+\node[n,fill=cyan!22,font=\scriptsize\bfseries] (T) at (2.6,-2.18) {Tarefas};
+\draw[line width=3.4pt,cyan!60!black] (root.east) to[out=0,in=180] (T.west);
+\node[n,fill=cyan!22] (T0) at (5.6,-0.97) {question answering};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T0.west);
+\node[n,fill=cyan!22] (T1) at (5.6,-1.27) {reasoning};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T1.west);
+\node[n,fill=cyan!22] (T2) at (5.6,-1.57) {summarization};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T2.west);
+\node[n,fill=cyan!22] (T3) at (5.6,-1.87) {dialogue};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T3.west);
+\node[n,fill=cyan!22] (T4) at (5.6,-2.17) {fact checking};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T4.west);
+\node[n,fill=cyan!22] (T5) at (5.6,-2.48) {machine translation};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T5.west);
+\node[n,fill=cyan!22] (T6) at (5.6,-2.77) {open generation};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T6.west);
+\node[n,fill=cyan!22] (T7) at (5.6,-3.07) {code generation};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T7.west);
+\node[n,fill=cyan!22] (T8) at (5.6,-3.37) {image captioning vqa};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T8.west);
+\node[n,fill=cyan!22] (T9) at (5.6,-3.67) {data to text};
+\draw[line width=1.2pt,cyan!60!black] (T.east) to[out=0,in=180] (T9.west);
+\end{tikzpicture}}
+
+\vspace{2pt}{\tiny Valores que a Gemma extraiu de ao menos uma das 19 RSLs, com cita\c{c}\~ao literal conferida. Todos os grupos de m\'etrica, fam\'ilias de modelo e tarefas encontrados; ficam de fora o grupo \texttt{unclassified} e a fam\'ilia \texttt{unspecified}. Mede o que a RSL menciona, n\~ao o que ela avalia.}
+\end{frame}
+
+\begin{frame}{Objetivo e escopo}
+\begin{block}{Objetivo}\large
+Extrair tarefas, m\'etricas e fam\'ilias de modelos das 19 RSLs da pasta ``01. Alta Relev\^ancia'' do grupo (10 de alucina\c{c}\~ao, 3 de avalia\c{c}\~ao de RAG, 6 adjacentes).
+\end{block}
+\vspace{6pt}
+\begin{block}{Escopo}\large
+S\'o o que cada RSL relata sobre si. Os estudos prim\'arios que ela revisa ficam fora.
+\end{block}
+\end{frame}
+
+\begin{frame}{M\'etodo: extra\c{c}\~ao com LLM local}
+\begin{enumerate}\large
+\item PDF para texto, sem a lista de refer\^encias
+\item Gemma 4 26B local (LM Studio), sem gasto de tokens de API
+\item T\'itulo e abstract: design, n\'umero de estudos, escopo
+\item Texto completo em blocos de 8000 caracteres: tarefas, m\'etricas, fam\'ilias
+\item Cada valor traz uma cita\c{c}\~ao literal. Um script descarta o valor se a cita\c{c}\~ao n\~ao est\'a no bloco
+\item Grupo da m\'etrica e fam\'ilia do modelo saem de regras, n\~ao do modelo
+\end{enumerate}
+{\small Vocabul\'ario alinhado ao codebook do mapeamento (task\_type, metric\_group, model\_family), com grupos novos.}
+\end{frame}
+
+\begin{frame}{Calibra\c{c}\~ao: 3 artigos conferidos item a item}
+\begin{columns}[T]\column{0.46\textwidth}\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}\toprule campo & certos & errados & precis\~ao \\ \midrule
+design & 3 & 0 & 100\% \\
+n\_included & 2 & 1 & 67\% \\
+scope & 2 & 1 & 67\% \\
+tasks & 12 & 1 & 92\% \\
+metrics & 25 & 5 & 83\% \\
+model\_families & 11 & 0 & 100\% \\
+\midrule total & 55 & 8 & 87\% \\ \bottomrule\end{tabular}
+\column{0.54\textwidth}\scriptsize
+Artigos: Knollmeyer 2024 e Bestetti 2026 (das 19) e Tonmoy 2024 (fora das 19, usado s\'o na calibra\c{c}\~ao).
+
+\medskip Erros: 5 m\'etricas que eram frameworks ou m\'etodos (RAGAS, ARES, ``LLM as a judge''), 1 escopo, 1 n\'umero de estudos (``32 t\'ecnicas'', n\~ao estudos), 1 tarefa exclu\'ida do escopo (tradu\c{c}\~ao).
+
+\medskip Regra adicionada depois: frameworks e m\'etodos saem das m\'etricas. Ela nasceu dos 5 erros, ent\~ao o acerto nos 3 artigos n\~ao estima a precis\~ao nos outros 17 das 19.
+\end{columns}
+\end{frame}
+
+\begin{frame}{As 19 RSLs do grupo}
+\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}llll@{}}\toprule RSL & classe & design & n \\ \midrule
+003 IEEE Access 2025 & n\'ucleo & revis\~ao sistem. & 125 \\
+011 Lamba 2026 & n\'ucleo & survey & n/i \\
+018 Bestetti 2026 & n\'ucleo & revis\~ao sistem. & 50 \\
+019 Basu 2026 & n\'ucleo & revis\~ao sistem. & 44 \\
+025 Abdullahi 2026 & n\'ucleo & revis\~ao sistem. & 253 \\
+037 Kazlaris 2025 & n\'ucleo & survey & $>$300 \\
+041 Wagner 2025 & n\'ucleo & revis\~ao sistem. & 9 \\
+059 Nithin 2026 & n\'ucleo & survey & 215 \\
+071 Ar\'evalo-Royo 2026 & n\'ucleo & revis\~ao sistem. & n/i \\
+083 Ishadya 2025 & n\'ucleo & revis\~ao sistem. & 34 \\
+057 Zhao 2026 & RAG & scoping review & 157 \\
+088 Brown 2025 & RAG & revis\~ao sistem. & 128 \\
+122 Knollmeyer 2024 & RAG & revis\~ao sistem. & 12 \\
+062 IEEE Access 2026 (prompts) & adjacente & survey & n/i \\
+065 Chang 2026 & adjacente & scoping review & 33 \\
+074 Kumar 2025 & adjacente & survey & n/i \\
+085 Beyond the Leaderboard 2026 & adjacente & survey & n/i \\
+104 Agwan 2026 & adjacente & survey & n/i \\
+116 Debnath 2026 & adjacente & revis\~ao sistem. & n/i \\
+\bottomrule\end{tabular}
+
+\vspace{2pt}\scriptsize n = estudos que a RSL inclui na s\'intese final, lido no abstract. n/i: n\~ao informado.
+\end{frame}
+
+\begin{frame}{Tarefas: cobertura nas 19}
+\scriptsize\begin{tabular}{@{}lrr@{}}\toprule
+tarefa & RSLs (de 19) & \% \\ \midrule
+question\_answering & 18 & 95 \\
+reasoning & 18 & 95 \\
+summarization & 16 & 84 \\
+dialogue & 14 & 74 \\
+fact\_checking & 12 & 63 \\
+machine\_translation & 10 & 53 \\
+open\_generation & 8 & 42 \\
+code\_generation & 7 & 37 \\
+image\_captioning\_vqa & 7 & 37 \\
+data\_to\_text & 4 & 21 \\
+\bottomrule\end{tabular}
+
+\vspace{4pt}\small question\_answering (18 de 19) e reasoning (18) lideram. data\_to\_text \'e a menos frequente (4).
+
+\vspace{3pt}{\scriptsize \textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\c{c}\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\'arios trechos. \%: RSLs dividido por 19. A presen\c{c}a indica que a RSL menciona o valor, n\~ao que o avalia.}
+\end{frame}
+
+\begin{frame}{Tarefas por RSL}
+\tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lcccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny code\_generation}& \rotatebox{90}{\tiny data\_to\_text}& \rotatebox{90}{\tiny dialogue}& \rotatebox{90}{\tiny fact\_checking}& \rotatebox{90}{\tiny image\_captioning\_vqa}& \rotatebox{90}{\tiny machine\_translation}& \rotatebox{90}{\tiny open\_generation}& \rotatebox{90}{\tiny question\_answering}& \rotatebox{90}{\tiny reasoning}& \rotatebox{90}{\tiny summarization} \\ \midrule
+003 IEEE Access 2025 & \bandA &  & \bandM & \bandB & \bandM & \bandB & \bandM & \bandA & \bandB & \bandM \\
+011 Lamba 2026 &  &  & \bandB & \bandB &  & \bandB &  & \bandB & \bandA & \bandB \\
+018 Bestetti 2026 &  &  & \bandA & \bandM &  & \bandA & \bandM & \bandM &  & \bandA \\
+019 Basu 2026 &  & \bandB &  &  &  &  &  & \bandM & \bandM & \bandB \\
+025 Abdullahi 2026 & \bandM & \bandB & \bandA & \bandB & \bandB & \bandM & \bandB & \bandA & \bandA & \bandA \\
+037 Kazlaris 2025 & \bandM &  & \bandA & \bandB &  & \bandM & \bandB & \bandM & \bandA & \bandA \\
+041 Wagner 2025 &  &  &  &  &  &  &  & \bandA & \bandM & \bandM \\
+059 Nithin 2026 &  &  & \bandM &  & \bandM &  &  & \bandA & \bandM & \bandA \\
+071 Ar\'evalo-Royo 2026 &  &  &  & \bandB &  &  &  & \bandB & \bandA &  \\
+083 Ishadya 2025 &  &  & \bandM &  &  &  &  & \bandA & \bandM & \bandA \\
+057 Zhao 2026 &  & \bandB &  & \bandB & \bandB &  &  & \bandM & \bandM & \bandB \\
+088 Brown 2025 & \bandA & \bandB & \bandM & \bandB & \bandM & \bandB & \bandB & \bandA & \bandA & \bandA \\
+122 Knollmeyer 2024 &  &  &  &  &  &  &  & \bandA & \bandA &  \\
+062 IEEE Access 2026 (prompts) &  &  & \bandB & \bandB &  & \bandB &  & \bandB & \bandM & \bandM \\
+065 Chang 2026 &  &  & \bandM &  &  &  & \bandM & \bandM & \bandM &  \\
+074 Kumar 2025 & \bandM &  & \bandB & \bandB & \bandB &  & \bandB & \bandB & \bandM & \bandB \\
+085 Beyond the Leaderboard 2026 & \bandA &  & \bandB &  &  & \bandM &  & \bandM & \bandA & \bandM \\
+104 Agwan 2026 &  &  & \bandA & \bandB &  & \bandM &  &  & \bandA & \bandM \\
+116 Debnath 2026 & \bandB &  & \bandB & \bandB & \bandB & \bandB & \bandB & \bandM & \bandA & \bandB \\
+\bottomrule\end{tabular}
+
+
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \chip{85} alta (40\% ou mais), \chip{55} m\'edia (15 a 39\%), \chip{28} baixa (1 a 14\%), sem cor: inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
+\end{frame}
+
+\begin{frame}{Grupos de m\'etrica: como a regra classifica}
+\tiny\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.95}\begin{tabular}{@{}L{4.3cm}L{5.4cm}@{}}\toprule grupo & nomes que a regra reconhece \\ \midrule
+\texttt{factuality} & FactScore, TruthfulQA, FEVER, HaluEval \\
+\texttt{faithfulness} & NLI, FactCC, SummaC, QAFactEval, cita\c{c}\~ao \\
+\texttt{lexical\_overlap} & BLEU, ROUGE, BERTScore, F1, acur\'acia \\
+\texttt{uncertainty\_abstention} & entropia, ECE, verossimilhan\c{c}a, Brier \\
+\texttt{llm\_judge} & LLM como juiz, G-Eval, Elo \\
+\texttt{human\_evaluation} & humana, kappa, Likert \\
+\texttt{informativeness\_specificity} & relev\^ancia da resposta, cobertura \\
+\texttt{retrieval} & Recall@k, MRR, MAP, relev\^ancia de contexto \\
+\texttt{hallucination\_rate} & taxa de alucina\c{c}\~ao, CHAIR, FCH \\
+\texttt{discrimination\_auc} & AUROC, AUC, precis\~ao m\'edia \\
+\texttt{quality\_fluency} & coer\^encia, flu\^encia, perplexidade, COMET \\
+\texttt{safety\_robustness} & ataque, jailbreak, toxicidade, vi\'es \\
+\texttt{efficiency\_cost} & lat\^encia, custo, energia, tokens/s \\
+\texttt{task\_success} & pass@k, taxa de sucesso \\
+\texttt{benchmark\_dataset} & MMLU, GSM8K, MT-Bench, POPE, nomes de benchmarks \\
+\texttt{unclassified} & nenhuma regra reconheceu \\
+\bottomrule\end{tabular}
+
+\vspace{3pt}A regra \'e por express\~ao regular sobre o nome; a primeira que casa define o grupo. Os 7 primeiros grupos v\^em do codebook do mapeamento. Os 8 seguintes s\~ao novos e dividem o que antes ficava em \texttt{other}; \texttt{unclassified} \'e o resto.
+\end{frame}
+
+\begin{frame}{M\'etricas: cobertura por grupo}
+\tiny\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.93}\begin{tabular}{@{}lrr@{}}\toprule
+grupo & RSLs (de 19) & \% \\ \midrule
+lexical\_overlap & 14 & 74 \\
+unclassified & 14 & 74 \\
+benchmark\_dataset & 13 & 68 \\
+factuality & 12 & 63 \\
+uncertainty\_abstention & 11 & 58 \\
+quality\_fluency & 11 & 58 \\
+faithfulness & 10 & 53 \\
+safety\_robustness & 9 & 47 \\
+human\_evaluation & 8 & 42 \\
+llm\_judge & 6 & 32 \\
+hallucination\_rate & 6 & 32 \\
+discrimination\_auc & 5 & 26 \\
+efficiency\_cost & 5 & 26 \\
+task\_success & 4 & 21 \\
+informativeness\_specificity & 3 & 16 \\
+retrieval & 3 & 16 \\
+\bottomrule\end{tabular}
+
+\vspace{3pt}\scriptsize O grupo \texttt{unclassified} reune os nomes que nenhuma regra reconheceu.
+
+\vspace{3pt}{\scriptsize \textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\c{c}\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\'arios trechos. \%: RSLs dividido por 19. A presen\c{c}a indica que a RSL menciona o valor, n\~ao que o avalia.}
+\end{frame}
+
+\begin{frame}{Grupos de m\'etrica por RSL}
+\tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lcccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny factuality}& \rotatebox{90}{\tiny faithfulness}& \rotatebox{90}{\tiny lexical\_overlap}& \rotatebox{90}{\tiny uncertainty\_abstention}& \rotatebox{90}{\tiny llm\_judge}& \rotatebox{90}{\tiny human\_evaluation}& \rotatebox{90}{\tiny informativeness\_specificity}& \rotatebox{90}{\tiny retrieval}& \rotatebox{90}{\tiny hallucination\_rate}& \rotatebox{90}{\tiny discrimination\_auc}& \rotatebox{90}{\tiny quality\_fluency}& \rotatebox{90}{\tiny safety\_robustness}& \rotatebox{90}{\tiny efficiency\_cost}& \rotatebox{90}{\tiny task\_success}& \rotatebox{90}{\tiny benchmark\_dataset}& \rotatebox{90}{\tiny unclassified} \\ \midrule
+003 IEEE Access 2025 &  & \bandB & \bandM &  &  &  & \bandB &  & \bandB & \bandB & \bandB &  &  & \bandB & \bandM & \bandB \\
+011 Lamba 2026 & \bandB & \bandB & \bandB & \bandM &  & \bandB &  &  & \bandB &  & \bandM & \bandB &  &  &  & \bandM \\
+018 Bestetti 2026 &  & \bandM &  & \bandM &  &  &  &  &  &  &  &  &  &  &  &  \\
+019 Basu 2026 &  &  &  & \bandM &  &  &  &  &  &  &  &  &  &  & \bandA &  \\
+025 Abdullahi 2026 & \bandM & \bandM & \bandM &  & \bandB &  & \bandB &  &  & \bandB & \bandM &  &  &  & \bandM & \bandM \\
+037 Kazlaris 2025 & \bandM & \bandB & \bandM & \bandM & \bandB & \bandB &  &  &  & \bandB & \bandB & \bandB & \bandB &  & \bandM & \bandM \\
+041 Wagner 2025 &  &  &  &  &  &  &  &  &  &  &  &  &  &  & \bandA & \bandA \\
+059 Nithin 2026 & \bandA &  & \bandA & \bandM &  & \bandM &  &  & \bandM & \bandA &  &  &  &  &  & \bandA \\
+071 Ar\'evalo-Royo 2026 & \bandM & \bandB &  & \bandM &  & \bandB &  &  &  &  & \bandM &  &  &  & \bandA & \bandM \\
+083 Ishadya 2025 &  & \bandM & \bandA &  &  & \bandM &  &  &  &  &  &  &  &  &  &  \\
+057 Zhao 2026 & \bandB & \bandM & \bandB &  & \bandM & \bandM &  & \bandB &  &  & \bandB & \bandM &  & \bandB & \bandB & \bandM \\
+088 Brown 2025 & \bandB & \bandB & \bandA & \bandB & \bandB & \bandB &  & \bandM & \bandB &  & \bandM & \bandB & \bandM & \bandB & \bandM & \bandM \\
+122 Knollmeyer 2024 & \bandA & \bandA & \bandA &  &  &  & \bandA & \bandA &  &  &  &  &  &  &  &  \\
+062 IEEE Access 2026 (prompts) & \bandM &  & \bandM & \bandB &  &  &  &  & \bandB &  & \bandB & \bandM &  &  & \bandM & \bandM \\
+065 Chang 2026 &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+074 Kumar 2025 & \bandB &  & \bandM & \bandM &  &  &  &  & \bandB & \bandB & \bandM & \bandB & \bandB &  & \bandM & \bandM \\
+085 Beyond the Leaderboard 2026 &  &  & \bandM & \bandB & \bandB & \bandM &  &  &  &  &  & \bandB & \bandM &  & \bandA & \bandM \\
+104 Agwan 2026 & \bandA &  & \bandM &  & \bandM &  &  &  &  &  & \bandB & \bandA &  &  & \bandA & \bandB \\
+116 Debnath 2026 & \bandB &  & \bandB & \bandB &  &  &  &  &  &  & \bandB & \bandB & \bandB & \bandB & \bandM & \bandB \\
+\bottomrule\end{tabular}
+
+
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \chip{85} alta (40\% ou mais), \chip{55} m\'edia (15 a 39\%), \chip{28} baixa (1 a 14\%), sem cor: inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
+\end{frame}
+
+\begin{frame}{M\'etricas nomeadas mais frequentes (1 de 2)}
+\tiny\begin{description}\setlength\itemsep{2pt}
+\item[factuality (16 nomes)] truthfulqa (7), factscore (6), halueval (4), fever (3), correctness (2), factual consistency (2), factuality (2), hotpotqa (2)
+\item[faithfulness (28 nomes)] faithfulness (5), alignscore (1), citation and source correctness (1), citation and source correctness evaluation (1), citation correctness (1), citation precision (1), citation quality (1), citation recall (1)
+\item[lexical\_overlap (44 nomes)] accuracy (9), bleu (7), rouge (7), bertscore (6), recall (6), precision (5), meteor (4), exact match (em) (3)
+\item[uncertainty\_abstention (32 nomes)] entropy (4), ece (3), semantic entropy (3), abstention rate (1), attention-variance (1), binary cross-entropy loss (1), brier score (1), calibration (1)
+\item[llm\_judge (11 nomes)] deepeval (1), elo rating (1), g-eval (1), llm-as-judge (1), llm-as-judge evaluation with bias-control measures (1), llm-based judging (1), multi-llm consensus (1), reeval (1)
+\item[human\_evaluation (13 nomes)] humaneval (2), cohen's d (1), cohen's k (1), expert satisfaction (1), hle (humanity's last exam) (1), human end-to-end system levels (1), human evaluation (1), human evaluation with interrater reliability reporting (1)
+\item[informativeness\_specificity (3 nomes)] answer relevance (1), coverage (1), entity coverage precision (1)
+\item[retrieval (22 nomes)] mrr@k (2), recall@k (2), retrieval accuracy (2), context precision (1), context recall (1), context relevance (1), hit@k (1), map (1)
+\end{description}
+{\tiny Entre par\^enteses: n\'umero de RSLs que reportam o nome (de 19). O nome \'e agrupado em min\'usculas, sem unir apelidos.}
+\end{frame}
+
+\begin{frame}{M\'etricas nomeadas mais frequentes (2 de 2)}
+\tiny\begin{description}\setlength\itemsep{2pt}
+\item[hallucination\_rate (9 nomes)] hallucination rate (hr) (2), acc-mit (1), acc-rec (1), fch (1), fch rate (1), hallucination rate (1), hallucination severity levels (1), hri (1)
+\item[discrimination\_auc (7 nomes)] auc (2), auroc (2), ap (1), area under the roc curve (auroc) (1), au-roc (1), aucs (1), roc-auc (1)
+\item[quality\_fluency (32 nomes)] perplexity (3), comet (2), relevance (2), appropriateness (1), chrf++ (1), cider (1), clip (1), coherence (1)
+\item[safety\_robustness (27 nomes)] attack success rate (2), bias (2), robustness (2), safetybench (2), toxicity (2), adversarial success rate (asr) (1), asr (1), asr-t (1)
+\item[efficiency\_cost (15 nomes)] latency (3), cost (2), beam width (1), cost per query (1), ease of implementation (1), efficiency (1), end to end latency (1), energy (1)
+\item[task\_success (7 nomes)] build success rate (1), effectiveness (1), end-to-end task performance (1), hit success ratio (hsr) (1), pass rate (1), pass@k (1), success rate (1)
+\item[benchmark\_dataset (110 nomes)] mmlu (7), mt-bench (4), factor (3), gsm8k (3), pope (3), alpacaeval (2), fewl (2), gsm-ic (2)
+\end{description}
+{\tiny Entre par\^enteses: n\'umero de RSLs que reportam o nome (de 19). O nome \'e agrupado em min\'usculas, sem unir apelidos.}
+\end{frame}
+
+\begin{frame}{Sem classe: 74 nomes de 450}
+\scriptsize Os mais frequentes: grounding (2), answer-level metrics (1), arr (1), bradley-terry (bt) loss (1), cdpg (1), conflict or contradiction handling evaluation (1), critic (1), data contamination quiz (dcq) (1), data diversity scores (1), edit (1), efuf (1), evlp (1), graph construction evaluation (1), graphrag construction evaluation (1), graphrag intermediate-artifact evaluation (1), id-ood performance gap (1), intermediate-artifact evaluation (1), invite (1), llm-rankfusion (1), locality (1), logiccheckgpt (1), mean squared error (1), mean squared error (mse) (1), mse (1), multiple classification (mc) metrics (1), o anah (1), qq2 (1), regression analysis (1), relative error increase (rei) (1), reliability score (1).
+
+\medskip\small S\~ao m\'etricas de um paper s\'o, varia\c{c}\~oes de nome e itens que ainda pedem confer\^encia manual.
+\end{frame}
+
+\begin{frame}{Fam\'ilias de modelos: cobertura}
+\scriptsize\begin{tabular}{@{}lrr@{}}\toprule
+fam\'ilia & RSLs (de 19) & \% \\ \midrule
+gpt & 16 & 84 \\
+bert & 12 & 63 \\
+llama & 9 & 47 \\
+gemini\_gemma & 6 & 32 \\
+claude & 5 & 26 \\
+mistral & 5 & 26 \\
+t5\_bart & 4 & 21 \\
+biomedical & 3 & 16 \\
+deepseek & 3 & 16 \\
+open\_other & 3 & 16 \\
+palm\_lamda\_bard & 3 & 16 \\
+unspecified & 2 & 11 \\
+vision\_language & 2 & 11 \\
+embedding\_retriever & 1 & 5 \\
+qwen & 1 & 5 \\
+\bottomrule\end{tabular}
+
+\vspace{4pt}\small A fam\'ilia sai de regex sobre o nome; se o nome \'e gen\'erico (``other''), a regex roda sobre a cita\c{c}\~ao (ChatGPT, T5, PaLM). \texttt{unspecified}: nenhum modelo identificado. Menc\~ao de fundo conta como uso, o que infla GPT e BERT.
+
+\vspace{3pt}{\scriptsize \textbf{RSLs (de 19)}: em quantas das 19 RSLs a Gemma extraiu o valor ao menos uma vez, com cita\c{c}\~ao literal conferida. Cada RSL conta uma vez, mesmo que cite o valor em v\'arios trechos. \%: RSLs dividido por 19. A presen\c{c}a indica que a RSL menciona o valor, n\~ao que o avalia.}
+\end{frame}
+
+\begin{frame}{Fam\'ilias de modelos por RSL}
+\tiny\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lccccccccccccccc@{}}\toprule RSL & \rotatebox{90}{\tiny bert}& \rotatebox{90}{\tiny biomedical}& \rotatebox{90}{\tiny claude}& \rotatebox{90}{\tiny deepseek}& \rotatebox{90}{\tiny embedding\_retriever}& \rotatebox{90}{\tiny gemini\_gemma}& \rotatebox{90}{\tiny gpt}& \rotatebox{90}{\tiny llama}& \rotatebox{90}{\tiny mistral}& \rotatebox{90}{\tiny open\_other}& \rotatebox{90}{\tiny palm\_lamda\_bard}& \rotatebox{90}{\tiny qwen}& \rotatebox{90}{\tiny t5\_bart}& \rotatebox{90}{\tiny unspecified}& \rotatebox{90}{\tiny vision\_language} \\ \midrule
+003 IEEE Access 2025 & \bandB &  &  &  &  &  & \bandM &  & \bandB &  &  &  &  &  &  \\
+011 Lamba 2026 &  &  &  &  &  &  & \bandB & \bandB &  &  &  &  &  &  &  \\
+018 Bestetti 2026 & \bandM &  & \bandA &  &  & \bandM & \bandM & \bandM & \bandM &  &  &  &  &  &  \\
+019 Basu 2026 & \bandB &  &  &  &  &  & \bandM &  &  &  &  &  &  &  &  \\
+025 Abdullahi 2026 & \bandB &  &  &  &  & \bandB & \bandM & \bandB &  &  &  &  &  &  & \bandB \\
+037 Kazlaris 2025 &  &  &  &  &  &  & \bandM & \bandB & \bandB & \bandB & \bandB &  & \bandB &  &  \\
+041 Wagner 2025 &  &  &  &  &  &  & \bandM & \bandA &  &  &  &  &  &  &  \\
+059 Nithin 2026 & \bandA & \bandM &  &  &  &  & \bandM &  &  &  &  &  &  &  &  \\
+071 Ar\'evalo-Royo 2026 &  &  & \bandM & \bandB &  & \bandB & \bandM &  &  &  &  &  &  &  &  \\
+083 Ishadya 2025 & \bandM & \bandA &  &  &  &  & \bandA & \bandA &  &  & \bandA &  &  &  &  \\
+057 Zhao 2026 &  &  &  &  &  & \bandB &  &  &  &  &  &  &  &  &  \\
+088 Brown 2025 & \bandB & \bandB & \bandB & \bandB & \bandB & \bandB & \bandM & \bandB & \bandB & \bandB &  & \bandB & \bandB & \bandB & \bandB \\
+122 Knollmeyer 2024 & \bandM &  &  &  &  &  & \bandA &  &  &  &  &  &  &  &  \\
+062 IEEE Access 2026 (prompts) & \bandB &  & \bandB & \bandB &  & \bandB & \bandM & \bandB & \bandB & \bandB & \bandB &  & \bandB &  &  \\
+065 Chang 2026 &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+074 Kumar 2025 & \bandB &  &  &  &  &  &  &  &  &  &  &  &  & \bandB &  \\
+085 Beyond the Leaderboard 2026 & \bandB &  &  &  &  &  & \bandM &  &  &  &  &  &  &  &  \\
+104 Agwan 2026 &  &  & \bandM &  &  &  & \bandM &  &  &  &  &  &  &  &  \\
+116 Debnath 2026 & \bandB &  &  &  &  &  & \bandB & \bandB &  &  &  &  & \bandB &  &  \\
+\bottomrule\end{tabular}
+
+
+\vspace{2pt}{\tiny Linha: uma RSL. Coluna: um valor. A cor mostra em que parte dos blocos de texto da RSL (8000 caracteres cada) a Gemma extraiu o valor: \chip{85} alta (40\% ou mais), \chip{55} m\'edia (15 a 39\%), \chip{28} baixa (1 a 14\%), sem cor: inexistente. Mede onde o tema aparece, n\~ao se a RSL o avalia. As RSLs t\^em de 4 a 41 blocos.}
+\end{frame}
+
+\begin{frame}{Resumo}
+\small\begin{description}\setlength\itemsep{4pt}
+\item[Tarefas em 75\% das RSLs ou mais] question\_answering (18), reasoning (18), summarization (16)
+\item[Grupos de m\'etrica em 50\% ou mais] lexical\_overlap (14), unclassified (14), benchmark\_dataset (13), factuality (12), uncertainty\_abstention (11), quality\_fluency (11), faithfulness (10)
+\item[Fam\'ilias de modelo em 50\% ou mais] gpt (16), bert (12)
+\end{description}
+{\scriptsize Entre par\^enteses: n\'umero de RSLs (de 19).}
+\end{frame}
+
+\begin{frame}{Limites}
+\begin{itemize}\large
+\item Precis\~ao medida em 3 artigos (63 itens), 2 deles das 19
+\item Uma LLM local l\^e s\'o o texto; erra unidade de n e escopo exclu\'ido
+\item Revoca\c{c}\~ao n\~ao medida: o que o modelo deixou de achar n\~ao entra
+\item Os grupos \texttt{benchmark\_dataset} e \texttt{unclassified} misturam benchmarks, varia\c{c}\~oes de nome e ru\'ido
+\item Men\c{c}\~ao de fundo a modelos conta como uso
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Pr\'oximos passos}
+\begin{enumerate}\large
+\item Amostra de 60 itens dos 17 artigos sem calibra\c{c}\~ao, para estimar a precis\~ao nas 19
+\item Conferir \texttt{n\_included} das revis\~oes sistem\'aticas sem n confirmado (071, 116, 041, 083)
+\item Confirmar com o grupo a string de busca executada
+\item Decis\~ao do grupo: adicionar \texttt{retrieval} e os novos grupos ao codebook
+\end{enumerate}
+{\small Os CSV completos seguem anexos: por RSL, matriz, e todos os itens com cita\c{c}\~ao literal.}
+\end{frame}
+
+\end{document}

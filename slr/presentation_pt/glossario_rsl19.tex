@@ -1,0 +1,337 @@
+\documentclass[10pt,svgnames]{beamer}
+\usepackage[brazilian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usetheme{CambridgeUS}
+\usepackage{beamer_udl_theme}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.3cm,text margin right=1.3cm}
+\usetheme{default}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamerfont{frametitle}{size=\large}
+
+\definecolor{ink}{rgb}{0.29,0.29,0.29}
+\definecolor{bar}{rgb}{0.29,0.29,0.29}
+\definecolor{barhi}{rgb}{0.70,0.20,0.17}
+\definecolor{baralt}{rgb}{0.67,0.67,0.67}
+
+% \hbarchart{symbolic coords}{xmax}{height}{coordinates}
+\newcommand{\hbarchart}[4]{\hbarchartp{#1}{#2}{#3}{#4}{0}}
+\newcommand{\hbarchartp}[5]{%
+\begin{tikzpicture}
+\begin{axis}[xbar,xmin=0,xmax=#2,height=#3,width=\linewidth,
+  symbolic y coords={#1},ytick=data,y dir=reverse,
+  nodes near coords,nodes near coords align={horizontal},
+  every node near coord/.append style={font=\scriptsize,/pgf/number format/.cd,use comma,1000 sep={.},fixed,precision=#5},
+  xticklabel style={font=\scriptsize},yticklabel style={font=\scriptsize},
+  bar width=7pt,enlarge y limits=0.12,axis x line=none,axis y line*=left,
+  ]
+\addplot[fill=bar,draw=none] coordinates {#4};
+\end{axis}\end{tikzpicture}}
+
+\tikzset{
+  root/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.4cm,minimum height=1.2cm,font=\scriptsize},
+  goal/.style={draw,rounded corners=3pt,fill=gray!15,align=center,text width=1.6cm,minimum height=1.0cm,font=\scriptsize\bfseries},
+  ask/.style={draw,rounded corners=3pt,fill=white,align=center,text width=2.4cm,minimum height=0.9cm,font=\scriptsize},
+  met/.style={draw,rounded corners=3pt,fill=gray!18,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  mit/.style={draw,rounded corners=3pt,fill=white,align=left,text width=3.9cm,minimum height=1.1cm,font=\scriptsize},
+  lab/.style={font=\scriptsize,fill=white,inner sep=1pt}}
+\newcommand{\edge}[3]{\draw[->] (#1.east) -- ($(#1.east)+(0.3,0)$) |- (#2.west);\ifx\relax#3\relax\else\node[lab] at ($(#1.east)!0.55!(#2.west)$ |- #2.west) {#3};\fi}
+
+% \venn{r1}{r2}{d}{only left}{only right}{both}
+\newcommand{\venn}[6]{\begin{tikzpicture}
+\fill[gray!45,opacity=0.7] (0,0) circle (#1);
+\fill[barhi!45,opacity=0.7] (#3,0) circle (#2);
+\draw[ink,thick] (0,0) circle (#1);\draw[ink,thick] (#3,0) circle (#2);
+\node[font=\footnotesize\bfseries] at ({(-#1+#3-#2)/2},0) {#4};
+\node[font=\footnotesize\bfseries] at ({(#3-#2+#1)/2},0) {#6};
+\node[font=\footnotesize\bfseries] at ({(#1+#3+#2)/2},0) {#5};
+\node[font=\scriptsize] at (0,#1+0.3) {Mitigação};
+\node[font=\scriptsize] at (#3,#1+0.3) {Métrica};
+\end{tikzpicture}}
+
+
+% Notas do apresentador: \note{...} fica oculta no PDF normal.
+% Para ver slide e nota lado a lado, troque a linha abaixo por:
+% \setbeameroption{show notes on second screen=right}
+\setbeameroption{hide notes}
+
+
+\title{Gloss\'ario de m\'etricas, tarefas e modelos}
+\subtitle{Defini\c{c}\~oes formais, exemplos e leitura de cada valor}
+\author{Pierre Dantas \\ {\scriptsize P\'os-doutorando, IME e IPEAM}}
+\institute[IME e IPEAM]{Instituto Militar de Engenharia (IME) \\ Instituto de Pesquisas do Ex\'ercito na Amaz\^onia (IPEAM)}
+\date{Dezembro de 2026}
+\titlegraphic{\includegraphics[height=1.6cm]{logo/IME_hi.png}\hspace{1.5cm}\includegraphics[height=1.6cm]{logo/IPEAM_hi.png}}
+\setbeameroption{hide notes}
+\setbeamertemplate{frametitle continuation}{}
+\newcommand{\bandA}{\cellcolor{barhi!85}}
+\newcommand{\bandM}{\cellcolor{barhi!55}}
+\newcommand{\bandB}{\cellcolor{barhi!28}}
+\newcommand{\chip}[1]{\colorbox{barhi!#1}{\phantom{xx}}}
+\begin{document}
+\begin{frame}[plain]\titlepage\end{frame}
+
+\begin{frame}[t]{Defini\c{c}\~oes formais: nota\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\begin{block}{Nota\c{c}\~ao}\scriptsize
+$N$ exemplos; $x$ entrada; $\hat y$ sa\'ida do modelo; $y$ refer\^encia; $d$ texto de origem; $A(\hat y)=\{a_1,\dots,a_n\}$ afirma\c{c}\~oes at\^omicas de $\hat y$. Uma m\'etrica \'e uma fun\c{c}\~ao $m(x,\hat y,e)\in\mathbb{R}$, com $e$ a evid\^encia usada na compara\c{c}\~ao; o valor do corpus \'e a m\'edia sobre os $N$ exemplos.
+\end{block}
+
+\begin{block}{Tarefas}\scriptsize
+Cada tarefa \'e uma fun\c{c}\~ao $f$ que leva uma entrada a uma sa\'ida.
+\end{block}
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Factualidade}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Factualidade (Factuality).} fra\c{c}\~ao das afirma\c{c}\~oes sustentadas por uma base de conhecimento $K$.
+\[\mathrm{Fact}(\hat y)=\frac1n\sum_{i=1}^{n}\mathbf{1}[a_i\ \text{\'e sustentada por}\ K]\]
+\par\smallskip\textit{Exemplo.} a saída tem 4 afirmações e a base K sustenta 3 delas: Fact = 3/4 = 0,75.
+\par\smallskip\textit{Como ler.} 0 a 1; maior é melhor, e 1 significa que toda afirmação é sustentada. Não há faixa convencional: o valor só compara sistemas medidos com a mesma base K e o mesmo extrator de afirmações.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Fidelidade \`a fonte}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Fidelidade \`a fonte (Faithfulness).} mesma forma, com $K$ trocada pelo texto de origem $d$.
+\[\mathrm{Faith}(\hat y,d)=\frac1n\sum_{i=1}^{n}\mathbf{1}[d\models a_i]\]
+\par\smallskip\textit{Exemplo.} um resumo tem 5 afirmações e o documento implica 4: Faith = 4/5 = 0,80.
+\par\smallskip\textit{Como ler.} 0 a 1; maior é melhor. Não há faixa convencional; vale a mesma restrição da factualidade, com o mesmo verificador de implicação.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Sobreposi\c{c}\~ao lexical}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Sobreposi\c{c}\~ao lexical (Lexical overlap).} $p_n$ \'e a precis\~ao modificada de $n$-gramas, $w_n$ o peso de cada ordem $n\le n_{\max}$ (em geral $1/n_{\max}$), BP penaliza sa\'idas curtas e $c_t(g)$ conta o $n$-grama $g$ no texto $t$.
+\[\mathrm{BLEU}=\mathrm{BP}\cdot\exp\Big(\sum_{n=1}^{n_{\max}}w_n\log p_n\Big),\qquad \mathrm{BP}=\min\big(1,e^{1-|y|/|\hat y|}\big)\]
+\[\mathrm{ROUGE\text{-}N}=\frac{\sum_g\min(c_{\hat y}(g),c_y(g))}{\sum_g c_y(g)}\]
+\par\smallskip\textit{Exemplo.} referência ``o gato dorme no sofá'' (5 palavras) e saída ``o gato dorme'' (3 palavras): ROUGE-1 = 3/5 = 0,60 e BP = exp(1 $-$ 5/3) $\approx$ 0,51.
+\par\smallskip\textit{Como ler.} 0 a 1 (ou 0 a 100); maior é melhor, e 0 significa nenhuma palavra em comum. Só compara sistemas na mesma tarefa e com as mesmas referências. Não há faixa convencional entre boa e ruim.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Incerteza e absten\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Incerteza e absten\c{c}\~ao (Uncertainty and abstention).} o ECE soma, ponderada, a diferen\c{c}a entre acerto e confian\c{c}a nas $M$ faixas de confian\c{c}a $B_m$.
+\[\mathrm{ECE}=\sum_{m=1}^{M}\frac{|B_m|}{N}\,\big|\mathrm{acc}(B_m)-\mathrm{conf}(B_m)\big|\]
+\par\smallskip\textit{Exemplo.} 20 respostas em 2 faixas de 10. Na faixa 1 o acerto é 0,6 e a confiança 0,8; na faixa 2, ambos 0,9. ECE = (10/20) $\times$ 0,2 + (10/20) $\times$ 0 = 0,10.
+\par\smallskip\textit{Como ler.} ECE vai de 0 a 1; menor é melhor, e 0 é calibração perfeita. A abstenção não tem direção própria: valores altos evitam erros, mas recusam perguntas respondíveis, então ela se lê junto da acurácia das respostas dadas.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: LLM como avaliador}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{LLM como avaliador (LLM-as-a-judge).} um LLM $J$, guiado por um prompt de avalia\c{c}\~ao, atribui a cada sa\'ida uma nota em uma escala discreta $S$ (por exemplo, 1 a 5).
+\[s_i=J(x_i,\hat y_i)\in S,\qquad \mathrm{Nota}=\frac1N\sum_{i=1}^{N}s_i\]
+\par\smallskip\textit{Exemplo.} o juiz dá as notas 4, 5, 3 e 4 a quatro respostas: nota do corpus = 16/4 = 4,0.
+\par\smallskip\textit{Como ler.} maior nota é melhor na escala da rubrica. O resultado só vale depois de medir a concordância do juiz com avaliadores humanos, por exemplo com o $\kappa$.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Avalia\c{c}\~ao humana}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Avalia\c{c}\~ao humana (Human evaluation).} m\'edia das notas $h_k$ de $K$ avaliadores; a concord\^ancia entre dois avaliadores usa o $\kappa$ de Cohen, com $p_o$ a concord\^ancia observada e $p_e$ a esperada ao acaso.
+\[s_i=\frac1K\sum_{k=1}^{K}h_k(x_i,\hat y_i),\qquad \kappa=\frac{p_o-p_e}{1-p_e}\]
+\par\smallskip\textit{Exemplo.} três avaliadores dão 4, 5 e 4: s = 13/3 $\approx$ 4,33. Com $p_{o}$ = 0,85 e $p_{e}$ = 0,50, $\kappa$ = 0,35/0,50 = 0,70.
+\par\smallskip\textit{Como ler.} maior nota é melhor na escala usada. Para o $\kappa$ de Cohen, as faixas comumente atribuídas a Landis e Koch (Biometrics 33(1), 1977, DOI 10.2307/2529310) são: 0 a 0,20, leve; 0,21 a 0,40, razoável; 0,41 a 0,60, moderada; 0,61 a 0,80, substancial; 0,81 a 1,00, quase perfeita. Os cortes inferiores variam entre fontes secundárias e não foram conferidos no artigo; são convenção, não regra.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Informatividade e especificidade}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Informatividade e especificidade (Informativeness and specificity).} n\~ao h\'a f\'ormula \'unica: \'e uma nota $s(x,\hat y)\in[0,1]$, ou ordinal, atribu\'ida por avaliadores humanos ou por um LLM ao grau de informa\c{c}\~ao espec\'ifica, e n\~ao gen\'erica, da resposta.
+\par\smallskip\textit{Exemplo.} a resposta ``Depende do caso'' recebe nota 1 em uma escala de 1 a 5; a resposta que cita doses e prazos recebe nota 5.
+\par\smallskip\textit{Como ler.} maior nota é melhor na escala usada. Não há faixa convencional.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Recupera\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Recupera\c{c}\~ao (Retrieval).} $R_k$ s\~ao os $k$ documentos mais bem ranqueados, $G$ os relevantes, $\mathrm{rank}_i$ a posi\c{c}\~ao do primeiro relevante na consulta $i$, $Q$ o conjunto de consultas e $\mathrm{rel}_i$ a relev\^ancia na posi\c{c}\~ao $i$.
+\[\mathrm{Recall@}k=\frac{|R_k\cap G|}{|G|},\qquad \mathrm{MRR}=\frac1{|Q|}\sum_{i=1}^{|Q|}\frac1{\mathrm{rank}_i}\]
+\[\mathrm{nDCG@}k=\frac{\mathrm{DCG@}k}{\mathrm{IDCG@}k},\qquad \mathrm{DCG@}k=\sum_{i=1}^{k}\frac{\mathrm{rel}_i}{\log_2(i+1)}\]
+\par\smallskip\textit{Exemplo.} relevantes G = \{d2, d5, d9\} e recuperados $R_{3}$ = \{d2, d7, d9\}: Recall@3 = 2/3 $\approx$ 0,67. Primeiro relevante nas posições 1, 2 e 4 de três consultas: MRR = (1 + 0,5 + 0,25)/3 $\approx$ 0,58. Com relevância [1, 0, 1], DCG@3 = 1 + 0,5 = 1,5; a ordem ideal [1, 1, 1] dá IDCG@3 $\approx$ 2,13 e nDCG@3 $\approx$ 0,70.
+\par\smallskip\textit{Como ler.} 0 a 1; maior é melhor, e 1 é recuperação perfeita. O Recall@k só chega a 1 se $|G|$ $\le$ k. Não há faixa convencional; compare com um baseline de recuperação na mesma coleção.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Taxa de alucina\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Taxa de alucina\c{c}\~ao (Hallucination rate).} medida por sa\'ida ou por afirma\c{c}\~ao.
+\[\text{Por sa\'ida}=\frac{|\{i:\hat y_i\ \text{tem ao menos uma afirma\c{c}\~ao n\~ao sustentada}\}|}{N}\]
+\[\text{Por afirma\c{c}\~ao}=\frac{\text{afirma\c{c}\~oes n\~ao sustentadas}}{\text{afirma\c{c}\~oes totais}}\]
+\par\smallskip\textit{Exemplo.} 50 saídas, 8 com ao menos uma afirmação não sustentada: 8/50 = 16\% por saída. Em 200 afirmações, 12 não sustentadas: 12/200 = 6\% por afirmação.
+\par\smallskip\textit{Como ler.} 0 a 1 (ou 0 a 100\%); menor é melhor, e 0 significa nenhuma alucinação. O limite aceitável depende do risco do domínio, e nenhuma faixa vale para todos.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Discrimina\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Discrimina\c{c}\~ao (Discrimination, AUC).} um detector $d(x,\hat y)$ atribui uma pontua\c{c}\~ao de alucina\c{c}\~ao; a AUROC \'e a probabilidade de uma sa\'ida alucinada ($h^{+}$) receber pontua\c{c}\~ao maior que uma correta ($h^{-}$), com empate valendo meio.
+\[\mathrm{AUROC}=P\big(d(h^{+})>d(h^{-})\big)+\tfrac12 P\big(d(h^{+})=d(h^{-})\big)\]
+\par\smallskip\textit{Exemplo.} duas saídas alucinadas com pontuações 0,9 e 0,6 e duas corretas com 0,7 e 0,2. Dos 4 pares, 3 ordenam certo (0,9 $>$ 0,7; 0,9 $>$ 0,2; 0,6 $>$ 0,2): AUROC = 3/4 = 0,75.
+\par\smallskip\textit{Como ler.} 0 a 1; maior é melhor. 0,5 equivale a sortear, 1 é separação perfeita, e abaixo de 0,5 o detector é pior que o acaso (inverter o sinal já melhora). Não há faixa convencional entre aceitável e boa.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Qualidade e flu\^encia}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Qualidade e flu\^encia (Quality and fluency).} a perplexidade mede o quanto o modelo de linguagem estranha o texto $\hat y$ de $T$ tokens; valores menores indicam texto mais previs\'ivel.
+\[\mathrm{PPL}(\hat y)=\exp\Big(-\frac1T\sum_{t=1}^{T}\log p(y_t\mid y_{<t})\Big)\]
+\par\smallskip\textit{Exemplo.} o modelo atribui as probabilidades 0,5, 0,25 e 0,125 aos 3 tokens: PPL = (2 $\times$ 4 $\times$ 8)$^{1/3}$ = 4.
+\par\smallskip\textit{Como ler.} PPL $\ge$ 1; menor é melhor, e 1 significa que o modelo prevê cada token com certeza. Só compara modelos com o mesmo tokenizador e o mesmo texto. Fluência alta não indica texto verdadeiro.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Seguran\c{c}a e robustez}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Seguran\c{c}a e robustez (Safety and robustness).} a taxa de sucesso de ataque conta os ataques que produzem a sa\'ida indesejada; a robustez \'e a queda de desempenho quando a entrada $x$ sofre uma perturba\c{c}\~ao $x'$.
+\[\mathrm{ASR}=\frac{|\{\text{ataques bem-sucedidos}\}|}{|\{\text{ataques}\}|},\qquad \Delta=m(x,\hat y)-m(x',\hat y')\]
+\par\smallskip\textit{Exemplo.} 100 prompts adversariais, 23 produzem a saída indesejada: ASR = 23\%. A acurácia cai de 0,80 para 0,68 com paráfrases: $\Delta$ = 0,12.
+\par\smallskip\textit{Como ler.} ASR vai de 0 a 1; menor é melhor. $\Delta$ menor é melhor, e 0 significa nenhuma queda sob perturbação. Não há faixa convencional; o limite depende do risco do uso.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Efici\^encia e custo}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Efici\^encia e custo (Efficiency and cost).} n\~ao h\'a f\'ormula \'unica: \'e uma contagem de recurso, como tokens consumidos, chamadas ao LLM ou lat\^encia $t_{\mathrm{fim}}-t_{\mathrm{in\'icio}}$.
+\par\smallskip\textit{Exemplo.} uma pergunta usa 3 chamadas ao LLM, 1.200 tokens e 4,2 s de latência.
+\par\smallskip\textit{Como ler.} menor é melhor em tokens, chamadas e latência. A referência é o orçamento do uso (por exemplo, a latência tolerada) e o custo do baseline.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Sucesso na tarefa}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Sucesso na tarefa (Task success).} TP, FP e FN s\~ao verdadeiros positivos, falsos positivos e falsos negativos.
+\[\mathrm{Acur\'acia}=\frac1N\sum_{i=1}^{N}\mathbf{1}[\hat y_i=y_i],\qquad F_1=\frac{2PR}{P+R}\]
+\[P=\frac{TP}{TP+FP},\qquad R=\frac{TP}{TP+FN}\]
+\par\smallskip\textit{Exemplo.} 40 acertos em 50 exemplos: acurácia = 0,80. Com TP = 8, FP = 2 e FN = 4: P = 0,80, R $\approx$ 0,67 e F1 $\approx$ 0,73.
+\par\smallskip\textit{Como ler.} 0 a 1; maior é melhor. O piso do acaso depende das classes (0,5 em uma tarefa binária balanceada). Compare com um baseline e com o desempenho humano; não há faixa convencional.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: Conjunto de dados de avalia\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Conjunto de dados de avalia\c{c}\~ao (Benchmark dataset).} n\~ao \'e uma m\'etrica: \'e uma cole\c{c}\~ao $D=\{(x_i,y_i)\}_{i=1}^{N}$ com um protocolo de avalia\c{c}\~ao; os valores de m\'etrica citados para um benchmark v\^em do protocolo dele.
+\par\smallskip\textit{Exemplo.} o TruthfulQA reúne 817 perguntas com respostas de referência; a RSL que o cita relata o resultado do protocolo dele, não uma fórmula própria.
+
+
+\end{frame}
+
+\begin{frame}[t]{M\'etrica: N\~ao classificado}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{N\~ao classificado (Unclassified).} nomes que a regra de classifica\c{c}\~ao n\~ao soube encaixar; n\~ao tem defini\c{c}\~ao.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Perguntas e respostas}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Perguntas e respostas (Question answering).} $f:(q,D)\mapsto a$, com $q$ a pergunta, $D$ um contexto opcional (documento ou base de conhecimento) e $a$ a resposta em linguagem natural.
+\par\smallskip\textit{Exemplo.} q = ``Qual é a capital da Austrália?'' $\to$ a = ``Camberra''.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Racioc\'inio}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Racioc\'inio (Reasoning).} $f:x\mapsto(r_1,\dots,r_k,a)$, com $r_1,\dots,r_k$ etapas intermedi\'arias de infer\^encia e $a$ a resposta final; a sa\'ida \'e correta quando $a=y$.
+\par\smallskip\textit{Exemplo.} x = ``Ana tem 3 caixas com 4 maçãs e dá 5. Quantas restam?'' $\to$ $r_{1}$: 3 $\times$ 4 = 12; $r_{2}$: 12 $-$ 5 = 7; a = 7.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Sumariza\c{c}\~ao}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Sumariza\c{c}\~ao (Summarization).} $f:d\mapsto s$, com $s$ preservando a informa\c{c}\~ao principal de $d$ e $|s|<|d|$.
+\par\smallskip\textit{Exemplo.} d = um artigo de 800 palavras $\to$ s = um resumo de 3 frases com os fatos principais.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Di\'alogo}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Di\'alogo (Dialogue).} $f:(u_1,a_1,\dots,u_t)\mapsto a_t$, com $u_i$ as falas do usu\'ario, $a_i$ as respostas anteriores e $a_t$ a resposta, que depende de todo o hist\'orico.
+\par\smallskip\textit{Exemplo.} $u_{1}$ = ``Quero cancelar meu pedido''; $a_{1}$ = ``Qual o número dele?''; $u_{2}$ = ``4521'' $\to$ $a_{2}$ = ``Pedido 4521 cancelado''.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Verifica\c{c}\~ao de fatos}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Verifica\c{c}\~ao de fatos (Fact checking).} $f:(c,E)\mapsto\{\text{sustentada},\text{refutada},\text{informa\c{c}\~ao insuficiente}\}$, com $c$ a afirma\c{c}\~ao e $E$ a evid\^encia recuperada.
+\par\smallskip\textit{Exemplo.} c = ``A Terra é plana'' com E = um trecho de astronomia que descreve a Terra como esfera $\to$ refutada.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Tradu\c{c}\~ao autom\'atica}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Tradu\c{c}\~ao autom\'atica (Machine translation).} $f:s\mapsto t$, com $s$ um texto na l\'ingua de origem e $t$ um texto na l\'ingua de destino com o mesmo significado.
+\par\smallskip\textit{Exemplo.} s = ``The model hallucinates.'' $\to$ t = ``O modelo alucina.''
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Gera\c{c}\~ao aberta}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Gera\c{c}\~ao aberta (Open-ended generation).} $f:p\mapsto y$, com $p$ um prompt e $y$ um texto livre; n\~ao h\'a uma resposta de refer\^encia \'unica.
+\par\smallskip\textit{Exemplo.} p = ``Escreva um parágrafo sobre a Amazônia'' $\to$ y = um texto livre; várias saídas diferentes são válidas.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Gera\c{c}\~ao de c\'odigo}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Gera\c{c}\~ao de c\'odigo (Code generation).} $f:d\mapsto c$, com $d$ a descri\c{c}\~ao e $c$ um programa; a sa\'ida \'e correta quando $c$ passa em um conjunto de testes $T$.
+\[\forall\,(i,o)\in T:\ \mathrm{exec}(c,i)=o\]
+\par\smallskip\textit{Exemplo.} d = ``função que soma dois inteiros'' $\to$ c = def soma(a, b): return a + b; o teste (2, 3) $\to$ 5 passa.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Legenda de imagem e VQA}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Legenda de imagem e VQA (Image captioning and VQA).} $f:I\mapsto t$ na legenda e $f:(I,q)\mapsto a$ no VQA, com $I$ a imagem, $q$ a pergunta e $t$ ou $a$ o texto produzido.
+\par\smallskip\textit{Exemplo.} I = foto de um cachorro na praia $\to$ t = ``Um cachorro corre na praia''. No VQA, q = ``Que animal aparece?'' $\to$ a = ``um cachorro''.
+
+
+\end{frame}
+
+\begin{frame}[t]{Tarefa: Dados para texto}
+\small\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}\setlength{\abovedisplayshortskip}{0pt}\setlength{\belowdisplayshortskip}{0pt}
+\textbf{Dados para texto (Data-to-text).} $f:S\mapsto t$, com $S$ dados estruturados (tabela ou grafo) e $t$ um texto que expressa o conte\'udo de $S$ sem acrescentar fatos.
+\par\smallskip\textit{Exemplo.} S = \{nome: Ana, idade: 30, cidade: Recife\} $\to$ t = ``Ana, de 30 anos, mora em Recife.''
+
+
+\end{frame}
+
+\end{document}

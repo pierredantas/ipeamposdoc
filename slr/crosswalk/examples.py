@@ -26,3 +26,21 @@ EXAMPLES = {
     "Image captioning and VQA": "I = foto de um cachorro na praia → t = \"Um cachorro corre na praia\". No VQA, q = \"Que animal aparece?\" → a = \"um cachorro\".",
     "Data-to-text": "S = {nome: Ana, idade: 30, cidade: Recife} → t = \"Ana, de 30 anos, mora em Recife.\"",
 }
+
+
+READING = {
+    "Factuality": "0 a 1; maior é melhor, e 1 significa que toda afirmação é sustentada. Não há faixa convencional: o valor só compara sistemas medidos com a mesma base K e o mesmo extrator de afirmações.",
+    "Faithfulness": "0 a 1; maior é melhor. Não há faixa convencional; vale a mesma restrição da factualidade, com o mesmo verificador de implicação.",
+    "Lexical overlap": "0 a 1 (ou 0 a 100); maior é melhor, e 0 significa nenhuma palavra em comum. Só compara sistemas na mesma tarefa e com as mesmas referências. Não há faixa convencional entre boa e ruim.",
+    "Uncertainty and abstention": "ECE vai de 0 a 1; menor é melhor, e 0 é calibração perfeita. A abstenção não tem direção própria: valores altos evitam erros, mas recusam perguntas respondíveis, então ela se lê junto da acurácia das respostas dadas.",
+    "LLM-as-a-judge": "maior nota é melhor na escala da rubrica. O resultado só vale depois de medir a concordância do juiz com avaliadores humanos, por exemplo com o κ.",
+    "Human evaluation": "maior nota é melhor na escala usada. Para o κ de Cohen, as faixas comumente atribuídas a Landis e Koch (Biometrics 33(1), 1977, DOI 10.2307/2529310) são: 0 a 0,20, leve; 0,21 a 0,40, razoável; 0,41 a 0,60, moderada; 0,61 a 0,80, substancial; 0,81 a 1,00, quase perfeita. Os cortes inferiores variam entre fontes secundárias e não foram conferidos no artigo; são convenção, não regra.",
+    "Informativeness and specificity": "maior nota é melhor na escala usada. Não há faixa convencional.",
+    "Retrieval": "0 a 1; maior é melhor, e 1 é recuperação perfeita. O Recall@k só chega a 1 se |G| ≤ k. Não há faixa convencional; compare com um baseline de recuperação na mesma coleção.",
+    "Hallucination rate": "0 a 1 (ou 0 a 100%); menor é melhor, e 0 significa nenhuma alucinação. O limite aceitável depende do risco do domínio, e nenhuma faixa vale para todos.",
+    "Discrimination, AUC": "0 a 1; maior é melhor. 0,5 equivale a sortear, 1 é separação perfeita, e abaixo de 0,5 o detector é pior que o acaso (inverter o sinal já melhora). Não há faixa convencional entre aceitável e boa.",
+    "Quality and fluency": "PPL ≥ 1; menor é melhor, e 1 significa que o modelo prevê cada token com certeza. Só compara modelos com o mesmo tokenizador e o mesmo texto. Fluência alta não indica texto verdadeiro.",
+    "Safety and robustness": "ASR vai de 0 a 1; menor é melhor. Δ menor é melhor, e 0 significa nenhuma queda sob perturbação. Não há faixa convencional; o limite depende do risco do uso.",
+    "Efficiency and cost": "menor é melhor em tokens, chamadas e latência. A referência é o orçamento do uso (por exemplo, a latência tolerada) e o custo do baseline.",
+    "Task success": "0 a 1; maior é melhor. O piso do acaso depende das classes (0,5 em uma tarefa binária balanceada). Compare com um baseline e com o desempenho humano; não há faixa convencional.",
+}
