@@ -51,7 +51,14 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Their
 
 **B8. Multiplicity (Section 4, Analysis).** One primary endpoint (B6). All others are exploratory, with Benjamini-Hochberg control at 0.10 across the family of 15 arm pairs and 5 metrics. The three S4 round counts keep Holm correction. Intervals for FC use Wilson or Clopper-Pearson, and not the percentile bootstrap, when the count of false certifications is below 20.
 
-**B9. Specification (Section 4, Models).** To be filled before filing: second model family `[name and version]`; SMT solver and theories `[name, version, theories]`; solver timeout `[seconds]` and the rule that a timeout gives `undetermined`; translation prompt and few-shot examples frozen in `[file]`; SelfCheckGPT sample count `[n]`; MiniCheck model size `[variant]`. The 1-, 2- and 3-round runs are independent runs with a fixed seed. The pilot of 50 questions is not reused in the main run. The pilot may change prompts, thresholds `t` and solver timeout; it may not change arms, metrics, or the claim set.
+**B9. Specification (Section 4, Models).**
+- Primary model: Gemma 4 26B A4B, QAT, as served by LM Studio (`google/gemma-4-26b-a4b-qat` in the scan). The exact quantization file and its checksum are recorded at filing `[checksum]`.
+- Second family: Qwen2.5-14B-Instruct, 4-bit MLX (`lmstudio-community`), already installed locally; checksum recorded at filing `[checksum]`. Qwen2.5 is an older generation than Gemma 4, so differences between the two models mix family and age. A newer general Qwen model replaces it only by amendment before the pilot.
+- Solver: Z3, version as printed by the installed binary (`z3 --version`, recorded at filing `[version string]`), called on SMT-LIB files and not through Python bindings. Theories: QF_LIA for integer columns, QF_LRA for decimal columns, distinct constants for strings, uninterpreted predicates for the schema. A claim is `supported` when the facts and rules with the negated claim are unsatisfiable, `contradicted` when the facts and rules with the claim are unsatisfiable, and `undetermined` otherwise.
+- Timeout: a Z3 resource limit (`rlimit`) for repeatability, plus a 10 second wall-clock cap. Both values are planning values, calibrated in the pilot and then frozen. A timeout gives `undetermined` and is counted separately from other `undetermined` results.
+- Translator: for S4 and S4', the arm's own model translates the claim at temperature 0, with the prompt in `prompts/translate_v1.txt`, written and frozen before the pilot `[file hash]`.
+- Still to fill: SelfCheckGPT sample count `[n]` and MiniCheck variant `[variant]`.
+- The 1-, 2- and 3-round runs are independent runs with a fixed seed. The pilot of 50 questions is not reused in the main run. The pilot may change prompts, thresholds `t`, and the solver limits; it may not change arms, metrics, or the claim set.
 
 **B10. Human audit (Section 4).** 200 verdicts are stratified by arm, verdict and g (not fewer than 12 per arm). Two annotators independent of the authors; the third resolves disagreements. Report Cohen's kappa, percent agreement, and prevalence-adjusted kappa. A kappa below 0.60 stops the audit and triggers an amendment.
 
@@ -73,6 +80,6 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Their
 
 ## Open before filing
 - D1 to D5 are decided (Part A).
-- Pierre fills the `[ ]` items in B9. I cannot choose the second model family, the solver, or the timeout.
+- B9: model, solver, timeout, and translator are chosen (Pierre confirmed the suggestions, 2026-12-17). Still blank: the SelfCheckGPT sample count, the MiniCheck variant, and the checksums, solver version string, and prompt hash recorded at filing.
 - Selective-prediction citations in B11 are verified (2026-12-17).
 - An independent human reader checks the amendment; the review that prompted it was another Claude agent.
