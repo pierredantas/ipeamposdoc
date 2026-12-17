@@ -1,8 +1,10 @@
 # Protocol: a common measurement for certify-or-abstain mitigation of LLM output
 
-Version 0.2, draft. Status: not frozen, no gate approved. Last edit: 2026-12-17 (citations verified).
+Version 0.3, draft. Status: not frozen. Gates G1 and G2 approved 2026-12-17 (see `ledger.jsonl`); G0 is open. Last edit: 2026-12-17.
 
 Until gate G0 passes, edit this file and note the edit in `log.md`. After G0, every change is a row in `amendments.md` and a snapshot `protocol_vN.md`.
+
+Change from v0.2: the open decisions of Section 7 are answered (Section 7 lists each answer and what still needs confirmation), and the design text in Sections 3 to 6 follows them.
 
 Change from v0.1: the metric question (RQ-A) is now the primary contribution and the system arms are the instrument. Reason: the scan and the solver reading (log, 2026-12-17) found that solver-backed certification with abstention already exists in at least three papers, and that no two of them report comparable numbers.
 
@@ -56,7 +58,7 @@ Calibration on 30 papers (20 random, 10 targeted) gave, as the share of marked e
 
 ## 3. Definitions
 
-An atomic claim is one statement that can be true or false on its own. The system returns a verdict per claim: `supported`, `contradicted`, or `undetermined`. The reference label `g` is `true`, `false`, or `outside_schema`, taken from a fact base with a fixed predicate schema.
+The unit of analysis is the atomic claim: one statement that can be true or false on its own. Question-level results are reported as a secondary view, because FOL-Proof reports at problem level and the denominator map needs a comparable unit. The system returns a verdict per claim: `supported`, `contradicted`, or `undetermined`. The reference label `g` is `true`, `false`, or `outside_schema`, taken from a fact base with a fixed predicate schema.
 
 | Metric | Definition |
 |---|---|
@@ -73,7 +75,7 @@ Hypothesis to test, not a theorem: FC is bounded by the error rate of the fact b
 
 ## 4. Design
 
-**Part 1, denominator map.** Read the four to six published systems of Section 2 that certify or abstain, fill the denominator map, and state which figures are comparable to FC and coverage. This part needs no model runs and tests H1b.
+**Part 1, denominator map.** Four systems are read (EG-VAR, Licensing Oracle, FOL-Proof, clinical Z3 verifier; `denominator_map.md`). FactTest and Conformal Linguistic Calibration are added and need a full read before G3, because both pair abstention with statistical guarantees and may report a fourth denominator. ConstraintKG (existence only) and Sarkar (no certification figure) are left out. Fill the denominator map, and state which figures are comparable to FC and coverage. This part needs no model runs and tests H1b.
 
 **Part 2, shared item set and arms.** Each arm runs on the same items (paired design):
 
@@ -81,16 +83,16 @@ Hypothesis to test, not a theorem: FC is bounded by the error rate of the fact b
 2. S1, retrieval-augmented generation.
 3. S2, self-correction without an external verifier.
 4. S3, abstention by a confidence threshold.
-5. S4, solver-guided correction with 1, 2, and 3 rounds. The solver returns the conflicting facts and rules, the model rewrites, the solver rechecks, and the answer is certified or the system abstains.
+5. S4, solver-guided correction. The primary arm uses 2 rounds, fixed before the pilot; 1 and 3 rounds are secondary arms (dose-response) analyzed with Holm correction across the three. The solver returns the conflicting facts and rules, the model rewrites, the solver rechecks, and the answer is certified or the system abstains.
 6. S4', the solver used as a filter only, without rewriting.
 
-The arms S0 to S3 are the baselines that the published systems also face. S4 and S4' produce certified and abstained outputs, which gives the contrast the metrics must detect. Whether to add a reimplementation of one published system as an arm is an open decision.
+The arms S0 to S3 are the baselines that the published systems also face. S4 and S4' produce certified and abstained outputs, which gives the contrast the metrics must detect. A reimplementation of one published system as an arm is not part of this protocol. It may be added after the pilot as an amendment if the code runs on local hardware (EG-VAR needs a Lean setup; FOL-Proof code availability is unchecked).
 
-**Items.** Questions over a structured fact base (table plus rules, fixed schema). About half of the claims fall inside the schema and half outside. The detector for outside claims is fixed in this protocol and used as published. A second set comes from a benchmark that the mapping study counts as common; the choice is open.
+**Items.** Questions over a structured fact base (table plus rules, fixed schema). About half of the claims fall inside the schema and half outside. Each predicate in the schema carries a completeness flag: a closed-world reading (absence means false) is allowed only for table columns that are fully enumerated, and every other predicate is read open-world, so absence gives `undetermined`. The detector for outside claims is fixed before the pilot and used as published: two open-source methods, one sampling-consistency method and one retrieval or NLI-based method (names to confirm; Section 7). A second item set comes from TableBench, with tables as the fact base, so our metrics can be run where a published figure exists (EG-VAR); ProofWriter is an optional third set (FOL-Proof). Licenses, sizes, and the way each set supplies an independent reference label `g` are checked before use.
 
 **Models.** Open-weight models run locally: Gemma 4 26B and a second family. Temperature 0, plus a sampled run for the uncertainty baseline. Solver: an SMT solver.
 
-**Sample size.** For a two-proportion comparison, n per arm = (z(1-a/2) + z(1-b))^2 (p1 q1 + p2 q2) / (p1 - p2)^2. With p1 = 0.08, p2 = 0.04, alpha 0.05, and power 0.80, n is about 550 claims per arm. At about four claims per question and a clustering effect, the plan is 500 questions (about 2,000 claims). The values p1 and p2 are planning assumptions, not predictions. Recompute after the pilot.
+**Sample size.** For a two-proportion comparison, n per arm = (z(1-a/2) + z(1-b))^2 (p1 q1 + p2 q2) / (p1 - p2)^2. With p1 = 0.08, p2 = 0.04, alpha 0.05, and power 0.80, n is about 550 claims per arm. At about four claims per question and a clustering effect, the plan is 500 questions (about 2,000 claims). The values p1 and p2 are planning assumptions, not predictions. The question-set size after the pilot is the larger of 500 and the size computed from the observed FC of S1 and S4 and the within-question correlation of claims; the rule is fixed here so the size is not tuned to the result.
 
 **Human audit.** Two annotators label 200 verdicts. Report Cohen's kappa and the agreement of each metric with the human labels.
 
@@ -101,7 +103,7 @@ The arms S0 to S3 are the baselines that the published systems also face. S4 and
 - Claim decomposition errors change the unit of analysis.
 - Conversion of a claim into predicates can fail silently; measure its error on the audit sample.
 - An incomplete fact base inflates `undetermined`.
-- Open-world versus closed-world reading of predicates is undecided.
+- The completeness flag of each predicate is a judgment; a wrongly flagged predicate turns absence into a false `contradicted`. The audit sample reports FK by predicate type.
 - The solver checks only what the schema expresses; coverage outside the schema depends on the detector.
 - Local open-weight models may not transfer to closed models.
 - The scan covers 462 of 619 candidates and misses papers behind a paywall that institutional access did not reach.
@@ -115,7 +117,7 @@ The arms S0 to S3 are the baselines that the published systems also face. S4 and
 | G0 | Protocol frozen | yes |
 | G1 | Novelty check: the nine works above read in full (citations verified 2026-12-17; ConstraintKG abstract pending), notes in `log.md` | yes |
 | G2 | Full-text scan of the reports with accessible text (abstention, solver, conformal, selective prediction), calibrated on 30 papers | yes |
-| G3 | Denominator map (Part 1) complete | yes |
+| G3 | Denominator map (Part 1) complete for six systems, including a full read of FactTest and Conformal Linguistic Calibration | yes |
 | G4 | Pilot on 50 questions, arms S0, S1, S4 | yes |
 | G5 | Main run, all arms | yes |
 | G6 | Human audit | yes |
@@ -123,14 +125,20 @@ The arms S0 to S3 are the baselines that the published systems also face. S4 and
 
 The scan at G2 extracts per report: the verdict set, whether it reports coverage, false acceptance or over-refusal, cost, and the type of fact base.
 
-## 7. Open decisions
+## 7. Decisions
 
-- Open or closed world for predicates.
-- Number of correction rounds (1, 2, 3 are the working values).
-- Size of the question set after the pilot.
-- Term for the unit: atomic claim or elementary claim.
-- Benchmark for the second item set.
-- The detector for outside-schema claims.
-- Whether to reimplement one published system (EG-VAR or FOL-Proof, subject to code availability) as an extra arm.
-- Which of the nine papers enter the denominator map.
-- Registration venue and date.
+Answers adopted in v0.3. Items marked "to confirm" must be settled before G0.
+
+| Item | Answer | Status |
+|---|---|---|
+| Open or closed world | Completeness flag per predicate; closed world only for fully enumerated table columns | decided |
+| Correction rounds | Primary S4 uses 2 rounds; 1 and 3 are secondary with Holm correction | decided |
+| Question-set size | max(500, size computed after the pilot from observed FC and within-question correlation) | decided |
+| Unit | Atomic claim; question-level results secondary | decided |
+| Second item set | TableBench; ProofWriter optional | to confirm: licenses, sizes, and how each set gives an independent label `g` |
+| Outside-schema detector | Two open-source published methods, one sampling-consistency and one retrieval or NLI-based | to confirm: the advisor's two methods are not recorded in my notes; names and citations verified before use |
+| Reimplemented published system as an arm | Not in this protocol; possible amendment after the pilot | decided; code availability unchecked |
+| Papers in the denominator map | Four read, plus FactTest and Conformal Linguistic Calibration; ConstraintKG and Sarkar left out | decided; two full reads pending |
+| Registration | OSF Registries, filed after G0 with `protocol_v1.md`, updated after the pilot as an amendment | to confirm: Pierre files it; I cannot |
+| RQ-A as primary question | RQ-A first, RQ-B second (v0.2) | to confirm with the advisor: the 2026-11-30 design made the solver loop the contribution |
+| Solver certifies the final response under "detection consolidated" | Assumed yes | to confirm with the advisor |
