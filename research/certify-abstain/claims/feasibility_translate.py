@@ -134,6 +134,7 @@ def main():
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--prompt", default="translate_v1.txt")
     parser.add_argument("--exclude", default="")
+    parser.add_argument("--true-only", action="store_true")
     args = parser.parse_args()
     global PROMPT  # pylint: disable=global-statement
     PROMPT = (PROMPTS / args.prompt).read_text(encoding="utf-8")
@@ -143,8 +144,9 @@ def main():
         with open(args.exclude, encoding="utf-8") as src:
             skip = {json.loads(line)["id"] for line in src}
     with open(args.claims, encoding="utf-8") as src:
-        pairs = [r for r in map(json.loads, src) if "claim_false" in r and r["id"] not in skip]
-    random.Random(args.seed).shuffle(pairs)
+        pairs = [r for r in map(json.loads, src) if ("claim_false" in r or args.true_only) and r["id"] not in skip]
+    if not args.true_only:
+        random.Random(args.seed).shuffle(pairs)
     with open(args.source, encoding="utf-8") as src:
         wanted = {r["id"] for r in pairs[:args.n]}
         tables = {q["id"]: q["table"] for q in map(json.loads, src) if q["id"] in wanted}
@@ -157,7 +159,8 @@ def main():
                 raw = raw[1:]
             rows = [[bc.typed(c) for c in r] for r in raw]
             schema, defs = table_smt(columns, rows)
-            for label, key in (("true", "claim_true"), ("false", "claim_false")):
+            kinds = (("true", "claim_true"),) if args.true_only else (("true", "claim_true"), ("false", "claim_false"))
+            for label, key in kinds:
                 result = decide(row[key], schema, defs)
                 result.update(id=row["id"], label=label, claim=row[key], stratum=row.get("false_stratum"))
                 out.write(json.dumps(result, ensure_ascii=False) + "\n")
