@@ -57,7 +57,9 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Their
 - Solver: Z3, version as printed by the installed binary (`z3 --version`, recorded at filing `[version string]`), called on SMT-LIB files and not through Python bindings. Theories: QF_LIA for integer columns, QF_LRA for decimal columns, distinct constants for strings, uninterpreted predicates for the schema. A claim is `supported` when the facts and rules with the negated claim are unsatisfiable, `contradicted` when the facts and rules with the claim are unsatisfiable, and `undetermined` otherwise.
 - Timeout: a Z3 resource limit (`rlimit`) for repeatability, plus a 10 second wall-clock cap. Both values are planning values, calibrated in the pilot and then frozen. A timeout gives `undetermined` and is counted separately from other `undetermined` results.
 - Translator: for S4 and S4', the arm's own model translates the claim at temperature 0, with the prompt in `prompts/translate_v1.txt`, written and frozen before the pilot `[file hash]`.
-- Still to fill: SelfCheckGPT sample count `[n]` and MiniCheck variant `[variant]`.
+- SelfCheckGPT: the NLI variant, which the repository recommends; it needs no external API and runs locally. N = 20 sampled responses at temperature 1.0, with the main response at temperature 0, as in Section 7 of the paper. Scores are per sentence in [0, 1], and a higher score means more likely hallucinated. The paper and the repository state no flagging threshold, so the cutoff is set on the 50-question pilot, then frozen before G5. Repository license: MIT. The Prompt variant scores highest in the paper (Table 2) but calls gpt-3.5-turbo, so it is not used.
+- MiniCheck: MiniCheck-Flan-T5-Large (770M), the variant the repository names as the best model under 1B parameters; model card license MIT, repository license Apache-2.0. Decision threshold 0.5, the paper's default. Each claim is one atomic sentence, so no claim splitting is needed. The 7B Bespoke variant is not used: its card license is CC BY-NC 4.0 and its documented runtime is a Linux GPU stack.
+- Before filing: run MiniCheck-Flan-T5-Large once on this machine (Apple silicon) to confirm it loads and scores; the pages do not state Apple silicon support.
 - The 1-, 2- and 3-round runs are independent runs with a fixed seed. The pilot of 50 questions is not reused in the main run. The pilot may change prompts, thresholds `t`, and the solver limits; it may not change arms, metrics, or the claim set.
 
 **B10. Human audit (Section 4).** 200 verdicts are stratified by arm, verdict and g (not fewer than 12 per arm). Two annotators independent of the authors; the third resolves disagreements. Report Cohen's kappa, percent agreement, and prevalence-adjusted kappa. A kappa below 0.60 stops the audit and triggers an amendment.
@@ -80,6 +82,6 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Their
 
 ## Open before filing
 - D1 to D5 are decided (Part A).
-- B9: model, solver, timeout, and translator are chosen (Pierre confirmed the suggestions, 2026-12-17). Still blank: the SelfCheckGPT sample count, the MiniCheck variant, and the checksums, solver version string, and prompt hash recorded at filing.
+- B9: model, solver, timeout, and translator are chosen (Pierre confirmed the suggestions, 2026-12-17). Detector settings are chosen (Section B9). Still blank: the checksums, the solver version string, and the prompt hash recorded at filing, and the Apple silicon check for MiniCheck.
 - Selective-prediction citations in B11 are verified (2026-12-17).
 - An independent human reader checks the amendment; the review that prompted it was another Claude agent.
