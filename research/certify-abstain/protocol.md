@@ -1,8 +1,8 @@
 # Protocol: a common measurement for certify-or-abstain mitigation of LLM output
 
-Version 0.6, draft. Status: not frozen. Gates G1 and G2 approved 2026-12-17 (see `ledger.jsonl`); G0 is open. Last edit: 2026-12-17.
+Version 1.0. Status: frozen at gate G0 on 2026-12-17, approved by Pierre; this text is `protocol_v1.md`. Gates G1 and G2 were approved on the same day (see `ledger.jsonl`).
 
-Until gate G0 passes, edit this file and note the edit in `log.md`. After G0, every change is a row in `amendments.md` and a snapshot `protocol_vN.md`.
+Every change after this freeze is a row in `amendments.md` and a snapshot `protocol_vN.md`; this file is not edited in place. The draft history (v0.1 to v0.6) is in `log.md` and in the git history.
 
 Change from v0.5: the detectors, the meaning of a certified response, and the detector evidence are decided by Pierre, whom the advisor told to answer these points himself (Section 7).
 
