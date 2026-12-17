@@ -1,0 +1,158 @@
+"""Feasibility check: translate claims to SMT-LIB with the local model and decide them with Z3.
+
+Usage: python3 -I feasibility_translate.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 30] [--seed 1]
+Picks n questions that have both a true and a false claim, translates both claims from the schema only,
+builds the table as SMT-LIB definitions, and asks Z3 whether the claim and its negation are satisfiable.
+Exploratory: it does not touch the claim set and is not the G4 pilot.
+"""
+import argparse
+import collections
+import json
+import random
+import re
+import subprocess
+import sys
+import tempfile
+from fractions import Fraction
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_claims as bc  # pylint: disable=wrong-import-position
+
+PROMPT = (Path(__file__).resolve().parents[1] / "prompts" / "translate_v1.txt").read_text(encoding="utf-8")
+Z3 = "/opt/homebrew/bin/z3"
+
+
+def clean(name):
+    """Lowercase column name with underscores."""
+    return re.sub(r"[^a-z0-9]+", "_", str(name).lower()).strip("_") or "c"
+
+
+def string_lit(text):
+    """SMT-LIB string literal."""
+    return '"' + str(text).lower().replace('"', '""') + '"'
+
+
+def real_lit(value):
+    """Exact real literal for an int or float."""
+    frac = Fraction(str(value))
+    if frac < 0:
+        return f"(- {real_lit(-value)})"
+    return f"(/ {frac.numerator}.0 {frac.denominator}.0)"
+
+
+def int_lit(value):
+    """Integer literal, negative values wrapped."""
+    return str(value) if value >= 0 else f"(- {-value})"
+
+
+def column_sort(values):
+    """Int when every cell is an int, Real when numeric, else String."""
+    if all(isinstance(v, int) for v in values):
+        return "Int"
+    if all(isinstance(v, (int, float)) for v in values):
+        return "Real"
+    return "String"
+
+
+def table_smt(columns, rows):
+    """Return (schema text, SMT-LIB definitions) for the table."""
+    names, schema, lines = [], [], [f"(define-fun n_rows () Int {len(rows)})"]
+    for i, col in enumerate(columns):
+        name = clean(col)
+        while name in names:
+            name += "_"
+        names.append(name)
+        values = [r[i] for r in rows]
+        sort = column_sort(values)
+        schema.append(f"{name} {sort}")
+        lit = {"Int": int_lit, "Real": real_lit, "String": string_lit}[sort]
+        body = lit(values[-1])
+        for pos in range(len(rows) - 1, 0, -1):
+            body = f"(ite (= r {pos}) {lit(values[pos - 1])} {body})"
+        lines.append(f"(define-fun col_{name} ((r Int)) {sort} {body})")
+        if sort != "String":
+            nums = list(values)
+            total = sum(Fraction(str(v)) for v in nums)
+            conv = int_lit if sort == "Int" else real_lit
+            lines.append(f"(define-fun sum_{name} () {sort} {conv(sum(nums))})")
+            lines.append(f"(define-fun min_{name} () {sort} {conv(min(nums))})")
+            lines.append(f"(define-fun max_{name} () {sort} {conv(max(nums))})")
+            lines.append(f"(define-fun avg_{name} () Real {real_lit(float(total / len(nums)))})")
+    return "; ".join(schema), "\n".join(lines)
+
+
+def z3_sat(defs, formula, negate):
+    """Run Z3 on the table plus the claim or its negation; return sat, unsat, unknown, or error."""
+    goal = "(not CLAIM)" if negate else "CLAIM"
+    text = f"{defs}\n{formula}\n(assert {goal})\n(check-sat)\n"
+    with tempfile.NamedTemporaryFile("w", suffix=".smt2", delete=False) as handle:
+        handle.write(text)
+    try:
+        done = subprocess.run([Z3, "-T:10", "-smt2", handle.name], capture_output=True, text=True,
+                              timeout=20, check=False)
+    except subprocess.TimeoutExpired:
+        return "timeout"
+    finally:
+        Path(handle.name).unlink()
+    first = done.stdout.strip().splitlines()[:1]
+    return first[0] if first and first[0] in ("sat", "unsat", "unknown") else "error"
+
+
+def verdict(pos, neg):
+    """Map the two Z3 answers to a verdict."""
+    if pos == "sat" and neg == "unsat":
+        return "supported"
+    if pos == "unsat" and neg == "sat":
+        return "contradicted"
+    return "undetermined"
+
+
+def decide(claim, schema, defs):
+    """Translate one claim and return a result record."""
+    reply = bc.ask(PROMPT.replace("{schema}", schema).replace("{claim}", claim)).strip()
+    line = next((x.strip() for x in reply.splitlines() if x.strip().startswith("(define-fun CLAIM")), None)
+    if reply.strip() == "UNSUPPORTED":
+        return {"formula": reply, "kind": "unsupported", "verdict": "undetermined"}
+    if line is None:
+        return {"formula": reply[:300], "kind": "no_formula", "verdict": "undetermined"}
+    pos, neg = z3_sat(defs, line, False), z3_sat(defs, line, True)
+    kind = "decided" if verdict(pos, neg) != "undetermined" else f"z3_{pos}_{neg}"
+    return {"formula": line, "kind": kind, "z3": [pos, neg], "verdict": verdict(pos, neg)}
+
+
+def main():
+    """Run the feasibility sample and print a JSON summary."""
+    parser = argparse.ArgumentParser()
+    for name in ("source", "claims", "out"):
+        parser.add_argument(name)
+    parser.add_argument("--n", type=int, default=30)
+    parser.add_argument("--seed", type=int, default=1)
+    args = parser.parse_args()
+    bc.keep_awake()
+    with open(args.claims, encoding="utf-8") as src:
+        pairs = [r for r in map(json.loads, src) if "claim_false" in r]
+    random.Random(args.seed).shuffle(pairs)
+    with open(args.source, encoding="utf-8") as src:
+        wanted = {r["id"] for r in pairs[:args.n]}
+        tables = {q["id"]: q["table"] for q in map(json.loads, src) if q["id"] in wanted}
+    tally = collections.Counter()
+    with open(args.out, "a", encoding="utf-8") as out:
+        for row in pairs[:args.n]:
+            table = tables[row["id"]]
+            columns, raw = table["columns"], table["data"]
+            if raw and [str(c) for c in raw[0]] == [str(c) for c in columns]:
+                raw = raw[1:]
+            rows = [[bc.typed(c) for c in r] for r in raw]
+            schema, defs = table_smt(columns, rows)
+            for label, key in (("true", "claim_true"), ("false", "claim_false")):
+                result = decide(row[key], schema, defs)
+                result.update(id=row["id"], label=label, claim=row[key], stratum=row.get("false_stratum"))
+                out.write(json.dumps(result, ensure_ascii=False) + "\n")
+                out.flush()
+                tally[(label, result["verdict"], result["kind"] if result["verdict"] == "undetermined" else "")] += 1
+    print(json.dumps({f"{a}|{b}|{c}": v for (a, b, c), v in sorted(tally.items())}))
+
+
+if __name__ == "__main__":
+    main()
