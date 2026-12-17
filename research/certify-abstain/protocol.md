@@ -1,8 +1,10 @@
 # Protocol: a common measurement for certify-or-abstain mitigation of LLM output
 
-Version 0.5, draft. Status: not frozen. Gates G1 and G2 approved 2026-12-17 (see `ledger.jsonl`); G0 is open. Last edit: 2026-12-17.
+Version 0.6, draft. Status: not frozen. Gates G1 and G2 approved 2026-12-17 (see `ledger.jsonl`); G0 is open. Last edit: 2026-12-17.
 
 Until gate G0 passes, edit this file and note the edit in `log.md`. After G0, every change is a row in `amendments.md` and a snapshot `protocol_vN.md`.
+
+Change from v0.5: the detectors, the meaning of a certified response, and the detector evidence are decided by Pierre, whom the advisor told to answer these points himself (Section 7).
 
 Change from v0.4: the TableBench set is restricted and its labels and outside-schema claims are built by this study (Section 4), after reading the TableBench paper (`log.md`, 2026-12-17).
 
@@ -62,7 +64,7 @@ Calibration on 30 papers (20 random, 10 targeted) gave, as the share of marked e
 
 ## 3. Definitions
 
-The unit of analysis is the atomic claim: one statement that can be true or false on its own. Question-level results are reported as a secondary view, because FOL-Proof reports at problem level and the denominator map needs a comparable unit. The system returns a verdict per claim: `supported`, `contradicted`, or `undetermined`. The reference label `g` is `true`, `false`, or `outside_schema`, taken from a fact base with a fixed predicate schema.
+The unit of analysis is the atomic claim: one statement that can be true or false on its own. Question-level results are reported as a secondary view, because FOL-Proof reports at problem level and the denominator map needs a comparable unit. The system returns a verdict per claim: `supported`, `contradicted`, or `undetermined`. A response is certified when every claim inside the schema is `supported`. Claims outside the schema are flagged by the detector and shown as unverified; they never receive `supported` from the solver, and they do not block certification of the in-schema claims. The reference label `g` is `true`, `false`, or `outside_schema`, taken from a fact base with a fixed predicate schema.
 
 | Metric | Definition |
 |---|---|
@@ -92,7 +94,7 @@ Hypothesis to test, not a theorem: FC is bounded by the error rate of the fact b
 
 The arms S0 to S3 are the baselines that the published systems also face. S4 and S4' produce certified and abstained outputs, which gives the contrast the metrics must detect. A reimplementation of one published system as an arm is not part of this protocol. It may be added after the pilot as an amendment if the code runs on local hardware (EG-VAR needs a Lean setup; FOL-Proof code availability is unchecked).
 
-**Items.** Questions over a structured fact base (table plus rules, fixed schema). About half of the claims fall inside the schema and half outside. Each predicate in the schema carries a completeness flag: a closed-world reading (absence means false) is allowed only for table columns that are fully enumerated, and every other predicate is read open-world, so absence gives `undetermined`. The detector for outside claims is fixed before the pilot and used as published: two open-source methods, one sampling-consistency method and one retrieval or NLI-based method (names to confirm; Section 7). A second item set comes from TableBench (Apache-2.0 on its Hugging Face card; 886 test pairs), with tables as the fact base, so our metrics can be run where a published figure exists (EG-VAR). Only the Fact Checking and Numerical Reasoning categories are used; Data Analysis and Visualization are not factual claims. The benchmark supplies questions with answers, not claims with truth values, and its answers come from LLM voting plus unreported manual review. This study therefore builds its own claims and labels:
+**Items.** Questions over a structured fact base (table plus rules, fixed schema). About half of the claims fall inside the schema and half outside. Each predicate in the schema carries a completeness flag: a closed-world reading (absence means false) is allowed only for table columns that are fully enumerated, and every other predicate is read open-world, so absence gives `undetermined`. The detector for outside claims is fixed here and used as published, without modification: SelfCheckGPT (sampling consistency; no external evidence) and MiniCheck (claim checking against a grounding document), with MiniCheck reading the same retrieval corpus as arm S1. The variant of each method (SelfCheckGPT scoring mode, MiniCheck model size) and the decision threshold are fixed before the pilot and not tuned afterward. A second item set comes from TableBench (Apache-2.0 on its Hugging Face card; 886 test pairs), with tables as the fact base, so our metrics can be run where a published figure exists (EG-VAR). Only the Fact Checking and Numerical Reasoning categories are used; Data Analysis and Visualization are not factual claims. The benchmark supplies questions with answers, not claims with truth values, and its answers come from LLM voting plus unreported manual review. This study therefore builds its own claims and labels:
 
 - **Eligible questions.** Counted on the released `TableBench.jsonl` (886 rows): 96 Fact Checking and 397 Numerical Reasoning, 493 in total, over 379 distinct tables (290 tables hold one eligible question, 66 two, 21 three, 2 four). At two claims per question the in-schema set is about 986 claims, before dropping claims whose label code fails.
 - **Claims.** For each selected question, write a true claim from the benchmark answer and a false claim by changing the answer or an attribute; the claim is one atomic statement over one table.
@@ -120,6 +122,7 @@ ProofWriter is an optional third set (FOL-Proof): its open-world subsets label q
 - Executed labels depend on the label code; a bug there shifts FC and FK for every arm. The label check on 100 claims bounds this.
 - The claims written for this study are not the benchmark's own, so published TableBench results do not transfer directly to them.
 - On TableBench and ProofWriter the clean fact base is correct by construction, so C0 cannot show fact-base error; C1 stands in for it with injected, not natural, errors, which may differ from real ones.
+- The claim checker reads the S1 retrieval corpus, so the detector is tied to the RAG baseline; results for outside-schema claims partly reflect that corpus.
 - The completeness flag of each predicate is a judgment; a wrongly flagged predicate turns absence into a false `contradicted`. The audit sample reports FK by predicate type.
 - The solver checks only what the schema expresses; coverage outside the schema depends on the detector.
 - Local open-weight models may not transfer to closed models.
@@ -153,10 +156,10 @@ Answers adopted in v0.3. Items marked "to confirm" must be settled before G0.
 | Question-set size | max(500, size computed after the pilot from observed FC and within-question correlation) | decided |
 | Unit | Atomic claim; question-level results secondary | decided |
 | Second item set | TableBench restricted to Fact Checking and Numerical Reasoning, with claims built by this study and labels computed by executing code on the table; ProofWriter optional | checked 2026-12-17: TableBench is Apache-2.0 on its card with 886 test cases; ProofWriter is CC BY with about 500k questions and True, False, or Unknown labels in the open-world subsets. TableBench paper read: LLM-generated questions, answers from LLM voting plus unreported manual review, no unanswerable items, ROUGE-L scoring, no license in the paper. Decided in v0.5: restrict, label by execution, construct claims and outside-schema claims, check 100 labels by hand. To confirm: 100 is a planning value |
-| Outside-schema detector | Two open-source published methods, one sampling-consistency and one retrieval or NLI-based. Candidates: SelfCheckGPT (MIT) and MiniCheck or AlignScore (MIT repository) | to confirm: the advisor's two methods are not recorded in my notes; the citations of the chosen two go through the verifier |
+| Outside-schema detector | SelfCheckGPT and MiniCheck, used unmodified; MiniCheck reads the S1 retrieval corpus | decided by Pierre 2026-12-17 (the advisor told him to answer). Citations verified against the ACL Anthology: SelfCheckGPT (Manakul, Liusie, Gales, EMNLP 2023, DOI 10.18653/v1/2023.emnlp-main.557; code MIT), MiniCheck (Tang, Laban, Durrett, EMNLP 2024, DOI 10.18653/v1/2024.emnlp-main.499; model card MIT, repository license and the terms inherited from AlignScore's RoBERTa unconfirmed). To fix before the pilot: variants and thresholds |
 | Fact-base corruption | Condition C1 with 10% of rows used by claims corrupted (planning value, fixed before the pilot); labels from the clean base | decided in v0.4; the 10% is an assumption to review at the pilot design |
 | Reimplemented published system as an arm | Not in this protocol; possible amendment after the pilot | decided; code availability unchecked |
 | Papers in the denominator map | Four read, plus FactTest and Conformal Linguistic Calibration; ConstraintKG and Sarkar left out | decided; two full reads pending |
 | Registration | OSF Registries, filed after G0 with `protocol_v1.md`, updated after the pilot as an amendment | to confirm: Pierre files it; I cannot |
-| RQ-A as primary question | RQ-A first, RQ-B second (v0.2) | to confirm with the advisor: the 2026-11-30 design made the solver loop the contribution |
-| Solver certifies the final response under "detection consolidated" | Assumed yes | to confirm with the advisor |
+| RQ-A as primary question | RQ-A first, RQ-B second (v0.2) | advisor approval of the message that proposed this order reported by Pierre on 2026-12-17; scope of the approval to confirm (see `log.md`) |
+| Solver certifies the final response under "detection consolidated" | Yes, for in-schema claims only. A response is certified when every in-schema claim is supported; outside-schema claims are flagged and shown as unverified | decided by Pierre 2026-12-17; matches step 5 of the proposal page |
