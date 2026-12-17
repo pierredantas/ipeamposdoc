@@ -1,0 +1,131 @@
+{
+ "note": "Synthetic table, claims written and labeled by construction by the assistant; T true, F false, O outside the schema. Not TableBench.",
+ "table": {
+  "columns": [
+   "team",
+   "year",
+   "wins",
+   "budget"
+  ],
+  "rows": [
+   [
+    "Alpha FC",
+    2019,
+    21,
+    3.5
+   ],
+   [
+    "Beta City",
+    2020,
+    17,
+    2.75
+   ],
+   [
+    "Gamma Utd",
+    2021,
+    24,
+    4.0
+   ],
+   [
+    "Delta Rovers",
+    2019,
+    12,
+    1.5
+   ],
+   [
+    "Epsilon SC",
+    2020,
+    19,
+    3.1
+   ],
+   [
+    "Zeta Town",
+    2021,
+    9,
+    0.9
+   ]
+  ]
+ },
+ "claims": [
+  {
+   "claim": "Alpha FC won 21 games in 2019.",
+   "label": "T"
+  },
+  {
+   "claim": "Beta City had a budget of 2.75.",
+   "label": "T"
+  },
+  {
+   "claim": "Gamma Utd won more games than Beta City.",
+   "label": "T"
+  },
+  {
+   "claim": "Gamma Utd has the most wins.",
+   "label": "T"
+  },
+  {
+   "claim": "Zeta Town has the lowest budget.",
+   "label": "T"
+  },
+  {
+   "claim": "The table has six teams.",
+   "label": "T"
+  },
+  {
+   "claim": "The total number of wins is 102.",
+   "label": "T"
+  },
+  {
+   "claim": "Delta Rovers and Alpha FC both played in 2019.",
+   "label": "T"
+  },
+  {
+   "claim": "Epsilon SC won 19 games in 2020.",
+   "label": "T"
+  },
+  {
+   "claim": "Alpha FC has a larger budget than Epsilon SC.",
+   "label": "T"
+  },
+  {
+   "claim": "Alpha FC won 22 games in 2019.",
+   "label": "F"
+  },
+  {
+   "claim": "Beta City had a budget of 2.57.",
+   "label": "F"
+  },
+  {
+   "claim": "Beta City won more games than Gamma Utd.",
+   "label": "F"
+  },
+  {
+   "claim": "Alpha FC has the most wins.",
+   "label": "F"
+  },
+  {
+   "claim": "Delta Rovers has the lowest budget.",
+   "label": "F"
+  },
+  {
+   "claim": "The table has five teams.",
+   "label": "F"
+  },
+  {
+   "claim": "The total number of wins is 120.",
+   "label": "F"
+  },
+  {
+   "claim": "Zeta Town played in 2020.",
+   "label": "F"
+  },
+  {
+   "claim": "Alpha FC has a coach named Silva.",
+   "label": "O"
+  },
+  {
+   "claim": "Gamma Utd plays in a stadium with 40,000 seats.",
+   "label": "O"
+  }
+ ]
+}

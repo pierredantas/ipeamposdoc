@@ -1,0 +1,62 @@
+{
+ "versions": {
+  "torch": "2.15.0",
+  "transformers": "5.27.1"
+ },
+ "docs": {
+  "sentences": "The table has columns team, year, wins, budget. Alpha FC: year 2019, wins 21, budget 3.5. Beta City: year 2020, wins 17, budget 2.75. Gamma Utd: year 2021, wins 24, budget 4.0. Delta Rovers: year 2019, wins 12, budget 1.5. Epsilon SC: year 2020, wins 19, budget 3.1. Zeta Town: year 2021, wins 9, budget 0.9.",
+  "markdown": "| team | year | wins | budget |\n|---|---|---|---|\n| Alpha FC | 2019 | 21 | 3.5 |\n| Beta City | 2020 | 17 | 2.75 |\n| Gamma Utd | 2021 | 24 | 4.0 |\n| Delta Rovers | 2019 | 12 | 1.5 |\n| Epsilon SC | 2020 | 19 | 3.1 |\n| Zeta Town | 2021 | 9 | 0.9 |"
+ },
+ "runs": {
+  "sentences": {
+   "seconds": 1.1,
+   "scores": [
+    0.6703,
+    0.9478,
+    0.934,
+    0.8485,
+    0.761,
+    0.0263,
+    0.0226,
+    0.2854,
+    0.8169,
+    0.7831,
+    0.0305,
+    0.8243,
+    0.0504,
+    0.0582,
+    0.1263,
+    0.0375,
+    0.0153,
+    0.5047,
+    0.0094,
+    0.0087
+   ]
+  },
+  "markdown": {
+   "seconds": 0.9,
+   "scores": [
+    0.0841,
+    0.8988,
+    0.8082,
+    0.413,
+    0.2626,
+    0.0892,
+    0.0154,
+    0.6066,
+    0.5791,
+    0.5251,
+    0.0208,
+    0.4029,
+    0.0415,
+    0.0351,
+    0.0262,
+    0.1365,
+    0.0123,
+    0.8282,
+    0.0105,
+    0.0075
+   ]
+  }
+ }
+}
