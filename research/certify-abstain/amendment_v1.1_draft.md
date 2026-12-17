@@ -55,7 +55,7 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Their
 
 **B10. Human audit (Section 4).** 200 verdicts are stratified by arm, verdict and g (not fewer than 12 per arm). Two annotators independent of the authors; the third resolves disagreements. Report Cohen's kappa, percent agreement, and prevalence-adjusted kappa. A kappa below 0.60 stops the audit and triggers an amendment.
 
-**B11. Positioning (Sections 1 and 2).** Replace "no published system reports comparable figures" with "among the seven systems read, with the sampling frame in `denominator_map.md`, none reports FC and coverage over a common denominator". Cite the selective-prediction literature (Geifman and El-Yaniv; El-Yaniv and Wiener) after the citation verifier checks both. Add S5, an abstention arm calibrated with a conformal or FactTest-style threshold, as an optional arm, fixed before the pilot if used.
+**B11. Positioning (Sections 1 and 2).** Replace "no published system reports comparable figures" with "among the seven systems read, with the sampling frame in `denominator_map.md`, none reports FC and coverage over a common denominator". Cite the selective-prediction literature, verified 2026-12-17 against the NeurIPS proceedings, JMLR, and arXiv: El-Yaniv, R., Wiener, Y., "On the Foundations of Noise-free Selective Classification", Journal of Machine Learning Research 11(53):1605-1641, 2010, which defines the risk-coverage trade-off for classification with a reject option; and Geifman, Y., El-Yaniv, R., "Selective Classification for Deep Neural Networks", Advances in Neural Information Processing Systems 30, 2017 (arXiv:1705.08500), which brings selective classification to deep networks and builds on the 2010 paper. Neither entry carries a DOI on its source page. Add S5, an abstention arm calibrated with a conformal or FactTest-style threshold, as an optional arm, fixed before the pilot if used.
 
 **B12. Housekeeping (Section 6).** The G1 row says the nine works were read in full; G1 was approved on 2026-12-17 with the ConstraintKG abstract unread, which stays recorded in the ledger note.
 
@@ -74,5 +74,5 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Their
 ## Open before filing
 - D1 to D5 are decided (Part A).
 - Pierre fills the `[ ]` items in B9. I cannot choose the second model family, the solver, or the timeout.
-- Selective-prediction citations in B11 go through the citation verifier.
+- Selective-prediction citations in B11 are verified (2026-12-17).
 - An independent human reader checks the amendment; the review that prompted it was another Claude agent.
