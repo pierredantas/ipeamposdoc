@@ -50,6 +50,22 @@ The three systems that certify or abstain use three different denominators for t
 - **Informativeness analog.** The completeness and recall deltas play the role of retained informativeness: what the filter removes from correct output.
 - **Stated assumption.** Guarantees hold conditional on correct perception and faithful text-to-SMT translation. A manual check of 100 translations found no errors.
 
+## Three further solver systems that check natural-language claims
+
+Read in the same way (method and evaluation sections of the PDFs). None of the three abstains in its final output, so none enters the certification-error comparison above.
+
+| System | Verdicts | Evaluated as | Denominator | Coverage or FC |
+|---|---|---|---|---|
+| VERDICT (Q2-00625, clinical trial matching with SMT and MaxSMT) | per-criterion values with an unknown value; missing evidence is resolved by policy and marked IMPUTED or UNRESOLVED | binary eligibility decision against reference labels: F1 on 363 TREC 2021 pairs (Table 2), accuracy 0.838, 0.815, 0.697 by backbone; 552-pair SIGIR-derived set | all pairs | none; every pair gets a decision, and 10 of 363 decisions (2.8%) trace to semantic parsing errors |
+| D-ALP (Q4-04804, process control, Galitsky and Rybalov) | hallucinated when the defeat probability exceeds 0.5 | F1 of hallucination detection on four derived datasets and a 500-scenario process-control set (Table 9), averaged over ten runs | all items, with perturbed items as positives | none; a detector, not a certifier |
+| ValidLLP4LLM (Q4-04578, labeled logic programs, AAAI Spring Symposium 2026) | supported, defeated, uncertain per claim | F1 of hallucination detection (Table 2, captioned "accuracy" and described as F1 in the text) and a human study with 12 evaluators | all items | none; the `uncertain` label is not scored separately |
+
+Observations:
+- Two of the three label their score "accuracy" or "logical accuracy" while reporting F1 (Q4-04578 Table 2; Q4-04804 Section 8.2). A reader cannot recompute coverage or FC from either.
+- All three build positives by injecting inconsistencies or by pairing a correct and a hallucinated explanation, so the reference label comes from the construction of the item and not from an independent fact base.
+- VERDICT's treatment of missing information (impute by policy, record the assumption) is an alternative to abstention. A comparison arm for the study could use it, but that is outside the current protocol.
+- The scan flagged these three as "solver, abstains or certifies"; the reading shows they detect or decide. Stage A was right to mark them as methods and wrong on the abstains-or-certifies reading. This matches the two stage A errors found in calibration, which were also non-abstaining papers.
+
 ## What this means for the protocol
 
 1. H1b holds across the three certify-or-abstain systems read: all claims (EG-VAR), non-entailed questions and licensed claims (Licensing Oracle), answered questions (FOL-Proof). Only FOL-Proof lets a reader recompute coverage and FC from its tables.
@@ -59,6 +75,6 @@ The three systems that certify or abstain use three different denominators for t
 
 ## Limits of this map
 
-- Four systems, chosen by me as nearest, not a sample of the literature. The scan flagged about 7 natural-language-claim systems with a solver; three are not read here (Q2-00625, Q4-04804, Q4-04578).
+- Four systems certify or abstain and are compared above; three further solver systems are summarized in their own section. All seven were chosen from the scan flags, not sampled from the literature.
 - Page numbers are not recorded; each figure is tied to a table or section name.
 - Appendices of the four papers were read only where they held coverage or comparison tables.
