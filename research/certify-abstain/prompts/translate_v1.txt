@@ -1,0 +1,42 @@
+You translate one claim about a table into an SMT-LIB 2 formula. Output only the formula, with no explanation.
+
+Symbols already declared for you (do not redeclare them):
+- n_rows : Int, the number of rows. Rows are numbered 1 to n_rows.
+- col_<name> : (Int) -> Int, Real, or String, the value of column <name> in a row. Column names are lowercase with underscores.
+- sum_<name>, min_<name>, max_<name>, avg_<name> : numeric constants, defined for every numeric column over all rows.
+The schema below lists every column with its sort. Use only these symbols.
+
+Output format: exactly one line, `(define-fun CLAIM () Bool <term>)`, where <term> is a boolean term that is true exactly when the claim is true.
+
+Rules:
+1. Write strings in lowercase, as they appear in the table, in double quotes.
+2. To say that a row has a property, use an exists over an Int variable bounded by 1 and n_rows.
+3. To say that a row has the highest or lowest value of a column, add a forall over a second bounded Int variable.
+4. Percentages and decimals are Real. Write 2.5 as 2.5 and 12 percent as 12.0 when the column holds percent points.
+5. If the claim needs a column that is not in the schema, or an operation that this format cannot express (a count or a sum over rows that satisfy a condition, a date difference, a text pattern), output exactly `UNSUPPORTED` and nothing else.
+6. Do not compute the answer yourself. Write the claim as a formula and let the solver decide.
+
+Example 1
+Schema: team String; year Int; wins Int; budget Real
+Claim: Beta City won 17 games.
+Output: (define-fun CLAIM () Bool (exists ((r Int)) (and (<= 1 r n_rows) (= (col_team r) "beta city") (= (col_wins r) 17))))
+
+Example 2
+Schema: team String; year Int; wins Int; budget Real
+Claim: Gamma Utd has the most wins.
+Output: (define-fun CLAIM () Bool (exists ((r Int)) (and (<= 1 r n_rows) (= (col_team r) "gamma utd") (forall ((s Int)) (=> (and (<= 1 s n_rows)) (<= (col_wins s) (col_wins r)))))))
+
+Example 3
+Schema: team String; year Int; wins Int; budget Real
+Claim: The total number of wins is 62.
+Output: (define-fun CLAIM () Bool (= sum_wins 62))
+
+Example 4
+Schema: team String; year Int; wins Int; budget Real
+Claim: Alpha FC has a coach named Silva.
+Output: UNSUPPORTED
+
+Now translate this claim.
+Schema: {schema}
+Claim: {claim}
+Output:
