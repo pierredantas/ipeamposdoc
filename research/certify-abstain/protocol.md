@@ -1,8 +1,10 @@
 # Protocol: a common measurement for certify-or-abstain mitigation of LLM output
 
-Version 0.4, draft. Status: not frozen. Gates G1 and G2 approved 2026-12-17 (see `ledger.jsonl`); G0 is open. Last edit: 2026-12-17.
+Version 0.5, draft. Status: not frozen. Gates G1 and G2 approved 2026-12-17 (see `ledger.jsonl`); G0 is open. Last edit: 2026-12-17.
 
 Until gate G0 passes, edit this file and note the edit in `log.md`. After G0, every change is a row in `amendments.md` and a snapshot `protocol_vN.md`.
+
+Change from v0.4: the TableBench set is restricted and its labels and outside-schema claims are built by this study (Section 4), after reading the TableBench paper (`log.md`, 2026-12-17).
 
 Change from v0.3: a fact-base corruption condition is added (Section 4), because the benchmarks in Section 7 have a fact base that is correct by construction and so cannot test the fact-base term of H2.
 
@@ -90,7 +92,14 @@ Hypothesis to test, not a theorem: FC is bounded by the error rate of the fact b
 
 The arms S0 to S3 are the baselines that the published systems also face. S4 and S4' produce certified and abstained outputs, which gives the contrast the metrics must detect. A reimplementation of one published system as an arm is not part of this protocol. It may be added after the pilot as an amendment if the code runs on local hardware (EG-VAR needs a Lean setup; FOL-Proof code availability is unchecked).
 
-**Items.** Questions over a structured fact base (table plus rules, fixed schema). About half of the claims fall inside the schema and half outside. Each predicate in the schema carries a completeness flag: a closed-world reading (absence means false) is allowed only for table columns that are fully enumerated, and every other predicate is read open-world, so absence gives `undetermined`. The detector for outside claims is fixed before the pilot and used as published: two open-source methods, one sampling-consistency method and one retrieval or NLI-based method (names to confirm; Section 7). A second item set comes from TableBench, with tables as the fact base, so our metrics can be run where a published figure exists (EG-VAR); ProofWriter is an optional third set (FOL-Proof). Licenses, sizes, and the way each set supplies an independent reference label `g` are checked before use.
+**Items.** Questions over a structured fact base (table plus rules, fixed schema). About half of the claims fall inside the schema and half outside. Each predicate in the schema carries a completeness flag: a closed-world reading (absence means false) is allowed only for table columns that are fully enumerated, and every other predicate is read open-world, so absence gives `undetermined`. The detector for outside claims is fixed before the pilot and used as published: two open-source methods, one sampling-consistency method and one retrieval or NLI-based method (names to confirm; Section 7). A second item set comes from TableBench (Apache-2.0 on its Hugging Face card; 886 test pairs), with tables as the fact base, so our metrics can be run where a published figure exists (EG-VAR). Only the Fact Checking and Numerical Reasoning categories are used; Data Analysis and Visualization are not factual claims. The benchmark supplies questions with answers, not claims with truth values, and its answers come from LLM voting plus unreported manual review. This study therefore builds its own claims and labels:
+
+- **Claims.** For each selected question, write a true claim from the benchmark answer and a false claim by changing the answer or an attribute; the claim is one atomic statement over one table.
+- **Labels.** Compute `g` for each claim by executing code on the table, with no LLM in the labeling path. A claim whose code does not run, or whose result is ambiguous, is dropped and the drop count is reported.
+- **Label check.** A human annotator labels a sample of 100 claims (planning value) without seeing the executed label; report agreement and use disagreements to correct the label code.
+- **Outside-schema claims.** Construct claims about attributes the table does not have; their reference label is `outside_schema` by construction. TableBench has no unanswerable items, so none come from the benchmark.
+
+ProofWriter is an optional third set (FOL-Proof): its open-world subsets label questions True, False, or Unknown, which covers the undetermined case, and its labels come from the rulebase's reasoner. Its license is CC BY.
 
 **Fact-base conditions.** Every arm that reads the fact base (S1, S4, S4') runs under two conditions on the same items. C0 uses the clean fact base. C1 replaces the value in a stated share of the rows that claims depend on with a wrong value of the same type. The reference label `g` is always computed from the clean base, so under C1 a claim that rests on a corrupted row and is certified counts as a false certification. The corrupted share is a planning value of 10% of the rows used by claims, fixed before the pilot is run and not tuned afterward. Report FC under C0 and C1 per arm, and the share of certified claims that rest on a corrupted row. C0 isolates claim-to-predicate conversion error; the difference C1 minus C0 measures how the fact-base error propagates (tests H2b).
 
@@ -98,7 +107,7 @@ The arms S0 to S3 are the baselines that the published systems also face. S4 and
 
 **Sample size.** For a two-proportion comparison, n per arm = (z(1-a/2) + z(1-b))^2 (p1 q1 + p2 q2) / (p1 - p2)^2. With p1 = 0.08, p2 = 0.04, alpha 0.05, and power 0.80, n is about 550 claims per arm. At about four claims per question and a clustering effect, the plan is 500 questions (about 2,000 claims). The values p1 and p2 are planning assumptions, not predictions. The question-set size after the pilot is the larger of 500 and the size computed from the observed FC of S1 and S4 and the within-question correlation of claims; the rule is fixed here so the size is not tuned to the result.
 
-**Human audit.** Two annotators label 200 verdicts. Report Cohen's kappa and the agreement of each metric with the human labels.
+**Human audit.** Two annotators label 200 verdicts, and the label check of the item set (100 claims, above) is a separate sample. Report Cohen's kappa and the agreement of each metric with the human labels.
 
 **Analysis.** Paired bootstrap intervals for FC, FK, coverage, and retained informativeness. Risk-coverage curves per arm. Kendall's tau between the ranking by factuality and the ranking by certified precision at fixed coverage (tests H1). No significance test without a stated correction for the number of comparisons.
 
@@ -107,6 +116,8 @@ The arms S0 to S3 are the baselines that the published systems also face. S4 and
 - Claim decomposition errors change the unit of analysis.
 - Conversion of a claim into predicates can fail silently; measure its error on the audit sample.
 - An incomplete fact base inflates `undetermined`.
+- Executed labels depend on the label code; a bug there shifts FC and FK for every arm. The label check on 100 claims bounds this.
+- The claims written for this study are not the benchmark's own, so published TableBench results do not transfer directly to them.
 - On TableBench and ProofWriter the clean fact base is correct by construction, so C0 cannot show fact-base error; C1 stands in for it with injected, not natural, errors, which may differ from real ones.
 - The completeness flag of each predicate is a judgment; a wrongly flagged predicate turns absence into a false `contradicted`. The audit sample reports FK by predicate type.
 - The solver checks only what the schema expresses; coverage outside the schema depends on the detector.
@@ -140,7 +151,7 @@ Answers adopted in v0.3. Items marked "to confirm" must be settled before G0.
 | Correction rounds | Primary S4 uses 2 rounds; 1 and 3 are secondary with Holm correction | decided |
 | Question-set size | max(500, size computed after the pilot from observed FC and within-question correlation) | decided |
 | Unit | Atomic claim; question-level results secondary | decided |
-| Second item set | TableBench; ProofWriter optional | checked 2026-12-17: TableBench is Apache-2.0 with 886 test cases (card); ProofWriter is CC BY with about 500k questions, True, False, or Unknown under the open-world subsets. TableBench paper read 2026-12-17 (see `log.md`): questions are mostly LLM-generated and answers come from three LLM agents with voting plus manual review, annotator count and agreement not stated, no unanswerable questions, ROUGE-L scoring, no dataset license in the paper. To decide: restrict to the fact-checking and numerical-reasoning categories, label by executing code on the table, and construct the outside-schema claims (proposed for v0.5) |
+| Second item set | TableBench restricted to Fact Checking and Numerical Reasoning, with claims built by this study and labels computed by executing code on the table; ProofWriter optional | checked 2026-12-17: TableBench is Apache-2.0 on its card with 886 test cases; ProofWriter is CC BY with about 500k questions and True, False, or Unknown labels in the open-world subsets. TableBench paper read: LLM-generated questions, answers from LLM voting plus unreported manual review, no unanswerable items, ROUGE-L scoring, no license in the paper. Decided in v0.5: restrict, label by execution, construct claims and outside-schema claims, check 100 labels by hand. To confirm: 100 is a planning value |
 | Outside-schema detector | Two open-source published methods, one sampling-consistency and one retrieval or NLI-based. Candidates: SelfCheckGPT (MIT) and MiniCheck or AlignScore (MIT repository) | to confirm: the advisor's two methods are not recorded in my notes; the citations of the chosen two go through the verifier |
 | Fact-base corruption | Condition C1 with 10% of rows used by claims corrupted (planning value, fixed before the pilot); labels from the clean base | decided in v0.4; the 10% is an assumption to review at the pilot design |
 | Reimplemented published system as an arm | Not in this protocol; possible amendment after the pilot | decided; code availability unchecked |
