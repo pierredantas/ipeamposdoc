@@ -1,0 +1,287 @@
+{
+ "id": "Q6-00149",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42177,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "KWIK-Calibrated Abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "KWIK-Calibrated Abstention (KCA) enables principled uncertainty handling"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "KWIK-Calibrated Abstention (KCA) enables principled uncertainty handling"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "wastes computation on unfaithful content"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "maintaining polynomial-time complexity"
+    },
+    {
+     "value": "runtime",
+     "quote": "maintaining polynomial-time complexity"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Every factual claim must be preceded by explicit evidence pointers"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "We prove soundness and completeness guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "SVD rejects trigger PFD revision"
+    },
+    {
+     "value": "abstain",
+     "quote": "KCA high-uncertainty triggers graceful abstention"
+    },
+    {
+     "value": "defer",
+     "quote": "SCG Grammar defer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "graceful abstention",
+     "quote": "abstains gracefully rather than propagating errors"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination probability",
+     "quote": "the hallucination probability after T cross-examination rounds satisfies"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "reduces expected hallucination cost"
+    }
+   ],
+   "cost": [
+    {
+     "value": "polynomial-time complexity",
+     "quote": "maintaining polynomial-time complexity"
+    },
+    {
+     "value": "O(n log |E|) computational complexity",
+     "quote": "maintaining O(n log |E|) computational complexity"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "all claims have retrievable support from trusted sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal guarantees applicable across diverse deployment scenarios"
+    },
+    {
+     "value": "statistical",
+     "quote": "achieves exponential decay in hallucination probability"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "factual",
+     "quote": "probability of factual correctness"
+    },
+    {
+     "value": "refuted",
+     "quote": "if c refuted by q"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "acceptance rate",
+     "quote": "expected fraction of draft tokens accepted"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "validation error rate",
+     "quote": "represents the validation error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "linear overhead",
+     "quote": "add only linear overhead"
+    },
+    {
+     "value": "latency",
+     "quote": "achieves near-baseline latency"
+    },
+    {
+     "value": "time complexity",
+     "quote": "The time complexity of generating"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "If the evidence corpus E"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "probability of factual correctness"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "denotes abstention (deferral)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "c",
+     "quote": "subject to coverage constraint c"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "The selective risk for policy π"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "information cost",
+     "quote": "insight into the information cost"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "integrates retrieval coverage, verification"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "under formal risk constraints"
+    },
+    {
+     "value": "statistical",
+     "quote": "with probability at least"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, unsupported, contradictory",
+     "quote": "supported, unsupported, contradictory"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention thresholds",
+     "quote": "mandatory abstention thresholds"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "expected hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "non-negligible computational overhead"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "model checking",
+     "quote": "standard model checking algorithms"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "strong theoretical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

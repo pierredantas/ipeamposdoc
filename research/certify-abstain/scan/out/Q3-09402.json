@@ -1,0 +1,249 @@
+{
+ "id": "Q3-09402",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37226,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "assigns each claim a three-way status—supported, contradicted, or unverifiable"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, contradicted, or unverifiable",
+     "quote": "assigns each claim a three-way status—supported, contradicted, or unverifiable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "casting continuous production evaluation as selective prediction"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false penalties",
+     "quote": "C ARGO eliminates these false penalties"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "uninformative",
+     "quote": "it is uninformative (DI ≈ 0)"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cost curve",
+     "quote": "the appropriate objects of study are the risk–coverage curve and the cost curve"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, contradicted, unverifiable",
+     "quote": "supported if entailed by c, contradicted if inconsistent with a fact in c, and unverifiable otherwise"
+    },
+    {
+     "value": "correctness, completeness, helpfulness, hallucination fidelity",
+     "quote": "correctness (correct procedure; no claim contradicts c), completeness (covers the steps the exemplar’s procedure requires, adapted to c), helpfulness (resolves q clearly), and hallucination fidelity (no claim contradicts c; unverifiable claims are neutral)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "below τ, C ARGO abstains"
+    },
+    {
+     "value": "coverage gaps",
+     "quote": "Abstentions are retained as coverage gaps for human review"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-penalty rate",
+     "quote": "Measures the false-penalty rate under RID"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Ce ≪ Cj",
+     "quote": "embedding cost Ce ≪ Cj (judge cost)"
+    },
+    {
+     "value": "governed almost entirely by coverage",
+     "quote": "cost is governed almost entirely by coverage"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the judge is given no signal with which to separate the two terms"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "The gate decides whether the evaluator has a usable reference; it says nothing about whether the production answer is good."
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SUP, CON, UNV",
+     "quote": "status σ ∈ {SUP, CON, UNV} for each disputed claim"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "matched coverage",
+     "quote": "on AURC and stream-level failure recall at matched coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-penalty rate",
+     "quote": "Measures the false-penalty rate under RID"
+    },
+    {
+     "value": "falsepositive hallucination rate",
+     "quote": "reduces the cross-instance falsepositive hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "judge calls avoided, tokens, wall-clock, API error rate",
+     "quote": "judge calls avoided, tokens, wall-clock, API error rate"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Standard reference-based judging: compare a to ag"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "penalize",
+     "quote": "assigns a penalizing verdict"
+    },
+    {
+     "value": "unverifiable",
+     "quote": "absent from context ⇒ unverifiable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "assigns a penalizing verdict to 100% of instances"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive hallucination rate",
+     "quote": "reduces the cross-instance falsepositive hallucination rate"
+    },
+    {
+     "value": "false-positive rates",
+     "quote": "two targeted false-positive rates"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "uninformative",
+     "quote": "is therefore uninformative"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "distinct from the production assistant’s generator"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unverifiable",
+     "quote": "the “unverifiable” status"
+    },
+    {
+     "value": "contradictions",
+     "quote": "reliable detector of contradictions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20% P4 recall",
+     "quote": "20% P4 recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "report stream-level failure recall alongside selective risk"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "forgoes recall on fabrications",
+     "quote": "forgoes recall on fabrications that happen to be unverifiable"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

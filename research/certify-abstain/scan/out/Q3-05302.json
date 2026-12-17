@@ -1,0 +1,136 @@
+{
+ "id": "Q3-05302",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30912,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "constrains inference to validated premises"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "validates which are supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "connecting to selective prediction"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "excess-risk bounds under imperfect audits",
+     "quote": "excess-risk bounds under imperfect audits"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "conditioning inference only on the validated subset"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "yields formal faithfulness and risk-control guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "excess-risk bounds under imperfect validation"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O(m Cπ )",
+     "quote": "complexities become O(m Cπ )"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "all faithfulness guarantees below are independent"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "achieves 48%, 64%, and 74% accuracy"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "contribution of FP errors is at most"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "maximum output length of 526 tokens",
+     "quote": "maximum output length of 526 tokens"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

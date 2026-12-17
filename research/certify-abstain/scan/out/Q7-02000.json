@@ -1,0 +1,147 @@
+{
+ "id": "Q7-02000",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 27989,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "the system abstains from answering"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system outputs [no answer]"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "uncertainty-guided refusal yields"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved from a large scale corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "based on ablation experiments"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer or abstain",
+     "quote": "decide whether to answer or abstain"
+    },
+    {
+     "value": "no answer",
+     "quote": "outputs [no answer] to explicitly reject"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher Cover-EM on SQuAD 2.0/SelfRC",
+     "quote": "higher Cover-EM on SQuAD 2.0/SelfRC"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Given a document corpus C"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "[no answer]",
+     "quote": "else [no answer]"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Cover-EM",
+     "quote": "improves the Cover-EM metric"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "excessive answer loss",
+     "quote": "without excessive answer loss"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding to retrieved context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "rule for calibrated refusal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Cover-EM",
+     "quote": "on the Cover-EM metric"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "significant computational complexity and latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding generation on retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

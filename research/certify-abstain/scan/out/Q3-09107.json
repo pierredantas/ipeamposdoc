@@ -1,0 +1,187 @@
+{
+ "id": "Q3-09107",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30986,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "introduce abstention and uncertainty qualification"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstains when support is insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective abstention",
+     "quote": "selective abstention learn"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "3% unsupported claims",
+     "quote": "only 3% unsupported claims"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reasons about future risks directly from filing evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "multi-hot audit-risk category vector",
+     "quote": "multi-hot audit-risk category vector"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstain when the available evidence is insufficient"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "SEC EDGAR filings"
+    },
+    {
+     "value": "other",
+     "quote": "public audit knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "positive, abstain, negative",
+     "quote": "automatic positive, automatic negative, or review"
+    },
+    {
+     "value": "positive, abstain",
+     "quote": "preference for a positive finding over abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective routing",
+     "quote": "evidence-qualified selective routing"
+    },
+    {
+     "value": "uncertain judgments are routed to manual review",
+     "quote": "unresolved conflicts are routed to manual review"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported positives",
+     "quote": "produces occasional unsupported positives"
+    },
+    {
+     "value": "false admissions",
+     "quote": "finite-sample bound on false admissions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The supervised model already satisfies the evidence contract"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "finite-sample bound on false admissions"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "automatically handles 258 of 310 filings",
+     "quote": "automatically handles 258 of 310 filings"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk is 1.94%",
+     "quote": "selective risk is 1.94%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "no certificate is issued"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when support"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "low unsupported-claim rates",
+     "quote": "low unsupported-claim rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "pre-enforcement SEC filings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

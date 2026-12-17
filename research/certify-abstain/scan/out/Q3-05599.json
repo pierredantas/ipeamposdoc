@@ -1,0 +1,335 @@
+{
+ "id": "Q3-05599",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 55592,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enforcing truth constraints"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "perfect abstention precision"
+    },
+    {
+     "value": "valid claims",
+     "quote": "only valid claims were generated"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.0",
+     "quote": "zero false answers (FAR-NE = 0.0)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "SHACL",
+     "quote": "The Shapes Constraint Language (SHACL) rules"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "structured RDF graph"
+    }
+   ],
+   "solver": [
+    {
+     "value": "none",
+     "quote": "SHACL validation as a mandatory licensing gate"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system outputs an abstain response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "deterministic, provable epistemic abstention",
+     "quote": "achieving deterministic, provable epistemic abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from generating answers"
+    },
+    {
+     "value": "rejected",
+     "quote": "correctly rejected by the system"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false validations",
+     "quote": "false validations (extracting incorrect triples"
+    },
+    {
+     "value": "false answer rate",
+     "quote": "False Answer Rate on Non-Entailed Claims"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "against a structured knowledge graph"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SHACL",
+     "quote": "consistent with formal domain knowledge and SHACL constraints"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal verification system"
+    },
+    {
+     "value": "deterministic",
+     "quote": "provides a deterministic solution"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "output “I don’t know”"
+    },
+    {
+     "value": "supported",
+     "quote": "supported by the knowledge graph"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "63.7%",
+     "quote": "abstention recall was 63.7%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "56.7%",
+     "quote": "modest 56.7% abstention precision"
+    },
+    {
+     "value": "8.6%",
+     "quote": "accuracy dropping to 8.5%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "validated and licensed by the knowledge graph"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "RDF knowledge graph consisted of 118,047 triples"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "pySHACL library was used for SHACL validation"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "does not adequately solve the core problem"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "licensed answer",
+     "quote": "all factual claims supported by the knowledge graph are generated correctly"
+    },
+    {
+     "value": "abstain",
+     "quote": "all instances where the model abstains from generating an answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "constraint violation rejection rate (CVRR) is 50%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.0",
+     "quote": "eliminating all false answers (FAR-NE = 0.0)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "verified against the knowledge graph"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SHACL",
+     "quote": "enforcing logical consistency via SHACL constraints"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides formal validation"
+    },
+    {
+     "value": "formal",
+     "quote": "provides deterministic epistemic guarantees"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "generating factually correct claims"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.0",
+     "quote": "zero false answers (FAR-NE = 0.0)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "against a structured knowledge graph"
+    }
+   ],
+   "solver": [
+    {
+     "value": "rules_or_logic",
+     "quote": "logical rules encoded in SHACL"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic and provably correct solution"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "valid",
+     "quote": "only valid claims are emitted"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "higher rate of abstentions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false acceptance rate",
+     "quote": "eliminating licensed hallucinations (FAR-NE = 0.0)"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "false abstentions represent a precision-coverage trade-off"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "through a structured knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "enforces formal validation"
+    }
+   ]
+  }
+ ]
+}

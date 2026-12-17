@@ -1,0 +1,353 @@
+{
+ "id": "Q3-07682",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 86883,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "a retrieval-confidence gate that abstains"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsolved",
+     "quote": "On M ED FABRIC the task is unsolved"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "646 word-level medical fabrications",
+     "quote": "a benchmark of 646 word-level medical fabrications"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "35%",
+     "quote": "falls to 35%, below its own noevidence baseline"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "ground every fabrication in a real retrievable passage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstains on low-confidence cases"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "abstains on low-confidence cases"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary gt/fabricated label",
+     "quote": "outputs a binary gt/fabricated label"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the evidence supplied rather than by the detector"
+    },
+    {
+     "value": "model_internal",
+     "quote": "grounding does not rely on the model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "gt/fabricated",
+     "quote": "outputs a binary gt/fabricated label"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "74.2%",
+     "quote": "lifts the macro F1 on answered cases from 61.0 to 74.2"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "a detector should abstain on low-confidence evidence"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the decision rests on the passage rather than on the answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API inference",
+     "quote": "Dataset construction and the GPT-4o baselines are API inference"
+    },
+    {
+     "value": "small",
+     "quote": "Energy cost is dominated by inference over 1,292 answers across the evidence conditions and random seeds, which is small relative to a pretraining or large-scale finetuning study"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The work trains no large model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ground truth",
+     "quote": "is a ground truth"
+    },
+    {
+     "value": "fabrication",
+     "quote": "or a fabrication"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "given a question, supporting evidence, and a candidate answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "augmenting LLM generation with retrieved passages"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieval over PubMed-indexed corpora"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinations",
+     "quote": "count as hallucinations by construction"
+    },
+    {
+     "value": "genuine factual error",
+     "quote": "contained a genuine factual error"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "At about 50% coverage"
+    },
+    {
+     "value": "100%",
+     "quote": "The ungated detector, forced to answer every case"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "33.4 macro F1",
+     "quote": "alone scores 33.4 (below chance)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved knowledge sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Factually correct / Contains a factual error / Unsure",
+     "quote": "Factually correct / Contains a factual error / Unsure"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "At about 50% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "99% correct-evidence cases",
+     "quote": "99% correct-evidence cases"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "a retriever right half"
+    },
+    {
+     "value": "model_internal",
+     "quote": "LLM results report mean"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verdict",
+     "quote": "the LLM verdict does"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstaining",
+     "quote": "abstaining or downweighting"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "compute savings",
+     "quote": "gate’s compute savings materialising"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "natural TF-IDF retrieval is"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

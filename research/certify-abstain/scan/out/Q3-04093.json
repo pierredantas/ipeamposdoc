@@ -1,0 +1,286 @@
+{
+ "id": "Q3-04093",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 62116,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "generate content only when confident"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unsure from Here",
+     "quote": "replacing them with “Unsure from Here”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "53% of the response completeness",
+     "quote": "maintaining 53% of the response completeness"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "51% to 87%",
+     "quote": "correctness increased from 51% to 87%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduces the total number of correct statements",
+     "quote": "restricting an LLM to provide only high-confidence information reduces the total number of correct statements"
+    }
+   ],
+   "cost": [
+    {
+     "value": "additional model generations and post-processing",
+     "quote": "HALT requires additional model generations and post-processing"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unsure from here",
+     "quote": "set to “Unsure from here”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "51% completeness",
+     "quote": "maintaining 51% completeness of responses"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "informs users about uncertainty",
+     "quote": "informs users about uncertainty"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "access to ground truth information"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "identify the first incorrect fragment"
+    },
+    {
+     "value": "Unsure",
+     "quote": "annotate response fragments that the model is unsure about as “Unsure”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "completeness",
+     "quote": "trade off between response completeness and correctness"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "lower completeness",
+     "quote": "results in a finetuned model with higher correctness but lower completeness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived from few-shot prompted responses of the pre-trained model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct or incorrect",
+     "quote": "assess whether the given fragment is correct or incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "completeness",
+     "quote": "response completeness (Recall) measures the ratio of correct fragments"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "responses derived from few-shot prompting of the pretrained LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness",
+     "quote": "trade off correctness and completeness"
+    },
+    {
+     "value": "uncertain",
+     "quote": "marking the first incorrect response fragment and all subsequent fragments as “Uncertain”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25%",
+     "quote": "response completeness remains at 25% on average"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "accuracy",
+     "quote": "achieves an average accuracy of 87%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "finetuning on Few-Shot Prompted Responses is comparable to Finetuning on Ground Truth Responses"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we empirically find that HALT can still outperform such methods"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "omitting response fragments they are uncertain about",
+     "quote": "omitting response fragments they are uncertain about"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high response completeness",
+     "quote": "maintaining high response completeness"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "37% more accurate",
+     "quote": "up to 37% more accurate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "according to their internal confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unsure",
+     "quote": "annotates response fragments as ’Unsure’"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "preserving the completeness",
+     "quote": "preserving the completeness of unchanged finetuning"
+    }
+   ],
+   "cost": [
+    {
+     "value": "5-6 hours on a single Nvidia A100 GPU",
+     "quote": "took around 5-6 hours on a single Nvidia A100 GPU"
+    },
+    {
+     "value": "3-4 hours on a node of 8 Nvidia A100 (80GB) GPUs",
+     "quote": "took around 3-4 hours on a node of 8 Nvidia A100 (80GB) GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on the internal states of large language models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  }
+ ]
+}

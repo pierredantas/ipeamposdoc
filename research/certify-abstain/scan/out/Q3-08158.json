@@ -1,0 +1,426 @@
+{
+ "id": "Q3-08158",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 85107,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "achieves target risk control"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "extended by an explicit abstention path"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "higher downstream utility",
+     "quote": "with higher downstream utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "achieves target risk control"
+    },
+    {
+     "value": "statistical",
+     "quote": "obtain the same statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "an implicit abstention that is always factual"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "controls risk at the target level"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "asking an external LLM to rate its confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the abstention atom is attached analytically"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "keep only samples whose score exceeds τ"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using only samples from the base model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "we present our approach in 3 steps: (1) derivation of an idealized calibration rule under known normalization constant; (2) construction of a tractable empirical approximation; and (3) proof that this yields risk control"
+    },
+    {
+     "value": "statistical",
+     "quote": "To obtain a finite-sample guarantee, we add a conservative correction term"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "controls the risk of the empirical-posterior sampler"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "utility",
+     "quote": "whether the resulting generations are useful"
+    }
+   ],
+   "cost": [
+    {
+     "value": "30s per prompt",
+     "quote": "taking ∼30s per prompt to generate answers"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We sample 20 base generations from pLLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the calibration guarantee transfers asymptotically"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "sampling an abstaining"
+    },
+    {
+     "value": "incomplete",
+     "quote": "scored as incomplete"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the probability of sampling an abstaining"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false claims",
+     "quote": "with no false claims"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degrade less sharply",
+     "quote": "degrade less sharply than those from MH"
+    }
+   ],
+   "cost": [
+    {
+     "value": "annotation cost",
+     "quote": "To reduce annotation cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "capacity of the underlying pLLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "explicit abstention response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "shift more probability mass toward abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "can reduce the informativeness of non-abstaining outputs"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "mixture prior between the LM completions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "validate the finite-sample guarantees proved in the paper"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "valid coverage is achieved at all levels",
+     "quote": "empirically, valid coverage is achieved at all levels"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sampling from the prior"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical validity experiment"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "empirically valid",
+     "quote": "Both methods produce empirically valid coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "strict factuality",
+     "quote": "yields slightly higher strict factuality among non-abstaining outputs"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degrade in terms of their completeness and helpfulness",
+     "quote": "outputs from MH quickly degrade in terms of their completeness and helpfulness"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cheaper",
+     "quote": "A natural, cheaper alternative is to read off the scorer’s own token log-probabilities"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the scorer’s own token log-probabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "our finite-particle guarantee for rejection sampling"
+    },
+    {
+     "value": "statistical",
+     "quote": "asymptotic guarantee of Corollary 3.4"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true",
+     "quote": "true: The line makes one or more factual claims"
+    },
+    {
+     "value": "false",
+     "quote": "false: The line makes one or more factual claim"
+    },
+    {
+     "value": "neutral",
+     "quote": "neutral: The line is purely conversational"
+    },
+    {
+     "value": "refusal",
+     "quote": "refusal: The line professes ignorance"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention fallback",
+     "quote": "Under the abstention fallback"
+    },
+    {
+     "value": "worst-case fallback",
+     "quote": "under the worst-case fallback"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high",
+     "quote": "claim precision remain high"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "wikipedia_article",
+     "quote": "the entity’s Wikipedia article is included in-context"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "coverage is empirically valid"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "probability",
+     "quote": "assign probabilities that are"
+    },
+    {
+     "value": "Y, N, C",
+     "quote": "Reply: Y = Yes: The step is mathematically valid"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "You are evaluating a step"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

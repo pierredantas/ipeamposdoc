@@ -1,0 +1,11 @@
+{
+ "id": "Q2-00077",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34652,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Retrieval-Augmented Generation (RAG) framework"
+ },
+ "chunks": []
+}

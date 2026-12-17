@@ -1,0 +1,325 @@
+{
+ "id": "Q3-08607",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67650,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "routed to direct answering, conflict-aware answering, or abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "direct answering, conflict-aware answering, or abstention",
+     "quote": "direct answering, conflict-aware answering, or abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "or abstention according to"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination decreases from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%",
+     "quote": "hallucination decreases from 45.3%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieved documents, passages, database records, or web evidence",
+     "quote": "retrieved documents, passages, database records, or web evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "direct answering, conflict-aware answering, or abstention",
+     "quote": "routes each query to direct answering, conflict-aware answering, or abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "or abstention according to global epistemic uncertainty"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "between model memory and retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "direct answering, conflict-aware answering, or abstention",
+     "quote": "routed to direct answering, conflict-aware answering, or abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "routed to direct answering, conflict-aware answering, or abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The evaluator used in the reported experiments is Llama-3-8BInstruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "In abstention mode, the generator declines to provide a definitive answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "whether a responsible response should answer directly, explain disagreement, or abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "unsupported by, or contradicted by"
+    },
+    {
+     "value": "conflict recognition",
+     "quote": "explicitly acknowledges incompatible evidence"
+    },
+    {
+     "value": "appropriate refusal",
+     "quote": "abstention or a non-definitive answer is justified"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "nonzero abstention rate"
+    },
+    {
+     "value": "refusal rate",
+     "quote": "refusal or conflict-aware non-definitive response"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "Hallucination rate is"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "Latency is the mean wall-clock inference time"
+    },
+    {
+     "value": "relative inference cost",
+     "quote": "Relative inference cost is normalized by Naive RAG"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "supported by the retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "separate supported answers"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "34.8%",
+     "quote": "reducing hallucination to 34.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "conflict-aware answers",
+     "quote": "trigger more abstentions and conflict-aware answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Abstention rate (%)"
+    },
+    {
+     "value": "abstention",
+     "quote": "reduce abstention but can miss conflict"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "The measured evaluator latency is 0.42 seconds"
+    },
+    {
+     "value": "latency",
+     "quote": "The main computational cost is the evaluator"
+    },
+    {
+     "value": "latency",
+     "quote": "The main source of additional inference time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the generator is forced to answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supporting, contradiction, and appropriate abstention",
+     "quote": "judgments about support, contradiction, and appropriate abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "reduces hallucination to 34.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "evaluator",
+     "quote": "The main computational cost is the evaluator."
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the evaluator is still prompt-based"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "claims supported by the"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "beyond the retrieved chunks"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

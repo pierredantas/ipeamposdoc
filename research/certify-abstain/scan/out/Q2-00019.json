@@ -1,0 +1,251 @@
+{
+ "id": "Q2-00019",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42826,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "two-weight late fusion with an abstain gate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "a two-weight late fusion with an abstain gate"
+    },
+    {
+     "value": "hallucinated",
+     "quote": "quoting the exact substrings it judges hallucinated"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "making abstention the largest single lever"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.7 s",
+     "quote": "extract · 1.7 s"
+    },
+    {
+     "value": "1.3 s",
+     "quote": "extract · 1.3 s"
+    },
+    {
+     "value": "61 s",
+     "quote": "T=0.7 · 61 s"
+    },
+    {
+     "value": "the judge is 96% of runtime",
+     "quote": "the judge is 96% of runtime"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "per-layer logistic regressions over the hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "83->93%",
+     "quote": "raised span coverage 83->93%"
+    },
+    {
+     "value": "the system abstains",
+     "quote": "the system abstains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "31% of clean samples received a false span",
+     "quote": "31% of clean samples received a false span"
+    },
+    {
+     "value": "clean-sample false positives ﬂat",
+     "quote": "clean-sample false positives ﬂat"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "detect and classify",
+     "quote": "the task is to detect and classify"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.4130 Cor / 0.3791 IoU / 0.2817 Corlbl",
+     "quote": "the submitted system scores Cor 0.4130 / IoU 0.3791 / Corlbl 0.2817"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "mischaracterization voted invention",
+     "quote": "its confusion concentrates in mischaracterization voted invention"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3 s per sample",
+     "quote": "At 3 s per sample the probe ensemble"
+    },
+    {
+     "value": "300× more per point",
+     "quote": "the judge’s marginal contribution costs ∼300× more per point"
+    },
+    {
+     "value": "6×",
+     "quote": "A practitioner can cut end-to-end cost ∼6×"
+    },
+    {
+     "value": "61 s per sample",
+     "quote": "The judge leg costs ∼61 s per sample"
+    },
+    {
+     "value": "70 H200hours",
+     "quote": "∼70 H200hours end to end"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "mischaracterization",
+     "quote": "Wrong attribute = \"mischaracterization\""
+    },
+    {
+     "value": "miscounting",
+     "quote": "Wrong count = \"miscounting\""
+    },
+    {
+     "value": "OCR",
+     "quote": "if the text exists in the image but is misread = \"OCR\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "unparseable generations (<2%) count as “no marks”",
+     "quote": "unparseable generations (<2%) count as “no marks”"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10–22 CPU-minutes",
+     "quote": "takes 10–22 CPU-minutes"
+    },
+    {
+     "value": "2 GPU-hours",
+     "quote": "is ∼2 GPU-hours"
+    },
+    {
+     "value": "20 GPU-hours",
+     "quote": "is ∼20 GPU-hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal states of large language models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "all claims pass"
+    },
+    {
+     "value": "refuted",
+     "quote": "every claim that FAILED"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1 in 4 responses is fully clean",
+     "quote": "About 1 in 4 responses is fully clean"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3 s per sample",
+     "quote": "3 s per sample"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "29–63%",
+     "quote": "29–63% of gold spans receive no vote at all"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "both backbones are multilingual"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

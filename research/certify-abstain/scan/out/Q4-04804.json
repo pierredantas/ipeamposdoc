@@ -1,0 +1,375 @@
+{
+ "id": "Q4-04804",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 94154,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Neuro-Symbolic Verification for Preventing"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "coherence",
+     "quote": "evaluates the coherence of"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "Abductive Logic Programming (ALP)"
+    }
+   ],
+   "solver": [
+    {
+     "value": "ALP",
+     "quote": "Abductive Logic Programming (ALP)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinated",
+     "quote": "A command is considered hallucinated when it fails to survive this challenge"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "align with physical constraints and interlock logic"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Initial CoT generation by the LLM"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Prolog",
+     "quote": "A Prolog-based abductive system"
+    },
+    {
+     "value": "SAT",
+     "quote": "disjunctive ASP/nonmonotonic reasoning system"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We employ GPT5 for"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Prolog",
+     "quote": "implemented using SWI-Prolog"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "most plausible root cause",
+     "quote": "selects coolant-flow restriction as the most plausible root cause"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinated",
+     "quote": "whether the CoT is hallucinated"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "approaches 0",
+     "quote": "the cost approaches 0"
+    },
+    {
+     "value": "approximately 0.066",
+     "quote": "the cost is approximately 0.066"
+    },
+    {
+     "value": "increases to ≈0.26",
+     "quote": "the cost increases to ≈0.26"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from text or model outputs"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "a symbolic knowledge base KB"
+    }
+   ],
+   "solver": [
+    {
+     "value": "ALP",
+     "quote": "explainable reasoning frameworks such as ALP"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "True/False",
+     "quote": "Hallucination label H ∈{True,False}"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "Knowledge base KB"
+    }
+   ],
+   "solver": [
+    {
+     "value": "answer set programming",
+     "quote": "Discourse-Based Abductive Logic Programming"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination detection",
+     "quote": "focus is hallucination detection"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrating rhetorical structure into logic reasoning"
+    }
+   ],
+   "solver": [
+    {
+     "value": "abductive logic programming",
+     "quote": "abductive logic programming"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted, rejected, or revised hypothesis",
+     "quote": "accepted, rejected, or revised hypothesis"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM component (GPT-5.1 in evaluation) is accessed via API"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Prolog",
+     "quote": "implemented in SWI-Prolog"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API",
+     "quote": "accessed via API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "defined by its symbolic vocabulary, its logical rules"
+    }
+   ],
+   "solver": [
+    {
+     "value": "abductive solver",
+     "quote": "passed to the abductive solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinated",
+     "quote": "flagged as hallucinated"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "small",
+     "quote": "cost of post-generation verification is small"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "grounded in logic and discourse structure"
+    }
+   ],
+   "solver": [
+    {
+     "value": "logic programming",
+     "quote": "discourse-aware abductive logic programming"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "logically supported by process"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "introduces computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "logically supported by process"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

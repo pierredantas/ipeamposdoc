@@ -1,0 +1,155 @@
+{
+ "id": "Q3-05087",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33734,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "captures unanswerability across diverse datasets"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "captures unanswerability across diverse datasets"
+    },
+    {
+     "value": "answerable",
+     "quote": "averaged activations of answerable examples"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention behavior",
+     "quote": "measuring their impact on the model’s abstention behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "24%",
+     "quote": "in 24% of cases labeled as answerable, the answer appeared in the passage but not in the context"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "analyze the model’s internal activations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable or unanswerable",
+     "quote": "distinguish answerable from unanswerable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable or unanswerable",
+     "quote": "classify new inputs as answerable or unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "unanswerable prompts recall (abstention rate)",
+     "quote": "Unanswerable prompts recall (abstention rate)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FPR = 0",
+     "quote": "choose τ to minimize the Euclidean distance to the ideal point (TPR = 1, FPR = 0)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "separation between answerable and unanswerable examples"
+    },
+    {
+     "value": "answerable",
+     "quote": "separation between answerable and unanswerable examples"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "measure the abstention rate on both answerable and unanswerable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "misclassified answerable examples",
+     "quote": "24% of the misclassified answerable examples"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerability",
+     "quote": "classify whether a question can be answered"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "interpreting internal representations of the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

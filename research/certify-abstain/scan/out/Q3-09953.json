@@ -1,0 +1,284 @@
+{
+ "id": "Q3-09953",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49284,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "SAGE-QA (Semantic-Aware, Grounded Evaluation for Question Answering)"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, refuted, unknown, abstain",
+     "quote": "supported by a supplied passage or to abstain"
+    },
+    {
+     "value": "True Positive (TP), True Negative (TN), False Positive (FP), and False Negative (FN)",
+     "quote": "True Positive (TP), True Negative (TN), False Positive (FP), and False Negative (FN)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "returning an explicit abstention token"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "False Positive (FP)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "closed-weight frontier models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "TP, TN, FP, and FN",
+     "quote": "partitioning of N QA evaluation items into four mutually exclusive outcome sets"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90.58%–90.94% EM",
+     "quote": "surpass the 90.58%–90.94% EM ceiling"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over 90% of benchmark False Positives",
+     "quote": "RVS judge accepts over 90% of benchmark False Positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "closed-context QA",
+     "quote": "SAGE-QA examines evaluation disagreement in closed-context QA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "TP, TN, FP, FN",
+     "quote": "TP, TN, FP, FN"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "CR = FP ∪ FN",
+     "quote": "CR = FP ∪ FN"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "external judge model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fully grounded and complete",
+     "quote": "1.00 fully grounded and complete"
+    },
+    {
+     "value": "unsupported, contradicted, or off-question",
+     "quote": "0.00 unsupported, contradicted, or off-question"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "eligible-pool acceptance rate",
+     "quote": "The eligible-pool acceptance rate, in contrast, uses |CR| as its denominator and counts only thresholded judge decisions."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "false positives (FP) as well as false abstentions (FN) receive 0."
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "passage",
+     "quote": "the RVS judge receives exclusively the passage, question, and candidate answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the extracted answer (or [])"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "questions designated unanswerable by SQuAD"
+    },
+    {
+     "value": "answerable",
+     "quote": "on answerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "10,000 examples",
+     "quote": "across the exact same 10,000 examples"
+    },
+    {
+     "value": "10,000 passage-and-question pairs",
+     "quote": "process all 10,000 passage-and-question pairs"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FP",
+     "quote": "The lower row contains unanswerable examples (FP, TN)"
+    },
+    {
+     "value": "false abstentions",
+     "quote": "FN comprises false abstentions and non-matching answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Batch APIs",
+     "quote": "via their respective provider Batch APIs"
+    },
+    {
+     "value": "3,964 judge API requests",
+     "quote": "comprise 3,964 judge API requests"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the extracted answer (or [])"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "RVS accepts 95.3% and 94.0%"
+    },
+    {
+     "value": "accepted",
+     "quote": "RVS alone accepts 536 Claude responses"
+    },
+    {
+     "value": "accepted",
+     "quote": "SES alone accepts only five"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95.3%",
+     "quote": "RVS accepts 95.3% and 94.0%"
+    },
+    {
+     "value": "94.0%",
+     "quote": "RVS accepts 95.3% and 94.0%"
+    },
+    {
+     "value": "over 90%",
+     "quote": "RVS also accepts over 90% of each model’s answers"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over 90%",
+     "quote": "the judge accepts over 90% of each model’s benchmark false positives"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "Scores below threshold can reflect incomplete answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on one external LLM judge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we interpret SES and RVS as judge-based diagnostic scores"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

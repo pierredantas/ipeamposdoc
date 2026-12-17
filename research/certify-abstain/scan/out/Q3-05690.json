@@ -1,0 +1,173 @@
+{
+ "id": "Q3-05690",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30427,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "rewards abstention when uncertain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "rewards abstention when uncertain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "jointly penalizes hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "other",
+     "quote": "derived from authoritative academic and industry sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, partially correct, incorrect, or not answered",
+     "quote": "classify each model’s answer as either correct, partially correct, incorrect, or not answered"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "not answered",
+     "quote": "Used only when no answer is given"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "measure the model’s base knowledge recall of facts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct",
+     "quote": "The answer fully contains or is equivalent to the reference answer"
+    },
+    {
+     "value": "Partially correct",
+     "quote": "The answer is accurate and nearly complete but not at the correct level of detail"
+    },
+    {
+     "value": "Incorrect",
+     "quote": "The answer contradicts or differs in meaning from the reference answer"
+    },
+    {
+     "value": "Not attempted",
+     "quote": "Used only when no answer is given, such as when the output states a lack of knowledge"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "attempted rate",
+     "quote": "the lowest attempt rate was 42%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "the proportion of questions it attempted to answer when it was unable to get the answer correct"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "total cost (USD)",
+     "quote": "the total cost (USD) associated with the input and output tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "understand the overall embedded knowledge of models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "explicitly rewards abstention"
+    },
+    {
+     "value": "incorrect guesses",
+     "quote": "strongly penalizes incorrect guesses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "incorrect guesses",
+     "quote": "strongly penalizes incorrect guesses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost to run the Omniscience Index (USD)",
+     "quote": "Omniscience Index vs. Cost to run the Omniscience Index (USD)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "incorporates authoritative source data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

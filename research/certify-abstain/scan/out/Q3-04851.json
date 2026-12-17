@@ -1,0 +1,174 @@
+{
+ "id": "Q3-04851",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34545,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling agents to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enabling agents to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "reasoning over complex multi-table data"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "summarizing high-dimensional tabular data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "if uncertainty is high, the agent abstains"
+    },
+    {
+     "value": "accepted",
+     "quote": "the lowest-perplexity summary is returned"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "we sample K candidate summaries and compute CoCoA to accept or abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "high computational cost",
+     "quote": "due to the high computational cost of sampling"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "A structured database D containing tables"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstain if the sum exceeds a tuned threshold",
+     "quote": "abstain if the sum exceeds a tuned threshold"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA A100 GPU",
+     "quote": "single NVIDIA A100 GPU"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct claims",
+     "quote": "correct claims (Q2)"
+    },
+    {
+     "value": "useful claims",
+     "quote": "useful claims (Q3)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher κ reduces coverage",
+     "quote": "higher κ reduces coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.6× more compute",
+     "quote": "requires 2.6× more compute"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "proprietary schema-rich multi-omics corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "learns when to proceed and when to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "By abstaining on high-uncertainty outputs"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference cost",
+     "quote": "add inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "combining retrieval and summary uncertainty"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

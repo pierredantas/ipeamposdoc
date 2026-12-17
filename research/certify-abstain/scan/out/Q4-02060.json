@@ -1,0 +1,643 @@
+{
+ "id": "Q4-02060",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 108375,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "chooses among direct response, escalation, abstention, or failure"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "direct response, escalation, abstention, or failure"
+    },
+    {
+     "value": "answer",
+     "quote": "selects one of four actions: Answer, Escalate, Abstain, or Fail"
+    },
+    {
+     "value": "escalate",
+     "quote": "selects one of four actions: Answer, Escalate, Abstain, or Fail"
+    },
+    {
+     "value": "fail",
+     "quote": "selects one of four actions: Answer, Escalate, Abstain, or Fail"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.6%",
+     "quote": "utility 0.538 at 89.6% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.016",
+     "quote": "reduces hallucination from 0.257 to 0.016"
+    },
+    {
+     "value": "0.020",
+     "quote": "hallucination decreases from 0.292 to 0.020"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "conditioning language models on retrieved documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "calibrated statistical pilot"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerability",
+     "quote": "answerability is treated as a latent variable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "an explicit probabilistic model of whether the evidence is sufficient to justify answering at all"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "a system hallucinates when it answers despite insufficient support from the evidence it actually has"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented",
+     "quote": "BRAG architecture wraps a retrieval-augmented pipeline"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "replace the empirical threshold τ with a finite-sample coverage guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Abstain, Escalate, Fail",
+     "quote": "includes escalation, structural validity checks, and execution-failure handling"
+    },
+    {
+     "value": "Abstain",
+     "quote": "abstains or escalates when the posterior is below threshold"
+    },
+    {
+     "value": "Escalate",
+     "quote": "abstains or escalates when the posterior is below threshold"
+    },
+    {
+     "value": "Fail",
+     "quote": "The Fail action is evaluated first"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerability posterior",
+     "quote": "the ideal posterior p a is replaced by its calibrated estimator"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "The hallucination event under BRAG is H = 1"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-derived feature vector",
+     "quote": "estimates the answerability posterior from the retrieval-derived feature vector"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "conformal prediction wrapper",
+     "quote": "replace the empirical threshold with a conformal prediction wrapper [14,34] that provides finite-sample coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, numerically sensitive, partially supported, and unsupported",
+     "quote": "Queries span four strata: directly supported, numerically sensitive, partially supported, and unsupported."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "overall abstention rate, abstention recall, coverage at each operating point",
+     "quote": "We report overall abstention rate, abstention recall, coverage at each operating point"
+    },
+    {
+     "value": "fraction of queries that receive an emitted answer",
+     "quote": "Coverage is the fraction of queries that receive an emitted answer"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "Hallucination rate is the fraction of emitted answers that are unsupported"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "utility",
+     "quote": "Coverage-adjusted utility is the mean per-query reward"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The experimental pipeline contains three layers: retriever, answerability model, and generation-validity layer."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirical Validation of Assumptions"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer",
+     "quote": "routed to Answer"
+    },
+    {
+     "value": "Abstain",
+     "quote": "routed to Abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerability posterior",
+     "quote": "drive the answerability posterior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "negligible effect on hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "conservative tie-breaking toward abstention"
+    },
+    {
+     "value": "Correct",
+     "quote": "assigned one of four labels: {Correct, Incorrect, Abstain-Appropriate, Insufficient-Evidence}"
+    },
+    {
+     "value": "Incorrect",
+     "quote": "assigned one of four labels: {Correct, Incorrect, Abstain-Appropriate, Insufficient-Evidence}"
+    },
+    {
+     "value": "Abstain-Appropriate",
+     "quote": "assigned one of four labels: {Correct, Incorrect, Abstain-Appropriate, Insufficient-Evidence}"
+    },
+    {
+     "value": "Insufficient-Evidence",
+     "quote": "assigned one of four labels: {Correct, Incorrect, Abstain-Appropriate, Insufficient-Evidence}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "N = 500",
+     "quote": "conducted a pilot study on N = 500 synthetic clinical records"
+    },
+    {
+     "value": "N = 200",
+     "quote": "expert adjudication on a stratified random subset of N = 200 pilot queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "conforming to the MIMIC-IV schema"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "65.0%",
+     "quote": "Total 2400 65.0"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "OpenAI API",
+     "quote": "via the OpenAI API"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "bootstrap 95% confidence intervals"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer/Escalate/Abstain/Fail",
+     "quote": "decomposition of decisions into Answer/Escalate/Abstain/Fail"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.8",
+     "quote": "at 80% coverage"
+    },
+    {
+     "value": "0.785",
+     "quote": "abstention recall (0.807)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.016",
+     "quote": "achieves a hallucination risk of 0.016"
+    },
+    {
+     "value": "0.058",
+     "quote": "false negative rate of 0.058"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "0.632",
+     "quote": "drops utility from 0.632 to 0.463"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Escalate, Abstain, and Fail",
+     "quote": "BRAG architecture defines a four-action policy, Answer, Escalate, Abstain, and Fail"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.6%",
+     "quote": "achieving positive utility (+0.538) with 89.6% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.020",
+     "quote": "hallucination rate (0.020)"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "positive utility (+0.538)",
+     "quote": "achieving positive utility (+0.538)"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "without retriever redesign"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "produced by a calibrated statistical model"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer",
+     "quote": "the three decision regimes defined by the dual-threshold architecture"
+    },
+    {
+     "value": "Escalate",
+     "quote": "the three decision regimes defined by the dual-threshold architecture"
+    },
+    {
+     "value": "Abstain",
+     "quote": "the three decision regimes defined by the dual-threshold architecture"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "27%",
+     "quote": "directanswer coverage falls to 27%"
+    },
+    {
+     "value": "51%",
+     "quote": "The Escalate regime is the largest (51% of queries)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.000",
+     "quote": "BRAG achieves zero hallucinations across all three regimes"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "coverage cost",
+     "quote": "represents a coverage cost rather than a safety failure"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "12-dimensional feature vector produces a posterior geometry"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer",
+     "quote": "The Answer cluster"
+    },
+    {
+     "value": "Abstain",
+     "quote": "the Abstain cluster"
+    },
+    {
+     "value": "Escalate",
+     "quote": "the Escalate band"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.25",
+     "quote": "ϕcov = 0.25"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "loss of escalate–abstain cluster separation"
+    }
+   ],
+   "cost": [
+    {
+     "value": "5 MC passes",
+     "quote": "M = 5 MC passes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "sufficient retrieval hits"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic constraint layer"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer/Escalate/Abstain",
+     "quote": "auditable three-region routing (Answer/Escalate/Abstain)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.785",
+     "quote": "abstention recall drops from 0.785 to 0.505"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "5.8%",
+     "quote": "composite FNR (currently 5.8%)"
+    },
+    {
+     "value": "0.007",
+     "quote": "hallucination 0.007 in both finance and law"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the architecture routes correctly on production-grade output"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "these results constitute method-development evidence"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer, escalate, abstain, or fail",
+     "quote": "routes each query to one of four actions: answer, escalate, abstain, or fail"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.6% coverage",
+     "quote": "maintaining 89.6% coverage in the pilot"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduces unsupported emissions by roughly 93–94%",
+     "quote": "reduces unsupported emissions by roughly 93–94%"
+    },
+    {
+     "value": "zero hallucinations",
+     "quote": "achieves zero hallucinations"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "withholding some valid answers",
+     "quote": "at the cost of withholding some valid answers"
+    }
+   ],
+   "cost": [
+    {
+     "value": "OpenAI API",
+     "quote": "via the OpenAI API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented generation",
+     "quote": "recasting retrieval-augmented generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "preliminary qualitative evidence",
+     "quote": "offers only preliminary qualitative evidence"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "escalation",
+     "quote": "escalation from silent"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "instantiated with SEC EDGAR"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "legal contract review over CUAD"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

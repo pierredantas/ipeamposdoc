@@ -1,0 +1,327 @@
+{
+ "id": "Q3-02317",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 85585,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "declining when tasks exceed them"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "assertive/conservative",
+     "quote": "aligning its assertive and conservative behaviours"
+    },
+    {
+     "value": "I don't know",
+     "quote": "appropriate “I don’t know” responses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM reasoning trajectories"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "saying “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "18-36%",
+     "quote": "low refusal rate of 18-36%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM reasoning approach"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "say, “I don’t know.”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high refusal rate",
+     "quote": "high refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "mistakes",
+     "quote": "significant increase in mistakes"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "limits reasoning capacities",
+     "quote": "limits reasoning capacities due to the high refusal rate"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM policy will sample many reasoning trajectories"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true, false, or unknown",
+     "quote": "decide if the queried clause is true, false, or unknown"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "assertive wrong answers",
+     "quote": "large negative penalty for assertive wrong answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "laziness",
+     "quote": "avoiding both hallucination (low PPre and low PIDK ) and laziness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the initial LLM policy"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct and assertive answers",
+     "quote": "retaining only correct and assertive answers"
+    },
+    {
+     "value": "refusal responses",
+     "quote": "produces refusal responses to many problems"
+    },
+    {
+     "value": "incorrect responses",
+     "quote": "minimises incorrect or refusal responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "The refusal rate measures how conservative the LLM policy is"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination (error) rate",
+     "quote": "the hallucination (error) rate refers to"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8×Nvidia A100 (40GB) GPUs",
+     "quote": "The experiments are conducted in a server with 8×Nvidia A100 (40GB) GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM is required to learn correct mathematical theorems and rules"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal rate",
+     "quote": "refusal rate (IDK)"
+    },
+    {
+     "value": "precision",
+     "quote": "improvement of precision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "refusal rate (IDK)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "error (hallucination) rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "long time for optimisation",
+     "quote": "require a long time for optimisation"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "respond “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "minimising the refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "refusal accuracy",
+     "quote": "refusal accuracy (IDK Acc)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the language model makes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8×Nvidia A100 GPUs",
+     "quote": "8×Nvidia A100 GPUs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

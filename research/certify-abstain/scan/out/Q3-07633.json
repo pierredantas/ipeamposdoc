@@ -1,0 +1,140 @@
+{
+ "id": "Q3-07633",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 44479,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reflect its uncertainty"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertain",
+     "quote": "identify answers that are uncertain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-agreeing",
+     "quote": "decreases the cases of over-agreeing"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "certainty",
+     "quote": "conveying certainty on a dataset"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "allowing the system to fall back on its LLM knowledge"
+    },
+    {
+     "value": "web_search",
+     "quote": "manually scraped from snippets from Wikipedia"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the first one to three definition sentences from each related Wikipedia page"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertainty",
+     "quote": "answer with uncertainty"
+    },
+    {
+     "value": "I don’t know",
+     "quote": "opting for “I don’t know"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "almost always answer with uncertainty",
+     "quote": "almost always answer with uncertainty"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "more transparent in its uncertainty",
+     "quote": "more transparent in its uncertainty"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "id": "Q3-09274",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 106061,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "distills an offline Z3-equivalence oracle"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes/No judgment",
+     "quote": "produce a holistic Yes/No judgment"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.961 AUROC",
+     "quote": "achieves 0.961 AUROC in reference-equivalence verification"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "repurposing the language model’s native vocabulary space"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "distills an offline Z3-equivalence oracle"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "ability to detect VPU is an empirical question"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes/No",
+     "quote": "expects one word back. A 27B model reads it with the base frozen and only LoRA adapters trained; the loss covers the answer token alone, so we add no randomly initialized classifier. The Z3 label supervises that answer."
+    },
+    {
+     "value": "faithful/unfaithful",
+     "quote": "outputs a single token judgment (e.g., \"Yes\" for faithful, \"No\" for unfaithful; see Appendix D)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "solver-decidable, syntactically valid candidates",
+     "quote": "Our evaluation therefore concerns only solver-decidable, syntactically valid candidates, where the operational training label is yref = Eq(s, s⋆ )."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "VPU",
+     "quote": "an edit that still runs and returns the same verdict but no longer means the same thing is VPU."
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1 forward pass",
+     "quote": "Given only (x, s), one forward pass compares the probability of Yes against No to give a score fθ (x, s) ∈ [0, 1]"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "distill the offline Z3 oracle into a deployable, reference-free generative verifier."
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Z3 produces deterministic labels for the operational reference-equivalence target under the specified signature and resource limits."
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "This test determines model-theoretic equivalence under the chosen signature. It is exact for our operational target"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the verifier’s baseline accuracy was strong"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "leverages Z3 solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reference-equivalence",
+     "quote": "our model targets strict reference-equivalence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "evaluating target Z3-equivalence to the deisgnated reference"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.96",
+     "quote": "sustains ∼0.96 AUROC"
+    },
+    {
+     "value": "0.960 AUROC",
+     "quote": "recovers 0.960 AUROC"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "12 GPU hours",
+     "quote": "required approximately 12 GPU hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from intermediate representations"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "distilling offline Z3-equivalence"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "mitigates the critical vulnerability of Verdict-Preserving Unfaithfulness (VPU)",
+     "quote": "mitigates the critical vulnerability of Verdict-Preserving Unfaithfulness (VPU)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "govern compute allocation",
+     "quote": "intended to govern compute allocation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "generative detection signal is localizable in the residual stream"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Under standard Z3 model checking"
+    },
+    {
+     "value": "SMT",
+     "quote": "bounded by SMT decidability limits"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Our logical equivalence guarantees apply to satisfiable formal specifications"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "repurposes the frozen residual stream"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "375 single-edit encodings",
+     "quote": "375 single-edit encodings"
+    },
+    {
+     "value": "950-row combined benchmark",
+     "quote": "950-row combined benchmark"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s dense basis"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "seven distinct SMT logics"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "strict Z3 oracle"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.907",
+     "quote": "GenV+HN reached 0.907 against the Z3 target"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.654",
+     "quote": "GenV+HN scored 0.679 while the judge achieved 0.778"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the discriminative head itself is the mathematical bottleneck"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "against the Z3 target"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "robust safeguard on the formal, mathematically reproducible target"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "error",
+     "quote": "on an error"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "improves accuracy by 1.2 points over static vote@5",
+     "quote": "improving accuracy by 1.2 points over static vote@5"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "the impact on end-to-end accuracy is a statistical null",
+     "quote": "the impact on end-to-end accuracy is a statistical null"
+    }
+   ],
+   "cost": [
+    {
+     "value": "budget",
+     "quote": "until finish or budget spent"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes/No",
+     "quote": "Answer with exactly one word, Yes or No"
+    },
+    {
+     "value": "sat/unsat",
+     "quote": "carries the same sat or unsat status"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "supervision-coverage limit",
+     "quote": "residual errors represent a supervision-coverage limit"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "mismatches",
+     "quote": "real translator mismatches and mined single edits"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the readout is a single deterministic forward pass"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "natural-language to SMT-LIBv2 autoformalization"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes/No",
+     "quote": "Answer with exactly one word, Yes or No"
+    },
+    {
+     "value": "sat/unsat",
+     "quote": "The verdict v(·) of a single encoding is the sat/unsat status"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "excluded from the benchmark",
+     "quote": "is excluded from the benchmark rather than scored"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5000 ms",
+     "quote": "runs under a wall-clock timeout of 5000 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The judge sees neither the gold reference nor the solver verdict"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Labels come from Z3 4.16.0"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "bad",
+     "quote": "the step is labeled bad"
+    },
+    {
+     "value": "good",
+     "quote": "steps before the mutation are good"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "Human-written FOLIO premises"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Z3 on gold"
+    }
+   ],
+   "guarantee": []
+  }
+ ]
+}

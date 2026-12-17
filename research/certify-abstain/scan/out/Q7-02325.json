@@ -1,0 +1,11 @@
+{
+ "id": "Q7-02325",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 45708,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "systematic penetration testing"
+ },
+ "chunks": []
+}

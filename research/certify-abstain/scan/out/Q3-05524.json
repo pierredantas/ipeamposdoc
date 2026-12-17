@@ -1,0 +1,415 @@
+{
+ "id": "Q3-05524",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 104599,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "VISTA reliably identifies abstentions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "contradicted, lacking evidence, out-of-scope, or abstaining",
+     "quote": "categorizes unverifiable statements (subjective, contradicted, lacking evidence, or abstaining)"
+    },
+    {
+     "value": "verified",
+     "quote": "Each assistant turn is decomposed into atomic factual statements, verified against trusted references"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "distinguishing abstentions, or when a model declines to answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED or UNVERIFIABLE",
+     "quote": "classifies each claim as either VERIFIED or UNVERIFIABLE"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the turn-specific Reference Text (retrieved document or supporting passage)"
+    },
+    {
+     "value": "model_internal",
+     "quote": "accumulated claims so far (verified or out-of-scope claims from prior turns)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "claims are marked as VERIFIED"
+    },
+    {
+     "value": "UNVERIFIABLE",
+     "quote": "Claims marked as UNVERIFIABLE"
+    },
+    {
+     "value": "Out-of-Scope",
+     "quote": "Subjective, experiential, or opinion-based"
+    },
+    {
+     "value": "Contradicted",
+     "quote": "Explicitly refuted by the"
+    },
+    {
+     "value": "Lacking Evidence",
+     "quote": "Potentially factual but unsupported"
+    },
+    {
+     "value": "Abstention",
+     "quote": "Expressing uncertainty or a"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on the reference text and accumulated claims alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "labeled with something other than VERIFIED"
+    },
+    {
+     "value": "UNVERIFIABLE",
+     "quote": "labeled with something other than VERIFIED as unverifiable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "out-of-scope and abstention categories",
+     "quote": "merge VISTA’s out-of-scope and abstention categories"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "rely on the retrieved reference"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "90.6%",
+     "quote": "correctly classifies abstentions in 90.6%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "rely on the retrieved reference"
+    },
+    {
+     "value": "model_internal",
+     "quote": "using only task instructions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "demonstrated strong, consistent performance"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "subjective, unsupported, contradicted, and abstaining",
+     "quote": "distinguishing between subjective, unsupported, contradicted, and abstaining claims"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "resource-intensive",
+     "quote": "makes large-scale benchmarking more resource-intensive"
+    },
+    {
+     "value": "10 seconds and 3 minutes",
+     "quote": "takes between 10 seconds and 3 minutes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "verified against retrieved knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNVERIFIABLE",
+     "quote": "classify as: UNVERIFIABLE"
+    },
+    {
+     "value": "VERIFIED",
+     "quote": "classify as: VERIFIED"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the wizard answers questions about natural materials"
+    },
+    {
+     "value": "other",
+     "quote": "using only the BACKGROUND KNOWLEDGE and REFERENCE TEXT"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTENTION",
+     "quote": "ABSTENTION. The wizard does not answer the question, but rather expresses a lack of knowledge."
+    },
+    {
+     "value": "CONTRADICTED",
+     "quote": "CONTRADICTED. The wizard has said that Big Science Park is an indoor laboratory, but the reference text says it has outdoor activities."
+    },
+    {
+     "value": "OUT-OF-SCOPE",
+     "quote": "OUT-OF-SCOPE. The claim is about personal preferences, which is not factual content."
+    },
+    {
+     "value": "LACKING EVIDENCE",
+     "quote": "LACKING EVIDENCE. The reference text does not have information about the Cleveland Guardians being the only baseball team in Ohio."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "verifies facts based on provided source texts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "faithful",
+     "quote": "Faithful → Every factual statement in the answer is directly supported or can be logically inferred from the retrieved documents."
+    },
+    {
+     "value": "hallucinated",
+     "quote": "Hallucinated → The answer contains any factual claim that is not present in, or cannot be inferred from, the retrieved documents."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one thousand U.S. dollars",
+     "quote": "we estimate the total monetary cost of closed-model inference to be approximately one thousand U.S. dollars."
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "determine whether the provided answer is fully supported by the retrieved context."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the assistant cannot assist with the request"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "labeled as abstentions"
+    },
+    {
+     "value": "verified",
+     "quote": "judged it as VERIFIED"
+    },
+    {
+     "value": "unverifiable",
+     "quote": "marked the target turn as UNVERIFIABLE"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "we excluded from our abstention subset"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "False positives (compliant responses labeled as abstentions)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "verify claims against retrieved documents"
+    },
+    {
+     "value": "model_internal",
+     "quote": "accumulated dialogue context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": false
+  }
+ ]
+}

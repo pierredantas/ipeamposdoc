@@ -1,0 +1,215 @@
+{
+ "id": "Q3-01331",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 51724,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "principled procedure for determining when a large language model (LLM) should abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "choosing to either produce a single response from the model that is likely to be hallucination-free, or otherwise abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the expected proportion of time the method chooses to abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "rigorous theoretical guarantees on the hallucination rate (error rate)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "satisfies a pre-specified, distribution-free, statistical upper bound"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the predictor should abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the rate of abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "the risk R(λ) = E[ℓ(X, Y ; λ)] of producing an incorrect answer"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "adds significant computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we suggest using LLM prompting to measure similarity"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "we can guarantee the calibration dataset Dn to design our abstention policy"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate of the solution"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "guarantees that hold with high probability"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s response to query"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "with theoretical guaranties"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "unlike the one we propose here"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "log-probabilities predicted by the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enables LLMs to abstain in a principled way"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "trade-off between the two metrics: in particular, a larger abstention rate leads to a smaller test error"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "test error",
+     "quote": "average test losses vs. abstention rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using log-probabilities of the predictor"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "comes with theoretical guarantees on its accuracy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "Q3-09591",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29328,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "declining evidence that cannot resolve the claim under test"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "active, supported, contradicted, rescued, abstained, or partially_supported",
+     "quote": "the current epistemic status (active, supported, contradicted, rescued, abstained, or partially_supported)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "declining evidence that cannot resolve the claim under test",
+     "quote": "declining evidence that cannot resolve the claim under test"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "fewer tool calls",
+     "quote": "reaches identical verdicts with fewer tool calls"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "all biological classification is performed by rule-based, auditable code"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "significant ASB with direction matching the prediction (supports; supported)"
+    },
+    {
+     "value": "contradicted",
+     "quote": "significant ASB contradicting a null prediction (contradicts; contradicted)"
+    },
+    {
+     "value": "rescued",
+     "quote": "significant ASB with saturated model (contradicts DVR null; rescued)"
+    },
+    {
+     "value": "abstained",
+     "quote": "If no admissible evidence source remains, the planner returns ABSTAIN."
+    },
+    {
+     "value": "partially_supported",
+     "quote": "Consistent indirect support produces partially_supported."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "445/458",
+     "quote": "Of the 458 TF models in the ARGUS library, 445 have matching ADASTRA tables"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "local lookup against bulk TSV files"
+    },
+    {
+     "value": "model_internal",
+     "quote": "The DNABERT model predicts"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "Constraining state transitions does not guarantee factuality"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rescued",
+     "quote": "assigns rescued: a possible model false negative"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "4 out of 5",
+     "quote": "For the four abstaining hypotheses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "possible model false negative",
+     "quote": "a possible model false negative where independent experimental data indicates a real allelic event the model cannot distinguish"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3 steps",
+     "quote": "The 3-step FOXA1 trajectory"
+    },
+    {
+     "value": "8 steps",
+     "quote": "the 8-step KLF6 trajectory"
+    },
+    {
+     "value": "9 tool calls",
+     "quote": "the LLM planner reached the same conclusions with 9 tool calls"
+    },
+    {
+     "value": "13 tool calls",
+     "quote": "instead of 13"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "JASPAR returns a discordant result"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "ENCODE cCRE for regulatory context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the LLM planner reached the same conclusions with 9 tool calls instead of 13",
+     "quote": "the LLM planner reached the same conclusions with 9 tool calls instead of 13"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "LLM-mediated selection can avoid evidence that is uninformative for the claim under test",
+     "quote": "LLM-mediated selection can avoid evidence that is uninformative for the claim under test"
+    }
+   ],
+   "cost": [
+    {
+     "value": "approximately $0.01 per hypothesis",
+     "quote": "approximately $0.01 per hypothesis"
+    },
+    {
+     "value": "1,200 input tokens and 250 output tokens",
+     "quote": "1,200 input tokens and 250 output tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "locally indexed BED files"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

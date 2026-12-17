@@ -1,0 +1,112 @@
+{
+ "id": "Q7-01581",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 25591,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "uses evidence-constrained regeneration or abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, weakly supported, contradicted and missing-evidence",
+     "quote": "identify supported, weakly supported, contradicted and missing-evidence claims"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, weakly supported, contradicted and missing-evidence",
+     "quote": "identify supported, weakly supported, contradicted and missing-evidence claims"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "claim-level knowledge graph verification"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "unstructured document corpus by D"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, weakly supported, contradicted, and missing evidence",
+     "quote": "labeled as one of the following four categories: supported, weakly supported, contradicted, and missing evidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.09",
+     "quote": "SATH-RAG has the minimum hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported or contradicted",
+     "quote": "Unsupported or Contradicted?"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "the latency issue"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "knowledge graph consistency"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

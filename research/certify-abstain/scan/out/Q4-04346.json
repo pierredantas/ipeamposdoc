@@ -1,0 +1,169 @@
+{
+ "id": "Q4-04346",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29177,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "FROST abstains on 34% of cases"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "FROST abstains on 34% of cases"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "34%",
+     "quote": "FROST abstains on 34% of cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "45%",
+     "quote": "reducing false positives by 45%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "28% lower inference cost",
+     "quote": "FROST delivers comparable accuracy at 28% lower inference cost"
+    },
+    {
+     "value": "1.4-second wall-clock latency",
+     "quote": "reducing false positives by 45% at 1.4-second wall-clock latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "FROST combines deterministic reasoning from large models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "reliability (fraction of outputs jointly satisfying coherence and factuality thresholds τ = 0.5, chosen to exclude lowconfidence outputs while retaining the majority of candidates)",
+     "quote": "reliability (fraction of outputs jointly satisfying coherence and factuality thresholds τ = 0.5, chosen to exclude lowconfidence outputs while retaining the majority of candidates)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Crel ≈ 3.6 Cθ",
+     "quote": "the empirically observed relative cost is Crel ≈ 3.6 Cθ"
+    },
+    {
+     "value": "Crel : inference cost normalized to CoT",
+     "quote": "efficiency (Crel : inference cost normalized to CoT"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "FROST never augments the input context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported output rate",
+     "quote": "the unsupported output rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "including abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported outputs",
+     "quote": "reduces unsupported outputs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Crel = 3.6",
+     "quote": "at Crel = 3.6"
+    },
+    {
+     "value": "28% reduction in inference cost",
+     "quote": "a 28% reduction in inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reserving the 13B model for grounded generation only"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "An abstention is recorded"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "34%",
+     "quote": "abstention rate (34%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.4 seconds",
+     "quote": "Wall-clock latency increases from 1.2 to 1.4 seconds"
+    },
+    {
+     "value": "0.2 seconds",
+     "quote": "Latency overhead is 0.2 seconds"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Operating entirely at inference time without training or context augmentation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

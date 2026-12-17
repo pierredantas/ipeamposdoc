@@ -1,0 +1,277 @@
+{
+ "id": "Q3-05097",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 98043,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "manages ship/abstain/escalate actions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ship/abstain/escalate",
+     "quote": "manages ship/abstain/escalate actions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "manages ship/abstain/escalate actions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived from outputs of black-box models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "maintaining statistical validity"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "FS reduction (%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "good",
+     "quote": "class label ∈ {“good, bad}"
+    },
+    {
+     "value": "bad",
+     "quote": "class label ∈ {“good, bad}"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "Accept on high consensus"
+    },
+    {
+     "value": "accept",
+     "quote": "Accept on high judge score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective",
+     "quote": "as λ increases, the system accepts fewer items"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate among accepted outputs",
+     "quote": "we incur loss only when we act (accept) and the item is bad"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "If no references are provided, use general knowledge."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "acceptance rate |M |/|D|",
+     "quote": "the acceptance rate |M |/|D|"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "acted-while-bad intensity E[L(Ynew , λ̂)] ≤ α",
+     "quote": "yields a bound on acted-while-bad intensity E[L(Ynew , λ̂)] ≤ α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the judge policy directly steers judge-driven pipelines"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Geometry offers statistical traceability"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "Q7-02650",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 27927,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "the final policy abstains"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the final policy abstains when the evidence is insufficient"
+    },
+    {
+     "value": "unsupported-claim",
+     "quote": "an unsupported-claim rate of 5.8%"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "5.8%",
+     "quote": "an unsupported-claim rate of 5.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3.61 s",
+     "quote": "reached a P95 latency of 3.61 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "organizes curated documents into traceable chunks"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "retrieves a high-recall candidate set from Chroma"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "1,248",
+     "quote": "1,248 retained queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency cost",
+     "quote": "test their retrieval gains and latency cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the frozen public ReCOP snapshot"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "This abstention safeguard does not guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention precision, recall, F1, false-refusal rate, and unsupported-claim rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-refusal rate",
+     "quote": "abstention precision, recall, F1, false-refusal rate, and unsupported-claim rate"
+    },
+    {
+     "value": "unsupported-claim rate",
+     "quote": "abstention precision, recall, F1, false-refusal rate, and unsupported-claim rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "Query encoding, vector search, reranking, time to first token, complete generation, and total latency are timed separately"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "use only retrieved documents for factual medical claims"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "This abstention safeguard does not guarantee that hallucinations are eliminated."
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.865",
+     "quote": "abstention recall from 0.535 to 0.865"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "9.3%",
+     "quote": "false refusals rose from 6.0% to 9.3%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Missing or insufficient corpus evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

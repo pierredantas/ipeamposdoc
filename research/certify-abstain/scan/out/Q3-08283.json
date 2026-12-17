@@ -1,0 +1,219 @@
+{
+ "id": "Q3-08283",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42955,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reducing such errors"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "appropriate refusal",
+     "quote": "toward 0.0 (appropriate refusal)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "Hallucination Error Rate (HER)",
+     "quote": "Hallucination Error Rate (HER)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "limited GPU resources",
+     "quote": "limited GPU resources prevented us"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe refusal",
+     "quote": "the system issues a safe refusal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "three retry attempts",
+     "quote": "the system is allowed up to three retry attempts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "results in a clinical hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API costs",
+     "quote": "to save computational resources and API costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "perform a real-time web search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe refusal",
+     "quote": "safe refusal (Pr = 0.0)"
+    },
+    {
+     "value": "incorrect/hallucinated recommendation",
+     "quote": "incorrect/hallucinated recommendation (Pw = −0.25)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "33.98%",
+     "quote": "Accuracy dropped to 33.98%"
+    },
+    {
+     "value": "31.07%",
+     "quote": "accuracies of 31.07%"
+    },
+    {
+     "value": "28.16%",
+     "quote": "achieved 28.16% accuracy"
+    },
+    {
+     "value": "26.21%",
+     "quote": "obtained the lowest accuracy at 26.21%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "37.86%",
+     "quote": "HER decreased to 37.86%"
+    },
+    {
+     "value": "40.78%",
+     "quote": "recorded a HER of 40.78%"
+    },
+    {
+     "value": "35.92%",
+     "quote": "showed the lowest HER at 35.92%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "performs real time RAG calls to DrugBank"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "operates as a deterministic state machine"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusals",
+     "quote": "converted into appropriate refusals"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "103 clinical questions",
+     "quote": "accuracy on 103 clinical questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high hallucination error rates",
+     "quote": "high hallucination error rates"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "trade off",
+     "quote": "Raw accuracy decreased as a deliberate trade off"
+    }
+   ],
+   "cost": [
+    {
+     "value": "increased inference latency",
+     "quote": "architecture introduces increased inference latency"
+    },
+    {
+     "value": "optimize latency and token costs",
+     "quote": "optimize latency and token costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "deconstructs the LLM into distinct functional personas"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

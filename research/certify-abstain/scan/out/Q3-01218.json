@@ -1,0 +1,144 @@
+{
+ "id": "Q3-01218",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39398,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "say “I don’t know”"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": false
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the pretrained model’s representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "produced abstain answers"
+    },
+    {
+     "value": "incorrect",
+     "quote": "increasingly incorrect answers"
+    },
+    {
+     "value": "I don't know",
+     "quote": "labeled with \"I don't know\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstaining from answering",
+     "quote": "abstaining from answering"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "knowledge outside of the model’s capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "low rewards",
+     "quote": "consist of only low rewards"
+    },
+    {
+     "value": "high rewards",
+     "quote": "contain examples with high rewards"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "overestimated reward predictions",
+     "quote": "overestimated reward predictions are more harmful"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "share the same knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "conservative reward model",
+     "quote": "conservative reward model does not"
+    },
+    {
+     "value": "standard reward model",
+     "quote": "standard reward model tends to overestimate"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "less-informative responses",
+     "quote": "defaulted towards less-informative responses"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sampling from the same pretrained model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

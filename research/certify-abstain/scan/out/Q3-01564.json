@@ -1,0 +1,146 @@
+{
+ "id": "Q3-01564",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34935,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "conversational-multi-reference faith score"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "resource-efficiency",
+     "quote": "resource-efficiency Hopfield retriever"
+    },
+    {
+     "value": "fast",
+     "quote": "accurate, faithful, and fast OCQA"
+    },
+    {
+     "value": "decreasing latency",
+     "quote": "decreasing latency with no sacrifice in accuracy"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "search for the newest information from the Internet"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "retrieve knowledge from storage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves the most relevant information passage Ini from a corpus of external data sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Our web-querying action leverages search engines such as Google Search"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "documents sourced from diverse platforms, including Wikipedia, are pre-processed"
+    },
+    {
+     "value": "model_internal",
+     "quote": "extract top-k relevant information and solution paths from existing conversation turns"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "faithful",
+     "quote": "the answer is considered faithful"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracting knowledge from conversations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "improves retrieval speed and accuracy while reducing latency"
+    },
+    {
+     "value": "time usage",
+     "quote": "conduct an experiment on time usage"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "capacity for accurate internal knowledge representation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

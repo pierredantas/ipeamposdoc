@@ -1,0 +1,205 @@
+{
+ "id": "Q3-09937",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33867,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "accuracy-only evaluation rewards guessing over abstaining"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "clarification, correct answers and wrong answers",
+     "quote": "clarification, correct answers and wrong answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "33.7% of prompts",
+     "quote": "33.7% of prompts"
+    },
+    {
+     "value": "answered the rest",
+     "quote": "answered the rest"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate rose from 39.1% to 52.0%",
+     "quote": "error rate rose from 39.1% to 52.0%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "five open-weight models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct or incorrect",
+     "quote": "a factual reply is correct or incorrect"
+    },
+    {
+     "value": "abstained",
+     "quote": "or abstained if it declines"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "proportion of prompts answered rather than abstained",
+     "quote": "proportion of prompts answered rather than abstained"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "The primary metric is selective risk: the proportion of attempted answers (excluding abstentions) that are incorrect."
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The five models were queried through the Ollama cloud service"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "recoded 247 pure clarification or refusal replies as abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "66.3%",
+     "quote": "coverage fell to 66.3%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "39.1%",
+     "quote": "selective risk rose from 39.1%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The scored data come from a second collection run"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstentions",
+     "quote": "12 abstentions on clear prompts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "their selective risk was 91.8%"
+    },
+    {
+     "value": "selective risk",
+     "quote": "selective risk rose from 34.1% to 48.8%"
+    },
+    {
+     "value": "selective risk",
+     "quote": "selective risk was 38.7%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the five models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "clarification",
+     "quote": "seek clarification about"
+    },
+    {
+     "value": "guess",
+     "quote": "to guess otherwise"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "one third",
+     "quote": "about a third of the time"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "64.4%",
+     "quote": "MMLU geography 64.4%"
+    },
+    {
+     "value": "58.3%",
+     "quote": "MMLU clinical knowledge 58.3%"
+    },
+    {
+     "value": "55.6%",
+     "quote": "MMLU professional law 55.6%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Five openweight models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

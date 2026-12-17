@@ -1,0 +1,11 @@
+{
+ "id": "Q3-08273",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 24122,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "We release PhantomFill, a benchmark"
+ },
+ "chunks": []
+}

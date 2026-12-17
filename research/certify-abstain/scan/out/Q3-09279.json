@@ -1,0 +1,195 @@
+{
+ "id": "Q3-09279",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36446,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "supports abstention, routing, and selective verification"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness probability",
+     "quote": "maps each tensor to an estimated correctness probability"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "single generation",
+     "quote": "decide, from a single generation, whether a specific answer should be trusted"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "negligible added inference cost",
+     "quote": "negligible added inference cost: capture is not measurably slower than plain decoding"
+    },
+    {
+     "value": "one forward pass of a 2.4M-parameter classifier",
+     "quote": "scoring is one forward pass of a 2.4M-parameter classifier"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "correctness is predicted from the internal state alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "factual",
+     "quote": "factual or non-factual label"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one decoding pass",
+     "quote": "one decoding pass in vLLM"
+    },
+    {
+     "value": "single forward pass",
+     "quote": "a single forward pass of the small network"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reads the pre-projection trajectory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness probability",
+     "quote": "estimated correctness probability"
+    },
+    {
+     "value": "uncertainty score",
+     "quote": "uncertainty score of a generation is u = 1 − p(correct)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single pass",
+     "quote": "single forward pass"
+    },
+    {
+     "value": "no extra LLM calls",
+     "quote": "after generation (no extra LLM calls)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "full hidden-state trajectory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "49,152 values per generation",
+     "quote": "49,152 values per generation"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correlational",
+     "quote": "the score is correlational"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "18.3% coverage at 5% risk",
+     "quote": "ActMap retains 18.3% coverage at 5% risk"
+    },
+    {
+     "value": "18–38% coverage at 5% risk",
+     "quote": "selective prediction remains useful (18–38% coverage at 5% risk on TriviaQA)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "5% risk",
+     "quote": "at 5% risk on TriviaQA"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "7 ms/prompt",
+     "quote": "hooked and unhooked decoding both averaged about 7 ms/prompt"
+    },
+    {
+     "value": "0.024 ms/map",
+     "quote": "classifier inference takes .024 ms/map"
+    },
+    {
+     "value": "under 20 GPU-minutes per seed",
+     "quote": "training converges in under 20 GPU-minutes per seed"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "ActMap requires white-box access to generation-time hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "It does not establish truth."
+    }
+   ]
+  }
+ ]
+}

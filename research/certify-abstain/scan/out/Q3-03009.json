@@ -1,0 +1,360 @@
+{
+ "id": "Q3-03009",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 89835,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enables abstention–allowing models to defer decisions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "three possible outcomes per query: a single prediction, a set of plausible predic"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90%",
+     "quote": "consistently meeting the 90% coverage target"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reducing the average prediction set size",
+     "quote": "reducing the average prediction set size"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrating reinforcement learning (RL) with CP"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "provides statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "single prediction, a set of plausible predictions, or abstention",
+     "quote": "a single prediction, a set of plausible predictions, or abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "maintaining coverage guarantees"
+    },
+    {
+     "value": "coverage = 1 − abstention",
+     "quote": "coverage = 1 − abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "generate uncertainty-aware prediction sets with statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "single predictions",
+     "quote": "produce single predictions"
+    },
+    {
+     "value": "set predictions",
+     "quote": "For set predictions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90%",
+     "quote": "predefined coverage guarantee, set at 90%"
+    },
+    {
+     "value": "90% coverage guarantee",
+     "quote": "meets the 90% coverage guarantee"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's uncertainty estimates"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "predefined coverage guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstentions",
+     "quote": "decision boundary between single-label, set-valued predictions, and abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90%",
+     "quote": "maximum error rate of 10%"
+    },
+    {
+     "value": "at least 90% coverage",
+     "quote": "consistently achieves at least 90% coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging the trainable adaptive threshold mechanism"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "ensures statistically valid and practically useful estimates"
+    },
+    {
+     "value": "statistical",
+     "quote": "with a predefined probability (1 − α, set to 90%)"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstentions",
+     "quote": "single-label predictions, set-valued predictions, and abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "at least 1 − α",
+     "quote": "remains at least 1 − α"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "nonconformity score function s(·, ·) assigns a realvalued score"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "“I don’t know”"
+    },
+    {
+     "value": "None of the above",
+     "quote": "“None of the above”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90%",
+     "quote": "minimum coverage rate of 90%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": false,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "set predictions",
+     "quote": "preference for set predictions"
+    },
+    {
+     "value": "single predictions",
+     "quote": "Single predictions constitute"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "55.4% to 62.4%",
+     "quote": "set prediction rates ranging from 55.4% (AI2D) to 62.4% (ScienceQA)"
+    },
+    {
+     "value": "31.5% to 38.8%",
+     "quote": "Single predictions constitute a substantial portion of responses, varying between 31.5% to 38.8%"
+    },
+    {
+     "value": "6.1% to 12.8%",
+     "quote": "abstention rates show notable variation across datasets, from 6.1% on ScienceQA to 12.8% on AI2D"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uncertainty in VLM response"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "single predictions, set predictions, and abstentions",
+     "quote": "single predictions (confident single answers), set predictions (multiple possible answers), and abstentions (declining to answer)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstentions",
+     "quote": "abstentions (declining to answer)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

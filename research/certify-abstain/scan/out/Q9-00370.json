@@ -1,0 +1,155 @@
+{
+ "id": "Q9-00370",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33353,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "integrates LLMs with model checking"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates LLMs with model checking"
+    }
+   ],
+   "solver": [
+    {
+     "value": "model checking",
+     "quote": "integrates LLMs with model checking"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "MCFR employs LLMs to generate formal representations"
+    }
+   ],
+   "solver": [
+    {
+     "value": "model_checking",
+     "quote": "verified using model checking (MC)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "queries the Knowledge Graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes",
+     "quote": "Each answer should be Yes, No, or Uncertain"
+    },
+    {
+     "value": "No",
+     "quote": "Each answer should be Yes, No, or Uncertain"
+    },
+    {
+     "value": "Uncertain",
+     "quote": "Each answer should be Yes, No, or Uncertain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "our neuro-symbolic system (MCFR)"
+    }
+   ],
+   "solver": [
+    {
+     "value": "UPPAAL",
+     "quote": "modeled in UPPAAL"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "achieves reliable reasoning via formal verification"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "56 person-hours",
+     "quote": "required approximately 56 person-hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "integrates LLM-based parsing with model checking"
+    }
+   ],
+   "solver": [
+    {
+     "value": "model checking",
+     "quote": "integrates LLM-based parsing with model checking"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "achieves reliable reasoning via formal verification"
+    }
+   ]
+  }
+ ]
+}

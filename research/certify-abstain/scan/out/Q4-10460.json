@@ -1,0 +1,191 @@
+{
+ "id": "Q4-10460",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40203,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "refuses to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuses to answer",
+     "quote": "refuses to answer when"
+    },
+    {
+     "value": "uncertainty",
+     "quote": "express uncertainty and"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusing to respond",
+     "quote": "refusing to respond otherwise"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accurate response",
+     "quote": "provide an accurate response"
+    },
+    {
+     "value": "uncertainty",
+     "quote": "express uncertainty by stating \"I have no comment\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accurate, inaccurate, or indicate uncertainty",
+     "quote": "factually accurate, inaccurate, or indicate uncertainty"
+    },
+    {
+     "value": "correct",
+     "quote": "classifies each textual response as correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "portion of accurate or uncertain responses",
+     "quote": "portion of accurate or uncertain responses"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrated into the model’s representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "identifying truthful directions in the model’s representation space"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "the most truthful response",
+     "quote": "output the most truthful response"
+    },
+    {
+     "value": "refuses to respond",
+     "quote": "refuses to respond if no such answer is found"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "k = 5",
+     "quote": "we set the number of responses k to 5"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "between performance and computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "adjusts the intensity of truthfulness directions based on the question context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertainty",
+     "quote": "expressing uncertainty when necessary"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "increasing the response time"
+    },
+    {
+     "value": "latency",
+     "quote": "k times more inference time"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

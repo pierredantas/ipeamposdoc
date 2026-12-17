@@ -1,0 +1,211 @@
+{
+ "id": "Q3-08863",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 45021,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "strengthens the refusal ability"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "None",
+     "quote": "enforces “None” outputs"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "prevent over-refusal on positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Multimodal Large Language Models (MLLMs)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "None",
+     "quote": "predicting “None” is consistently"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "causing over-refusal and substantial"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of localization accuracy",
+     "quote": "substantial loss of localization accuracy"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "our RL-based post-training framework"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "None",
+     "quote": "the target output for negatives is “There are none.”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false rejections",
+     "quote": "reducing false rejections"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "our approach is self-contained—the policy model itself produces “None”"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "None",
+     "quote": "the model predicts “None”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "higher false-rejection rate",
+     "quote": "a higher false-rejection rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2×A800 GPUs",
+     "quote": "SFT on 2×A800 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "grounding refusals in causal reasoning"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "N-acc",
+     "quote": "N-acc on gRefCOCO"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-suppresses rejection",
+     "quote": "over-suppresses rejection, resulting in a significantly lower N-acc"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "utility collapse zone",
+     "quote": "falling into the “utility collapse zone” where grounding performance becomes practically unusable"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rather than internalizing refusal logic"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Experiments on multiple GREC benchmarks show"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "None",
+     "quote": "correctly outputs “None,”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "53.0%",
+     "quote": "boosting Pr to 53.0%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model’s actual misaligned boxes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  }
+ ]
+}

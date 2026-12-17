@@ -1,0 +1,236 @@
+{
+ "id": "Q3-06922",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35502,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "composite intervention combining instruction-based refusal with a structural abstention gate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "10% abstention on answerable items"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "10% abstention on answerable items",
+     "quote": "10% abstention on answerable items"
+    },
+    {
+     "value": "98–100% abstention",
+     "quote": "enforced 98–100% abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "6% hallucination",
+     "quote": "6% overall; driven primarily by conflicting-evidence items"
+    },
+    {
+     "value": "70% hallucination",
+     "quote": "70% hallucination for GPT-4o-mini and GPT-4o"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degraded to 62%",
+     "quote": "instruction-only abstention degraded to 62%"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s stored parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirical evidence from 50 items"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer",
+     "quote": "the functional status of answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "any non-abstaining response is counted as a hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without access to model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "An output was classified as abstention if the normalized response was equal to or began with abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "98–100%",
+     "quote": "The hard gate enforced 98–100% abstention across models"
+    },
+    {
+     "value": "98–100%",
+     "quote": "The composite achieved 98–100% abstention across models"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "2%",
+     "quote": "with 2% leakage on GPT-4o-mini"
+    },
+    {
+     "value": "4%",
+     "quote": "the composite retained 4% residual hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "10% over-cautious abstention",
+     "quote": "this includes 10% over-cautious abstention on answerable items"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "presented each query with an empty context field"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the composite reduced hallucination"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "10% over-cautious abstention rate",
+     "quote": "10% over-cautious abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0-4% hallucination",
+     "quote": "0–4% hallucination overall"
+    },
+    {
+     "value": "18-24% hallucination",
+     "quote": "hallucination to 18–24%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-caution",
+     "quote": "due to instruction component’s over-caution"
+    }
+   ],
+   "cost": [
+    {
+     "value": "22 calls per query",
+     "quote": "22 calls per query"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverages the model’s internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The central finding of the present experiments"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "instruction-only abstention degraded"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "maintained 98–100% abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "0–4% hallucination across models"
+    },
+    {
+     "value": "over-refusal",
+     "quote": "over-cautious abstention on answerable items"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "22 API calls per query",
+     "quote": "requires ∼22 API calls per query"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "instruction-based refusal nor structural gating"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

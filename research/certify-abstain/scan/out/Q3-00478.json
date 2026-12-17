@@ -1,0 +1,209 @@
+{
+ "id": "Q3-00478",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42301,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "an abstaining option that controls the rate of hallucination"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining from returning an answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selection efficiency",
+     "quote": "comparable selection efficiency to those from baselines"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false discovery rate",
+     "quote": "control the false discovery rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging textual entailment to evaluate the correctness"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "with a theoretical guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selection efficiency",
+     "quote": "minimizes the ratio of IDK-answers with the highest selection efficiency"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR-E",
+     "quote": "an FDR with respect to the entailment relation RE (FDR-E) that we aim to control"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the softmax output is a common choice in classification"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides a calibration data-conditional guarantee at every risk and confidence level"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "IDK",
+     "quote": "Ŝ(x) ̸= IDK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective generator",
+     "quote": "learn a selective generator"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR-E",
+     "quote": "controlling the FDR-E"
+    },
+    {
+     "value": "FER",
+     "quote": "false entailment rate (FER)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "solely exploits labeled examples"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "IDK",
+     "quote": "Ŝ(x) ̸= IDK"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "FDR-E",
+     "quote": "control the FDR-E"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "certified semi-supervised method"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "entailment",
+     "quote": "leverage logical entailment"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "efficiency",
+     "quote": "maximizes selection efficiency"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR-E",
+     "quote": "achieves a desired FDR-E"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using entailment sets as a pseudo-labeling function"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "certified methods with theoretical guarantees"
+    },
+    {
+     "value": "empirical",
+     "quote": "theoretically and empirically justified"
+    }
+   ]
+  }
+ ]
+}

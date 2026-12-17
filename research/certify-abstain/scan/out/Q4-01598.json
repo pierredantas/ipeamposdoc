@@ -1,0 +1,191 @@
+{
+ "id": "Q4-01598",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 41552,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reject questions likely to generate hallucinations"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "reject questions likely to generate hallucinations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "334/706",
+     "quote": "retained questions: 334/706"
+    },
+    {
+     "value": "499/706",
+     "quote": "retained questions: 499/706"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "while answering fewer questions"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "DSE does not require access to model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This retrospective study evaluated DSE"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "rejection rates",
+     "quote": "The number of rejected questions"
+    },
+    {
+     "value": "rejection rates",
+     "quote": "rejection rates remained low"
+    },
+    {
+     "value": "rejection rates",
+     "quote": "exhibited notably higher rejection rates"
+    },
+    {
+     "value": "rejection rates",
+     "quote": "saw high rejection rates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "approximately twice that of a single API call",
+     "quote": "total pipeline latency is approximately twice that of a single API call"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without needing access to model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "accepted true, accepted false"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reduction in the number of answered questions",
+     "quote": "reduction in the number of answered questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "total cost of approximately $0.72 per question",
+     "quote": "total cost of approximately $0.72 per question"
+    },
+    {
+     "value": "total execution time of ~6 s",
+     "quote": "total execution time of ~6 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without needing access to model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "should be interpreted as a selective-answering uncertainty signal rather than a guarantee of correctness"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "trade-off between accuracy and answer rate"
+    },
+    {
+     "value": "rejection rates",
+     "quote": "where rejection rates are high"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Because the model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "DSE should be interpreted as a selective-answering uncertainty signal rather than a guarantee of correctness"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

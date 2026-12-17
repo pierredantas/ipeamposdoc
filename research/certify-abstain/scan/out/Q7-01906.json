@@ -1,0 +1,202 @@
+{
+ "id": "Q7-01906",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33876,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "choose among three actions: retrieve, answer, or abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "retrieve, answer, or abstain",
+     "quote": "choose among three actions: retrieve, answer, or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "evidence coverage",
+     "quote": "preserving answer coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported answers",
+     "quote": "substantially reduces unsupported answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "structured, grounded refusal",
+     "quote": "returns a structured, grounded refusal that names the missing evidence"
+    }
+   ],
+   "cost": [
+    {
+     "value": "retrieval cost",
+     "quote": "balances task success, citation grounding, retrieval cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "when the retrieval corpus lacks necessary evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer",
+     "quote": "The policy πθ chooses an action from A = {retrieve, answer, abstain}"
+    },
+    {
+     "value": "abstain",
+     "quote": "The policy πθ chooses an action from A = {retrieve, answer, abstain}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage-risk tradeoff",
+     "quote": "changes the optimization target from answer-only accuracy to a coverage-risk tradeoff"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "retrieval cost",
+     "quote": "The reward balances correctness, evidence grounding, retrieval cost, and safety"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "can act over a retrieval corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "terminates with abstain"
+    },
+    {
+     "value": "answer",
+     "quote": "agent answers a sufficient-evidence instance"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Cov suff",
+     "quote": "how often the system chooses answer in sufficient cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Halluc insuff",
+     "quote": "unsupported answers in insufficient cases"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "retrieval cost",
+     "quote": "The reward balances correctness, evidence grounding, retrieval cost, and safety."
+    },
+    {
+     "value": "retrieval efficiency",
+     "quote": "RetCalls and DupRet% report retrieval efficiency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "when the retrieved corpus does not support"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the agent terminates with abstain"
+    },
+    {
+     "value": "supported",
+     "quote": "the final output is supported by cited passages"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "The over-refusal penalty is therefore activated"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "useful",
+     "quote": "makes abstention operationally useful"
+    },
+    {
+     "value": "useful",
+     "quote": "grounded refusal is not only a safety mechanism but also a feedback channel"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the evidence boundary of the retrieval corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "when to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

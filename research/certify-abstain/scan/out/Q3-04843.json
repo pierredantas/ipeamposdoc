@@ -1,0 +1,203 @@
+{
+ "id": "Q3-04843",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37406,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "uncertainty-based answer abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "over-refusal",
+     "quote": "RALMs exhibit significant overrefusal behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "the over-refusal problem can be mitigated"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-refusal",
+     "quote": "RALMs still tend to refuse questions they could have answered correctly"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "beyond their internal (parametric) knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "quality and relevance of retrieval contexts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "to abstain altogether"
+    },
+    {
+     "value": "refuse",
+     "quote": "issue appropriate refusals"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "over-refusal rate",
+     "quote": "the over-refusal rate is"
+    },
+    {
+     "value": "proper refusal rate",
+     "quote": "the proper refusal rate is"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "focus on the LLMs’ internal knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved context fills the knowledge gap"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "set the answer to a refusal expression"
+    },
+    {
+     "value": "correct answer",
+     "quote": "set the training targets to either a correct answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "We measure the refusal rate(RR)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-confident gap",
+     "quote": "The pink bar indicates the over-confident gap"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "For questions outside the model’s knowledge boundary"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "For the retrieval component, document chunks and positive ground-truth passages are provided by the original datasets."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the model can choose when to rely on its own knowledge"
+    },
+    {
+     "value": "unknown",
+     "quote": "refuse internally unknown questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "leading to a higher refusal rate"
+    },
+    {
+     "value": "over-refusal rate",
+     "quote": "the overrefusal rate (OR) also increases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal rate",
+     "quote": "the overrefusal rate (OR) also increases"
+    },
+    {
+     "value": "over-refusal rate",
+     "quote": "the overrefusal problem is mitigated"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "sacrifice the model’s underlying knowledge competence",
+     "quote": "sacrifice the model’s underlying knowledge competence in exchange for a stronger ability to articulate refusals"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "Q2-00463",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 87874,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "explicitly accounts for justified abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "faithful or hallucinated",
+     "quote": "predict whether an is faithful or hallucinated"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "False Acceptance",
+     "quote": "hallucination occurs if the model fails to withhold its response, defined as False Acceptance"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the model is provided with a controlled set of documents Pn"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "False Acceptance",
+     "quote": "simulating model acceptance of an unanswerable query"
+    },
+    {
+     "value": "False Refusal",
+     "quote": "Replaces the response with a refusal string"
+    },
+    {
+     "value": "Hallucination",
+     "quote": "presence of a hallucination"
+    },
+    {
+     "value": "Faithful Answer",
+     "quote": "Faithful Answer, Hallucination"
+    },
+    {
+     "value": "True Refusal",
+     "quote": "and True Refusal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Faithful, Hallucination, Refusal",
+     "quote": "Faithful Answer, Hallucination (covering Contradictory, Unverifiable, Irrelevance, and False Acceptance), False Refusal, and True Refusal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.855",
+     "quote": "GPT-5 attains the highest accuracy among base models (0.855)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "9.7%",
+     "quote": "False Acceptance (9.7%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we fine-tune Qwen3-8B on the training split"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary detection",
+     "quote": "competent binary detection"
+    },
+    {
+     "value": "answerability judgment",
+     "quote": "struggle with answerability judgment"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "justified abstention as a critical"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "derived from the publicly available AI-Hub corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "False Refusal",
+     "quote": "189 False Refusal"
+    },
+    {
+     "value": "False Acceptance",
+     "quote": "58 False Acceptance"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "808 model responses",
+     "quote": "yielding 808 model responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "5.2%",
+     "quote": "producing 21 (5.2%)"
+    },
+    {
+     "value": "29.02%",
+     "quote": "False Acceptance (29.02%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from frontier LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "three lines of empirical evidence"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary judgment (yes/no)",
+     "quote": "produces a binary judgment (yes/no)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4 hours",
+     "quote": "completing in approximately 4 hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the topk candidate passages are retrieved"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4 hours",
+     "quote": "approximately 4 hours"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "id": "Q3-03748",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 81264,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "models respond only when they are sufficiently confident"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model is forced to abstain"
+    },
+    {
+     "value": "Not sure",
+     "quote": "the model does not know the answer such ‘Not sure’"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "the effectiveness and competitive edge of variational Bayes for selective prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "no significant overhead",
+     "quote": "with no significant overhead compared to AdamW"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the uncertainty in the learned posterior distribution over model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we present compelling evidence that variational learning is a viable option"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model output space is augmented by an abstain output"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher coverage",
+     "quote": "Lowering γ reduces abstentions (higher coverage)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "higher risk",
+     "quote": "increases the error rate among accepted answers (higher risk)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "nearly identical training cost",
+     "quote": "obtains comparable accuracy and better uncertainty estimates than AdamW at nearly identical training cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reliability is “baked-in” by design"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "effectiveness in training multimodal models and for selective prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "S = 64 MC samples",
+     "quote": "By default, Variational VQA uses S = 64 MC samples"
+    },
+    {
+     "value": "eight MC samples",
+     "quote": "For early stopping, we use eight MC samples to save compute"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Our Variational VQA approach uses the IVON optimizer to train large VLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "C@ 12 %",
+     "quote": "C@ 12 %"
+    },
+    {
+     "value": "C@ 21 %",
+     "quote": "C@ 21 %"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "the same inference compute",
+     "quote": "the same inference compute"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "achieving e.g. 5% higher C@ 21 % on NLVR2 for BEiT-3 base"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "C@ 12 %",
+     "quote": "C@ 12 %"
+    },
+    {
+     "value": "C@ 12 %",
+     "quote": "C@ 12 %"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfidence still remains an issue",
+     "quote": "overconfidence still remains an issue"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "Coverages remain well below the theoretical optimum",
+     "quote": "Coverages remain well below the theoretical optimum"
+    }
+   ],
+   "cost": [
+    {
+     "value": "multiple MC samples from the posterior",
+     "quote": "multiple MC samples from the posterior"
+    },
+    {
+     "value": "computational burden of sampling",
+     "quote": "computational burden of sampling"
+    },
+    {
+     "value": "almost no computational overhead",
+     "quote": "almost no computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "learned posterior at inference"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "VarVQA 1 (0.593) → abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "VarVQA 1 (0.593) → abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "0.8% longer training with ViLT to 4.2% with BEiT-3 large",
+     "quote": "from just 0.8% longer training with ViLT to 4.2% with BEiT-3 large"
+    },
+    {
+     "value": "negligibly slower than MC Droput",
+     "quote": "IVON sampling is only negligbly slower than MC Droput"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Coverage @ 1%",
+     "quote": "Coverage @ 1%"
+    },
+    {
+     "value": "Coverage @ 5%",
+     "quote": "Coverage @ 5%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference overhead",
+     "quote": "the same inference overhead"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage @ 5%",
+     "quote": "Coverage @ 5%"
+    },
+    {
+     "value": "coverage @ 1%",
+     "quote": "Coverage @ 1%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model answers are displayed in bold"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "True (0.710) → abstain"
+    },
+    {
+     "value": "correct",
+     "quote": "True (0.997) → correct"
+    },
+    {
+     "value": "wrong",
+     "quote": "yes (0.997) → wrong"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

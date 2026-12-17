@@ -1,0 +1,163 @@
+{
+ "id": "Q4-04578",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35942,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "neuro-symbolic verification framework"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported or defeated",
+     "quote": "determining whether a claim is supported or defeated"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM to build respective logic program components"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Prolog",
+     "quote": "Prolog-style rule base"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "SLD-resolution",
+     "quote": "the inference regime (e.g., SLD-resolution, stable-model semantics, or argument construction)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "defeated",
+     "quote": "probability of defeat"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "logic programming (LP), probabilistic logic programming (PLP), argumentation, and abductive explanation"
+    }
+   ],
+   "solver": [
+    {
+     "value": "logic programming",
+     "quote": "logic programming (LP)"
+    },
+    {
+     "value": "probabilistic logic programming",
+     "quote": "probabilistic logic programming (PLP)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, weakened, or defeated",
+     "quote": "can be supported, weakened, or defeated"
+    },
+    {
+     "value": "confirmed",
+     "quote": "the LLM answer is confirmed"
+    },
+    {
+     "value": "unconfirmed",
+     "quote": "it is marked unconfirmed"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "The textual ontology is converted into labeled facts and labeled rules"
+    }
+   ],
+   "solver": [
+    {
+     "value": "argumentation",
+     "quote": "LP, PLP, Argumentation, Abduction, and their ensemble"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "confirmed/unconfirmed",
+     "quote": "If the diagnosis claim is not defeated under LLP reasoning profiles, the LLM answer is confirmed. If the claim is contradicted, defeated, or insufficiently supported, it is marked unconfirmed."
+    },
+    {
+     "value": "supported/defeated",
+     "quote": "Final support/defeat status for the diagnosis claim."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "textual ontology",
+     "quote": "A textual ontology containing domain knowledge"
+    }
+   ],
+   "solver": [
+    {
+     "value": "logic programming",
+     "quote": "logic programming implementation of ValidLLP4LLM"
+    }
+   ],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "Q9-00243",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 44360,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstaining from responding"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining from responding"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstaining from baseless predictions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "reducing inaccurate predictions through abstention"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "train a context selection module"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "insufficient context",
+     "quote": "labels – sufficient or insufficient context"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "other",
+     "quote": "retrieve the source clip of the corresponding sample"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "prevent models from making baseless predictions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieve the source clip"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "insufficient context",
+     "quote": "denoting whether the sample lacks sufficient context or not"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "decides whether to abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2 NVIDIA-RTX 24 GB GPUs",
+     "quote": "with 2 NVIDIA-RTX 24 GB GPUs"
+    },
+    {
+     "value": "2 NVIDIA A100 GPUS",
+     "quote": "with 2 NVIDIA A100 GPUS"
+    },
+    {
+     "value": "48 hours",
+     "quote": "takes ∼48 hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the detector operates without access to context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from speculative prediction"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "effective coverage",
+     "quote": "achieving significantly higher reliability and effective coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "R (↓)",
+     "quote": "minimize risk while maximizing coverage"
+    },
+    {
+     "value": "system risk",
+     "quote": "CARA’s R’s system risk is roughly on par"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "predicts the likelihood of correct predictions using a Multilayer Perceptron module"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The results show that CARA results in a significant improvement in performance across all three tasks."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "id": "Q3-08685",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 56354,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "grounded verification catches"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hard verdict",
+     "quote": "issues a hard verdict"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "low",
+     "quote": "heavy coverage and abstention cost"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "4%",
+     "quote": "cuts the error rate of committed formulas from 22% to 4%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3.2 times fewer retrievals",
+     "quote": "3.2 times fewer retrievals than blanket augmentation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "grounds each extractable claim against authoritative databases"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The check is deterministic and auditable rather than generative."
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "wrong",
+     "quote": "wrong or non-committal"
+    },
+    {
+     "value": "no-commit",
+     "quote": "wrong or non-committal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "56–59%",
+     "quote": "abstention rises to 56–59%"
+    },
+    {
+     "value": "22%",
+     "quote": "no-commit at the baseline 22%"
+    },
+    {
+     "value": "25%",
+     "quote": "reaches 25% against conversational oracle RAG’s 43%"
+    },
+    {
+     "value": "43%",
+     "quote": "conversational oracle RAG’s 43%"
+    },
+    {
+     "value": "73%",
+     "quote": "73% of the constrained variant’s no-commits"
+    },
+    {
+     "value": "65%",
+     "quote": "65% of the conversational variant’s"
+    },
+    {
+     "value": "1.0%",
+     "quote": "reaches ITT error 1.0%"
+    },
+    {
+     "value": "25%",
+     "quote": "against conversational RAG’s 25%"
+    },
+    {
+     "value": "33%",
+     "quote": "and gated Mode A’s 33%"
+    },
+    {
+     "value": "0.2%",
+     "quote": "0.2% versus 0.3% error"
+    },
+    {
+     "value": "0.3%",
+     "quote": "0.2% versus 0.3% error"
+    },
+    {
+     "value": "22%",
+     "quote": "against the 22% baseline"
+    },
+    {
+     "value": "56–59%",
+     "quote": "abstention rises to 56–59%"
+    },
+    {
+     "value": "58%",
+     "quote": "from 0% on well-known compounds to 58% on recent ones"
+    },
+    {
+     "value": "0%",
+     "quote": "from 0% on well-known compounds to 58% on recent ones"
+    },
+    {
+     "value": "22%",
+     "quote": "from 22% to 4%"
+    },
+    {
+     "value": "4%",
+     "quote": "from 22% to 4%"
+    },
+    {
+     "value": "20%",
+     "quote": "from 22% to 4%"
+    },
+    {
+     "value": "2%",
+     "quote": "20% → 2%"
+    },
+    {
+     "value": "46%",
+     "quote": "46% → 1%"
+    },
+    {
+     "value": "1%",
+     "quote": "46% → 1%"
+    },
+    {
+     "value": "59%",
+     "quote": "59% baseline error-given-commitment"
+    },
+    {
+     "value": "50%",
+     "quote": "carries a high baseline molecular error (50%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "4%",
+     "quote": "drives error-given-commitment from 22% to 4%"
+    },
+    {
+     "value": "22%",
+     "quote": "drives error-given-commitment from 22% to 4%"
+    },
+    {
+     "value": "1%",
+     "quote": "reaches ITT error 1.0%"
+    },
+    {
+     "value": "25%",
+     "quote": "against conversational RAG’s 25%"
+    },
+    {
+     "value": "33%",
+     "quote": "and gated Mode A’s 33%"
+    },
+    {
+     "value": "1%",
+     "quote": "46% → 1%"
+    },
+    {
+     "value": "46%",
+     "quote": "46% → 1%"
+    },
+    {
+     "value": "2%",
+     "quote": "20% → 2%"
+    },
+    {
+     "value": "20%",
+     "quote": "20% → 2%"
+    },
+    {
+     "value": "8%",
+     "quote": "10% → 8%"
+    },
+    {
+     "value": "10%",
+     "quote": "10% → 8%"
+    },
+    {
+     "value": "0%",
+     "quote": "1% → 0%"
+    },
+    {
+     "value": "1%",
+     "quote": "1% → 0%"
+    },
+    {
+     "value": "2%",
+     "quote": "20% → 2%"
+    },
+    {
+     "value": "4%",
+     "quote": "drives error-given-commitment from 22% to 4%"
+    },
+    {
+     "value": "8%",
+     "quote": "10% → 8%"
+    },
+    {
+     "value": "1%",
+     "quote": "46% → 1%"
+    },
+    {
+     "value": "0%",
+     "quote": "1% → 0%"
+    },
+    {
+     "value": "2%",
+     "quote": "20% → 2%"
+    },
+    {
+     "value": "4%",
+     "quote": "drives error-given-commitment from 22% to 4%"
+    },
+    {
+     "value": "1%",
+     "quote": "46% → 1%"
+    },
+    {
+     "value": "22%",
+     "quote": "drives error-given-commitment from 22% to 4%"
+    },
+    {
+     "value": "58%",
+     "quote": "58% on recent ones"
+    },
+    {
+     "value": "50%",
+     "quote": "carries a high baseline molecular error (50%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3.2× fewer retrievals",
+     "quote": "3.2× fewer retrievals than blanket retrieval-augmented generation (RAG)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "check them against PubChem/Materials Project/CCCBDB"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the model readily accepts an injected reference fact"
+    },
+    {
+     "value": "refuted",
+     "quote": "a baseline-wrong claim stays wrong unless it is both detected-and-gated and repaired"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high",
+     "quote": "the model readily accepts an injected reference fact"
+    },
+    {
+     "value": "low",
+     "quote": "in-loop recall runs below offline recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive rate",
+     "quote": "the false-positive rate, φ"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "provided facts raise abstention rather than accuracy"
+    }
+   ],
+   "cost": [
+    {
+     "value": "8× the baseline generation calls",
+     "quote": "best-of-8 issues about 8× the baseline generation calls"
+    },
+    {
+     "value": "1.75×",
+     "quote": "against gated Mode A’s ∼1.75×"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The identity turns three descriptive findings into exact statements"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "55 correct answers"
+    },
+    {
+     "value": "wrong",
+     "quote": "initially graded wrong"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "58%",
+     "quote": "flag rate 58%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "92%",
+     "quote": "107 (92%) were correct experimental values"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "harm",
+     "quote": "marginally harmed formation energy"
+    },
+    {
+     "value": "harm",
+     "quote": "adds regeneration noise that breaks 8% of already-correct answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "Materials Project band-gap ground truth is PBE-DFT"
+    },
+    {
+     "value": "model_internal",
+     "quote": "language models do not reliably self-correct"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "predicts committed-claim correctness"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct final answer",
+     "quote": "correct final answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "abstention trade error"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error-given-commitment",
+     "quote": "error-given-commitment fell from"
+    },
+    {
+     "value": "false-positive",
+     "quote": "false-positive flag on"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "abstention",
+     "quote": "induce the abstention that"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cheap regime",
+     "quote": "Gating is the cheap regime"
+    },
+    {
+     "value": "expensive regime",
+     "quote": "best-of-8 rerank is the expensive regime"
+    },
+    {
+     "value": "generation-cost overhead",
+     "quote": "modest generation-cost overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "database identity lookups"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hard verdicts",
+     "quote": "issue hard verdicts"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "in-loop recall is substantially below offline recall",
+     "quote": "in-loop recall is substantially below offline recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive flag",
+     "quote": "was a false-positive flag"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cheaper",
+     "quote": "which is both cheaper"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "structured databases",
+     "quote": "against structured databases"
+    },
+    {
+     "value": "physical law",
+     "quote": "from frozen database records and physical law"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "no-commit/abstain",
+     "quote": "become no-commit/abstain, scored as abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "extraction rate is the ceiling on verifier recall",
+     "quote": "extraction rate is the ceiling on verifier recall"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "Materials Project, and CCCBDB"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API calls",
+     "quote": "All model generations were obtained through the OpenRouter API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "all database lookups (PubChem, Materials Project, CCCBDB, IAEA NDS)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

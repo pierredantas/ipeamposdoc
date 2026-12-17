@@ -1,0 +1,323 @@
+{
+ "id": "Q4-10609",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 93339,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "either attribute or abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs can cite from their input"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "attributable or not attributable",
+     "quote": "annotated attributability (attributable or not attributable)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We generated attributed responses using GPT 3.5-post-hoc"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "attributable or not attributable",
+     "quote": "annotated attributability (attributable or not attributable)"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "If a model abstains, its prediction is set to \"unanswerable\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "we do not evaluate attributability, as no evidence is required",
+     "quote": "On QA tasks, models can abstain from responding. In these cases, we do not evaluate attributability, as no evidence is required."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The large state of the art models GPT-3.57 and GPT-48"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the proportion of responses evaluated",
+     "quote": "the coverage (the proportion of responses evaluated)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "distinguish “supported” and “not supported”"
+    },
+    {
+     "value": "not supported",
+     "quote": "distinguish “supported” and “not supported”"
+    },
+    {
+     "value": "partially supported",
+     "quote": "recognize evidence for “partially supported” claims"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "annotated as “unanswerable”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "in selective prediction"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low correlation",
+     "quote": "the LLM’s failure to extract sufficient evidence is the main reason for low correlation between evidence and response quality"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increased computational cost",
+     "quote": "trade-off between increased computational cost and additional insights"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "citation is a promising approach to attribution for large or fine-tuned models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "entailment, contradiction or not mentioned",
+     "quote": "“entailment”, “contradiction” or “not mentioned”"
+    },
+    {
+     "value": "significantly increased, significantly decreased, or no significant difference",
+     "quote": "\"significantly increased\", \"significantly decreased\", or \"no significant difference\""
+    },
+    {
+     "value": "extractive, abstractive, Yes, No or unanswerable",
+     "quote": "extractive, abstractive, “Yes”, “No” or “unanswerable”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "If the response was \"supported\""
+    },
+    {
+     "value": "partially supported",
+     "quote": "If the response was \"partially supported\""
+    },
+    {
+     "value": "not supported",
+     "quote": "\"Not supported\" responses"
+    },
+    {
+     "value": "entailment",
+     "quote": "If the response was \"entailment\""
+    },
+    {
+     "value": "contradiction",
+     "quote": "when the response was \"contradiction\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The generated summary sentences were used as claims."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "set to “unanswerable”"
+    },
+    {
+     "value": "no significant difference",
+     "quote": "no significant difference"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$400",
+     "quote": "spent around $400"
+    },
+    {
+     "value": "300 GPU hours",
+     "quote": "300 GPU hours"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": false,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Retrievers were combined with"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

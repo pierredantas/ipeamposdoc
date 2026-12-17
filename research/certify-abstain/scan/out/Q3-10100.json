@@ -1,0 +1,225 @@
+{
+ "id": "Q3-10100",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 44296,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "pre-generation attention probing"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer",
+     "quote": "which unanswerable questions the model will answer anyway"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "Qwen2-Audio fabricates an answer to 92.5% of unanswerable questions"
+    },
+    {
+     "value": "false positives",
+     "quote": "the cascade's advantage vanishes: 67.7% hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the information needed to abstain is demonstrably in the signal"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "A probe over frozen prompt representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer, abstain or hedge",
+     "quote": "labels each response answer, abstain or hedge"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "report the hallucination rate"
+    },
+    {
+     "value": "over-refusal rate",
+     "quote": "the over-refusal rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one forward pass",
+     "quote": "detection costs one forward pass"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "probe representations taken before any token is generated"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "knowing when not to answer"
+    },
+    {
+     "value": "answer",
+     "quote": "the model returns the same verdict"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "92.1% hallucination",
+     "quote": "92.1% hallucination against 92.9%"
+    },
+    {
+     "value": "65.9%",
+     "quote": "take it from 11.1% to 65.9%"
+    },
+    {
+     "value": "87.3%",
+     "quote": "from 64.3% to 87.3%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "92.1% hallucination",
+     "quote": "92.1% hallucination against 92.9%"
+    },
+    {
+     "value": "92%",
+     "quote": "for 92% of unanswerable items"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "undoing the latency advantage"
+    },
+    {
+     "value": "k generations",
+     "quote": "at a cost of k generations"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the internal state distinguishes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "INCORRECT",
+     "quote": "INCORRECT (different, wrong, or contradicting)"
+    },
+    {
+     "value": "ABSTAINED",
+     "quote": "ABSTAINED (if the system declines to answer or says there is no information)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "Correct abstention on unanswerable items"
+    },
+    {
+     "value": "answer",
+     "quote": "neither answer nor abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95.0%",
+     "quote": "95% Wilson intervals"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "Hallucination is over the unanswerable items"
+    },
+    {
+     "value": "hallucination",
+     "quote": "Hallucination over the 126 unanswerable items"
+    },
+    {
+     "value": "over-refusal",
+     "quote": "accuracy and over-refusal over the answerable ones"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "Q3-08690",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36011,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "calibrated abstention, so the system declines"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system declines rather than guesses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "calibrated abstention",
+     "quote": "calibrated abstention, so the system declines rather than guesses"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounded generation over retrieved, approved content"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically validating improved agents"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "routes the request to abstention"
+    },
+    {
+     "value": "decline",
+     "quote": "decline, re-retrieve, or escalate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "Abstention is unglamorous"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "escape rate",
+     "quote": "The escape rate is the product"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "frustrating",
+     "quote": "occasionally frustrating to a user"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "answers drawn from approved content"
+    },
+    {
+     "value": "model_internal",
+     "quote": "rather than parametric recall"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "Grounding does not by itself guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "routed to abstention and human review"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "low-confidence pages (below an 85% threshold) to a stronger vision model",
+     "quote": "escalates low-confidence pages (below an 85% threshold) to a stronger vision model"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate climbing above its service-level objective",
+     "quote": "hallucination rate climbing above its service-level objective"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost impact is acceptable",
+     "quote": "its cost impact is acceptable"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "checking the value against the document it supposedly came from"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "improvement over the baseline is statistically significant"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "routes each low-grounding document to abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "declining the least-grounded half of responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.28",
+     "quote": "scores a hallucination rate of 0.28"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "acceptable cost increase",
+     "quote": "a statistically significant improvement at an acceptable cost increase"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain rather than guess"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "declining or escalating when evidence is thin trades coverage for safety",
+     "quote": "trades coverage for safety"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "residual escape rate",
+     "quote": "a residual escape rate remains"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "abstention has a cost",
+     "quote": "Abstention has a cost"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The empirical evaluation"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "Q3-05711",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32584,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "rewards the model for refusing to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusing to answer",
+     "quote": "refusing to answer unanswerable questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "high computational cost",
+     "quote": "its high computational cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s internal knowledge"
+    },
+    {
+     "value": "web_search",
+     "quote": "retrieved content from TriviaQA"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieving 2,000 high-quality data samples from Fineweb"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "verified as supported by the reference material"
+    },
+    {
+     "value": "refusal",
+     "quote": "constitutes a refusal to answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the accompanying reference documents (i.e., search results from the TriviaQA dataset)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "ability to recognize and refuse unanswerable questions"
+    },
+    {
+     "value": "correct",
+     "quote": "all claims within a single response are factually correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "percentage of instances where the model provides a factually incorrect response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "30%",
+     "quote": "refuse approximately 30% of questions"
+    },
+    {
+     "value": "20%",
+     "quote": "20% for MiMo"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "percentage of instances where the model provides a factually incorrect response"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduction in the average number of claims",
+     "quote": "reduction in the average number of claims, indicating that the models learn to be more concise to remain factual"
+    }
+   ],
+   "cost": [
+    {
+     "value": "computationally expensive",
+     "quote": "full CoT supervision is computationally expensive"
+    },
+    {
+     "value": "substantial computational costs",
+     "quote": "incurs substantial computational costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "to test for extrinsic (knowledge-based) hallucinations"
+    },
+    {
+     "value": "web_search",
+     "quote": "with search grounding"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "adopt a refusal policy"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "identifying a question as unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "the model rapidly learns to adopt a refusal policy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "the model’s hallucination rate drops precipitously"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduction in the average number of claims",
+     "quote": "consistently accompanied by a reduction in the average number of claims"
+    },
+    {
+     "value": "uninformative answers",
+     "quote": "minimizing errors by providing overly brief or uninformative answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the acquisition of new knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refusing to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "binary",
+     "quote": "treats unanswerable queries in a binary fashion"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reducing information density",
+     "quote": "reducing their information density"
+    }
+   ],
+   "cost": [
+    {
+     "value": "high computational cost",
+     "quote": "its high computational cost"
+    },
+    {
+     "value": "32 Nvidia A100 GPUs",
+     "quote": "cluster of 32 Nvidia A100 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "with and without provided reference contexts"
+    },
+    {
+     "value": "other",
+     "quote": "sources like TriviaQA and FineWeb"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

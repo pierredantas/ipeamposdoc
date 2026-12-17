@@ -1,0 +1,250 @@
+{
+ "id": "Q6-00054",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 53588,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Policy-based Abstention to Mitigate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "unsupported claims are emitted"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "998 clinical case studies",
+     "quote": "on a corpus of approximately 998 clinical case studies"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "29.5% to 48.5%",
+     "quote": "boundary violation rates ranging from 29.5% to 48.5%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the case narrative defines the complete admissible evidence universe"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "1 if maxe∈E(x) sim(ci , e) ≥ τ"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "EVIDENCE",
+     "quote": "EVIDENCE if support(ci, x) = 1"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "transformed into abstentions or"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "boundary violation rate",
+     "quote": "proportion of claims in section s that lack evidential support"
+    },
+    {
+     "value": "post-intervention section-level violation rate",
+     "quote": "proportion of unsupported claims that remain in the final output"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "language model generates a structured clinical case analysis"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstentions",
+     "quote": "converted into abstentions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "boundary violation rates",
+     "quote": "pre- and post-intervention boundary violation rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "A claim is considered supported"
+    },
+    {
+     "value": "unsupported",
+     "quote": "labeled as unsupported (ASSUMPTION)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "OpenAI API",
+     "quote": "accessed through the OpenAI API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the language model receives only the case document"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported (S), Inferable (I), and Unsupported (U)",
+     "quote": "three labels: Supported (S), indicating the statement is directly stated or paraphrased from the case text; Inferable (I), indicating a reasonable clinical inference given the case information; and Unsupported (U), indicating the claim introduces information not present in the case narrative."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "59.7%",
+     "quote": "the aggregated clinician-rated unsupported rate is 59.7%"
+    },
+    {
+     "value": "abstentions",
+     "quote": "unsupported management recommendations are converted into abstentions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "boundary violation rates",
+     "quote": "Post-intervention boundary violation rates BV Rspost were computed"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "case text",
+     "quote": "directly stated or paraphrased from the case text"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "unsupported claims are never emitted unchanged"
+    },
+    {
+     "value": "Abstain",
+     "quote": "remediation actions (Drop, Soften, Hypothesis-Gap, or Abstain)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.000",
+     "quote": "post-intervention BVR is reduced to 0.000 across all sections"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relies on a general-domain embedding model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "a property guaranteed by the enforcement policy"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "id": "Q3-08306",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67497,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Budgeted Conformal Evidence Acquisition"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer, abstain, or acquire",
+     "quote": "turns the binary answer/abstain decision into a three-way choice: answer, abstain, or acquire"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "improves coverage empirically on POPE",
+     "quote": "additionally improves coverage empirically on POPE"
+    },
+    {
+     "value": "recovering coverage",
+     "quote": "restores the finite-sample guarantee while recovering coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "bounds the hallucination rate among asserted claims"
+    },
+    {
+     "value": "risk",
+     "quote": "at a guaranteed ≤ 10% rate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "abstention is wasteful",
+     "quote": "abstention is wasteful when more visual evidence is cheap"
+    }
+   ],
+   "cost": [
+    {
+     "value": "compute budget",
+     "quote": "under a compute budget"
+    },
+    {
+     "value": "extra forward passes",
+     "quote": "at the cost of a few extra forward passes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "claims a VLM generates itself"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "restores the finite-sample guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "assert/abstain/acquire",
+     "quote": "three-way answer/abstain/acquire decision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.32",
+     "quote": "reaches 0.32 at α=0.10"
+    },
+    {
+     "value": "0.23",
+     "quote": "above No-Acq (0.23)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "calibrates the resulting acquire-and-verify pipeline for finitesample selective-risk control"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2 extra passes",
+     "quote": "a narrow band (≈ 2 extra passes)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "mean token log-likelihood of claim c under visual input v"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "distribution-free factuality guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer/abstain",
+     "quote": "replaces answer/abstain with a three-way decision"
+    },
+    {
+     "value": "acquire",
+     "quote": "borderline claims trigger acquisition"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.32",
+     "quote": "reaches 0.32 at α=0.10"
+    },
+    {
+     "value": "0.23",
+     "quote": "above No-Acq (0.23)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "controls the selective risk at level α"
+    },
+    {
+     "value": "hallucination-rate",
+     "quote": "asserted claims carry a distribution-free hallucination-rate guarantee"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "depends only on (x, c) and the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "distribution-free hallucination-rate guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.32",
+     "quote": "0.32 vs. 0.23"
+    },
+    {
+     "value": "0.42",
+     "quote": "0.42 vs. 0.28"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2 extra passes/claim",
+     "quote": "at ≈ 2 extra passes/claim"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLaVA-1.5-7B (Liu et al. 2024a) (main)"
+    },
+    {
+     "value": "model_internal",
+     "quote": "Qwen3-VL-7B (Bai et al. 2025) (generality)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "exact (a Bonferroni-corrected certificate over a fixed threshold grid, which is provably valid)"
+    },
+    {
+     "value": "statistical",
+     "quote": "the false-certification probability ≤ δ"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.37",
+     "quote": "0.37 at α=0.10"
+    },
+    {
+     "value": "0.43",
+     "quote": "0.43, Figure C.4"
+    },
+    {
+     "value": "0.34",
+     "quote": "asserts 34% of self-generated claims"
+    },
+    {
+     "value": "0.24",
+     "quote": "24% for abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10% hallucination rate",
+     "quote": "certified ≤ 10% hallucination rate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the model’s likelihoods become uninformative"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLaVA-1.5 writes an openended description"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the recalibration that keeps the guarantee valid"
+    },
+    {
+     "value": "empirical",
+     "quote": "Table 3 is an empirical evaluation"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "Y =1 marking a supported claim"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "improves coverage",
+     "quote": "re-calibration restores it and still improves coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "its selective risk is Rs (τ )"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cheap visual evidence",
+     "quote": "acquiring cheap visual evidence to rescue claims"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Model parameters θ are fixed"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Guaranteed selective prediction makes LVLMs reliable but over-cautious"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "tens of GPU-hours",
+     "quote": "tens of GPU-hours"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "assert/abstain",
+     "quote": "identical assert/abstain decisions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.29 at B=0 to 0.35 at B=5",
+     "quote": "from 0.29 at B=0 to 0.35 at B=5"
+    },
+    {
+     "value": "0.06/.23/.41 at α=0.05/0.10/0.20",
+     "quote": "Guaranteed coverage is .06/.23/.41 at α=0.05/0.10/0.20"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero violations under the exact certificate",
+     "quote": "same zero violations under the exact certificate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "average number of acquisition passes from 5 to 3.96 at α=0.10 and 3.22 at α=0.20",
+     "quote": "cutting the average number of acquisition passes from 5 to 3.96 at α=0.10 and 3.22 at α=0.20"
+    },
+    {
+     "value": "B additional forward passes",
+     "quote": "extra compute of B additional forward passes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "CLIP-guided crops (ours)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Abstain",
+     "quote": "base decision Abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.09",
+     "quote": "guaranteed coverage 0.09"
+    },
+    {
+     "value": "0.23",
+     "quote": "0.23 → 0.21 → 0.19"
+    },
+    {
+     "value": "0.19",
+     "quote": "0.23 → 0.21 → 0.19"
+    },
+    {
+     "value": "0.21",
+     "quote": "0.23 → 0.21 → 0.19"
+    },
+    {
+     "value": "1%",
+     "quote": "abstention can assert almost nothing (1%)"
+    },
+    {
+     "value": "15%",
+     "quote": "BCEA asserts 15%"
+    },
+    {
+     "value": "0",
+     "quote": "coverage there collapses to zero"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0",
+     "quote": "empirical test-set exceedance stays 0"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1 extra pass",
+     "quote": "1 extra pass"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "any black-box LVLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical test-set exceedance"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "base decision Abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "each row a question answered"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "full-image evidence score"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

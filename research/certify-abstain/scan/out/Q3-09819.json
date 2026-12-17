@@ -1,0 +1,198 @@
+{
+ "id": "Q3-09819",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29703,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "conformal factuality can be applied"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "retained",
+     "quote": "which claims should be retained"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "non-empty response coverage",
+     "quote": "reductions in claim retention and non-empty response coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "reductions in claim retention and non-empty response coverage"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved from a document collection"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "conformal factuality can be applied"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "A(c) = 1 means supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer availability",
+     "quote": "evaluation of factual support alongside answer availability"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "retrieval-operation budget is B = 3",
+     "quote": "The retrieval-operation budget is B = 3"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Let x ∈ X be a question and K a document corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "split-conformal order-statistic threshold"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "{S, I, U, N }",
+     "quote": "belongs to {S, I, U, N }"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "non-empty response coverage",
+     "quote": "non-empty response coverage"
+    },
+    {
+     "value": "17.23% to 60.17%",
+     "quote": "ranges from 17.23% (GPT-6 Luna, NQ) to 60.17% (Llama 3.1 8B, TriviaQA)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "conditional full-support rate",
+     "quote": "conditional full-support rate rises from 64.83% to 91.47%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "cost of claim filtering",
+     "quote": "reveals variation in the cost of claim filtering"
+    }
+   ],
+   "cost": [
+    {
+     "value": "retrieval-operation budget is B = 3",
+     "quote": "retrieval-operation budget is B = 3"
+    },
+    {
+     "value": "policy-decision budget is also three",
+     "quote": "policy-decision budget is also three"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-corpus",
+     "quote": "uses local sentence-transformer embeddings (all-MiniLM-L6-v2), a FAISS index, top-k = 10 documents per retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "higher observed full support"
+    },
+    {
+     "value": "supported",
+     "quote": "higher observed conditional full-support rates"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower claim retention",
+     "quote": "lower claim retention and non-empty answer coverage"
+    },
+    {
+     "value": "lower non-empty answer coverage",
+     "quote": "lower claim retention and non-empty answer coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "assembled its evidence through retrieval decisions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "conformal target sweep"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

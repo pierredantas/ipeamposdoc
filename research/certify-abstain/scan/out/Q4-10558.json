@@ -1,0 +1,193 @@
+{
+ "id": "Q4-10558",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 38339,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "ability to filter out dubious predictions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "output the prediction",
+     "quote": "whether to output the individual predictions"
+    },
+    {
+     "value": "don't know",
+     "quote": "don't know if g(x) = 0"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "number of predictions it can make",
+     "quote": "number of predictions it can make"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk of error",
+     "quote": "maintaining a risk of error"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "more informative evaluation framework",
+     "quote": "more informative evaluation framework"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using only language model predictions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "selection with guaranteed risk"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Npred / N",
+     "quote": "the coverage Npred /N of the predictions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "the risk (Npred − Ncorr )/Npred"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "use only the prediction of the language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "selection with guaranteed risk (SGR) setting"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "answer coverage",
+     "quote": "Answer coverage quantifies biases"
+    },
+    {
+     "value": "prediction coverage",
+     "quote": "prediction coverage quantifies biases"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the models have seen the correct answers for the queries during training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "prediction coverage",
+     "quote": "Prediction Cov. 0.547"
+    },
+    {
+     "value": "prediction coverage",
+     "quote": "Prediction Cov. 0.562"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational cost",
+     "quote": "To save computational cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "introduced a selective prediction setting"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1–1.5 s per instance",
+     "quote": "Inference time was 1–1.5 s per instance"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "can be calculated using only the model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

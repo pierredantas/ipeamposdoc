@@ -1,0 +1,143 @@
+{
+ "id": "Q7-01724",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 26060,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "abstention-aware LLM extraction"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "the 32B model abstains on roughly a quarter"
+    },
+    {
+     "value": "supported",
+     "quote": "76.25% are text-supported relations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "41.5%",
+     "quote": "on 41.5% of madhhab items"
+    },
+    {
+     "value": "25%",
+     "quote": "abstains on roughly a quarter of death years"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "3.75%",
+     "quote": "3.75% of judgments corrected"
+    },
+    {
+     "value": "1.25%",
+     "quote": "only 1.25% are hallucinated"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "extracted from the online edition of the TDV Islam Ansiklopedisi (DIA)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "97.8%",
+     "quote": "97.8% on T2"
+    },
+    {
+     "value": "41.5%",
+     "quote": "41.5% of madhhab items"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.7 s",
+     "quote": "2.7 s/6.4 s/26.4 s"
+    },
+    {
+     "value": "6.4 s",
+     "quote": "2.7 s/6.4 s/26.4 s"
+    },
+    {
+     "value": "26.4 s",
+     "quote": "2.7 s/6.4 s/26.4 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "a model recalls a well-known scholar from pretraining"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The guarantee is one-sided"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "not supported by text",
+     "quote": "not supported by text"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.15–0.23",
+     "quote": "Strict precision looks low (0.15–0.23)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "pretraining recall rather than reading"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "no formal certificate or risk guarantee is implemented here"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

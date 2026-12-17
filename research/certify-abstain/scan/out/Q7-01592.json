@@ -1,0 +1,187 @@
+{
+ "id": "Q7-01592",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 48549,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "tunable precision–abstention trade-off"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reliable verdicts",
+     "quote": "produce reliable verdicts"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "tunable precision–abstention trade-off",
+     "quote": "tunable precision–abstention trade-off"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented generation",
+     "quote": "in retrieval-augmented generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "halluc, faithful",
+     "quote": "returns a structured JSON verdict vᵢ ∈ {halluc, faithful}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "threshold quorum",
+     "quote": "The threshold quorum flags a chain iff"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "supported by the retrieved documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "The Condorcet Jury Theorem"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "halluc",
+     "quote": "returns a structured JSON verdict vᵢ ∈ {halluc, faithful}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention region",
+     "quote": "defines an abstention region: the system abstains"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the ten HotpotQA distractor paragraphs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention strategy",
+     "quote": "Combined with our abstention strategy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.98 precision",
+     "quote": "reaching 0.98 precision in the strong regime"
+    },
+    {
+     "value": "0.91 precision",
+     "quote": "0.91 precision in the weak regime"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increases inference cost linearly",
+     "quote": "A quorum increases inference cost linearly"
+    },
+    {
+     "value": "3x for three agents",
+     "quote": "3× for three agents"
+    },
+    {
+     "value": "5x for five agents",
+     "quote": "5× for five agents"
+    },
+    {
+     "value": "latency increases from 1.1s to 2.0s",
+     "quote": "Latency increases from 1.1s for a single judge to 2.0s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "agents share similar contexts and training distributions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

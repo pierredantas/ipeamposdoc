@@ -1,0 +1,568 @@
+{
+ "id": "Q3-10078",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 110046,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "yield abstention rather than"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "If the translation is faithful it is accepted"
+    },
+    {
+     "value": "rejected",
+     "quote": "otherwise, it is rejected"
+    },
+    {
+     "value": "abstain",
+     "quote": "yield abstention rather than false rejection"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective accuracy",
+     "quote": "attains near perfect selective accuracy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "100% selective accuracy",
+     "quote": "attains 100% selective accuracy on all answered problems"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM-generated FOL translations"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "applying an SMT solver"
+    },
+    {
+     "value": "Z3",
+     "quote": "apply the Z3 SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provide a certification of correctness"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "near perfect accuracy",
+     "quote": "achieves near perfect accuracy"
+    },
+    {
+     "value": "100% selective accuracy",
+     "quote": "attains 100% selective accuracy"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "100% selective accuracy",
+     "quote": "attains 100% selective accuracy"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "certifying them against deterministic English parses"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "employ SMT solvers"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "ensuring a precise logical equivalence"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Certified, NotDerivable, Abstain, InvalidCandidate",
+     "quote": "Our firewall returns one of four verdicts: V(N, ϕcand ) ∈ {Certified, NotDerivable, Abstain, InvalidCandidate}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention status parse search incomplete or scope search incomplete",
+     "quote": "Resource bounds on the number of parses or readings produce the abstention status parse search incomplete or scope search incomplete."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "by independently deriving linguistically licensed interpretations of the source sentence using ERG/MRS"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The soundness of certification relies on the assumption that every interpretation derived by the linguistic analysis and semantic adapter is an admissible interpretation of the original sentence."
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Certified",
+     "quote": "FOL-Proof returns Certified"
+    },
+    {
+     "value": "NotDerivable",
+     "quote": "FOL-Proof returns NotDerivable"
+    },
+    {
+     "value": "Abstain",
+     "quote": "FOL-Proof returns Abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "partial",
+     "quote": "The adapter is partial"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3000 ms",
+     "quote": "each Z3 equivalence check to 3,000 ms"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "equivalence is decided by Z3 5.0.0"
+    },
+    {
+     "value": "SMT",
+     "quote": "using an SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "a derived FOL formula represents a supported licensed reading"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepts",
+     "quote": "correctly accepts 100% of candidates"
+    },
+    {
+     "value": "abstains",
+     "quote": "abstains on the rest"
+    },
+    {
+     "value": "rejects",
+     "quote": "conclusively rejected all 1,000 mutated ones"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "with no abstentions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "30 s",
+     "quote": "Scope enumeration is limited to 30 s"
+    },
+    {
+     "value": "3,000 ms",
+     "quote": "each Z3 equivalence check to 3,000 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "FOL-Proof operates at inference time strictly without reference formulas"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "each Z3 equivalence check to 3,000 ms"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "positive",
+     "quote": "outputs (23.1%) are positive"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25.5%",
+     "quote": "strict yield is 25.5%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10",
+     "quote": "all the disagreements with the gold certificate are false accepts (10 and 42 respectively)"
+    },
+    {
+     "value": "42",
+     "quote": "all 42 false accepts on PrOntoQA"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "limited",
+     "quote": "their effectiveness remains limited"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "derives conclusions through forward chaining over a supported logical fragment"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Horn-rule reasoning component",
+     "quote": "passed to a Horn-rule reasoning component"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "FOL-Proof: Verifying LLM Text-to-Logic Translations"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "certified",
+     "quote": "certifies a candidate only when"
+    },
+    {
+     "value": "abstaining",
+     "quote": "abstaining rather than rejecting"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "62.6%",
+     "quote": "A substantially higher certification rate (62.6%) was achieved"
+    },
+    {
+     "value": "22.8%",
+     "quote": "increased certification to 22.8%"
+    },
+    {
+     "value": "4.8%",
+     "quote": "Blind regeneration succeeded in only 4.8%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "near perfect selective accuracy",
+     "quote": "achieves near perfect selective accuracy"
+    },
+    {
+     "value": "100.0% accuracy",
+     "quote": "the resulting answers have 100.0% accuracy"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "compact diagnostic",
+     "quote": "supplying FOL-Proof’s compact diagnostic"
+    },
+    {
+     "value": "substantive feedback",
+     "quote": "The components and full no reading formulas prompts expose the same substantive feedback fields"
+    }
+   ],
+   "cost": [
+    {
+     "value": "tight resource bounds",
+     "quote": "making exhaustive search impractical under tight resource bounds"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "FOL",
+     "quote": "compiles supported readings deterministically into FOL"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "adaptation reports that reading as unsupported instead of supplying a formula"
+    },
+    {
+     "value": "NotDerivable",
+     "quote": "For NotDerivable outcomes, FOL-Proof can optionally compute"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The adapter does not construct formula text while traversing a resolved ScopedTree"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "structured, possibly partially-evaluated Z3 countermodels"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ACCEPT or REJECT",
+     "quote": "each returned an ACCEPT or REJECT decision"
+    },
+    {
+     "value": "NotDerivable",
+     "quote": "may deem a candidate NotDerivable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstentions",
+     "quote": "Missing or unparsable decisions were treated as abstentions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "tokens",
+     "quote": "Token limits vary by task"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The target remains closed, function-free, equality-free FOL"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "alpha equivalence or Z3"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "exact structural semantic-closure argument"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "SOURCE_COVERED=YES iff every substantive source clause is represented",
+     "quote": "SOURCE_COVERED=YES iff every substantive source clause is represented"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LongFaithCheck uses its English-to-FOL prompt for both candidate translation and round-trip retranslation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept recall",
+     "quote": "Rec. is accept recall"
+    },
+    {
+     "value": "mutation-rejection specificity",
+     "quote": "Spec. is mutation-rejection specificity"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false accepts",
+     "quote": "false accepts and false rejects here are disagreements with that reference"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "support",
+     "quote": "failing to derive a positive atom can support a negative answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "42 residual PrOntoQA cases in which FOL-Proof accepts a candidate that disagrees with the benchmark reference",
+     "quote": "42 residual PrOntoQA cases in which FOL-Proof accepts a candidate that disagrees with the benchmark reference"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the language models only translate; a deterministic reasoner answers"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

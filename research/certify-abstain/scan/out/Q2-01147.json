@@ -1,0 +1,320 @@
+{
+ "id": "Q2-01147",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 84980,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "contextualized “I don’t know” responses"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination reduction",
+     "quote": "achieve comparably low hallucination rates"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rates",
+     "quote": "lower hallucination rates than crowdsourced data"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost-effective",
+     "quote": "develop a cost-effective retrieval-augmented"
+    },
+    {
+     "value": "high financial and computational costs",
+     "quote": "high financial and computational costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented",
+     "quote": "propose a retrieval-augmented question-answering"
+    },
+    {
+     "value": "user manual",
+     "quote": "about a Samsung Smart TV user manual"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "provide empirical support for this"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "less than half are answerable",
+     "quote": "less than half are answerable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "passages from the manual"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Hallucination",
+     "quote": "The response contains information not present in the manual."
+    },
+    {
+     "value": "NonAnswer",
+     "quote": "The response does not answer the question."
+    },
+    {
+     "value": "Partial answer",
+     "quote": "The response does not fully answer the question, or omits important information."
+    },
+    {
+     "value": "IDK - Bad",
+     "quote": "The manual section has the information required to answer the question, but the response is mistakenly “I don’t know”."
+    },
+    {
+     "value": "Disfluent",
+     "quote": "The response contains grammatical or fluency problems."
+    },
+    {
+     "value": "Other",
+     "quote": "The response contains some other type of error."
+    },
+    {
+     "value": "IDK - Good",
+     "quote": "The manual section does not contain the information required to answer the question and the response is appropriately “I don’t know”."
+    },
+    {
+     "value": "Good",
+     "quote": "There are no errors."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "regular test set (50 items) and 50 items from the challenge test set",
+     "quote": "annotated each model-generated response for the regular test set (50 items) and 50 items from the challenge set"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "hallucination remains a persistent issue across all models"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "based on passages from the Samsung Smart TV manual"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "encourage the model to abstain from answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high proportion of good responses",
+     "quote": "achieved a significantly higher proportion of good responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-generating information",
+     "quote": "prone to over-generating information rather than admitting uncertainty"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "more consistently helpful",
+     "quote": "more consistently helpful in our experiments"
+    }
+   ],
+   "cost": [
+    {
+     "value": "low cost",
+     "quote": "best balance of low cost and high performance"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aligned with the retrieved passages and the LLM’s internal language patterns"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low",
+     "quote": "self-training is much less costly"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "models trained on self-generated data"
+    },
+    {
+     "value": "model_internal",
+     "quote": "GPT-generated synthetic data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT is used as a baseline model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "IDK – Bad",
+     "quote": "Evaluation: IDK – Bad"
+    },
+    {
+     "value": "IDK – Good",
+     "quote": "Evaluation: IDK – Good"
+    },
+    {
+     "value": "Partial answer",
+     "quote": "Evaluation: Partial answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the retrieved passage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  }
+ ]
+}

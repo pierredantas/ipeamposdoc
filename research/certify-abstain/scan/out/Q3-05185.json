@@ -1,0 +1,321 @@
+{
+ "id": "Q3-05185",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 90648,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "measures how accurately LLMs refuse"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rates",
+     "quote": "observed refusal rates"
+    },
+    {
+     "value": "refusal rates",
+     "quote": "refusal rates across two standard evaluation runs"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, incorrect, or refused",
+     "quote": "each model answer is classified as correct, incorrect, or refused"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derive directly from black-box LLM refusal decisions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "error rate is µ = i=1 Ŵi /|D|",
+     "quote": "the error rate is µ = i=1 Ŵi /|D|"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "refusal rate equals one"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "much lower computational overhead",
+     "quote": "RI requires much lower computational overhead than estimating P(Answering) through multiple sampling"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's refusal rate"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "correct answer rate or refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "recall information from training data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "practical and lightweight approach"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "knowledge-aware refusal ability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT, INCORRECT, or NOT_ATTEMPTED",
+     "quote": "classifies each predicted answer as CORRECT, INCORRECT, or NOT_ATTEMPTED"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "highest refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 NVIDIA A800 (80 GB) GPUs",
+     "quote": "eight NVIDIA A800 (80 GB) GPUs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT, INCORRECT, or NOT_ATTEMPTED",
+     "quote": "CORRECT (A), INCORRECT (B), or NOT_ATTEMPTED (C)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate and error rate",
+     "quote": "representing the refusal rate and error rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "representing the refusal rate and error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "facts they may not have learned during training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "representing the refusal rate"
+    },
+    {
+     "value": "error rate",
+     "quote": "and error rate respectively"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "varying refusal rates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "SNtrain d probe training + N generations + N inferences",
+     "quote": "SNtrain d probe training + N generations + N inferences"
+    },
+    {
+     "value": "Calibrator training on Ntrain samples + N generations + N inferences",
+     "quote": "Calibrator training on Ntrain samples + N generations + N inferences"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s internal hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "higher",
+     "quote": "substantially more expensive to compute"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

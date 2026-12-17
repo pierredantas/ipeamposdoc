@@ -1,0 +1,232 @@
+{
+ "id": "Q4-05650",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40649,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "accept/abstain the prompts"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept/abstain",
+     "quote": "accept/abstain the prompts"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "error rate among the accepted responses",
+     "quote": "error rate among the accepted responses remains bounded"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "quantifies uncertainty in pretrained LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "providing a finite-sample, distribution-free guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "making prompt-level answer/abstain decisions"
+    },
+    {
+     "value": "support",
+     "quote": "generating response-level prediction sets to support user decision-making"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the model abstains from returning the incorrect answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "While sampling and post-processing incur additional cost, this overhead is justified"
+    }
+   ],
+   "cost": [
+    {
+     "value": "additional cost",
+     "quote": "While sampling and post-processing incur additional cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "draw a set of n independent responses Y(x) = {y1, . . . , yn } from a language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "aligned with response correctness and with formal guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "conformal coverage",
+     "quote": "identifying responses satisfying conformal coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "we accept x ⇐⇒ û(x) ≤ τ̂"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "conformal coverage",
+     "quote": "Conformal coverage for prompt acceptance"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the returned response ỹ = yi∗ as the most representative member of dominant cluster k⋆"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "preserving conformal validity"
+    },
+    {
+     "value": "statistical",
+     "quote": "P(û(xnew ) ≤ τ̂ | E(xnew ) = 0) ≥ 1 − α"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "distinguish between factually correct response generations and hallucinations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high acceptance rates",
+     "quote": "maintaining high acceptance rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.31",
+     "quote": "ACSE reduces 0.48 FPR@95 observed by CAP to 0.31"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Mistral-7B-Instruct [Jiang et al., 2024] which combines Grouped-Query Attention (GQA) and Sliding Window Attention (SWA)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Conformal Guarantees and Selective Risk"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "ideal abstention region"
+    },
+    {
+     "value": "accept",
+     "quote": "ideal acceptance region"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "75.8%",
+     "quote": "reaching 75.8% at α = 0.10"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.178",
+     "quote": "maintains a selective risk of 0.178"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "enforce userspecified guarantees through conformal decision rules"
+    },
+    {
+     "value": "statistical",
+     "quote": "satisfies the theoretical prompt coverage guarantee"
+    }
+   ]
+  }
+ ]
+}

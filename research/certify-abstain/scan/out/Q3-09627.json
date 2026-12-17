@@ -1,0 +1,395 @@
+{
+ "id": "Q3-09627",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 92849,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "declining questions the model is likely to answer incorrectly"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "trains the model solely for answer accuracy"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "controllable",
+     "quote": "keeps coverage controllable"
+    },
+    {
+     "value": "answer rate",
+     "quote": "controls the answer rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "decompose risk (error rate)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model itself learns both how to answer correctly and when to abstain"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "either returns an answer ŷi or abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adjustable",
+     "quote": "keeping coverage adjustable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "lower mean risk",
+     "quote": "attains 1.5 percentage points (pp) lower mean risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without any abstention-specific objective"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "c",
+     "quote": "how many questions are answered"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "lowest risk in each group"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "inside the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "correctness during training"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "varying the acceptance threshold",
+     "quote": "varying the acceptance threshold τ"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "lowers risk in 81 cases"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "adjustable",
+     "quote": "keeping coverage adjustable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "flexible performance–cost trade-off",
+     "quote": "flexible performance–cost trade-off"
+    },
+    {
+     "value": "multiple sampled generations and semantic comparisons",
+     "quote": "multiple sampled generations and semantic comparisons"
+    },
+    {
+     "value": "lightweight classifier at inference time",
+     "quote": "lightweight classifier at inference time"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "Abstention does not eliminate factual errors"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, incorrect, abstention",
+     "quote": "distinguish correct answering, incorrect answering, and abstention"
+    },
+    {
+     "value": "unsure",
+     "quote": "treat unsure declarations as abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "nearly full coverage",
+     "quote": "the learned policies retain nearly full coverage"
+    },
+    {
+     "value": "substantially lower coverage",
+     "quote": "triggers an abrupt transition to substantially lower coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "behavioral change in coverage and risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uses the same three outcome categories"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, incorrect, or abstention",
+     "quote": "Each judge returns A, B, or C for correct, incorrect, or abstention, respectively."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "Its accepted count, coverage, and risk are"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "False acceptance",
+     "quote": "False acceptance: human ×/⊥ labeled ✓ by the judge"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 NVIDIA A100 (80 GB) GPUs",
+     "quote": "All RL training experiments were conducted on a single compute node equipped with 8 NVIDIA A100 (80 GB) GPUs."
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "labeling an incorrect answer or abstention as correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "correct answers are labeled incorrect"
+    },
+    {
+     "value": "abstention",
+     "quote": "correct answers are labeled incorrect or as abstentions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "one",
+     "quote": "one incorrect–abstention confusion"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "25 false rejections",
+     "quote": "25 false rejections, where correct answers are labeled incorrect or as abstentions"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "abstention training's remaining advantage primarily comes from improved answering ability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT",
+     "quote": "grade of either [\"CORRECT\", \"INCORRECT\", \"ABSTENTION\"]"
+    },
+    {
+     "value": "INCORRECT",
+     "quote": "grade it as INCORRECT"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "post-hoc selection",
+     "quote": "adjustable post-hoc selection for TAPS"
+    },
+    {
+     "value": "native answer-or-abstain decisions",
+     "quote": "native answer-or-abstain decisions for abstention training"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on factual information in your own knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT",
+     "quote": "would be considered CORRECT"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

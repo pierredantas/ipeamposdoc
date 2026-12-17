@@ -1,0 +1,289 @@
+{
+ "id": "Q3-09356",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49157,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "introduces risk inversion and explicit abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "adopt",
+     "quote": "judging whether to adopt or abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "reduces the hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "0.14 ms",
+     "quote": "adds only about 0.14 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "knowledge is stored in an external corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "zero-parameter memory decision controller"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "high-risk or conflicting memories spontaneously trigger abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "MDL reduces the hallucination rate under conflicting memories from 53.0% (RAG) to 23.3%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "40.1 µs",
+     "quote": "achieves a single-decision latency of 40.1 µs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The controller relies entirely on geometric operations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Active, Supp, Silent, Opt-Out",
+     "quote": "the four-level discrete action a ∈ {Active, Supp, Silent, Opt-Out}"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "1.7 pp",
+     "quote": "removing it costs 1.7 pp"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "too large raises latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the encoded risk vector va yields a bounded scalar gain"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "A complementary numerical validation is given in Fig. 5(b)"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "explicit refusal patterns are counted as safe abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the MDL abstention trigger rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "the hallucination rate of standard RAG"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "the inference latency and computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "corrective generation from parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "classified as safe abstentions"
+    },
+    {
+     "value": "adopt",
+     "quote": "safe answer means it could have been adopted"
+    },
+    {
+     "value": "reject",
+     "quote": "hallucinated answer means the memory should have been rejected"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "flips 9 of the 45 low-relevance records from adoption to abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "40.0%",
+     "quote": "raises the abstention rate from 20.0% (R+A) to 40.0% (M +R+A)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "40.1 µs",
+     "quote": "one full controller decision takes 40.1 µs on average"
+    },
+    {
+     "value": "0.14 ms",
+     "quote": "total added latency to about 0.14 ms per decision"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "unsupervised geometric classifier with zero trained parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "triggering the Opt-Out action"
+    },
+    {
+     "value": "refuse",
+     "quote": "refusing to respond"
+    },
+    {
+     "value": "abstain",
+     "quote": "MDL abstains and answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.0% hallucination rate on high-risk samples",
+     "quote": "0.0% hallucination rate on high-risk samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "8.0% hallucination rate",
+     "quote": "8.0% hallucination rate under the Active action"
+    },
+    {
+     "value": "8.0% residual hallucination",
+     "quote": "8.0% residual hallucination remains under the Active action"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "does not compromise ordinary question answering",
+     "quote": "does not compromise ordinary question answering"
+    }
+   ],
+   "cost": [
+    {
+     "value": "0.14 ms",
+     "quote": "per-decision added latency of about 0.14 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "between retrieval and generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Evaluations on mainstream models"
+    }
+   ]
+  }
+ ]
+}

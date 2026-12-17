@@ -1,0 +1,155 @@
+{
+ "id": "Q7-01698",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 25279,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "rejects unsupported answers"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "tutor abstains rather than fabricates"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the tutor to retrieve further, abstain, or escalate"
+    },
+    {
+     "value": "supported",
+     "quote": "delivers the answer with citations only if it is supported"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "predictable",
+     "quote": "keeps the per-interaction cost predictable"
+    },
+    {
+     "value": "bounded overhead",
+     "quote": "Retrieval and gating add a bounded overhead per interaction"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding in the course corpus is mandatory"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "the system must resist hallucination"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "claims entailed by cited passages"
+    },
+    {
+     "value": "abstain",
+     "quote": "the gate declines to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "rate at which the gate declines to answer queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "failure of generation, in which found passages are embellished"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "a sparse or poorly structured corpus will force frequent abstention, which is safe but less helpful"
+    }
+   ],
+   "cost": [
+    {
+     "value": "tokens, API calls, latency, runtime, GPU hours",
+     "quote": "the dominant cost is the single grounded generation"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "force frequent abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "force frequent abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "safe but less helpful"
+    }
+   ],
+   "cost": [
+    {
+     "value": "compute budget",
+     "quote": "carries a real compute budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounded in the course knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

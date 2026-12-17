@@ -1,0 +1,241 @@
+{
+ "id": "Q3-10008",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40623,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "redirect overcommitted representations toward abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "redirect overcommitted representations toward abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false commitment rate",
+     "quote": "reduction in false commitment rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "identifying a low-dimensional representation subspace"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "redirects representations associated with overcommitment toward abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "largely preserving legitimate answering",
+     "quote": "largely preserving legitimate answering and general instructionfollowing behaviour"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduces hallucinated outputs",
+     "quote": "UnCommit reduces hallucinated outputs"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "preserving desired behaviours",
+     "quote": "while preserving desired behaviours"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "constructs behavioural data from the model’s own responses"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "without claiming certified removal of any identifiable content"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "redirect overcommitted representations toward abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "overcommitment",
+     "quote": "identify modelspecific overcommitment examples"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "where the model must recognise when its parametric knowledge does not justify an answer"
+    },
+    {
+     "value": "other",
+     "quote": "reason from a provided context that may not support an answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "60%–90%",
+     "quote": "across 60%–90% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.058",
+     "quote": "average FAR is 0.058"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "largely preserves legitimate answering behaviour",
+     "quote": "largely preserves legitimate answering behaviour"
+    }
+   ],
+   "cost": [
+    {
+     "value": "single NVIDIA RTX PRO 6000 Blackwell GPU",
+     "quote": "run on a single NVIDIA RTX PRO 6000 Blackwell GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "intervene only in later transformer layers"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "replaces unsupported long-tail guesses with abstentions"
+    },
+    {
+     "value": "unsupported",
+     "quote": "finding unsupported claims in 18% of UnCommit responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "60%–90%",
+     "quote": "across 60%–90% coverage"
+    },
+    {
+     "value": "70%",
+     "quote": "At matched 70% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "18%",
+     "quote": "finding unsupported claims in 18% of UnCommit responses"
+    },
+    {
+     "value": "26",
+     "quote": "UnCommit produces 26 unsupported answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model may lack reliable parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "FCR",
+     "quote": "achieves the lowest FCR among the"
+    },
+    {
+     "value": "FAR",
+     "quote": "substantially increases FAR"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computationally efficient",
+     "quote": "keeps UnCommit computationally efficient"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "suppressing the model’s tendency to produce substantive yet unsupported answers"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "without certified unlearning guarantees"
+    }
+   ]
+  }
+ ]
+}

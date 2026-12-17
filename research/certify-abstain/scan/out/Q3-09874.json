@@ -1,0 +1,505 @@
+{
+ "id": "Q3-09874",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 132565,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "refuse or confabulate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, refusal, or wrong",
+     "quote": "asks for one of correct, refusal, or wrong"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "784 items",
+     "quote": "the Qwen3-1.7B judge on all 784 items"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "A hidden-state probe is evidence of model-internal information only to the extent it beats this baseline"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, refusal, or wrong",
+     "quote": "asks for one of correct, refusal, or wrong"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "784 items",
+     "quote": "on all 784 items"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web search",
+     "quote": "Gemini 3.1 Pro with web search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the refusal end is positive"
+    },
+    {
+     "value": "wrong",
+     "quote": "the wrong subset"
+    },
+    {
+     "value": "correct",
+     "quote": "the correct subset"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the late hidden state is the computation producing it"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "100% of refusals",
+     "quote": "It fires on 100% of refusals"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "49% of wrongs",
+     "quote": "and 49% of wrongs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The SAE is Qwen-Scope for Qwen3-1.7B-Base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "the empirical refusal-vs-wrong activation differential"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the same downstream judged-refusal rate"
+    },
+    {
+     "value": "confabulation",
+     "quote": "previously-refusing items committing to a confabulation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "97.5%",
+     "quote": "Llama refuses almost every post-cutoff failure (97.5%, 475/487)"
+    },
+    {
+     "value": "30%",
+     "quote": "the same downstream judged-refusal rate of roughly one in three"
+    },
+    {
+     "value": "87%",
+     "quote": "The wrong-to-refusal flip reaches 0% → 87%"
+    },
+    {
+     "value": "30%",
+     "quote": "the real direction converts 30%/40% of wrong items to judged refusals"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "20 pp shift",
+     "quote": "That −20 pp shift is real but small"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the refusal direction is causal in each model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The ranges are per-cell and unadjusted for multiple comparisons."
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusals are too few",
+     "quote": "refusals are too few"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single Apple M1 Pro",
+     "quote": "ran on a single Apple M1 Pro"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The hidden state encodes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT / REFUSAL / WRONG",
+     "quote": "defines a threeway decision rule (CORRECT / REFUSAL / WRONG)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Gemini 3.1 Pro with websearch verification"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "originally-correct items degrade mildly"
+    },
+    {
+     "value": "wrong",
+     "quote": "originally-wrong items flip to correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "30%",
+     "quote": "converts 30% into judged refusals"
+    },
+    {
+     "value": "one in three",
+     "quote": "downstream refusal rate of roughly one in three"
+    },
+    {
+     "value": "10 of 30 items",
+     "quote": "the union over all six nonzero α is 10 of 30 items"
+    },
+    {
+     "value": "97.5%",
+     "quote": "97.5% of post-cutoff failures"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "wrong",
+     "quote": "the wrong class’s"
+    },
+    {
+     "value": "confabulation",
+     "quote": "committing to a confabulation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "83% at α = −300, 75% at α = +300",
+     "quote": "83% at α = −300, 75% at α = +300"
+    },
+    {
+     "value": "80%",
+     "quote": "refusal rate drops from 100% to 80%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "three of fifteen previously-refusing items committing to a confabulation",
+     "quote": "three of fifteen previously-refusing items committing to a confabulation"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "general unit of the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "26.8%",
+     "quote": "refusals are 147/549 = 26.8% of the wrong+refusal subset"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "8.2%",
+     "quote": "at a false positive rate of 33/402 ≈ 8.2%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "what looks like model-internal correctness knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "62.9%",
+     "quote": "Llama PopQA 62.9%"
+    },
+    {
+     "value": "31.5%",
+     "quote": "Llama TriviaQA 31.5%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "too slow on M1-class hardware",
+     "quote": "too slow on M1-class hardware"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "last-prompt-token hidden-state capture"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "62.9%",
+     "quote": "Llama PopQA 62.9%"
+    },
+    {
+     "value": "31.5%",
+     "quote": "Llama TriviaQA 31.5%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the hidden state encodes the abstention decision"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "survives the bootstrap and the external benchmarks"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "Q3-08706",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35765,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Neuro-Symbolic framework that bridges"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "deterministic legal outcomes",
+     "quote": "deterministic legal outcomes"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "formal legal logic framework"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "Satisfiability Modulo Theories (SMT) solver"
+    },
+    {
+     "value": "Z3",
+     "quote": "Z3 Satisfiability Modulo Theories (SMT) solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fine range",
+     "quote": "return [F inal_M in, F inal_M ax]"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "SAT",
+     "quote": "If the SAT check passes"
+    },
+    {
+     "value": "Z3 SMT solver",
+     "quote": "the Z3 SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "guarantees mathematical correctness"
+    },
+    {
+     "value": "formal",
+     "quote": "guaranteed to be free of hallucination"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

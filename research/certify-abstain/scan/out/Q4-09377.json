@@ -1,0 +1,11 @@
+{
+ "id": "Q4-09377",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 88842,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Agentic Iterative Deliberation for Safety Reasoning"
+ },
+ "chunks": []
+}

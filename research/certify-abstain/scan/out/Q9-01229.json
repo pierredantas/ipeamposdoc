@@ -1,0 +1,188 @@
+{
+ "id": "Q9-01229",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36960,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "update only when evidence is verified, and remain conservative under ambiguity"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "reliability (coverage/ECE/interval width)",
+     "quote": "Experiments report reliability (coverage/ECE/interval width)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "modest compute",
+     "quote": "adapts a general-purpose video VLM to broadcast soccer under modest compute"
+    },
+    {
+     "value": "parameter-efficient",
+     "quote": "a parameter-efficient adaptation recipe"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "with split conformal prediction"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "joy, calm, sadness, angry",
+     "quote": "affect category [12, 23] { joy, calm, sadness, angry }"
+    },
+    {
+     "value": "1, 2, 3",
+     "quote": "ordinal intensity in {1, 2, 3}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "distribution-free coverage via conformal prediction",
+     "quote": "distribution-free coverage via conformal prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "modest compute",
+     "quote": "feasible under modest compute"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "a strong closed-source teacher (e.g., Claude 3.5 Sonnet)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "distribution-free coverage via conformal prediction"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "report coverage/ECE/interval width",
+     "quote": "we report coverage/ECE/interval width"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "modest compute",
+     "quote": "feasible under modest compute"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the trained model serves as a frozen grounded policy"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "use conformal prediction for ordinal intensity"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single RTX 3090 (24GB)",
+     "quote": "single RTX 3090 (24GB)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "split conformal calibration"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "90%",
+     "quote": "target coverage 90%"
+    },
+    {
+     "value": "0.90",
+     "quote": "target coverage 90%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "Hall.” denotes Hallucination rate (%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "bottleneck",
+     "quote": "verification cost is still a practical bottleneck"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "split conformal calibration"
+    },
+    {
+     "value": "empirical",
+     "quote": "reliability metrics are evaluated at target coverage 90%"
+    }
+   ]
+  }
+ ]
+}

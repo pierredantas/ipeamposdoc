@@ -1,0 +1,237 @@
+{
+ "id": "Q2-00476",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39420,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "improves selective abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "know and answer",
+     "quote": "know and answer"
+    },
+    {
+     "value": "know but abstain",
+     "quote": "know but abstain"
+    },
+    {
+     "value": "do not know but answer",
+     "quote": "do not know but answer"
+    },
+    {
+     "value": "do not know and abstain",
+     "quote": "do not know and abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "improves selective abstention",
+     "quote": "improves selective abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "suppress blind guessing",
+     "quote": "suppress blind guessing"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "without compromising utility",
+     "quote": "without compromising utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from hidden representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "WAKE UP",
+     "quote": "WAKE UP (High IS)"
+    },
+    {
+     "value": "SUPPRESS",
+     "quote": "SUPPRESS (Low IS)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "encourage answering solvable queries and abstaining from unsolvable ones",
+     "quote": "encourage answering solvable queries and abstaining from unsolvable ones"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "estimate solvability from internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "know and answer",
+     "quote": "know and answer"
+    },
+    {
+     "value": "know but abstain",
+     "quote": "know but abstain"
+    },
+    {
+     "value": "do not know but answer",
+     "quote": "do not know but answer"
+    },
+    {
+     "value": "do not know and abstain",
+     "quote": "do not know and abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct",
+     "quote": "Responses are classified into Correct, Incorrect, and Refusal."
+    },
+    {
+     "value": "Incorrect",
+     "quote": "Responses are classified into Correct, Incorrect, and Refusal."
+    },
+    {
+     "value": "Refusal",
+     "quote": "Responses are classified into Correct, Incorrect, and Refusal."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "Hallucination Rate (HR)",
+     "quote": "Hallucination Rate (HR): The reliability of generated content, defined as the proportion of incorrect answers among attempted responses (excluding refusals)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "when it lacks internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse unknowns",
+     "quote": "learning to actively refuse unknowns"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "74.2%",
+     "quote": "retaining 74.2% of candidate pairs"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.423",
+     "quote": "HR ↓ 0.423"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal knowledge state"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "known versus unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "improving selective refusal",
+     "quote": "improving selective refusal"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "preserving answer utility",
+     "quote": "preserving answer utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "last-token hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "KCAPO demonstrates promising results"
+    }
+   ]
+  }
+ ]
+}

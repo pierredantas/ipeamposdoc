@@ -1,0 +1,185 @@
+{
+ "id": "Q3-03772",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40271,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "prompting models to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "prompting models to abstain from uncertain predictions"
+    },
+    {
+     "value": "reject",
+     "quote": "identify and reject anomalies"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinate confident responses",
+     "quote": "hallucinate confident responses even when faced with unclear or anomalous inputs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reveal a model’s internal uncertainty"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we empirically studied VLMs behavior"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "return \"unknown\" as the label"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection rate",
+     "quote": "The bottom row shows the corresponding rejection rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinate labels",
+     "quote": "Older and smaller models (e.g. Llama and Qwen 2.5 3B) hallucinate labels"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "VLMs trained on extensive and diverse multimodal datasets"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "prompt the model to reject inputs"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "implicit uncertainty quantification capabilities embedded in VLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "classify or reject",
+     "quote": "our model only has a binary option: Classify the inputs or reject"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "subset of non-rejected samples",
+     "quote": "we measure accuracy on the subset of non-rejected samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-rejection",
+     "quote": "primarily due to low precision caused by over-rejection"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverages the inherent capabilities of VLMs through just prompting"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We empirically verified the hypothesis"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "responds with Unknown"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "not showing “over refusal”"
+    },
+    {
+     "value": "over-rejecting",
+     "quote": "tendency toward over-rejecting"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without using the information from the logits"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

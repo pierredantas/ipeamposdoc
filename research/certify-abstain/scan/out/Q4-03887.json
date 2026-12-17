@@ -1,0 +1,198 @@
+{
+ "id": "Q4-03887",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39611,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "Do RALMs know when they don’t know?"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse to answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "exhibit significant overrefusal behavior"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented generation (RAG)",
+     "quote": "leverages external knowledge sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "set the answer to a refusal expression"
+    },
+    {
+     "value": "correct answer",
+     "quote": "set the training targets to either a correct answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain altogether",
+     "quote": "or to abstain altogether"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "the over-refusal rate is A+B+C"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on the model’s internal knowledge"
+    },
+    {
+     "value": "web_search",
+     "quote": "with or without retrieved context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "single-step retrieval is sufficient"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't known",
+     "quote": "the answer is \"I don't known\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "Then we analyze refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "We identify this phenomenon as over-refusal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "depend on the internal state of LLMs"
+    },
+    {
+     "value": "web_search",
+     "quote": "positive context exists"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we empirically show that"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "classified as “unknown”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "over-refusal rate",
+     "quote": "exhibit a substantially higher over-refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal rate",
+     "quote": "exhibit a substantially higher over-refusal rate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-refusal",
+     "quote": "mitigated by In-context fine-tuning, but magnified by R-tuning"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "supported by internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

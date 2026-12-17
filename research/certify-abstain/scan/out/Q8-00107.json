@@ -1,0 +1,73 @@
+{
+ "id": "Q8-00107",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 13541,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "role-aware retrieval, promptinjection screening, output redaction, evidence checks, and safe abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe abstention",
+     "quote": "safe abstention logic"
+    },
+    {
+     "value": "unsupported answers",
+     "quote": "unsupported answers on out-of-scope prompts"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "16.7%",
+     "quote": "lowered unsupported answers on out-of-scope prompts from 100% to 16.7%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0%",
+     "quote": "reduced prompt-injection success from 100% to 0%"
+    },
+    {
+     "value": "0%",
+     "quote": "reduced leakage from 100% to 0%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstains when evidence is weak"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The retrieval layer used TF–IDF over source titles and passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

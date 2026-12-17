@@ -1,0 +1,164 @@
+{
+ "id": "Q3-03634",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29362,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "construct prediction sets with statistical guarantees"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "prediction sets",
+     "quote": "construct prediction sets"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "marginal coverage",
+     "quote": "rigorous control of marginal coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical error rate",
+     "quote": "ensure empirical error rates remain strictly below α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "directly applied to pretrained systems"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "providing rigorous statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "statistical guarantees of covering ground-truth answers",
+     "quote": "statistical guarantees of covering ground-truth answers"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operating solely under exchangeable data conditions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical guarantees of covering ground-truth answers"
+    },
+    {
+     "value": "formal",
+     "quote": "theoretically grounded assurances for the model’s output distribution"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "marginal coverage",
+     "quote": "implement the marginal coverage"
+    },
+    {
+     "value": "statistical guarantees",
+     "quote": "implement the marginal coverage and statistical guarantees"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical error rate",
+     "quote": "measuring empirical error rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "results are fed into Qwen2.5-3B-Instruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "implement the marginal coverage and statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "marginal coverage",
+     "quote": "achieved marginal coverage"
+    },
+    {
+     "value": "marginal coverage",
+     "quote": "strictly controls the marginal coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical error rates",
+     "quote": "average empirical error rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Requiring no prior distributional assumptions or model retraining"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "reconfirming the SCP method’s statistical guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "meets the theoretical statistical guarantee"
+    }
+   ]
+  }
+ ]
+}

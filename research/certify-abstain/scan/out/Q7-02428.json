@@ -1,0 +1,140 @@
+{
+ "id": "Q7-02428",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 25211,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "selective prediction into one remarkable structure"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "structured abandonment",
+     "quote": "structured abandonment is made possible"
+    },
+    {
+     "value": "automatic increase in prediction to human experts",
+     "quote": "automatic increase in prediction to human experts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported claims are significantly reduced",
+     "quote": "unsupported claims are significantly reduced"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "visual and textual indicators"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "The unsubstantiated is punished; the moderated abstinence is rewarded."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Abstention Accuracy to assess quality of deferral"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "Measurement of the inference latency"
+    },
+    {
+     "value": "compute",
+     "quote": "the cost of compute"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "Risk > threshold → escalate to human"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "metadata or documentation that has been retrieved"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "decisions are supported by"
+    },
+    {
+     "value": "abstain",
+     "quote": "may result in abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "selective prediction safety"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "matter of latency also"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The analysis with experiments"
+    }
+   ]
+  }
+ ]
+}

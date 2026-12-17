@@ -1,0 +1,11 @@
+{
+ "id": "Q3-08392",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 50796,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "the direction which detects a behavior and the direction which controls it are the same"
+ },
+ "chunks": []
+}

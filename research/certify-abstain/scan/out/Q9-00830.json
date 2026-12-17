@@ -1,0 +1,218 @@
+{
+ "id": "Q9-00830",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 62626,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enables safe abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "ability to reliably detect and abstain from answering"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "P (Incorrect) score",
+     "quote": "produce a single P (Incorrect) score"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "on-prem constraints",
+     "quote": "deployability under on-prem constraints"
+    },
+    {
+     "value": "resource-constrained",
+     "quote": "feasible for resourceconstrained clinical environments"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates semantic entropy with an internal signal probe"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "z = 1 denotes an “incorrect” answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "used to abstain from answering"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "trained on the model’s final-layer hidden state"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain / escalate"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal representations of the primary generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "majority of generated answers are incorrect"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "standard clinical workstation hardware",
+     "quote": "feasible on standard clinical workstation hardware"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying model exhibits low baseline accuracy"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA GeForce RTX 2080 Ti GPU (11 GB VRAM)",
+     "quote": "conducted on a single NVIDIA GeForce RTX 2080 Ti GPU"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "combining meaning-level uncertainty with internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "not specified",
+     "quote": "the framework is most effective at detecting high-risk factual errors"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "not specified",
+     "quote": "signal-level breakdown proved most valuable in ambiguous cases such as false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "By combining semantic entropy with internal signal probing"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  }
+ ]
+}

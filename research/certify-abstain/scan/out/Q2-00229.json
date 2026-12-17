@@ -1,0 +1,199 @@
+{
+ "id": "Q2-00229",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35163,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "incentivizes refusal over futile reasoning"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "incentivize refusal over futile reasoning"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "reducing refusal recall below 30%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "specious reasoning",
+     "quote": "The dominant failure mode is specious reasoning"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "capability loss",
+     "quote": "causing 10% capability loss on easy ones"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "align model behavior with capability boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-confidence",
+     "quote": "Over-Confidence (unsolvable, answered)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "average response length (tokens)",
+     "quote": "Average Response Length (Tokens)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "intrinsic competence boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "if c is correct"
+    },
+    {
+     "value": "valid refusal",
+     "quote": "if c is a valid refusal"
+    },
+    {
+     "value": "incorrect",
+     "quote": "if c is incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "baseline models exhibit 0% refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-confidence",
+     "quote": "Over-Confidence (20%) vastly exceeds Over-Conservative (3.4%)"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "capability loss",
+     "quote": "Capability Loss measures utility by quantifying what fraction of solvable tasks fall into the Over-Conservative quadrant"
+    }
+   ],
+   "cost": [
+    {
+     "value": "computational cost",
+     "quote": "misalignment imposes computational costs"
+    },
+    {
+     "value": "tokens",
+     "quote": "generating 2-3× more tokens than proper refusals"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aligns model behavior with capability boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Refusal Rate = Nr /N",
+     "quote": "Proportion of acknowledged ignorance: Refusal Rate = Nr /N"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "futile reasoning",
+     "quote": "generates futile reasoning instead of refusing"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "raw reasoning model without further alignment"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "Sorry, I can‘t solve this problem"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "33% token reduction",
+     "quote": "achieves nearly 33% token reduction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token reduction",
+     "quote": "achieves nearly 33% token reduction"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without a systemaSc algorithm or computaSonal aid"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "Q4-08687",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37873,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "selective abstention learning"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "selectively reject tokens"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "selectively reject tokens"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "acknowledging the insufficiency of knowledge"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "grounded in its parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention mechanism",
+     "quote": "equipping the model with an abstention mechanism"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "leverage accuracy (Acc.) to measure"
+    },
+    {
+     "value": "correct claims",
+     "quote": "report the number of correct claims"
+    },
+    {
+     "value": "FActScore",
+     "quote": "and the FActScore (Min et al., 2023)"
+    },
+    {
+     "value": "precision",
+     "quote": "reporting precision (Prec.), recall (R@48)"
+    },
+    {
+     "value": "recall",
+     "quote": "reporting precision (Prec.), recall (R@48)"
+    },
+    {
+     "value": "F1 score",
+     "quote": "and F1 score (F1@48)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selectively rejecting tokens",
+     "quote": "efficacy of S EAL in selectively rejecting tokens"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "eight NVIDIA A100-80GB GPUs",
+     "quote": "conducted on eight NVIDIA A100-80GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "wikipedia",
+     "quote": "utilize the June 1, 2024, Wikipedia snapshot"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "[REJ]",
+     "quote": "predict [REJ] for confusing predictions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "filtering model-known data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "[REJ]",
+     "quote": "the [REJ] token acts as an indicator of rejection"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection rate",
+     "quote": "the rejection rate of refusing to answer model-unknown questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference overhead",
+     "quote": "may introduce greater inference overhead"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

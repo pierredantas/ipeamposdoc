@@ -1,0 +1,383 @@
+{
+ "id": "Q3-03485",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 85856,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "capacity for reasoned rejection"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal model knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "cannot be answered",
+     "quote": "The question cannot be answered"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "summarizes the remaining relevant context",
+     "quote": "summarizes the remaining relevant context"
+    }
+   ],
+   "cost": [
+    {
+     "value": "500, 1000 tokens",
+     "quote": "500, 1000) tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "World Wide Web"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The LLM underlying the whole process is Qwen2.5-72B-Instruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct information fragments",
+     "quote": "contains the correct information fragments"
+    },
+    {
+     "value": "appropriately recognize the unanswerable nature",
+     "quote": "appropriately recognize the unanswerable nature"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerable and unanswerable questions",
+     "quote": "differentiates between answerable and unanswerable questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinatory content",
+     "quote": "generate hallucinatory content"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reasoned rejection",
+     "quote": "transition from categorical refusal to Reasoned Rejection"
+    },
+    {
+     "value": "identify the absent factual information",
+     "quote": "explicitly identify the absent factual information"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "unanswerable question accuracy"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "large gain in abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "cost of a hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of helpfulness",
+     "quote": "loss on answerable items"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "pre-existing knowledge density"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "precise internal calibration"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "An answer should be counted as correct"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false negatives",
+     "quote": "the model produced more false negatives than false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single eight-GPU node",
+     "quote": "Training and inference were run on a single eight-GPU node"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the provided document content"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect answers, direct refusals, and reasoned answers",
+     "quote": "incorrect answers, direct refusals, and reasoned answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "3,500 unanswerable test questions",
+     "quote": "3,500 unanswerable test questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "more false negatives than false positives",
+     "quote": "produced more false negatives than false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "substantial savings in computational costs and inference latency",
+     "quote": "substantial savings in computational costs and inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Qwen2.5-72B-Instruct is used both to synthesize FACT G UARD-B ENCH and to score model outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The alignment across different question types is summarized in Table 8"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "77.91%",
+     "quote": "overall accuracy on FACT G UARD-B ENCH increases from 41.21% to 77.91%"
+    },
+    {
+     "value": "80.81%",
+     "quote": "overall FACTG UARD-B ENCH accuracy from 46.29% to 76.79% for Ministral-3B and from 59.02% to 80.81% for Ministral-8B"
+    },
+    {
+     "value": "80.89%",
+     "quote": "it transfers to SQuAD 2.0 (3B: 58.26% → 75.43%; 8B: 59.94% → 80.89%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "misleading-evidence accuracy improves from 41.20% to 83.32%",
+     "quote": "English misleading-evidence accuracy improves from 41.20% to 83.32%"
+    },
+    {
+     "value": "misleading evidence",
+     "quote": "Mis., and Unans. denote Answerable, Lack of evidence, Misleading evidence, and Unanswerable"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "trade-off between more conservative evidence verification and answer extraction",
+     "quote": "The decrease in SQuAD answerable accuracy suggests a trade-off between more conservative evidence verification and answer extraction"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the training signal from FACTG UARD-B ENCH transfers beyond the Qwen2.5 model family"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "willingness and ability to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerable recall",
+     "quote": "answerable recall (8B: 0.99 → 0.57)"
+    },
+    {
+     "value": "unanswerable recall",
+     "quote": "unanswerable recall 0.09 → 0.62"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "misleading evidence",
+     "quote": "misleading evidence scenario"
+    },
+    {
+     "value": "hallucination",
+     "quote": "display significant hallucination in their responses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rather than from adapting to one particular architecture"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "the model treats the passage as supporting evidence",
+     "quote": "the model treats the passage as supporting evidence"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "Q3-03093",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34044,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "effectively refuse to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "effectively refuse to answer queries"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "enables PGMR to correctly refuse to answer queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "near-complete suppression of URI hallucinations",
+     "quote": "achieving the nearcomplete suppression of URI hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "retrieve and resolve the correct KG URIs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "from a KG"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "from the relevant non-parametric memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "URI Hallucination",
+     "quote": "URI Hallucination ↓"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "grounded to knowledge graph URIs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "associated SPARQL queries over Wikidata"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "executes a refusal action"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "SQM on the answerable queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "refusal accuracy",
+     "quote": "refusal accuracy on the unanswerable queries"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "inference latency of the proposed methods"
+    },
+    {
+     "value": "latency",
+     "quote": "retrieval overhead (Tret )"
+    },
+    {
+     "value": "latency",
+     "quote": "base generation time (Tdg )"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "irrelevant entities sourced from the Wikidata KG"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

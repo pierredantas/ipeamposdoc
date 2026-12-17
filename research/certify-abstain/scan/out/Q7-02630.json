@@ -1,0 +1,173 @@
+{
+ "id": "Q7-02630",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37316,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reliably rejecting questions unsupported by available data"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rejecting questions unsupported by available data",
+     "quote": "reliably rejecting questions unsupported by available data"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API costs, latency, and token consumption",
+     "quote": "API costs, latency, and token consumption"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "semantic data retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Statistical robustness tests"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "termination criterion",
+     "quote": "the case k = 0 is used as a termination criterion"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "high cost and time requirements",
+     "quote": "it incurs high cost and time requirements"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "beyond their training data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "answerability",
+     "quote": "Accuracy of classifying whether a question can be answered with the available data or not."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "Time elapsed from query submission to dataset output"
+    },
+    {
+     "value": "token consumption",
+     "quote": "Total number of consumed tokens in the retrieval or analysis stage"
+    },
+    {
+     "value": "api cost",
+     "quote": "Total cost of retrieval or analysis stage (in USD)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The benchmark’s questions span 55 datasets from the city of Zurich’s open data platform"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness",
+     "quote": "achieves both the highest recall and answerability accuracy scores"
+    },
+    {
+     "value": "correctness",
+     "quote": "achieves a correctness rate of 91.7%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerability",
+     "quote": "near-perfect rejection of unanswerable questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "15 times lower median API costs",
+     "quote": "15 times lower median API costs per question"
+    },
+    {
+     "value": "latency",
+     "quote": "exhibit significantly higher latencies"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounds its responses in existing data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

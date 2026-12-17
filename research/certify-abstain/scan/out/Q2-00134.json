@@ -1,0 +1,221 @@
+{
+ "id": "Q2-00134",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39406,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "train the model to recognize when the surviving context cannot support an answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CONFIDENT",
+     "quote": "labeling examples as C ONFIDENT when evidence survives"
+    },
+    {
+     "value": "ABSTAIN",
+     "quote": "and A BSTAIN when it is removed"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "6–10%",
+     "quote": "the trained adapter abstains on only 6–10%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "97% reduction in hallucinations",
+     "quote": "reduces base-model hallucinations by 97%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the surviving compressed context no longer supports an answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "The adapter’s abstention rate falls monotonically as retention rises"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "the gain is driven by a collapse in hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA H100 80GB GPU",
+     "quote": "All training and evaluation run on a single NVIDIA H100 80GB GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "attached to a frozen base LLM f"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "respond with: ‘I cannot determine the answer to this question from the available context.’"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1.00–1.36",
+     "quote": "answerability preservation ratio 1.00–1.36"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low",
+     "quote": "the mixture adapter over-abstains on only 6–10%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "no cost",
+     "quote": "No over-abstention cost"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the learned LoRA weights"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The comparison to the prompt-only baseline is more nuanced at this slice"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model can read and answer"
+    },
+    {
+     "value": "hallucinate",
+     "quote": "v1 correctly abstained on KVzip but hallucinated on SnapKV"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "82/89",
+     "quote": "of 89 v1-KVzip-correct → v1-SnapKVhallucinated examples, fraction the mixture catches"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "v1 correctly abstained on KVzip but hallucinated on SnapKV"
+    },
+    {
+     "value": "overcaution",
+     "quote": "the KVzip-specific overcaution seen in v1 at r = 0.50 disappears"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model should answer when the surviving evidence supports the answer and abstain when it does not"
+    },
+    {
+     "value": "answer",
+     "quote": "the model should answer when the surviving evidence supports the answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the declining abstention curve preserved on both bases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong-answer rate",
+     "quote": "it produces a 61% wrong-answer rate"
+    },
+    {
+     "value": "hallucination rate",
+     "quote": "cuts aggregate hallucination rate by 36–43pp"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Llama-3.1-8B-Instruct base model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

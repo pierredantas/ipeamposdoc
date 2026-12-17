@@ -1,0 +1,275 @@
+{
+ "id": "Q2-00623",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39313,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "provides finite-sample, distribution-free factuality guarantees"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "on error rates"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "practical utility",
+     "quote": "limit practical utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived entirely from the model itself"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "distribution-free factuality guarantees"
+    },
+    {
+     "value": "formal",
+     "quote": "formal, finitesample bounds"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "retaining claims with S(c) ≥ λ̂",
+     "quote": "retaining claims with S(c) ≥ λ̂"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "expected rate of nonfactual claims among the retained set is bounded by a user-specified risk level α",
+     "quote": "expected rate of nonfactual claims among the retained set is bounded by a user-specified risk level α"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduces abstention",
+     "quote": "reduces abstention while preserving the guarantee"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived entirely from the model itself"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample, distribution-free factuality guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "factual",
+     "quote": "factual and non-factual claims"
+    },
+    {
+     "value": "non-factual",
+     "quote": "factual and non-factual claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "claim retention",
+     "quote": "maximizes claim retention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "non-factual claim risk",
+     "quote": "control the non-factual claim risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "signals extracted from the model itself"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Abstention rate (%)"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "the fraction of responses for which all generated claims are filtered by the calibrated threshold"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical risk",
+     "quote": "Test empirical risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "reflect the formal CRC guarantee"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "factual/non-factual",
+     "quote": "factual/non-factual score differences"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25%",
+     "quote": "reduces abstention from 57% (CONFLVLM) and 64% (Ssem ) to 25%"
+    },
+    {
+     "value": "77%",
+     "quote": "raising abstention (from 25% to 77%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.054",
+     "quote": "empirical test risk stays below the target α = 0.10 and in fact decreases as noise increases, from 0.054 at 0% noise"
+    },
+    {
+     "value": "0.012",
+     "quote": "from 0.054 at 0% noise to below 0.001 at 15%"
+    },
+    {
+     "value": "0.001",
+     "quote": "from 0.054 at 0% noise to below 0.001 at 15%"
+    },
+    {
+     "value": "<0.001",
+     "quote": "from 0.054 at 0% noise to below 0.001 at 15%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "high abstention",
+     "quote": "often yielding low empirical risk at the cost of high abstention"
+    },
+    {
+     "value": "utility cost",
+     "quote": "characterizing the utility cost of stricter risk control"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "signals derived directly from the model provide a more reliable basis"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "confirming the conformal guarantee"
+    },
+    {
+     "value": "formal",
+     "quote": "correspond directly to the formal CRC guarantee"
+    },
+    {
+     "value": "formal",
+     "quote": "provides finite-sample, distributionfree guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes/No",
+     "quote": "bias the Yes/No logits"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower abstention",
+     "quote": "leading to lower abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "additional forward pass",
+     "quote": "require an additional forward pass"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model-internal signals provide"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "maintaining valid conformal guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "guarantees are probabilistic"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "Q9-00866",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67714,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Repairing Static Analysis Alerts"
+ },
+ "chunks": []
+}

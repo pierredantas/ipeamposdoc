@@ -1,0 +1,418 @@
+{
+ "id": "Q4-08441",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 98185,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "achieves finite-sample distribution-free statistical guarantees"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "filtering out unreliable claims",
+     "quote": "filter out unreliable claims"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "reduces the error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "any black-box LVLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical guarantees to the factuality"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "filter out unsupported claims and retain those that meet factual standards",
+     "quote": "filter out unsupported claims and retain those that meet factual standards"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "over 81, 000 claims",
+     "quote": "covering over 81, 000 claims"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "neglecting other aspects of reliability such as omission of information",
+     "quote": "neglecting other aspects of reliability such as omission of information"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "built from the same (or auxiliary) LVLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "a framework with statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "label each claim as either correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "statistical",
+     "quote": "satisfy the error control objective"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "loss of the filtered set of claims"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "does not rely on any external resources"
+    },
+    {
+     "value": "web_search",
+     "quote": "using a (lightweight) external model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "SCP Coverage Guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "empirical coverage",
+     "quote": "measuring the empirical coverage"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "the associated rate of abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical factuality guarantees"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "high risks of hallucination",
+     "quote": "high risks of hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of responses",
+     "quote": "the loss of responses"
+    },
+    {
+     "value": "ratio of filtered claims",
+     "quote": "the ratio of filtered claims"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on the LVLM’s internal confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We plot the empirical coverage"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "filtering out those with low confidence",
+     "quote": "filtering out those with low confidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reduced response informativeness",
+     "quote": "reduced response informativeness"
+    }
+   ],
+   "cost": [
+    {
+     "value": "lower computational costs",
+     "quote": "lower computational costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LVLM’s internal confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical factuality guarantee"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "predict the factuality of each claim"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "presents the abstention rate as a function of desired coverage"
+    },
+    {
+     "value": "empirical coverage",
+     "quote": "compares the empirical and desired coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low risk of hallucination",
+     "quote": "maintaining a low risk of hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "driven by the matching of textual claims to objects extracted from the image"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "adoption of error control methods with statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "empirical coverage",
+     "quote": "the empirical coverage"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "the average loss per response"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the average loss per response"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "the statistical guarantee only holds marginally"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true or False",
+     "quote": "a boolean value (True or False)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "conformal prediction setting",
+     "quote": "follows the standard conformal prediction setting"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "follows the standard conformal prediction setting"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "standard conformal prediction setting"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

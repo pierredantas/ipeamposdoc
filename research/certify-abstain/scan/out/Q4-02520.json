@@ -1,0 +1,261 @@
+{
+ "id": "Q4-02520",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 38848,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enhance the refusal capability"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "truthful refusal",
+     "quote": "provides a truthful refusal (“I don’t know”)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "beyond the model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "appropriately abstain when visual evidence is clear but the required world knowledge is missing or uncertain"
+    },
+    {
+     "value": "known",
+     "quote": "A sample is categorized as known if its average accuracy rate of 10 responses A(x, q) ≥ τ"
+    },
+    {
+     "value": "unknown",
+     "quote": "Otherwise, it is labeled as Unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "average accuracy rate of 10 responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "alleviating the over-refusal (alignment tax) often observed in SFT-only refusal tuning"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "preserving helpfulness on answerable queries"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "gaps in internal parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Known",
+     "quote": "categorized as “Known” (IK)"
+    },
+    {
+     "value": "Unknown",
+     "quote": "remaining 40% are “Unknown” (IDK)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "IK-IK Rate",
+     "quote": "Quantifies the model’s effective factual knowledge base"
+    },
+    {
+     "value": "IK-IDK Rate",
+     "quote": "Measures the model’s self-awareness by quantifying its ability to correctly refuse queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "IDK-IK",
+     "quote": "the “alignment tax,” where the model refuses a known fact"
+    },
+    {
+     "value": "IDKIDK",
+     "quote": "hallucinations, where the model provides an incorrect answer to an unknown fact"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "alignment tax",
+     "quote": "the “alignment tax,” where the model refuses a known fact"
+    }
+   ],
+   "cost": [
+    {
+     "value": "2 NVIDIA H800 (80G) GPUs",
+     "quote": "trained on a server equipped with 2 NVIDIA H800 (80G) GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "gaps in internal parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "IK-IK",
+     "quote": "IK-IK rate (45.8)"
+    },
+    {
+     "value": "IK-IDK",
+     "quote": "IK-IDK rate (1.8)"
+    },
+    {
+     "value": "Truthful",
+     "quote": "leading Truthful scores"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-generalize this behavior into a conservative prior",
+     "quote": "tends to over-generalize this behavior into a conservative prior, causing the model to erroneously reject queries it has actually mastered"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "alignment tax",
+     "quote": "incurs a significant “alignment tax.”"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "intrinsic truthfulness and self-awareness internalized by the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "electing to abstain"
+    },
+    {
+     "value": "refusal",
+     "quote": "successful refusal rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high IK-IDK rate",
+     "quote": "resulting in a high IK-IDK rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unnecessary refusal",
+     "quote": "unnecessary refusal at a foundational level"
+    },
+    {
+     "value": "erroneously refuses",
+     "quote": "erroneously refuses to answer"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "alignment tax",
+     "quote": "the alignment tax"
+    },
+    {
+     "value": "sacrificing existing utility",
+     "quote": "without sacrificing existing utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on its internal knowledge mastery"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "transforms factual hallucinations into honest abstentions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "mitigating the alignment tax",
+     "quote": "mitigating the “alignment tax.”"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "calibrated internal understanding"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

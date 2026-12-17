@@ -1,0 +1,200 @@
+{
+ "id": "Q7-02378",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37066,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "auditable execution gates"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false-permit",
+     "quote": "measuring false permits"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "relational or warehouse backend"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "scoped soundness invariant"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "reject the request if the ambiguity is policy-relevant"
+    },
+    {
+     "value": "reject",
+     "quote": "the compiler must either rewrite it through an allowed view or reject it"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "Permission soundness alone can produce useless refusals"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "one or more language models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The test is sufficient rather than complete"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe refusal",
+     "quote": "returns a safe refusal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "partial access",
+     "quote": "The partial-access principal is important"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "useful an",
+     "quote": "return a coarser but useful an"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The model remains advisory"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "execute only after provenance and explanation checks pass"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "false permit",
+     "quote": "The system returns a query or answer that violates policy"
+    },
+    {
+     "value": "false refusal",
+     "quote": "Fraction of authorized requests refused without policy necessity"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "safe substitution rate",
+     "quote": "Fraction of partially authorized requests answered at the best allowed granularity"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false permit rate",
+     "quote": "Fraction of unauthorized requests that produce forbidden SQL, result, tool call, or explanation"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "false refusal",
+     "quote": "a system that always refuses is policy-compliant but analytically unhelpful"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cost under policy",
+     "quote": "Token, latency, and tool-call overhead introduced by the compiler"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "not making the language model itself permissioned"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "wrong query, a forbidden query, a safe substitution, and a necessary refusal",
+     "quote": "distinguish a wrong query, a forbidden query, a safe substitution, and a necessary refusal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "treats authorization as part of the target language"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "enforceable datasystems contract"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

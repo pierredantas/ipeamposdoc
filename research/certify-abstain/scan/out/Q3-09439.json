@@ -1,0 +1,209 @@
+{
+ "id": "Q3-09439",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30769,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "conformal factuality control"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "retained claims are fully supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "higher frequency of empty responses"
+    },
+    {
+     "value": "claim retention",
+     "quote": "progressively lower claim retention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "trade-off between factuality and informativeness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "evidence gathered from Wikipedia and the broader web"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically calibrated mechanism"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "determines whether claim c is supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "trade-off among factual support, retained content, and abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "can substantially reduce informativeness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Let x ∈ X denote a question and let K denote an external knowledge corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "obtain probabilistic guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "one of four labels: supported (S)"
+    },
+    {
+     "value": "unverifiable",
+     "quote": "unverifiable (U )"
+    },
+    {
+     "value": "non-factual",
+     "quote": "non-factual (N )"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of answers that retain at least one claim",
+     "quote": "response coverage, measured by the fraction of answers that retain at least one claim"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported retained claim",
+     "quote": "a successful filtered response contains no unsupported retained claim"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reliability obtained primarily through abstention",
+     "quote": "distinguish genuinely useful reliable answers from reliability obtained primarily through abstention"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "compatibility with the Wikipedia retrieval corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "split conformal calibration"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fully supported",
+     "quote": "fully supported responses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of retained information",
+     "quote": "loss of retained information"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical full-support rates"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "claim retention",
+     "quote": "claim retention and"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "multi-hop retrieval, claim"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "split-conformal calibration, and"
+    }
+   ]
+  }
+ ]
+}

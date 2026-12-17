@@ -1,0 +1,290 @@
+{
+ "id": "Q2-00561",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 82627,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "improves robustness by relaxing strict logical determinism while preserving verifiability"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates LLMs with symbolic reasoning"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "consistency guarantees of symbolic solvers"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "the result is Unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fallback to a conventional CoT pipeline",
+     "quote": "SSR falls back to a conventional CoT pipeline"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM-generated logic is"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "reasoning can be reduced to deterministic SMT solving"
+    },
+    {
+     "value": "SAT",
+     "quote": "MaxSAT is an optimization variant of the Boolean Satisfiability (SAT) problem"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Z3 execution rate on the FOLIO dataset is relatively low",
+     "quote": "the Z3 execution rate on the FOLIO dataset is relatively low"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hard-SMT answers",
+     "quote": "Hard-SMT answers are verifiable"
+    },
+    {
+     "value": "relaxed answers",
+     "quote": "relaxed answers are only"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "avoids symbolic reasoning collapse",
+     "quote": "avoids symbolic reasoning collapse"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "bounded ambiguity retrieval"
+    },
+    {
+     "value": "model_internal",
+     "quote": "standard CoT reasoning"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "cannot provide end-to-end symbolic reasoning guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNKNOWN",
+     "quote": "return U NKNOWN when both"
+    },
+    {
+     "value": "unsat",
+     "quote": "Otherwise, it is unsatisfiable (unsat)."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "slower",
+     "quote": "SSR is slower than Direct"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The LLM is restricted"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "employed by the SMT solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "most of the cost comes from LLM formalization",
+     "quote": "most of the cost comes from LLM formalization"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "cannot determine if the tiger does not like the squirrel"
+    },
+    {
+     "value": "true",
+     "quote": "is the following statement true, false, or uncertain? Djokovic lives in a tax haven"
+    },
+    {
+     "value": "true",
+     "quote": "Tom is an Ocellated wild turkey"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM’s Answer: C (Unknown)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "Check satisfiability of Φ ∧ (q = qj )"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  }
+ ]
+}

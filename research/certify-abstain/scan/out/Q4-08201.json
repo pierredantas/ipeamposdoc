@@ -1,0 +1,165 @@
+{
+ "id": "Q4-08201",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 43112,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "helps LLMs determine whether to utilize"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "determine whether to utilize the generated feedback for answer refinement"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Abstain",
+     "quote": "Abstain when it is likely to provide an incorrect answer"
+    },
+    {
+     "value": "Not Abstain",
+     "quote": "Not Abstain when it is expected to answer correctly"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM is then tasked with providing an abstention decision"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Abstain, Not Abstain",
+     "quote": "determine whether to adhere to or abstain from the proposed answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original answer can be used as the final answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstain accuracy",
+     "quote": "Abstain Accuracy results"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "do not abstain",
+     "quote": "final causal abstain decision voted by “No Feedback\" is: Do Not Abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "performance drop",
+     "quote": "considerable performance drops"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "pre-training data of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "abstaining from providing incorrect answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "multilingual abstention",
+     "quote": "improving multilingual abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "higher inference costs",
+     "quote": "leading to higher inference costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverages multilingual feedback"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

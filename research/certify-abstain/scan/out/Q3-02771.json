@@ -1,0 +1,149 @@
+{
+ "id": "Q3-02771",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32867,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "explicitly guiding the LLMs to refuse to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "explicitly guiding the LLMs to refuse to answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "linear",
+     "quote": "inference time of DePaC increases linearly"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "candidate retrieved documents of RAG"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4 hours",
+     "quote": "takes about 4 hours"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "linear complexity",
+     "quote": "The execution time of DePaC increases linearly with context length"
+    },
+    {
+     "value": "faster inference speed",
+     "quote": "DePaC has faster inference speed than vanilla approach"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "use the C4 (Raffel et al., 2020) corpus"
+    },
+    {
+     "value": "model_internal",
+     "quote": "The contexts in EntLR contain a large number of entities, all of which are sampled from Wikidata."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "fact fabrication",
+     "quote": "significantly alleviates fact fabrication"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "information omission",
+     "quote": "often lead to information omission"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverage the short-context processing capabilities of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "90$ for API calling",
+     "quote": "cost around 90$ for API calling"
+    },
+    {
+     "value": "computational resources",
+     "quote": "consumes some computational resources"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented generation",
+     "quote": "Retrieval-augmented generation (Lewis et al.,"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

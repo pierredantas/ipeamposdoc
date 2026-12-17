@@ -1,0 +1,154 @@
+{
+ "id": "Q7-01632",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 24009,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "system abstains"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "When sufficient legal evidence is unavailable, the system abstains."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "consistent abstention behavior",
+     "quote": "consistent abstention behavior when authoritative legal evidence is insufficient"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "legal knowledge is externalized into a curated corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "introduces explicit abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.93",
+     "quote": "Abstention Rate (0–1)\n0.93"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.07",
+     "quote": "Hallucinations in Category B\n1"
+    },
+    {
+     "value": "0.13",
+     "quote": "Category A: Clear Answerable\n0.13"
+    },
+    {
+     "value": "0.07",
+     "quote": "Category B: Ambiguous Queries\n0.07"
+    },
+    {
+     "value": "0.27",
+     "quote": "Category C: Tamil Colloquial\n0.27"
+    },
+    {
+     "value": "0.25",
+     "quote": "Category D: Code-Mixed Tamil-English\n0.25"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "lower apparent completeness",
+     "quote": "resulting in lower apparent completeness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Legal knowledge is fully externalized into an offline corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "explicitly abstains when legal support is insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "53 real-world user style legal queries",
+     "quote": "evaluated across grounding, hallucination, explainability, and abstention behavior using 53 real-world user style legal queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reducing the risk of unsupported legal conclusions",
+     "quote": "significantly reducing the risk of unsupported legal conclusions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "lower apparent completeness",
+     "quote": "resulting in lower apparent completeness but significantly reducing the risk of unsupported legal conclusions"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "enforces retrieval-constrained generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The results also demonstrate that domain-aware retrieval combined with lexicon-assisted query understanding greatly improves relevance"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

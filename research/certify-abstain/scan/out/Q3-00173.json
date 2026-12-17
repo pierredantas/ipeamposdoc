@@ -1,0 +1,11 @@
+{
+ "id": "Q3-00173",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 44492,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "neuro-symbolic backward chaining search"
+ },
+ "chunks": []
+}

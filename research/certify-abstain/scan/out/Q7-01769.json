@@ -1,0 +1,335 @@
+{
+ "id": "Q7-01769",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 69232,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "When consistency is low, we abstain from the generated actions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "we abstain from the generated actions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "When consistency is low, we abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination risk",
+     "quote": "achieve a desirable hallucination risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "We prove that this design"
+    },
+    {
+     "value": "statistical",
+     "quote": "establish a bound on the regret"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the framework abstains from selecting an action"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination risk",
+     "quote": "achieve a desirable hallucination risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using an LLM as decision support"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides theoretical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from actions"
+    },
+    {
+     "value": "select the action",
+     "quote": "select the action that"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention frequency",
+     "quote": "tradeoff between abstention frequency"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination risk",
+     "quote": "controlling the hallucination risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "time and resources",
+     "quote": "takes time and resources"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "digital twin",
+     "quote": "evaluating the action that would have been chosen if we did not abstain, e.g., by executing it in a digital twin"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "upper bound on the hallucination probability",
+     "quote": "achieve a desirable upper bound on the hallucination probability"
+    },
+    {
+     "value": "formal",
+     "quote": "present a theoretical analysis"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "consistent",
+     "quote": "meets the consistency criterion"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstaining from inconsistent actions",
+     "quote": "abstaining from inconsistent actions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "range from database lookups"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "retaining its theoretical guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "with probability 1"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinated",
+     "quote": "the action prescribed by the policy πγ is hallucinated"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "If the policy πγ [cf. (3)] recommends abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination probability",
+     "quote": "the average hallucination probability increases from 0.02 to 0.06"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "unnecessary feedback requests",
+     "quote": "our framework leads to 1.13 unnecessary feedback requests on average"
+    }
+   ],
+   "cost": [
+    {
+     "value": "4× RTX 8000 GPUs",
+     "quote": "we run on 4× RTX 8000 GPUs"
+    },
+    {
+     "value": "recovery time",
+     "quote": "The recovery time T measures the number of actions to recover"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we use a fine-tuned version of DEEPSEEK - R 1-14 B"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "ensures that the hallucination probability is upper bounded by 0.05"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "our framework abstains from the selected action"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "with and without ICL (upper row), lookahead (middle row), and abstention (lower row)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination risk",
+     "quote": "the hallucination risk of our framework can be controlled"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "compute time",
+     "quote": "the compute time increases linearly with N"
+    },
+    {
+     "value": "planning time",
+     "quote": "the planning time remains nearly constant"
+    },
+    {
+     "value": "RTX 8000 GPUs",
+     "quote": "based on 5 executions with RTX 8000 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we use the LLM to generate candidate actions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Our analysis provides theoretical guarantees on hallucination risk and regret"
+    },
+    {
+     "value": "empirical",
+     "quote": "while our empirical evaluation demonstrates improved planning performance"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "choose DEEPSEEK - R 1-14 B"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  }
+ ]
+}

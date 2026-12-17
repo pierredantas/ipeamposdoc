@@ -1,0 +1,226 @@
+{
+ "id": "Q3-08920",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 41327,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstention for training-free low-SNR handling"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstention for training-free low-SNR handling"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "abstention for training-free low-SNR handling"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "reduces attribute false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "decomposes each prediction into a visual logit signal and a language-prior signal"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Abstain for training-free low-SNR handling"
+    },
+    {
+     "value": "yes",
+     "quote": "Calib for low-margin visual signals"
+    },
+    {
+     "value": "yes",
+     "quote": "Adapt for targeted visual repair"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "VISOR-Abstain returns uncertainty without training"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positive rate",
+     "quote": "We measure False Positive Rate (FPR)—the fraction of negative-ground-truth samples where the model answers “yes”"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA A100 80GB GPU",
+     "quote": "Experiments were conducted on a single NVIDIA A100 80GB GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The diagnostic module, VSNR, decomposes each attribute prediction into two scalar quantities extracted by paired real-image and null-image forward passes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "11–17 pp",
+     "quote": "reduces color FPR by 11–17 pp"
+    },
+    {
+     "value": "6–7 pp",
+     "quote": "reduces state FPR by 6–7 pp"
+    },
+    {
+     "value": "15.7% to 10.2%",
+     "quote": "reduces Qwen material FPR from 15.7% to 10.2%"
+    },
+    {
+     "value": "38.1% to 23.9%",
+     "quote": "reduces mean FPR from 38.1% to 23.9%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuted",
+     "quote": "reduces mean FPR from 38.1% to 23.9%"
+    },
+    {
+     "value": "refuted",
+     "quote": "reduces the mean from 34.2% to 26.8%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "45.5%",
+     "quote": "abstains on nearly half of the samples"
+    },
+    {
+     "value": "16.1%",
+     "quote": "16.1% of material test samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "23.9%",
+     "quote": "mean FPR drops from 38.1% to 23.9%"
+    },
+    {
+     "value": "32.8%",
+     "quote": "mean FPR from 44.7% to 32.8%"
+    },
+    {
+     "value": "26.8%",
+     "quote": "reduces the mean from 34.2% to 26.8%"
+    },
+    {
+     "value": "5.5 pp",
+     "quote": "lowers FPR by 5.5 pp"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "These gains are statistically supported by the stratified CMH tests"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Abstain and Adapt handle material cases"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower coverage",
+     "quote": "its benefit comes with lower coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "13.5%",
+     "quote": "full-material FPR on Qwen2.5-VL-3B falls from 15.7% to 13.5%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "changes only the decision rule"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

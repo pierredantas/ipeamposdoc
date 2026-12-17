@@ -1,0 +1,192 @@
+{
+ "id": "Q9-00517",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49109,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling abstention instead of unsupported answers"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "enabling abstention instead of unsupported answers"
+    },
+    {
+     "value": "refusal",
+     "quote": "prioritizing Verified Epistemic Refusals over plausible fabrications"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "enabling verified refusals instead of hallucinations when evidence is missing"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "without verification, agents are prone to answering based on noisy retrieval"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified refusals",
+     "quote": "enabling verified refusals instead of hallucinations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "verified refusals",
+     "quote": "enabling verified refusals instead of hallucinations"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "instead of hallucinations when evidence is missing"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "constructing self-correcting, entity-centric memories"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the MLLM with this dual-source memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "the underlying database"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "within both Object Cards and Incident Logs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Gemini-3-Pro as the backbone MLLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "epistemic refusal",
+     "quote": "increase in Epistemic Refusal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hazardous hallucinations",
+     "quote": "reduces hazardous hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "26,000 tokens",
+     "quote": "consumes approximately 26,000 tokens"
+    },
+    {
+     "value": "60s",
+     "quote": "takes ≈60s per 30-second clip"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "utilizing Gemini-3-Pro [9] as the backbone model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "Q7-01806",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35173,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "an abstention mechanism to reduce hallucinations"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "achieving accuracy between 95.95% and 98.82%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention mechanism",
+     "quote": "an abstention mechanism that returns diagnostic feedback"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstains from generating a response and returns undecidable",
+     "quote": "the framework abstains from generating a response and returns undecidable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "attack, no-attack, undecidable",
+     "quote": "attack, no-attack, undecidable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "undecidable",
+     "quote": "the system abstains by outputting “undecidable”"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero false positives",
+     "quote": "zero false positives"
+    },
+    {
+     "value": "114 false positives",
+     "quote": "114 false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "store the embeddings and metadata in ChromaDB"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "attacks",
+     "quote": "misclassified as attacks"
+    },
+    {
+     "value": "anomalous",
+     "quote": "labeled these cases as anomalous"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "122 false positives"
+    },
+    {
+     "value": "false positives",
+     "quote": "113, which increased the precision"
+    },
+    {
+     "value": "false positives",
+     "quote": "tendency to overclassify certain benign ICMP activities as attacks"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "ReGAIN generates humanreadable natural language explanations"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "complete certainty, while the near-perfect recall"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention strategy",
+     "quote": "combined with metadata filtering and an abstention strategy"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference latency is constrained by API communication",
+     "quote": "inference latency is constrained by API communication"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "stored in a multi-collection vector database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

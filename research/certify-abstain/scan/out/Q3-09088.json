@@ -1,0 +1,196 @@
+{
+ "id": "Q3-09088",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36177,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "delivering higher accuracy and verifiable reasoning paths"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "integrates a Logical Knowledge Graph (LKG) with"
+    },
+    {
+     "value": "model_internal",
+     "quote": "combines the natural language understanding of LLMs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "e.g., Z3 for math"
+    },
+    {
+     "value": "Prover9",
+     "quote": "Prover9 for logic"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "combining structured knowledge graphs"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "treats rules and constraints as primary nodes"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "e.g., Z3 or Prover9"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Z3 [35] excels at arithmetic"
+    },
+    {
+     "value": "Pyke",
+     "quote": "lightweight engines like Pyke"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "rigorous formal proof"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "Logical Reasoning Accuracy (%)"
+    },
+    {
+     "value": "EM",
+     "quote": "Exact Match (EM)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "economic efficiency",
+     "quote": "favorable balance between economic efficiency and inference speed"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Llama-3.3-70B-Instruct as the backbone LLM"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Z3 is used for constraint satisfaction"
+    },
+    {
+     "value": "Prover9",
+     "quote": "Prover9 handles strict first-order logic"
+    },
+    {
+     "value": "Pyke",
+     "quote": "Pyke is utilized as a lightweight inference engine"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "122.2 s per logical reasoning problem",
+     "quote": "averages 122.2 s per logical reasoning problem"
+    },
+    {
+     "value": "166–407 s per multi-hop QA query",
+     "quote": "166–407 s per multi-hop QA query"
+    },
+    {
+     "value": "dominated by LLM API calls",
+     "quote": "dominated by LLM API calls"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "For deployments with fixed corpora"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Z3 for AR-LSAT"
+    },
+    {
+     "value": "Prover9",
+     "quote": "Prover9 for FOLIO"
+    },
+    {
+     "value": "Pyke",
+     "quote": "Pyke for ProntoQA"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the symbolic engine guarantees validity"
+    }
+   ]
+  }
+ ]
+}

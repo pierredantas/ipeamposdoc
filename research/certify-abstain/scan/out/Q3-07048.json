@@ -1,0 +1,197 @@
+{
+ "id": "Q3-07048",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 41986,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstaining from answering in high-risk cases"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "fraction of examples answered",
+     "quote": "coverage, the fraction of examples answered"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate among answered examples",
+     "quote": "selective risk, the hallucination rate among answered examples"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "learn a supervised factuality signal from model activations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "whether the model’s answer is correct"
+    },
+    {
+     "value": "hallucination",
+     "quote": "both correct and hallucinated"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "the combined method (entropy + PC probe) produces consistent improvements in AUROC and AUPRC over the entropy-only baselines"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "the realized hallucination rate remains well above it"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "no additional inference overhead",
+     "quote": "without additional inference overhead beyond a single forward pass of the LLM"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using externally provided correctness labels"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "zero",
+     "quote": "when coverage is zero"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct or not",
+     "quote": "predict binary correctness (ŷ correct or not)"
+    },
+    {
+     "value": "answer vs. abstain",
+     "quote": "target binary selective answering of atomic responses (answer vs. abstain)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "risk–coverage space",
+     "quote": "investigates a single operating point in risk–coverage space"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate among accepted answers",
+     "quote": "controlling the hallucination rate among accepted answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "expensive dispersion measures",
+     "quote": "robust but expensive dispersion measures"
+    },
+    {
+     "value": "cheap but lexically sensitive metrics",
+     "quote": "cheap but lexically sensitive metrics"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "we do not claim conformal validity for the resulting selective-risk guarantee"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "full coverage",
+     "quote": "Acc denotes the base model accuracy at full coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "expensive",
+     "quote": "making it considerably more expensive than the other baseline methods"
+    },
+    {
+     "value": "cheap",
+     "quote": "While computationally cheap, these measures are sensitive to lexical redundancy"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Fraction of questions answered",
+     "quote": "Fraction of questions answered"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

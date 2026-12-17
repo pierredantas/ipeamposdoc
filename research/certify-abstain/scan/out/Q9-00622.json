@@ -1,0 +1,11 @@
+{
+ "id": "Q9-00622",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67979,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "A Culturally-Native Safety Benchmark"
+ },
+ "chunks": []
+}

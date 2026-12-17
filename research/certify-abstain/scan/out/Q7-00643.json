@@ -1,0 +1,81 @@
+{
+ "id": "Q7-00643",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 24235,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enhance confidence estimation"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves relevant information using vector embeddings"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves relevant information using vector embeddings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Good",
+     "quote": "Good: Accurate and fully answers the query."
+    },
+    {
+     "value": "Fair",
+     "quote": "Fair: Partially correct with minor inaccuracies"
+    },
+    {
+     "value": "Poor",
+     "quote": "Poor: Incorrect, unclear, or unhelpful."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieving relevant information"
+    },
+    {
+     "value": "model_internal",
+     "quote": "ChatGPT-4.0 was selected"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": false
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

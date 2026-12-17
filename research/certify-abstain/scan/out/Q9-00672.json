@@ -1,0 +1,353 @@
+{
+ "id": "Q9-00672",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 68614,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "synergistically combining the strengths of LLMs and formal verifiers"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "missed peephole optimizations",
+     "quote": "discover missed peephole optimizations"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Large Language Models (LLMs) are effective"
+    }
+   ],
+   "solver": [
+    {
+     "value": "formal verifiers",
+     "quote": "rigorous guarantees of formal verification"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "rigorous guarantees of formal verification"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified",
+     "quote": "If the optimization is verified, it is saved"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "22 of 25",
+     "quote": "identify up to 22 of them"
+    },
+    {
+     "value": "62 missed peephole optimizations",
+     "quote": "LPO found 62 missed peephole optimizations"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "combining the creative search capabilities of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "rigorous guarantees of formal verification"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "if the optimization is proven to be incorrect"
+    },
+    {
+     "value": "suboptimal",
+     "quote": "If the provided instruction sequence is suboptimal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "prompts an LLM to output"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Alive2",
+     "quote": "checks the correctness with Alive2"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2",
+     "quote": "this parameter is set to 2"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LPO uses gemini-2.0flash-thinking-exp-01-21"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Alive2",
+     "quote": "Alive2 formally confirms"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Alive2 formally confirms"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "potential missed optimization",
+     "quote": "LPO records the pair of functions as a potential missed optimization"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increase the overall efficiency and save the cost for LLM inference",
+     "quote": "increase the overall efficiency and save the cost for LLM inference"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LPO begins prompting the specified LLM to optimize each function"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Alive2",
+     "quote": "verifies the correctness of the transformation from the original function to the proposed one using Alive2"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "25 missed peephole optimizations",
+     "quote": "collected 25 missed peephole optimizations"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "longer execution time",
+     "quote": "at the cost of longer execution time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "capabilities of different LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "confirmed",
+     "quote": "28 are confirmed"
+    },
+    {
+     "value": "fixed",
+     "quote": "13 already fixed"
+    },
+    {
+     "value": "wontfix",
+     "quote": "3 of them as wontfix"
+    },
+    {
+     "value": "unconfirmed",
+     "quote": "4 are duplicates"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "62 potential missed peephole optimizations",
+     "quote": "LPO has found 62 potential missed peephole optimizations"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.4 USD",
+     "quote": "a total cost of approximately 5.4 USD"
+    },
+    {
+     "value": "9.3 hours",
+     "quote": "in 9.3 hours"
+    },
+    {
+     "value": "6.7 seconds per case",
+     "quote": "an average of 6.7 seconds per case"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "employs LPO to search for new missed optimizations in LLVM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "missed optimizations",
+     "quote": "identify impactful missed optimizations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "5,000 instruction sequences",
+     "quote": "constructed a benchmark suite consisting of 5,000 instruction sequences"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "36.4 hours",
+     "quote": "took 36.4 hours in total"
+    },
+    {
+     "value": "26.2 seconds per case",
+     "quote": "averaging 26.2 seconds per case"
+    },
+    {
+     "value": "API cost",
+     "quote": "we also recorded the API cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "training set of the deployed model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "missed peephole optimizations",
+     "quote": "identify 62 missed peephole optimizations"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverage the creativity of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "rigorously verifying the correctness"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

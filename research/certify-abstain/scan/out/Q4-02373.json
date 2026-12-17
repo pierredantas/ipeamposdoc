@@ -1,0 +1,354 @@
+{
+ "id": "Q4-02373",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 75509,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "threshold-based refusal"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNK",
+     "quote": "an UNK branch is introduced"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "confidence-thresholded selective prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "unstructured documents and structured data"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "structured score tables"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNK",
+     "quote": "UNK is modeled as a first-class routing category"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective refusal",
+     "quote": "through explicit pathway decision-making, restricted execution, and selective refusal"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "constrains answerable facts to internal document repositories and structured databases"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "RAG",
+     "quote": "RAG if conf ＞＝ τ"
+    },
+    {
+     "value": "restricted read-only SQL",
+     "quote": "SQL if conf ＞＝ τ"
+    },
+    {
+     "value": "UNK",
+     "quote": "UNK Output Refusal/Safe Fallback"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "enable selective prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves relevant evidence fragments from the local document knowledge base"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "executes restricted read-only queries over structured data tables"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "RAG",
+     "quote": "one of three execution pathways—RAG, restricted read-only SQL, or UNK"
+    },
+    {
+     "value": "SQL",
+     "quote": "one of three execution pathways—RAG, restricted read-only SQL, or UNK"
+    },
+    {
+     "value": "UNK",
+     "quote": "one of three execution pathways—RAG, restricted read-only SQL, or UNK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "tunable trade-off between coverage and risk control",
+     "quote": "enabling early rejection of low-confidence inputs and providing a tunable trade-off between coverage and risk control"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reducing the risk of invalid retrieval, failed queries, or unsupported generation",
+     "quote": "preventing the system from being forced into retrieval or querying pipelines and thereby reducing the risk of invalid retrieval, failed queries, or unsupported generation"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieving evidence from a local document corpus"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "executing restricted readonly structured queries"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The final τ is fixed for all subsequent end-to-end evaluations and comparative experiments"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNK",
+     "quote": "outputs a unified refusal or guidance response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "UNK pathway",
+     "quote": "the UNK pathway provides system-level safe degradation"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "structured database to support a verifiable conclusion"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "no relevant evidence can be retrieved from the document corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SQL",
+     "quote": "relabeled as SQL"
+    },
+    {
+     "value": "RAG",
+     "quote": "relabeled as RAG"
+    },
+    {
+     "value": "UNK",
+     "quote": "retained as UNK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "UNK ratio",
+     "quote": "the UNK ratio directly measures refusal intensity and inversely indicates answerable coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "read-only database queries"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved from official policy documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNK",
+     "quote": "UNK denotes inputs that are unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "838 test samples",
+     "quote": "achieves an accuracy of 0.9857 on 838 test samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false refusals",
+     "quote": "4 samples gated to UNK, corresponding to false refusals on answerable inputs"
+    },
+    {
+     "value": "false refusals",
+     "quote": "only a small fraction come from RAG or SQL (false refusals)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "the official document corpus and the structured score database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely solely on parametric memory"
+    },
+    {
+     "value": "web_search",
+     "quote": "external knowledge support"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "official institutional documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNK",
+     "quote": "fixed refusal template for UNK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerable coverage",
+     "quote": "trade-off between refusal safety and answerable coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "resolved through restricted read-only SQL"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  }
+ ]
+}

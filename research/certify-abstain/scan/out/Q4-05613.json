@@ -1,0 +1,11 @@
+{
+ "id": "Q4-05613",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 31150,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "A Graph-Based Model"
+ },
+ "chunks": []
+}

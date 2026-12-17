@@ -1,0 +1,265 @@
+{
+ "id": "Q3-08949",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32167,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "certificates and its refusal to fabricate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsatisfiable",
+     "quote": "when the generated program is unsatisfiable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "faithful on six of seven domains",
+     "quote": "translation to Answer Set Programming is faithful on six of seven domains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "7%",
+     "quote": "cutting fabrication from 79% to 7%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "answer set programming",
+     "quote": "translation to Answer Set Programming is faithful"
+    }
+   ],
+   "solver": [
+    {
+     "value": "clingo",
+     "quote": "solve with clingo"
+    },
+    {
+     "value": "answer set programming",
+     "quote": "in Answer Set Programming"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the solver supplies the guarantee the model cannot"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "OK",
+     "quote": "An outcome is OK when clingo returns an answer set"
+    },
+    {
+     "value": "SYN TAX ERROR",
+     "quote": "It is SYN TAX ERROR when grounding or parsing fails"
+    },
+    {
+     "value": "EMPTY",
+     "quote": "It is EMPTY when the program is satisfiable but produces no"
+    },
+    {
+     "value": "UNSAT",
+     "quote": "It is UNSAT when the program is well formed"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s own verbal critique"
+    }
+   ],
+   "solver": [
+    {
+     "value": "answer set programming",
+     "quote": "In Answer Set Programming the same idea"
+    },
+    {
+     "value": "clingo",
+     "quote": "and calls clingo"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "infeasible",
+     "quote": "the problem is infeasible"
+    },
+    {
+     "value": "unsatisfiability",
+     "quote": "correct unsatisfiability report"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "77 instances",
+     "quote": "77 instances over seven domains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fabricated feasibility",
+     "quote": "fabricated feasibility, a committed solution for an infeasible problem"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "negligible",
+     "quote": "its cost is negligible next to a single model call"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "runs on the model’s own program"
+    }
+   ],
+   "solver": [
+    {
+     "value": "ASP",
+     "quote": "ASP, no repair"
+    },
+    {
+     "value": "clingo",
+     "quote": "clingo certifies one model quickly"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "satisfiable",
+     "quote": "returns an answer set"
+    },
+    {
+     "value": "unsatisfiable",
+     "quote": "proves there is none"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.6%",
+     "quote": "lifts the pipeline from 84.4% to 89.6%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0%",
+     "quote": "No pipeline setting ever fabricates a solution for an infeasible problem (0% in Table 1)"
+    },
+    {
+     "value": "79%",
+     "quote": "fabricates a solution on 11 of 14 infeasible instances (79%)"
+    },
+    {
+     "value": "7%",
+     "quote": "minimal-core repair fabricates on 1 of 14 (7%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "compute premium",
+     "quote": "its accuracy parity comes at a compute premium"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "answer set programming",
+     "quote": "language-model translation to ASP is faithful"
+    }
+   ],
+   "solver": [
+    {
+     "value": "clingo",
+     "quote": "clingo either returns an answer set"
+    },
+    {
+     "value": "ASP",
+     "quote": "language-model translation to ASP"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "These are guarantees that a prompting system, however accurate in aggregate, cannot make about any single answer."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsatisfiable",
+     "quote": "clingo found no answer set (unsatisfiable)"
+    },
+    {
+     "value": "infeasible",
+     "quote": "the problem is infeasible"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinate feasibility",
+     "quote": "where weaker models would otherwise hallucinate feasibility"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "the following integrity constraints are"
+    }
+   ],
+   "solver": [
+    {
+     "value": "clingo",
+     "quote": "clingo found no answer set"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "On 77 constraint and optimization problems"
+    }
+   ]
+  }
+ ]
+}

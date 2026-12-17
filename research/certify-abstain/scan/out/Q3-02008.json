@@ -1,0 +1,150 @@
+{
+ "id": "Q3-02008",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36381,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "decline infeasible tasks"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "decline",
+     "quote": "decline to respond"
+    },
+    {
+     "value": "express uncertainty",
+     "quote": "express low confidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operate independently of external tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging LLMs trained on extensive and diverse data sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "feasible",
+     "quote": "distinguishing between feasible and infeasible tasks"
+    },
+    {
+     "value": "infeasible",
+     "quote": "distinguishing between feasible and infeasible tasks"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we ensure that all models are purely text-based"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "signify abstention, apology, or denial"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "calculate the refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "drop in general helpfulness",
+     "quote": "there is a drop in general helpfulness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "its inherent capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "refusal of infeasible instructions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "trade-off between the helpfulness of responses and refusal awareness",
+     "quote": "trade-off between the helpfulness of responses and refusal awareness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal states of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

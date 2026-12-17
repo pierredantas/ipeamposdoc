@@ -1,0 +1,244 @@
+{
+ "id": "Q4-00341",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 46493,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "claim-level self-verification framework"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Contradicted, and Unknown",
+     "quote": "Supported, Contradicted, and Unknown claim verdicts"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "decomposes an answer into atomic factual claims"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "paired bootstrap confidence intervals"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Contradicted, or Unknown",
+     "quote": "Each probe returns one of three labels: Supported, Contradicted, or Unknown."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The claim verifier relies on the model's internal/general knowledge only"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Contradicted, and Unknown",
+     "quote": "counts Supported, Contradicted, and Unknown verdicts"
+    },
+    {
+     "value": "Correct, Incorrect, or Ambiguous",
+     "quote": "labels each answer as Correct, Incorrect, or Ambiguous"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API calls",
+     "quote": "through the OpenAI API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The verifier uses general model knowledge only"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "applies post-hoc isotonic regression on a calibration split"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct",
+     "quote": "only answers labelled Correct by the final judge"
+    },
+    {
+     "value": "Incorrect",
+     "quote": "answers labelled Incorrect or Ambiguous"
+    },
+    {
+     "value": "Ambiguous",
+     "quote": "answers labelled Incorrect or Ambiguous"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.893",
+     "quote": "retaining 0.893 coverage"
+    },
+    {
+     "value": "0.207",
+     "quote": "only at 0.207 coverage"
+    },
+    {
+     "value": "0.000",
+     "quote": "zero coverage at the fixed 0.7 threshold"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "direct self-reported confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "No Unknown Label"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.893",
+     "quote": "Coverage @0.7 0.893"
+    },
+    {
+     "value": "substantial coverage",
+     "quote": "retaining substantial coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfident wrong answers",
+     "quote": "Overconfident wrong answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "raw confidence values are not sufficient"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically decisive ECE superiority"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Contradicted, and Unknown",
+     "quote": "verifies each claim using Supported, Contradicted, and Unknown labels"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high coverage level",
+     "quote": "maintains a high coverage level"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfident wrong answers",
+     "quote": "still produces overconfident wrong answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The method intentionally does not use retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "useful for a controlled empirical study"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

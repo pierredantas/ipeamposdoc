@@ -1,0 +1,237 @@
+{
+ "id": "Q4-05381",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40226,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enables safe abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "the system distinguishes missing data from retrieval failure"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "safe abstention",
+     "quote": "this approach enables safe abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "preventing ungrounded fabrication",
+     "quote": "thereby preventing ungrounded fabrication"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "via a financial metric knowledge graph (FMKG)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "imposes semantic and structural constraints"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "derive a grounded numeric answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "safe abstention",
+     "quote": "enables safe abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "leverages an FMKG to constrain"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "ensure that reasoning is strictly bounded"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "correctly abstain by outputting ⊥"
+    },
+    {
+     "value": "supported",
+     "quote": "the operator retrieves evidence from document D"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "enforcing explicit evidence boundaries to enable precise calculation or safe abstention (⊥) when evidence is missing"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "synthesizing knowledge from established function library"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "information retrieved from authoritative financial encyclopedias"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "verifiable execution plans"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VALID/INVALID",
+     "quote": "judge outputs a VALID/INVALID decision"
+    },
+    {
+     "value": "abstention",
+     "quote": "the system triggers safe abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstention Accuracy",
+     "quote": "Abst. Acc. for safety evaluation"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "invalid",
+     "quote": "A candidate is considered invalid if its operands are not grounded in evidence"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "complexity",
+     "quote": "The complexity analysis and empirical cost of the algorithm is presented in Appendix D."
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "retrieves candidate paths from the FMKG"
+    },
+    {
+     "value": "document",
+     "quote": "retrieves evidence from document D"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "obtaining a numerical result does not guarantee semantic correctness"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention token",
+     "quote": "correctly triggers the designated abstention token"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reverting to end-to-end textual computation"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Python",
+     "quote": "executed in the same sandboxed Python environment"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "trigger default abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token costs",
+     "quote": "incur higher token costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "integrating the FMKG"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

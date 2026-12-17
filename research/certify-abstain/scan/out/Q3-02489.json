@@ -1,0 +1,11 @@
+{
+ "id": "Q3-02489",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 95520,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "A Dynamic Benchmark"
+ },
+ "chunks": []
+}

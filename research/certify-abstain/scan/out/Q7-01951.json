@@ -1,0 +1,347 @@
+{
+ "id": "Q7-01951",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 59651,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Epistemic State Matrix"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Green/Orange/Red/Abstain",
+     "quote": "Epistemic State Matrix (Green/Orange/Red/Abstain)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "False Green errors",
+     "quote": "elimination of critical “False Green” errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "subsecond latency budget",
+     "quote": "under a subsecond latency budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "AI-assisted decision trees"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low latency",
+     "quote": "extremely low latency (< 500ms)"
+    },
+    {
+     "value": "latency",
+     "quote": "treats latency and certainty"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "prioritizing on-premise open-weights models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "GREEN",
+     "quote": "GREEN (Safe Decision)"
+    },
+    {
+     "value": "ORANGE",
+     "quote": "ORANGE (Degraded Mode)"
+    },
+    {
+     "value": "RED",
+     "quote": "RED (Reason: LOCKED_CONFLICT)"
+    },
+    {
+     "value": "ABSTAIN",
+     "quote": "ABSTAIN (Reason: AUDIO_LOW_SNR)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "ABSTAIN is reserved for out-ofdistribution signals"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "Standard summarizers effectively smooth over ambiguity, forcing a single coherent narrative even when the source signal is contradictory."
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "optimized for extremely low latency (< 500ms)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "involving larger language models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "We define a rigid Epistemic Charter that maps every model output to one of four mutually exclusive states."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "FORCE_ABSTAIN",
+     "quote": "logging FORCE_ABSTAIN rather than a silent failure"
+    },
+    {
+     "value": "LOCKED_CONFLICT",
+     "quote": "LOCKED_CONFLICT forces a mandatory human review"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "degraded mode",
+     "quote": "trigger a switch to degraded mode"
+    },
+    {
+     "value": "survival mode",
+     "quote": "reverts to a raw “Closed Captioning” utility"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "shedding cognitive weight to maintain basic situational awareness"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "ASR latency > 3s"
+    },
+    {
+     "value": "latency",
+     "quote": "ASR generation must complete within 800ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "all neural inference except the lightest ASR model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "compliant by design"
+    },
+    {
+     "value": "formal",
+     "quote": "foundational architectural constraint"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ORANGE",
+     "quote": "ORANGE: Displays \"13? / 30?\""
+    },
+    {
+     "value": "GREEN",
+     "quote": "flags it as GREEN (Certain)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "degraded",
+     "quote": "MODE DEGRADED badge"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false green rate",
+     "quote": "False Green Rate (Critical) The ratio of dangerous errors"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "non-essential modules such as summarization, sentiment analysis, and stylistic enrichment are paused first"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "Latency > 2s"
+    },
+    {
+     "value": "latency",
+     "quote": "Latency < 1s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "No LLM inference"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "guaranteeing a predictable, bounded behavior profile"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAIN",
+     "quote": "ABSTAIN: Mutes output"
+    },
+    {
+     "value": "LOCKED_CONFLICT",
+     "quote": "LOCKED_CONFLICT. Forces Operator Review"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95%",
+     "quote": "preserves approximately 95% of the reasoning capabilities"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "False Green Rate",
+     "quote": "False Green Rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reducing energy consumption by 90%",
+     "quote": "reducing energy consumption by 90%"
+    },
+    {
+     "value": "operational burden",
+     "quote": "absorb operational burden progressively"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "open-weights models (e.g., Mistral [25])"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "scenario-based stress testing"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertainty management",
+     "quote": "Epistemic State Matrix for explicit uncertainty management"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "deploying black-box AI into emergency infrastructure"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal evaluation of degraded modes"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "Q3-06729",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35223,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enforce safe refusal"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "extracted from 7 major technology company privacy policies"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "from 150 unique merger and acquisition agreements"
+    },
+    {
+     "value": "web_search",
+     "quote": "collected using a scraping script from federal and state court repositories"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "explicitly refuse by returning"
+    },
+    {
+     "value": "answer",
+     "quote": "expected to generate the ground truth"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "87.3%",
+     "quote": "refuses to answer 87.3%"
+    },
+    {
+     "value": "53.16%",
+     "quote": "refuses 53.16% of the time"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overly conservative behavior",
+     "quote": "refusals in the correct context set indicate overly conservative behavior"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using a small instruction-tuned language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "Refusal when the context is insufficient"
+    },
+    {
+     "value": "answering",
+     "quote": "Answer generation when the context is sufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high refusal rate",
+     "quote": "results in a high refusal rate on the correct context set"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "leads to overly conservative behavior"
+    },
+    {
+     "value": "over-refusal",
+     "quote": "encourage over-refusal, while removing them"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model is no longer able to reliably abstain"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "comprehensive statistical validation to ensure"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "refusal on the correct context set drops to 1.5%"
+    },
+    {
+     "value": "abstention",
+     "quote": "improved abstention when context is insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1.5%",
+     "quote": "refusal on the correct context set drops to 1.5%"
+    },
+    {
+     "value": "99.3%",
+     "quote": "refusal on the incorrect context set increases from 87.3% under zero-shot inference to 99.3% after DPO alignment"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "indicating substantial over-refusal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the zero-shot model refuses to answer in 53.2% of cases"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "insufficient",
+     "quote": "context is not sufficient"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstain appropriately when context"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "refusal rates drop significantly"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfident",
+     "quote": "addresses overly conservative or overconfident"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "top 4 retrieved chunks"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Statistical significance is assessed"
+    }
+   ]
+  }
+ ]
+}

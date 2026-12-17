@@ -1,0 +1,240 @@
+{
+ "id": "Q8-00090",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 31355,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Making the pipeline commit to answerability"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable or unanswerable",
+     "quote": "emitting answerable or unanswerable as the first line"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusing 13% of answerable questions",
+     "quote": "refusing 13% of answerable questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fabrication from 0.65 to 0.45",
+     "quote": "lowers judgerated fabrication from 0.65 to 0.45"
+    },
+    {
+     "value": "fabrication from 0.72 to 0.37",
+     "quote": "from 0.72 to 0.37"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "at the cost of refusing 13% of answerable questions",
+     "quote": "at the cost of refusing 13% of answerable questions"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable or unanswerable",
+     "quote": "emitting answerable or unanswerable as the first line"
+    },
+    {
+     "value": "abstain",
+     "quote": "If either fails it abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "the system answers from the top source"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fabrication",
+     "quote": "fabrication / abstention (B)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The corpus consists of publicly available advance tax rulings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, partially correct, or incorrect",
+     "quote": "returns correct, partially correct, or incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "A abstain is refusing an answerable question."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fabrication",
+     "quote": "the fabrication and abstention rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "fixed output-token budget",
+     "quote": "every agent role has a fixed output-token budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "shown the same retrieved context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "turns 34 into answers the judge marks correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "13%",
+     "quote": "refuse 13% of the answerable questions"
+    },
+    {
+     "value": "3 to 4%",
+     "quote": "against 3 to 4% for vanilla"
+    },
+    {
+     "value": "58%",
+     "quote": "refuses 58% of the answerable questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.27 to 0.33",
+     "quote": "fabrication settles at 0.27 to 0.33"
+    },
+    {
+     "value": "0.37",
+     "quote": "improves from 0.37 to 0.27"
+    },
+    {
+     "value": "0.22",
+     "quote": "cutting fabrication to 0.22"
+    },
+    {
+     "value": "5/50",
+     "quote": "fabricates on 5/50"
+    },
+    {
+     "value": "51/100",
+     "quote": "on the hard 100 the same pair gives 51/100"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "little practical use",
+     "quote": "safe, and of little practical use"
+    }
+   ],
+   "cost": [
+    {
+     "value": "16 times the latency",
+     "quote": "it costs about 16 times the latency"
+    },
+    {
+     "value": "48 times the prompt tokens",
+     "quote": "48 times the prompt tokens at 4B"
+    },
+    {
+     "value": "21 times the latency",
+     "quote": "about 21 times the latency"
+    },
+    {
+     "value": "42 times the prompt tokens",
+     "quote": "42 times the prompt tokens at 9B"
+    },
+    {
+     "value": "14 agent steps",
+     "quote": "across about 14 agent steps"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Retrieval is over curated QA units"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "higher refusal rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher refusal rate on answerable questions",
+     "quote": "higher refusal rate on answerable questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "curated QA index"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

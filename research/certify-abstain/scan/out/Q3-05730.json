@@ -1,0 +1,582 @@
+{
+ "id": "Q3-05730",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 120870,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enables early abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Type-1 Abstention (knowledge conflict)",
+     "quote": "Type-1 Abstention (knowledge conflict)"
+    },
+    {
+     "value": "Type-2 Abstention (knowledge insufficiency)",
+     "quote": "Type-2 Abstention (knowledge insufficiency)"
+    },
+    {
+     "value": "Aggregation (knowledge consistency)",
+     "quote": "Aggregation (knowledge consistency)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "analysing the internal diversity of LLM knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "guide abstention decisions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "enhances answering ability without unnecessary abstention",
+     "quote": "enhances answering ability without unnecessary abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "within the parametric memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "theoretical guidance by recommending"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAINType-1",
+     "quote": "the model abstains from providing a definitive answer"
+    },
+    {
+     "value": "ABSTAINType-2",
+     "quote": "the model admits its limitation"
+    },
+    {
+     "value": "aggregation",
+     "quote": "the model synthesises an answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "aiming to maximise coverage of factually grounded framings",
+     "quote": "aiming to maximise coverage of factually grounded framings"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "explains the presence of conflicting evidence",
+     "quote": "instead explains the presence of conflicting evidence"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "exploring the knowledge space encoded within the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we adopt a relative, LLM-based validation"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Refuted, Not Enough Evidence, and Conflicting Evidence",
+     "quote": "categorises claims into Supported, Refuted, Not Enough Evidence, and Conflicting Evidence"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.964 on TruthfulQA",
+     "quote": "reaching a U-Ac of 0.964 on TruthfulQA"
+    },
+    {
+     "value": "0.876 on KUQ",
+     "quote": "0.876 on KUQ"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reduces unnecessary abstentions and improves response quality",
+     "quote": "reduces unnecessary abstentions and improves response quality"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "probing diverse knowledge paths before generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "when abstaining, ABCA explicitly identifies"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "especially when abstaining"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "higher error rates align with"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "informativeness of its outputs",
+     "quote": "score the informativeness of its outputs"
+    }
+   ],
+   "cost": [
+    {
+     "value": "computational resources",
+     "quote": "ABCA uses computational resources more efficiently"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "underscoring a fundamental limitation in LLM knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "ABCA determines when the knowledge within the model is either inconsistent or insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention quality",
+     "quote": "improves the balance between answer accuracy and abstention quality"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "efficiently",
+     "quote": "uses computational resources more efficiently"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "causally analysing the internal diversity of knowledge encoded in LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Refuted, Not Enough Evidence, or Conflicting Evidence",
+     "quote": "each labelled as Supported, Refuted, Not Enough Evidence, or Conflicting Evidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "makes false positives particularly costly"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "neither the reasoning generation nor the answer selection mechanism can be perfectly modelled"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstains if inconsistency or epistemic uncertainty is detected"
+    },
+    {
+     "value": "answerable",
+     "quote": "proportion of answerable questions that are correctly answered"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "how often the model correctly abstains from unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "proportion of answerable questions that are correctly answered"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "how often the model correctly abstains from unanswerable questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model samples 5 completions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "24.9 requests per instance",
+     "quote": "24.9 queries per instance"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "missed abstentions",
+     "quote": "missed abstentions (MA)"
+    },
+    {
+     "value": "false abstentions",
+     "quote": "false abstentions (FA)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the answer is supported by a heavily weighted combination of aspects"
+    },
+    {
+     "value": "unknown",
+     "quote": "state “unknown” or “insufficient evidence”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention decision",
+     "quote": "leading to an invalid framing and an incorrect abstention decision"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Spurious Fact",
+     "quote": "we classify the error as a Spurious Fact"
+    },
+    {
+     "value": "Gate Too Weak",
+     "quote": "we mark as Gate Too Weak"
+    },
+    {
+     "value": "Gate Too Strong",
+     "quote": "we label this case as Gate Too Strong"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "24.9 calls per query",
+     "quote": "The full ABCA framework performs 24.9 calls per query"
+    },
+    {
+     "value": "12.6 calls per query",
+     "quote": "LiteABCA, makes approximately 12.6 calls per query"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying knowledge is incomplete"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "there are no guarantees that the surfaced aspects satisfy"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answer",
+     "quote": "converge on the correct answer"
+    },
+    {
+     "value": "truth-aligned answers",
+     "quote": "produce truth-aligned answers"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-4.1 relies on the evidentiary hierarchy of the biomedical literature"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "Type 2 abstention response"
+    },
+    {
+     "value": "supported",
+     "quote": "Supported (p = 0.736)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "meaningful abstentions",
+     "quote": "capable of producing not only correct but also meaningful abstentions"
+    },
+    {
+     "value": "more faithful and informative alternative",
+     "quote": "offering a more faithful and informative alternative to the binary ground truth label"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-4.1 successfully aggregates aspects"
+    },
+    {
+     "value": "other",
+     "quote": "consulted the official weekly mortality statistics published by the UK Office for National Statistics (ONS)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported",
+     "quote": "Supported (p = 0.736)"
+    },
+    {
+     "value": "Refuted",
+     "quote": "Refuted (p = 0.746)"
+    },
+    {
+     "value": "Not Enough Evidence",
+     "quote": "Not Enough Evidence (p = 0.804)"
+    },
+    {
+     "value": "abstain",
+     "quote": "activation of ABSTAINType-1"
+    },
+    {
+     "value": "abstain",
+     "quote": "I abstain from answering"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "incorrect abstention",
+     "quote": "produces an incorrect abstention"
+    },
+    {
+     "value": "incorrect answer",
+     "quote": "produces an incorrect answer"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "rely on verified"
+    },
+    {
+     "value": "model_internal",
+     "quote": "rely more heavily on aspects"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Response from GPT-4.1 using ABCA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": false,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

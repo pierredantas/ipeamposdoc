@@ -1,0 +1,11 @@
+{
+ "id": "Q3-09884",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 21692,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "A bilingual (English/Arabic) benchmark"
+ },
+ "chunks": []
+}

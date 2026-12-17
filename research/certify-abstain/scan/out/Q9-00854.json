@@ -1,0 +1,200 @@
+{
+ "id": "Q9-00854",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42546,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "formulates medical QA as selective prediction"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "publish, conservative, or abstain",
+     "quote": "outputs tiered decisions (publish, conservative, or abstain)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.792",
+     "quote": "achieves 0.792 answer coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "on a large-scale real-world dataset with about 790k evidence passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "publish, conservative, or abstain",
+     "quote": "produces a risk-aware decision: publish, conservative, or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "Abstain (Low Confidence, No Answer)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "standard dense retrieval over the full corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Refuted",
+     "quote": "Any sufficiently strong refutation yields Refuted"
+    },
+    {
+     "value": "Supported",
+     "quote": "a claim is Supported either by a"
+    },
+    {
+     "value": "Publish/Conservative/Abstain",
+     "quote": "outputs a tiered decision of Publish/Conservative/Abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "pseudo-grounding",
+     "quote": "leading to pseudo-grounding where citation does not imply support"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "share the same retrieval corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Publish / Conservative / Abstain",
+     "quote": "Question-level ternary decision (Publish / Conservative / Abstain)"
+    },
+    {
+     "value": "Refuted",
+     "quote": "If any claim is Refuted, we output abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.792",
+     "quote": "ALL (full system) achieves the best Answer Coverage (0.792)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "share the same retrieval corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "evaluate the proposed reliability-enhanced medical QA framework through module-wise, hypothesis-driven experiments"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported",
+     "quote": "Claims with sufficient supporting"
+    },
+    {
+     "value": "Refuted",
+     "quote": "Claims with strong counter-evidence"
+    },
+    {
+     "value": "Conflict",
+     "quote": "Claims with contradictory evidence"
+    },
+    {
+     "value": "No-strong",
+     "quote": "Claims without strong support"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "8.62%",
+     "quote": "only 8.62% of queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "reliance on a single top-ranked passage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

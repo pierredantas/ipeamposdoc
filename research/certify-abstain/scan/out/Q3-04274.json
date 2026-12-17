@@ -1,0 +1,351 @@
+{
+ "id": "Q3-04274",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 94047,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "uncertainty-guarding selection framework"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "selected",
+     "quote": "An answer is selected only when its associated predicted alignment score exceeds a data-dependent threshold."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "sample retention",
+     "quote": "maximizing sample retention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false discovery rate",
+     "quote": "controlling critical metrics such as the false discovery rate (FDR)"
+    },
+    {
+     "value": "FDR",
+     "quote": "ensures FDR control on test data"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "unnecessary rejection of many correct answers",
+     "quote": "causing unnecessary rejection of many correct answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uncertainty estimates from arbitrary models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically valid thresholds"
+    },
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous ones"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "admissible",
+     "quote": "selected admissible answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "maximizing sample retention",
+     "quote": "maximizing the number of selected admissible answers"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "failure rate",
+     "quote": "true failure rate"
+    },
+    {
+     "value": "FDR",
+     "quote": "constraining the FDR"
+    },
+    {
+     "value": "risk level",
+     "quote": "desired risk level"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational efficiency",
+     "quote": "improve computational efficiency"
+    },
+    {
+     "value": "computational load",
+     "quote": "balance computational load"
+    },
+    {
+     "value": "inference efficiency",
+     "quote": "improving inference efficiency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "white-box and black-box settings"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "valid statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the share of inputs for which the method gives an answer or a decision",
+     "quote": "the number of selected calibration data points under the threshold t"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "the error rate among the outputs the method accepts",
+     "quote": "the empirical failure rate on the calibration set"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original QA data points (Xi , Yi∗ ) are i.i.d. samples from the data-generating distribution D"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "the statistical guarantee becomes"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "admissible answers",
+     "quote": "proportion of admissible answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "power",
+     "quote": "define the power metric as the proportion of admissible answers in the test set that are selected"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "ECFR",
+     "quote": "examine the ECFR on the test set"
+    },
+    {
+     "value": "risk level",
+     "quote": "constrain the test-time ECFR below a range of user-specified risk levels"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "power",
+     "quote": "achieves higher power in retaining admissible answers"
+    }
+   ],
+   "cost": [
+    {
+     "value": "lower computational cost",
+     "quote": "provide a lower computational cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "availability of access to the model’s internal information"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "evaluate the statistical validity of COIN"
+    },
+    {
+     "value": "formal",
+     "quote": "without sacrificing theoretical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage comparison between the white-box (-W) and black-box (-B) settings of SE",
+     "quote": "comparison between the white-box (-W) and black-box (-B) settings of SE"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "ECFR",
+     "quote": "results of the ECFR"
+    },
+    {
+     "value": "COIN-CP",
+     "quote": "COIN-CP can still rigorously constrain"
+    },
+    {
+     "value": "COIN-HFD",
+     "quote": "both COIN-CP and COIN-HFD effectively control"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "ECFR",
+     "quote": "ECFR variance increases"
+    },
+    {
+     "value": "selection risk",
+     "quote": "rigorously control the selection risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal logits may be unreliable"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the theoretical guarantee is rigorous"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  }
+ ]
+}

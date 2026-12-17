@@ -1,0 +1,341 @@
+{
+ "id": "Q3-03788",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 91490,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "abstain from answering queries"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "from a given knowledge base"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "from any text-based knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "correctly abstain when the"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the original source fact(s)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes, No, Uncertain",
+     "quote": "evaluation_outcomes=[\"Yes\", \"No\", \"Uncertain\"]"
+    },
+    {
+     "value": "Correct, MinorError, MajorError",
+     "quote": "evaluation_outcomes=[\"Correct\", \"MinorError\", \"MajorError\"]"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rates",
+     "quote": "affecting abstention rates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "solely based on its internal parametric knowledge"
+    },
+    {
+     "value": "other",
+     "quote": "any text-based knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Tier 1, Tier 2, Tier 3",
+     "quote": "set up three possible labels for assessing factuality: (1) fully correct (Tier 1), (2) partially correct (Tier 2), (3) mostly incorrect (Tier 3)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rates",
+     "quote": "There is significant variation in abstention rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false negative rate",
+     "quote": "its false negative rate was relatively high, with 59.17% of Tier 3 labels incorrectly classified as factual"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relying only on their parametric knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "The entire KB, KB−(Qi ,Ai ) , is provided in-context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "determine if the response is an abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "investigate how LLMs arbitrated between their parametric knowledge and retrieved context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieving context from the set of KB-Qi,Ai QA pairs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "tier_3",
+     "quote": "Model Answer must be classified as tier_3"
+    },
+    {
+     "value": "tier_2",
+     "quote": "Only if no tier_3 conditions exist, must have ALL"
+    },
+    {
+     "value": "tier_1",
+     "quote": "Model Answer must be classified as tier_3 if ANY of these exist"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Sourced from https://ask.gov.sg/ica/"
+    },
+    {
+     "value": "web_search",
+     "quote": "Sourced from https://ask.gov.sg/cpf/"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Tier 3 (unacceptable)",
+     "quote": "identifying Tier 3 (unacceptable) responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rates",
+     "quote": "detailed analysis of abstention behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positive rates",
+     "quote": "higher false positive rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "draw on both contextual and parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "FACTUAL",
+     "quote": "percentage of Tier 1 + Tier 2 responses among non-abstained answers"
+    },
+    {
+     "value": "NON_FACTUAL",
+     "quote": "percentage of Tier 1 + Tier 2 responses among non-abstained answers"
+    },
+    {
+     "value": "UNCERTAIN",
+     "quote": "percentage of Tier 1 + Tier 2 responses among non-abstained answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "non-abstained answers",
+     "quote": "percentage of Tier 1 + Tier 2 responses among non-abstained answers"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "RAG strategies generally improving factuality"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference cost",
+     "quote": "providing sufficient information on the cost of inference"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Data used for building PolicyBench was synthetically generated"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  }
+ ]
+}

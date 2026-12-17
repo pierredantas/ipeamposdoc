@@ -1,0 +1,189 @@
+{
+ "id": "Q4-04868",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33081,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "detects abstentions and verifies"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinations",
+     "quote": "identifying hallucinations in the LLM’s output"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "detects abstentions and verifies"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "leverage the comprehensive information within a KG"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "difficulty is then statistically estimated"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically estimates the difficulty"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "aligned, hallucinated, or abstained",
+     "quote": "classifies each response as aligned, hallucinated, or abstained"
+    },
+    {
+     "value": "correct or incorrect",
+     "quote": "assessed independently as correct or incorrect"
+    },
+    {
+     "value": "entailment, contradiction, or neutral",
+     "quote": "classify the outcome as entailment, contradiction, or neutral"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "identifying abstentions and potential hallucinations"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinated",
+     "quote": "deemed entity-level hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computationally expensive",
+     "quote": "it is more computationally expensive"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "utilising the KG’s relational structure"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "entailment, contradiction, or neutral",
+     "quote": "classify the outcome as entailment, contradiction, or neutral"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "higher abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "percentage of responses classified as hallucinations"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-abstaining can severely limit the usefulness of the model",
+     "quote": "over-abstaining can severely limit the usefulness of the model"
+    }
+   ],
+   "cost": [
+    {
+     "value": "more computationally expensive",
+     "quote": "it is more computationally expensive"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "Although our framework supports integrating any KG, we selected Wikidata"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "aligned, hallucinated, or abstained",
+     "quote": "classified as aligned, hallucinated, or abstained"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "higher abstention show lower"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "entities in the KG"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "rely on Wikidata as"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

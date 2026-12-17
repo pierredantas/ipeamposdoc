@@ -1,0 +1,104 @@
+{
+ "id": "Q9-00065",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 22888,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "let the model abstain from answering when uncertain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "let the model abstain from answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "allowing the model to abstain from answering"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "precision",
+     "quote": "both strategies enhance precision"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LMs automatically store knowledge from pre-training documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "wikidata",
+     "quote": "We use Wikidata [43] to create a benchmark dataset"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "SaulLM achieved a precision of 81%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain rate",
+     "quote": "Table 2 reports the abstain rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "precision",
+     "quote": "increased in precision from 36%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "training an LLM on legal documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "Q3-08355",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 17518,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "teach the model to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "to say “I’m not sure”"
+    },
+    {
+     "value": "answer",
+     "quote": "to answer when its frozen confidence is high"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "matched coverage",
+     "quote": "At matched coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "we therefore report selective risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "free",
+     "quote": "which is free, already present"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s own confidence signal"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the supervised target becomes a fixed abstention string"
+    },
+    {
+     "value": "answer",
+     "quote": "for the rest the target is the model’s own greedy answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of questions a model answers",
+     "quote": "Coverage is the fraction of questions a model answers"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate is the fraction of answered items the judge marks incorrect"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the frozen signal alone decides where to abstain"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Confidence intervals are percentile intervals from 1,000 item-level bootstrap resamples"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "native abstention that is"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "matched coverage",
+     "quote": "At matched coverage, label-free"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "no labeling cost",
+     "quote": "at no labeling cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s own token-probability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

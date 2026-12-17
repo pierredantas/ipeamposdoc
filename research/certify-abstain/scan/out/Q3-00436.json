@@ -1,0 +1,427 @@
+{
+ "id": "Q3-00436",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 96303,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "produce prediction sets with performance guarantees"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "acceptable",
+     "quote": "at least one acceptable response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high probability",
+     "quote": "contain the correct answers with high probability"
+    },
+    {
+     "value": "1 - epsilon",
+     "quote": "P ∃y ∈ Cλ (Xtest) : Atest (y) = 1 | Dcal ≥ 1 − ϵ"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "evaluated model likelihoods (i.e., the output token sequence logits)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "we can prove that the final output set obeys certain desirable distribution-free guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "prediction sets",
+     "quote": "providing reliable prediction sets"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "improve the output of the underlying LM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provide formal guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "distribution-free, finite-sample performance guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "null",
+     "quote": "we set λ = null"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "sampling budget kmax",
+     "quote": "some sampling budget kmax"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sampled from our language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically valid solutions"
+    },
+    {
+     "value": "formal",
+     "quote": "satisfy Eq. (1)"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "admissible",
+     "quote": "the first admissible answer"
+    },
+    {
+     "value": "null",
+     "quote": "If Λvalid is empty, then we abstain (i.e., return null)."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "maximize recall",
+     "quote": "maximize recall of correct components"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positive predictions",
+     "quote": "maximum rate of making any false positive predictions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "extra samples",
+     "quote": "how many extra samples our algorithm takes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "samples taken from our model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theorem 4.2 (Sampling-based LTT). Let λ̂ be defined according to Eq. (7). Then the prediction Cλ̂ (Xtest) computed by Algorithm 1 satisfies Eq. (1)."
+    },
+    {
+     "value": "statistical",
+     "quote": "the chosen λ̂ (which is a random variable that depends on Dcal ) is risk-controlling."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "admissible",
+     "quote": "defined to be admissible if"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "size of the prediction set",
+     "quote": "ultimate output size of the prediction set"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "target risk level",
+     "quote": "matches but never exceeds the target risk level"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of our sets",
+     "quote": "measure both the loss of our sets"
+    }
+   ],
+   "cost": [
+    {
+     "value": "relative number of excess samples",
+     "quote": "relative number of “excess” samples taken from our model"
+    },
+    {
+     "value": "wastes computation",
+     "quote": "over-sampling wastes computation"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "retaining desirable statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "achievable (non-trivial) ϵ",
+     "quote": "the achievable coverage that we can guarantee"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "the error rate at first-1 to the error rate at first-kmax"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "less useful",
+     "quote": "make the algorithm more conservative and potentially less useful"
+    }
+   ],
+   "cost": [
+    {
+     "value": "computational budget",
+     "quote": "primarily determined by the one’s computational budget"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "probabilistic",
+     "quote": "the guarantees presented here are probabilistic in nature"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "we would like to control coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "11 hours",
+     "quote": "total training time on 8 RTX A6000 GPUs was approximately 11 hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The image encoder used in our experiment was a Vision Transformer (ViT) model pretrained on ImageNet-21k"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "It can be shown that this procedure is FWER-controlling at level δ"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "entailment",
+     "quote": "make a binary prediction of whether an hypothesis sentence is entailed by the given premise"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "40 hours",
+     "quote": "for approximately 40 hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model does not have access to supporting text"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "conformal selection of components chooses not to highlight any sentences",
+     "quote": "conformal selection of components chooses not to highlight any sentences"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "mistakenly attributes it to the right lung",
+     "quote": "mistakenly attributes it to the right lung"
+    },
+    {
+     "value": "missing some main ideas",
+     "quote": "missing some main ideas"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "missing some main ideas"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using CheXbert as the basis"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "probability of this happening overall is ≤ 0.3"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

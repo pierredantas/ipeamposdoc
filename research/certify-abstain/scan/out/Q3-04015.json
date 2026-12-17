@@ -1,0 +1,175 @@
+{
+ "id": "Q3-04015",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 27655,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "integrating symbolic proof tree supervision"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "success",
+     "quote": "Proof success rates"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "combining large language models"
+    }
+   ],
+   "solver": [
+    {
+     "value": "theorem prover",
+     "quote": "semantic precision of symbolic theorem provers"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verifiable",
+     "quote": "r = 1 if the step is verifiable"
+    },
+    {
+     "value": "rejected",
+     "quote": "When a generated proof is rejected"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "68.4%",
+     "quote": "miniF2F at 68.4%"
+    },
+    {
+     "value": "74.9%",
+     "quote": "mathlib-extract dataset with a 74.9% success rate"
+    },
+    {
+     "value": "63.5%",
+     "quote": "HOL Light Testbed trailing at 63.5%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 seconds",
+     "quote": "Timeout per proof capped at 8 seconds"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "finetuned on proof corpora"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean 4",
+     "quote": "Lean 4 (v4.1.0)"
+    },
+    {
+     "value": "HOL Light",
+     "quote": "HOL Light (compiled with OCaml 4.14)"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic formal verification"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "highest latency (214 ms)"
+    },
+    {
+     "value": "latency",
+     "quote": "average verification time (176 ms)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Base LLM (Code LLaMA, Phi-2)"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "specifically Lean or HOL Light"
+    },
+    {
+     "value": "HOL Light",
+     "quote": "specifically Lean or HOL Light"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "ensures rigorous correctness"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness",
+     "quote": "overall verifier-confirmed correctness"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "18.2% increase in verifier latency"
+    },
+    {
+     "value": "speedup",
+     "quote": "2.4× verification speedup"
+    },
+    {
+     "value": "throughput",
+     "quote": "mean throughput gain of 1.7×"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

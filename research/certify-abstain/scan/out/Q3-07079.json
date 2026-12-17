@@ -1,0 +1,156 @@
+{
+ "id": "Q3-07079",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33844,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling effective hallucination detection and abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enabling effective hallucination detection and abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "AURAC of 0.907",
+     "quote": "it attains an AURAC of 0.907"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "microsecond-level aggregation overhead",
+     "quote": "SCoOP introduces only microsecond-level aggregation overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aggregates multiple VLMs’ probabilistic outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "SCoOP achieves an AUROC of 0.866"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the individual model’s uncertainty"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "achievable through abstention of high-uncertainty predictions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "AURAC (right panel of Fig. 3), which quantifies accuracy gains achievable through abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "introducing less than one second of additional latency"
+    },
+    {
+     "value": "latency",
+     "quote": "SCoOP runs at 1.58 sec per sample"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the three individual VLMs evaluated separately"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "strong hallucination detection and abstention performance"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention performance",
+     "quote": "strong hallucination detection and abstention performance"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "microsecond-level latency overhead",
+     "quote": "microsecond-level latency overhead relative to the baselines"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aggregates the probabilistic opinions of multiple VLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

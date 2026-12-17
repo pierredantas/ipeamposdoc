@@ -1,0 +1,154 @@
+{
+ "id": "Q7-02154",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32528,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "synergizes LLM-driven semantic reasoning"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "triggerable",
+     "quote": "an assertion a is considered triggerable"
+    },
+    {
+     "value": "untriggerable",
+     "quote": "the assertion a is considered untriggerable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "employs LLMs to generate logic constraints"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "derives path constraints for SMT-based"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "traditional formal verification techniques"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates LLMs with static analysis"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "derives path constraints for SMT-based"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Assertion Reachable (Vulnerable Path)",
+     "quote": "Assertion Reachable (Vulnerable Path)"
+    },
+    {
+     "value": "Assertion Unreachable (Safe Path)",
+     "quote": "Assertion Unreachable (Safe Path)"
+    },
+    {
+     "value": "Constraint-Generation Failure (Need Refinement)",
+     "quote": "Constraint-Generation Failure (Need Refinement)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "SAVD uses LLMs as semantic augmenters"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "feeds sliced code and generated constraints into an SMT solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "vulnerability identification",
+     "quote": "assertion-related vulnerability identification"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relying solely on semantic inference"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "provide empirical evidence"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

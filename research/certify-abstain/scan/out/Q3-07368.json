@@ -1,0 +1,364 @@
+{
+ "id": "Q3-07368",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 74173,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "ability to refuse questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "99.55%",
+     "quote": "adversarial robustness, the hallucination resistance metric that no competing system reports, reaches 99.55%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "21.79 ms",
+     "quote": "retrieves structured facts via CategoryRAG at 21.79 ms latency"
+    },
+    {
+     "value": "5x fewer tokens",
+     "quote": "consuming 5× fewer tokens than full-context replay"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "other",
+     "quote": "extracts what is known about the person"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token-cost analysis showing ~5× efficiency gain over full-context replay",
+     "quote": "token-cost analysis showing ~5× efficiency gain over full-context replay"
+    },
+    {
+     "value": "21.79 ms mean latency",
+     "quote": "21.79 ms mean latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "structured multi-domain memory architecture"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "State-of-the-art results on LoCoMo"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Synthius-Mem’s consolidation pipeline"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "21.79 ms",
+     "quote": "achieving 21.79 ms mean latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "structured JSON memory store"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "99.55%",
+     "quote": "99.55% adversarial robustness"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1,000 tokens",
+     "quote": "system prompt is approximately 1,000 tokens"
+    },
+    {
+     "value": "25,000 tokens",
+     "quote": "adds up to roughly 25,000 tokens"
+    },
+    {
+     "value": "200 tokens",
+     "quote": "output is approximately 200 tokens"
+    },
+    {
+     "value": "1,000 tokens",
+     "quote": "retained window is approximately 1,000 tokens"
+    },
+    {
+     "value": "2,500 tokens",
+     "quote": "approximately 2,500 tokens"
+    },
+    {
+     "value": "500 tokens",
+     "quote": "most recent 500 tokens"
+    },
+    {
+     "value": "1,900 tokens",
+     "quote": "approximately 1,900 tokens of retrieved context"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracts and retrieves structured persona knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "correctly refused or hedged"
+    },
+    {
+     "value": "correct",
+     "quote": "correct = 1"
+    },
+    {
+     "value": "wrong",
+     "quote": "wrong = 0"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high",
+     "quote": "achieve high adversarial scores"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low",
+     "quote": "Of 442 false-premise questions, only 2 were answered incorrectly"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "intentional trade-offs",
+     "quote": "where intentional trade-offs are made"
+    }
+   ],
+   "cost": [
+    {
+     "value": "5,040 tokens per message",
+     "quote": "uses approximately 5,040 tokens per message"
+    },
+    {
+     "value": "26,200 tokens per message",
+     "quote": "this is approximately 26,200 tokens per message"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "absence of evidence becomes a reliable refusal signal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "tokens",
+     "quote": "The cumulative token cost over a 500-message conversation is approximately 6.9 million tokens"
+    },
+    {
+     "value": "latency",
+     "quote": "Synthius-Mem’s CategoryRAG operates at 21.79 ms mean latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Synthius-Mem retrieves structured knowledge—pre-parsed facts with metadata"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "achieves 94.37% weighted accuracy"
+    },
+    {
+     "value": "accuracy",
+     "quote": "core fact accuracy 98.64%"
+    },
+    {
+     "value": "accuracy",
+     "quote": "temporal precision 94.40%"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4.7M tokens cumulative",
+     "quote": "Synthius-Mem cumulative ≈ 4.7M tokens"
+    },
+    {
+     "value": "21.79 ms latency",
+     "quote": "21.79 ms mean latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "on a small corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$18.41",
+     "quote": "Full Context $18.41"
+    },
+    {
+     "value": "$68.28",
+     "quote": "Full Context $68.28"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Our embedding RAG baseline uses per-session chunking with OpenAI text-embedding-3-small"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$0 (infrastructure costs only)",
+     "quote": "$0 (infrastructure costs only)"
+    },
+    {
+     "value": "Included in Plus ($20/mo)",
+     "quote": "Included in Plus ($20/mo)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "Q3-01328",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 22287,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "applying conformal prediction to quantify retrieval uncertainty"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "ensuring the true answer is captured in the context with a (1 − α) confidence level",
+     "quote": "ensuring the true answer is captured in the context with a (1 − α) confidence level"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_base",
+     "quote": "retrieve relevant information from a knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "ensuring the true answer is captured in the context with a (1 − α) confidence level"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "all chunks whose similarity to the question vector is higher than the cutoff score",
+     "quote": "all chunks whose similarity to the question vector is higher than the cutoff score"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "The statistical guarantee of conformal prediction"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

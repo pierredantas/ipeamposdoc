@@ -1,0 +1,11 @@
+{
+ "id": "Q3-09251",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30513,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "Measuring Robustness of Retrieval-Augmented Generation"
+ },
+ "chunks": []
+}

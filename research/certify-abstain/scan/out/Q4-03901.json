@@ -1,0 +1,502 @@
+{
+ "id": "Q4-03901",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 89695,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "release the OverSearchQA benchmark"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "express uncertainty, request clarification, or simply respond “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "search generally improves answer accuracy"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "harms abstention on unanswerable ones"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal on answerable inputs",
+     "quote": "harms abstention on unanswerable ones"
+    },
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "hallucinations by incorporating irrelevant context"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "degrade quality by introducing misleading context"
+    }
+   ],
+   "cost": [
+    {
+     "value": "tokens",
+     "quote": "Tokens Per Correctness (TPC)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "integrating external knowledge through search tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctly answers",
+     "quote": "correctly answers when q ∈ A"
+    },
+    {
+     "value": "correctly abstains",
+     "quote": "correctly abstains when q ∈ U"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answerable queries",
+     "quote": "answerable queries A"
+    },
+    {
+     "value": "unanswerable queries",
+     "quote": "unanswerable queries U"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "generated tokens, input context, and search calls",
+     "quote": "generated tokens, input context, and search calls"
+    },
+    {
+     "value": "number of search steps",
+     "quote": "number of search steps"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "89.4%",
+     "quote": "overall agreement of 89.4%"
+    },
+    {
+     "value": "92.3%",
+     "quote": "92.3% for abstention accuracy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "abstention failure",
+     "quote": "abstention failure (i.e., answering unanswerable queries)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "TPC",
+     "quote": "TPC (shown in log scale) increases with search capabilities"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "use Wikipedia (enwiki20250801) with E5-base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention accuracy",
+     "quote": "improves answer accuracy, it degrades abstention accuracy"
+    },
+    {
+     "value": "answer accuracy",
+     "quote": "improves answer accuracy at the cost of abstention"
+    },
+    {
+     "value": "abstention accuracy",
+     "quote": "achieve near-perfect abstention when only negative evidence is present"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention accuracy",
+     "quote": "improves answer accuracy, it degrades abstention accuracy"
+    },
+    {
+     "value": "abstention accuracy",
+     "quote": "achieve near-perfect abstention when only negative evidence is present"
+    },
+    {
+     "value": "abstention accuracy",
+     "quote": "abstention accuracy remains relatively stable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "abstention accuracy",
+     "quote": "improves answer accuracy, it degrades abstention accuracy"
+    },
+    {
+     "value": "abstention accuracy",
+     "quote": "achieve near-perfect abstention when only negative evidence is present"
+    },
+    {
+     "value": "abstention accuracy",
+     "quote": "abstention accuracy remains relatively stable"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "TPC",
+     "quote": "TPC increases monotonically with reasoning effort"
+    },
+    {
+     "value": "computational resources",
+     "quote": "requires significant computational resources"
+    },
+    {
+     "value": "TPC",
+     "quote": "TPC increases with conversation length"
+    },
+    {
+     "value": "TPC",
+     "quote": "TPC increases monotonically with reasoning effort"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "Wikipedia-Stale",
+     "quote": "Wikipedia-Stale, using an outdated Wikipedia snapshot"
+    },
+    {
+     "value": "C5",
+     "quote": "C5, a noisy corpus"
+    },
+    {
+     "value": "Web Search",
+     "quote": "Web Search, real-world online search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "consider abstention as a valid response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention behavior",
+     "quote": "appropriate abstention behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-searching",
+     "quote": "the “over-search” behavior"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degradation in response quality",
+     "quote": "potential degradation in response quality"
+    }
+   ],
+   "cost": [
+    {
+     "value": "TPC",
+     "quote": "higher TPC due to additional reasoning"
+    },
+    {
+     "value": "computational cost",
+     "quote": "increased computational costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "augments the corpus with synthetic negative evidence documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token cost",
+     "quote": "the token cost grows"
+    },
+    {
+     "value": "computational resources",
+     "quote": "requires more computational resources"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.620",
+     "quote": "On average, models perform 0.620 searches"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "721.9 to over 9k tokens",
+     "quote": "TPC continues rising from 722 to over 9k tokens"
+    },
+    {
+     "value": "0.0006 per output token",
+     "quote": "At a cost of 0.0006 per output token"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "standard search API"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT, INCORRECT, NOT_ATTEMPTED",
+     "quote": "assign a grade of either [\"CORRECT\", \"INCORRECT\", \"NOT_ATTEMPTED\"]"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token cost",
+     "quote": "ratio of input-to-output token cost"
+    },
+    {
+     "value": "search API call",
+     "quote": "cost of a single search API call"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Without researching the web"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT, INCORRECT, NOT_ATTEMPTED",
+     "quote": "CORRECT, B: INCORRECT, C: NOT_ATTEMPTED"
+    },
+    {
+     "value": "ABSTENTION RESPONSE",
+     "quote": "is an ABSTENTION RESPONSE"
+    },
+    {
+     "value": "Yes or No",
+     "quote": "word \"Yes\" or \"No\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "access to up-to-date information through search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAIN",
+     "quote": "Respond with exactly \"ABSTAIN\" or \"ANSWERABLE\""
+    },
+    {
+     "value": "ANSWERABLE",
+     "quote": "Respond with exactly \"ABSTAIN\" or \"ANSWERABLE\""
+    },
+    {
+     "value": "I don’t know",
+     "quote": "respond \"I don’t know\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "two nodes of H100 Nvidia GPUs",
+     "quote": "using two nodes of H100 Nvidia GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "wikipedia",
+     "quote": "latest Wikipedia dump"
+    },
+    {
+     "value": "wikipedia",
+     "quote": "Wikipedia content explicitly filtered out"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "I don’t know"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-commits",
+     "quote": "model reversed the premise, inventing predators instead of abstaining"
+    },
+    {
+     "value": "overconfident answers",
+     "quote": "nudge models into overconfident answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "adding retrieval can flip"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1 tool call",
+     "quote": "tool calls: 1"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

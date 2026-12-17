@@ -1,0 +1,197 @@
+{
+ "id": "Q7-02187",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33217,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "autogeneration of formally verified code"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The pipeline uses Qwen2.5-Coder as the underlying LLM."
+    }
+   ],
+   "solver": [
+    {
+     "value": "UPPAAL",
+     "quote": "The code is iteratively refined using the UPPAAL model checker"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Formal verification is a systematic process for proving the correctness of software, with mathematical guarantees of correctness."
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuted",
+     "quote": "if any properties fail"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The LLM participates in three stages"
+    }
+   ],
+   "solver": [
+    {
+     "value": "UPPAAL",
+     "quote": "UPPAAL counterexamples drive LLM-based parameter adjustment"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formally verified real-time scheduling code"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "6/6 properties pass"
+    },
+    {
+     "value": "refuted",
+     "quote": "identifies a liveness failure"
+    },
+    {
+     "value": "supported",
+     "quote": "successfully identifies a schedulable configuration"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "All 6/6 properties pass"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "26.3 s",
+     "quote": "Total pipeline time: 26.3 s"
+    },
+    {
+     "value": "24.7 s",
+     "quote": "Total time: 24.7 s"
+    },
+    {
+     "value": "33.76 s",
+     "quote": "total pipeline latency for this repair cycle, including multiple LLM inferences and model re-synthesis, was 33.76 seconds"
+    },
+    {
+     "value": "27.0 s",
+     "quote": "Total time: 27.0 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the requirement is fed to the pipeline as natural language sentences"
+    }
+   ],
+   "solver": [
+    {
+     "value": "UPPAAL",
+     "quote": "UPPAAL verifier correctly identifies a liveness failure"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal verification provides exhaustive correctness evidence"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "liveness failure",
+     "quote": "detects a liveness failure"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "all twelve experiment×policy combinations",
+     "quote": "All twelve experiment×policy combinations"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "7 s",
+     "quote": "converged in one iteration for EXP3 (≈ 7 s)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "UPPAAL’s formal verification exhaustively explores the entire state space"
+    }
+   ],
+   "solver": [
+    {
+     "value": "UPPAAL",
+     "quote": "automated UPPAAL timed-automata synthesis"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "exhaustive guarantees provided by full symbolic UPPAAL verification"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

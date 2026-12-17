@@ -1,0 +1,566 @@
+{
+ "id": "Q2-00397",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 96296,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "decouples reasoning, unsolvability detection, and capability-calibrated refusal"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solvable vs. unsolvable",
+     "quote": "solvable vs. unsolvable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "899 test instances",
+     "quote": "comprising 899 test instances"
+    },
+    {
+     "value": "622 training instances",
+     "quote": "622 training instances"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "starting from solvable seed problems and verified solution paths"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "Programmatic verification is often infeasible for advanced math tasks"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "logic puzzles are verified via rule-based solvers"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SAT",
+     "quote": "verified via PySAT with the Glucose3 solver"
+    },
+    {
+     "value": "SAT",
+     "quote": "framed as a SAT problem"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "employing deterministic solvers to guarantee strict unsolvability"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsolvable",
+     "quote": "outputting the canonical <unsolvable> tag"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "87.5%",
+     "quote": "achieves an unsolvable detection rate (U) of 87.5%"
+    },
+    {
+     "value": "69.4%",
+     "quote": "boosting its solvable accuracy (S) from 43.4% to 69.4%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false unsolvability penalty",
+     "quote": "applying the <unsolvable> tag to a solvable problem incurs a False Unsolvability Penalty"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "320 and 400 steps",
+     "quote": "trained for 320 and 400 steps, respectively"
+    },
+    {
+     "value": "120 steps",
+     "quote": "ablation models were trained for 120 steps"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the policy samples a group of G outputs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SAT solvers",
+     "quote": "deterministic verification (e.g., SAT solvers or exact matchers)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solvable",
+     "quote": "Solvable Accuracy (S ↑)"
+    },
+    {
+     "value": "unsolvable",
+     "quote": "Unsolvable Detection Rate (U ↑)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "unsolvability detection",
+     "quote": "unsolvability detection is not only a binary refusal skill"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "capability collapse",
+     "quote": "triggers Capability Collapse (Red Arrow), sacrificing U to maximize S"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "trained without unsolvable data (w/o UnsData) lacks the fundamental capability to recognize unsolvability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsolvable",
+     "quote": "unified unsolvable tag"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "85%",
+     "quote": "robust unsolvability detection (U > 85%)"
+    },
+    {
+     "value": "6.87%",
+     "quote": "maintains a robust rejection rate (6.87%)"
+    },
+    {
+     "value": "10.58%",
+     "quote": "lower and better-controlled Rejection Rate (10.58%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "suffers from over-refusal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "distinguishing between “the problem is logically flawed” and “the problem exceeds my current capacity”"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solvable",
+     "quote": "solvable problems correctly answered"
+    },
+    {
+     "value": "unsolvable",
+     "quote": "unsolvable problems correctly identified"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection rate",
+     "quote": "proportion of total queries, including both solvable and unsolvable instances, that the model refused to answer"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "identify issues such as over-refusal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsolvable tag",
+     "quote": "output a unified unsolvable tag"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Rejection Rate (Rej) tracks the proportion of total queries, including both solvable and unsolvable instances, that the model refused to answer.",
+     "quote": "Rejection Rate (Rej) tracks the proportion of total queries, including both solvable and unsolvable instances, that the model refused to answer."
+    },
+    {
+     "value": "4.1%",
+     "quote": "U : 34.6% → 4.1%"
+    },
+    {
+     "value": "58.9%",
+     "quote": "Unsolvable Detection rising to 58.9%"
+    },
+    {
+     "value": "51.3%",
+     "quote": "Solvable Accuracy reaching 51.3%"
+    },
+    {
+     "value": "43.2%",
+     "quote": "overall Mean score to 43.2%"
+    },
+    {
+     "value": "55.1%",
+     "quote": "comprehensive Mean score of 55.1%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "identify issues such as over-refusal or capability collapse"
+    },
+    {
+     "value": "incorrect refusals",
+     "quote": "penalty term for incorrect refusals"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "120 steps",
+     "quote": "trained for 120 steps"
+    },
+    {
+     "value": "320 steps",
+     "quote": "320 steps for Qwen3-4B"
+    },
+    {
+     "value": "400 steps",
+     "quote": "approximately 400 steps"
+    },
+    {
+     "value": "fixed compute budget",
+     "quote": "under a fixed compute budget"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Unsolvable Detection Rate",
+     "quote": "Unsolvable Detection Rate (U)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "catastrophic reasoning deficit",
+     "quote": "the conflated approach results in a catastrophic reasoning deficit"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "training set comprises 259 instances, consisting of 140 multiple-choice problems from the MMLUPro validation seeds"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsolvable",
+     "quote": "identify the specific root cause of unsolvability"
+    },
+    {
+     "value": "reject",
+     "quote": "explicitly reject the flawed query"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "15.8%",
+     "quote": "raises the U score to 15.8%"
+    },
+    {
+     "value": "87.0%",
+     "quote": "boosting U from 69.0% to 87.0%"
+    },
+    {
+     "value": "78.0%",
+     "quote": "maintains a robust unsolvable detection rate (78.0%)"
+    },
+    {
+     "value": "47.3%",
+     "quote": "improves the unsolvable detection rate (U) from 36.0% to 47.3%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "suffers from over-refusal, significantly degrading Accuracy"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degrading Accuracy",
+     "quote": "suffers from over-refusal, significantly degrading Accuracy"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "our aligned open-source models (4B/8B) against massive proprietary SOTA models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The empirical results reveal several critical insights"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solvable",
+     "quote": "valid path for a solvable query"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Unsolvable Detection Rate (Overall U)",
+     "quote": "Unsolvable Detection Rate (Overall U)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false rejection penalty",
+     "quote": "false rejection penalty"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model correctly deduces"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "To empirically validate"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverages the deductive capabilities of DeepSeek-Reasoner and Gemini"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsolvable",
+     "quote": "if you determine that this problem is unsolvable"
+    },
+    {
+     "value": "solvable",
+     "quote": "If the problem is solvable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection sampling",
+     "quote": "we use a rejection sampling strategy"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Both the generator and the automated cross-model verifiers accepted this instance"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "We model the puzzle as a Constraint Satisfaction Problem"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SAT",
+     "quote": "utilize a SATbased verification pipeline"
+    },
+    {
+     "value": "Glucose3",
+     "quote": "We use the Glucose3 solver"
+    },
+    {
+     "value": "constraint solver",
+     "quote": "the CSP solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "to guarantee groundtruth labels"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Solvable",
+     "quote": "A maze is Solvable if a path from S to E exists"
+    },
+    {
+     "value": "Unsolvable",
+     "quote": "Unsolvable if the set of reachable cells from S does not contain E"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one day on our 8 × NVIDIA A100 GPU cluster",
+     "quote": "typically, completing 120 training steps requires approximately one day on our 8 × NVIDIA A100 GPU cluster"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We first generate a complex solvable maze using a randomized Depth-First Search (DFS) algorithm"
+    }
+   ],
+   "solver": [
+    {
+     "value": "CSP solver",
+     "quote": "the CSP solver (combined with connectivity checks)"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "rigorously verify unsolvability using BFS"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

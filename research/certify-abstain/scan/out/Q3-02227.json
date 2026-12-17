@@ -1,0 +1,11 @@
+{
+ "id": "Q3-02227",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 86093,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "introduce FaithEval, a novel"
+ },
+ "chunks": []
+}

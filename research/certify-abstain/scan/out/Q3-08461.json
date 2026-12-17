@@ -1,0 +1,234 @@
+{
+ "id": "Q3-08461",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39503,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "deciding when to trust parametric memory, when to rely on retrieved evidence, and when to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "refuse to answer"
+    },
+    {
+     "value": "rely on external knowledge",
+     "quote": "rely on external knowledge"
+    },
+    {
+     "value": "rely on internal knowledge",
+     "quote": "rely on internal knowledge"
+    },
+    {
+     "value": "integrate",
+     "quote": "integrate, rely on external knowledge"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "deciding when to trust parametric memory, when to rely on retrieved evidence, and when to abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "external knowledge sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s internal knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "quality of retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Integrated",
+     "quote": "Integrated, s(q) = 1, k(q) = 1"
+    },
+    {
+     "value": "External",
+     "quote": "External, s(q) = 1, k(q) = 0"
+    },
+    {
+     "value": "Refusal",
+     "quote": "Refusal, s(q) = 0, k(q) = 0"
+    },
+    {
+     "value": "Internal",
+     "quote": "Internal, s(q) = 0, k(q) = 1"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "abstain when neither source is reliable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reliability of the model’s internal knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "sufficiency of external retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the model refuses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "unreliability rate",
+     "quote": "Unreliability Rate: defined as 1 − (F1 + Refusal Rate)"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "sacrifices helpfulness",
+     "quote": "over-rewarding refusal sacrifices helpfulness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "both internal knowledge and retrieved evidence"
+    },
+    {
+     "value": "web_search",
+     "quote": "retrieving top-3 passages per query"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "the model appropriately abstains rather than hallucinating"
+    },
+    {
+     "value": "refusal",
+     "quote": "the model appropriately abstains rather than hallucinating"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rates",
+     "quote": "refusal rates remain low"
+    },
+    {
+     "value": "refusal rates",
+     "quote": "refusal rates increase substantially"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unreliability rate",
+     "quote": "lowers the average unreliability rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval",
+     "quote": "when both parametric knowledge and retrieval are insufficient"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "correctly identifies the evidence gap and abstains"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "unreliability",
+     "quote": "consistently reduces unreliability over strong baselines"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "insufficient evidence from both parametric memory and retrieval"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "insufficient evidence from both parametric memory and retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "id": "Q2-00419",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 93525,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reducing hallucinations without sacrificing answers"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "shifts many hallucinations chiefly to abstention"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful content",
+     "quote": "reducing hallucinations without sacrificing answers that were already correct"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "analyze prompt-only activations from the multilayer perceptron (MLP) blocks"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answers, hallucinations, and abstentions",
+     "quote": "correct answers, hallucinations, and abstentions"
+    },
+    {
+     "value": "unsupported",
+     "quote": "unsupported factual answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "lost correct answers",
+     "quote": "lost correct answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "wikipedia",
+     "quote": "English Wikipedia source passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct (C), Hallucination (H), or Abstain (A)",
+     "quote": "The judge uses Correct (C), Hallucination (H), or Abstain (A)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model-specific activation banks are constructed"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "C/H/A",
+     "quote": "The judge first assigns C/H/A"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention-rate",
+     "quote": "an absolute hallucination-rate, abstention-rate, or"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "correct-answer loss",
+     "quote": "a single score can hide over-abstention, correct-answer loss, or"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "damage penalties",
+     "quote": "The score supplies damage penalties"
+    },
+    {
+     "value": "collateral cost",
+     "quote": "its collateral cost varies across models"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "an internal activation state is the pre-generation activation vector"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Qwen-2.5-7B",
+     "quote": "We use four instruction-tuned openweight models as solver models: Qwen-2.5-7B"
+    },
+    {
+     "value": "Mistral-7B",
+     "quote": "Mistral-7B (Jiang et al., 2023)"
+    },
+    {
+     "value": "Llama-3.1-8B",
+     "quote": "Llama-3.1-8B (Grattafiori et al., 2024)"
+    },
+    {
+     "value": "Gemma-2-9B",
+     "quote": "Gemma-2-9B (Gemma Team, 2024)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "correct loss",
+     "quote": "substantial model-dependent correct loss"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "substantial model-dependent correct loss"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT, ABSTAIN, or HALLUCINATION",
+     "quote": "one of three labels: C ORRECT, A BSTAIN, or H AL LUCINATION"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Wikipedia source passage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "C, H, A, B",
+     "quote": "C ORRECT, H ALLUCINATION, A BSTAIN, and B ROKEN"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1,000 questions",
+     "quote": "contains 1,000 questions balanced as 500 pre-cutoff and 500 post-cutoff"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "repairing a hallucination is credit",
+     "quote": "repairing a hallucination is credit"
+    },
+    {
+     "value": "losing a baseline-correct answer is a penalty",
+     "quote": "losing a baseline-correct answer is a penalty"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "losing a baseline-correct answer is a penalty",
+     "quote": "losing a baseline-correct answer is a penalty"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "post-cutoff questions test whether models abstain instead of hallucinating"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "answer exactly: I don't know"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "prompt-time abstention comparator"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "residual-write activations captured under D1"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "200 correct examples"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1,000-question held-out test",
+     "quote": "1,000-question held-out test"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "90.0% agreement",
+     "quote": "obtains 90.0% agreement"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "two NVIDIA RTX PRO 6000 Blackwell Max-Q GPUs",
+     "quote": "two NVIDIA RTX PRO 6000 Blackwell Max-Q GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "open-weight instruction-tuned solver models"
+    },
+    {
+     "value": "web_search",
+     "quote": "Wikipedia-derived source passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

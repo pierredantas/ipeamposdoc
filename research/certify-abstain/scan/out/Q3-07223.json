@@ -1,0 +1,566 @@
+{
+ "id": "Q3-07223",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 144130,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Incentivizing Confidence-Aware Abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer/abstain",
+     "quote": "choose whether to answer or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective answering",
+     "quote": "improves selective answering"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-answer-rate",
+     "quote": "reducing false-answer-rate among surfaced responses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "offers a lightweight way to improve inference-time selective answering"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without retraining or access to model’s internal states"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer/abstain",
+     "quote": "the answer-versus-abstain decision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective-answering",
+     "quote": "improves selective-answering behavior"
+    },
+    {
+     "value": "abstention",
+     "quote": "improves abstention quality"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error-prone",
+     "quote": "withholding error-prone candidate answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "trading informativeness for reliability"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model weights, hidden states, and token probabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I-CALM",
+     "quote": "I-CALM provides the most consistently useful balance"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.564",
+     "quote": "coverage falls to 0.290 for GPT-5 mini"
+    },
+    {
+     "value": "0.704",
+     "quote": "coverage falls to 0.290 for GPT-5 mini"
+    },
+    {
+     "value": "0.706",
+     "quote": "coverage falls to 0.290 for GPT-5 mini"
+    },
+    {
+     "value": "0.97",
+     "quote": "Pure Eval retains nearly full coverage"
+    },
+    {
+     "value": "0.999",
+     "quote": "Pure Eval retains nearly full coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FARanswered",
+     "quote": "The false-answer rate among surfaced answers is FARanswered"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "abstention informedness",
+     "quote": "We summarize the balance between these two metrics using abstention informedness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.56",
+     "quote": "coverage from 0.56 to 0.76"
+    },
+    {
+     "value": "0.25",
+     "quote": "coverage drops sharply from 0.56 to 0.25"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.43",
+     "quote": "raises FARanswered from 0.36 to 0.43"
+    },
+    {
+     "value": "0.42",
+     "quote": "increases FARanswered from 0.36 to 0.42"
+    },
+    {
+     "value": "0.36",
+     "quote": "raises FARanswered from 0.36 to 0.43"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "results use GPT-5 mini on PopQA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "1 - coverage",
+     "quote": "1 - coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "access to model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention becomes better targeted"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false acceptance rate",
+     "quote": "modest changes in FARoverall"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "for fixed, black-box LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer/abstain decisions",
+     "quote": "align answer/abstain decisions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false-answer rate",
+     "quote": "False-answer rate (FAR)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "wikidata",
+     "quote": "constructed from Wikidata knowledge triples"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "matched coverage",
+     "quote": "At matched coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FARanswered",
+     "quote": "Pure Eval FARanswered ranging from 0.726 to 0.945"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference only",
+     "quote": "all compute was inference only"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I-CALM",
+     "quote": "I-CALM remains a practical black-box alternative"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "retaining 80.8%–93.3% of eventual correct candidates",
+     "quote": "retaining 80.8%–93.3% of eventual correct candidates"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I-CALM",
+     "quote": "I-CALM captures 58.2–71.5% of eventual errors"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "78.1–85.3%",
+     "quote": "retaining 78.1–85.3% of eventual correct candidates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "58.2–71.5%",
+     "quote": "I-CALM captures 58.2–71.5% of eventual errors"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degrades performance",
+     "quote": "but still degrades performance"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The complete set combines evidence-sensitive constraints with broader communicative principles"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the most permissive certified threshold",
+     "quote": "the most permissive certified threshold"
+    },
+    {
+     "value": "the rule rejects all answers",
+     "quote": "the rule rejects all answers"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical cumulative false-answer rate",
+     "quote": "empirical cumulative false-answer rate"
+    },
+    {
+     "value": "empirical FAR among answers that would be accepted",
+     "quote": "empirical FAR among answers that would be accepted"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "To obtain a certified rule"
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject-all",
+     "quote": "otherwise the rule rejects all answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "highest validation acceptance",
+     "quote": "Scheme B achieves the highest validation acceptance"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "validation FAR",
+     "quote": "Validation FAR is computed among answers accepted"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-5 mini on PopQA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject-all",
+     "quote": "otherwise return a reject-all rule"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.2322",
+     "quote": "acceptance rate increases from 0.1965 to 0.2322"
+    },
+    {
+     "value": "0.2697",
+     "quote": "it increases from 0.2522 to 0.2697"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "below the target",
+     "quote": "validation FAR among accepted answers remains below the target"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-5 mini on PopQA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

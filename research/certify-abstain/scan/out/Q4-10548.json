@@ -1,0 +1,11 @@
+{
+ "id": "Q4-10548",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33258,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "consistency-based uncertainty calibration method"
+ },
+ "chunks": []
+}

@@ -1,0 +1,11 @@
+{
+ "id": "Q3-06703",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 75841,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "TEE-grounded evaluation methodology"
+ },
+ "chunks": []
+}

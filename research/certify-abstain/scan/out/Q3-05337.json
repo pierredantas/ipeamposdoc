@@ -1,0 +1,60 @@
+{
+ "id": "Q3-05337",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 15785,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "significantly reduces confident errors on unanswerable questions by abstaining from prediction"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from prediction"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates uncertainty quantification as a first-class citizen of the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Our empirical results show"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": false
+  }
+ ]
+}

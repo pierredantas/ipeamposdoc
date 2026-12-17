@@ -1,0 +1,142 @@
+{
+ "id": "Q3-04780",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 38720,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling calibrated detection"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false alarm rate",
+     "quote": "calibrated detection with controlled false alarm rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverage state-of-the-art uncertainty and consistency metrics derived from the model’s output layer"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "provides a statistically grounded framework"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": false
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "No Hallucination",
+     "quote": "return No Hallucination"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false alarm rate",
+     "quote": "the false alarm rate of Algorithm 1 is bounded by α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "our scores are derived solely from final-layer output likelihoods"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theoretical guarantees for the false alarm rate can be obtained through the following theorem"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinated",
+     "quote": "label whether a given prompt with generations is hallucinated or not"
+    },
+    {
+     "value": "not likely to generate hallucinations",
+     "quote": "the prompt is deemed not likely to generate hallucinations"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false alarm rate",
+     "quote": "focuses on the conditional false alarm rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the size of the calibration dataset is 1, 000"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "marginal guarantees over random calibration sets"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides a theoretical guarantee of false-alarm control"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

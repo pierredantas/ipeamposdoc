@@ -1,0 +1,145 @@
+{
+ "id": "Q3-07664",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 28974,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "certified RAG systems"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high chance to come from the correct source",
+     "quote": "high chance to come from the correct source"
+    },
+    {
+     "value": "inconsistent answers",
+     "quote": "detect inconsistent answers"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically guarantee of relevance"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "trusted",
+     "quote": "the prediction set is the trusted class"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "m2",
+     "quote": "m2 indicates the average portion of trusted chunks among all retrieved chunks"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the retriever as a pre-trained classifier function fb"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "this gives us the statistical guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "A predicted factuality is considered correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "m1",
+     "quote": "The average m1 and m2 values"
+    },
+    {
+     "value": "m2",
+     "quote": "The average m1 and m2 values"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "degrades the answer consistency",
+     "quote": "context filtering actually degrades the answer consistency"
+    },
+    {
+     "value": "degrades subsequent generation performance",
+     "quote": "it also degrades subsequent generation performance"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The retrieval score of an arbitrary, correct"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "the expected bounds of conformal prediction"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the attention the model spends"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "conformal prediction is an effective way to provide confidence guarantees"
+    }
+   ]
+  }
+ ]
+}

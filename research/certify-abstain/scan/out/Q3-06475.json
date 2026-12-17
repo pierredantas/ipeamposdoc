@@ -1,0 +1,11 @@
+{
+ "id": "Q3-06475",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 53679,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "CitizenQuery Benchmark"
+ },
+ "chunks": []
+}

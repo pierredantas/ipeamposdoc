@@ -1,0 +1,336 @@
+{
+ "id": "Q2-00588",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 86103,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "capacity for reasoned rejection"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "recognizing when a question is unanswerable"
+    },
+    {
+     "value": "answerable",
+     "quote": "generating evidence-grounded answerable and unanswerable questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "helpful",
+     "quote": "ensures the model remains helpful"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "use the World Wide Web"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable and unanswerable",
+     "quote": "answerable and unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25,220 data examples",
+     "quote": "includes 25,220 data examples"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The LLM underlying the whole process is Qwen2.5-72B-Instruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "differentiates between answerable and unanswerable questions"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "differentiates between answerable and unanswerable questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "instruction-tuning objectives still tend to favor plausible answer generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "unanswerable question accuracy"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "large gain in abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "cost of a hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of helpfulness",
+     "quote": "loss on answerable items"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "pre-existing knowledge density"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rejection",
+     "quote": "robust reasoning and rejection capabilities"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "precise internal calibration"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "An answer should be counted as correct"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "Unanswerable questions. Answers that correctly indicate unanswerability"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single eight-GPU node",
+     "quote": "Training and inference were run on a single eight-GPU node"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect answers, direct refusals, and reasoned answers",
+     "quote": "incorrect answers, direct refusals, and reasoned answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "3,500 unanswerable test questions",
+     "quote": "3,500 unanswerable test questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "more false negatives than false positives",
+     "quote": "produced more false negatives than false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "substantial savings in computational costs and inference latency",
+     "quote": "substantial savings in computational costs and inference latency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "validate the robustness of our primary evaluator"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable/unanswerable",
+     "quote": "explicit answerable/unanswerable decision"
+    },
+    {
+     "value": "abstain",
+     "quote": "willingness and ability to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal on answerable inputs",
+     "quote": "SFT raises unanswerable recall to 0.59–0.62 at the cost of answerable recall"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "answer less often but more correctly"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's explicit answerable/unanswerable decision"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "the model treats the passage as supporting evidence",
+     "quote": "the model treats the passage as supporting evidence"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the retrieved passage has high lexical overlap"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "Q2-00890",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 76176,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "safely abstain when"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "safely abstain when statutory context is insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "safe abstention under partial context"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "more likely to hallucinate when key statutory evidence is missing"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "real-world questions that require citation-aware retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "refusal represents an abstention response"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "We crawled raw data from the Korea National Law Information Center"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on parametric memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "select it when evidence is insufficient"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "This setting measures parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "refrain from answering"
+    },
+    {
+     "value": "unsupported answers",
+     "quote": "producing unsupported answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "partial context",
+     "quote": "under Partial Context"
+    },
+    {
+     "value": "complete evidence",
+     "quote": "under complete evidence"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported answers",
+     "quote": "producing unsupported answers instead of abstaining"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct",
+     "quote": "Correct, Wrong, and Abstain rates"
+    },
+    {
+     "value": "Wrong",
+     "quote": "Correct, Wrong, and Abstain rates"
+    },
+    {
+     "value": "Abstain",
+     "quote": "Correct, Wrong, and Abstain rates"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain rate",
+     "quote": "high abstain rate (13.43%)"
+    },
+    {
+     "value": "abstain rate",
+     "quote": "higher abstain rates, such as Exaone 3.5-7.8B (15.99%) and GPT-4o (14.90%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "extremely low error rate (1.33%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely solely on parametric knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "top-5 documents retrieved by BGE-M3"
+    },
+    {
+     "value": "web_search",
+     "quote": "all necessary documents are provided"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "1 (factually correct)",
+     "quote": "’1’ (if the model answer is factually correct"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "based on the provided context (documents)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.90%",
+     "quote": "FP (False Positive) 0.90%"
+    },
+    {
+     "value": "10.80%",
+     "quote": "FN (False Negative) 10.80%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  }
+ ]
+}

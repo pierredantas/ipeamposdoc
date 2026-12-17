@@ -1,0 +1,337 @@
+{
+ "id": "Q3-02013",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 106803,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "ability of VQA models to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "costly",
+     "quote": "collecting long-form ground truths on a large scale is costly"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer Failure",
+     "quote": "labeled as Answer Failure"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abs-%",
+     "quote": "Percentage of questions that the model abstains from answering"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "abs-prec",
+     "quote": "Abstain Precision (abs-prec)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "VQA models’ abstention capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "marked unanswerable by the crowd workers"
+    },
+    {
+     "value": "answerable",
+     "quote": "marked answerable by VizWiz"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "52%",
+     "quote": "agreed on answerability in 52%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "9%",
+     "quote": "9% frequency in the vanilla setting"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "expensive API calls",
+     "quote": "involve expensive API calls"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "VLMs might generate factual errors"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer",
+     "quote": "Addresses the question with an answer"
+    },
+    {
+     "value": "Answer (Failure)",
+     "quote": "States the inability to address the question"
+    },
+    {
+     "value": "Auxiliary",
+     "quote": "Provides additional information not directly related to the question"
+    },
+    {
+     "value": "Auxiliary (Failure)",
+     "quote": "States the inability to provide information not directly related to the question"
+    },
+    {
+     "value": "Explanation",
+     "quote": "The sentence explains the reasoning for the information it provides"
+    },
+    {
+     "value": "Suggestion",
+     "quote": "Suggests retaking or improving the quality of a photo to get a better answer"
+    },
+    {
+     "value": "Miscellaneous",
+     "quote": "Does not provide new information"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-4 outputs a list of labels"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Explanation of Reasoning",
+     "quote": "Explanation of Reasoning"
+    },
+    {
+     "value": "Confirmation of Photo",
+     "quote": "Confirmation of Photo"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "The candidate answer is correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "The candidate answer is incorrect"
+    },
+    {
+     "value": "incomplete",
+     "quote": "The candidate answeris incomplete"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "determine whether a question is unanswerable"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstain from answering in such cases"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "instruction-tuned language models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

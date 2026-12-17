@@ -1,0 +1,159 @@
+{
+ "id": "Q7-02834",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30158,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "turns a black-box MoE"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "cheap path",
+     "quote": "answers with a cheap expert path"
+    },
+    {
+     "value": "escalate to a stronger expert",
+     "quote": "escalates to a stronger expert"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "maximizing coverage",
+     "quote": "maximizing coverage P[πτ (X) = 1]"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "finite-sample selective-risk guarantee"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "compute savings",
+     "quote": "achieving 26–45% compute savings"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented path",
+     "quote": "escalates to a stronger expert (or retrieval-augmented path)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample guarantees on selective risk"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "Low-risk inputs are served by the cheap path; high-risk inputs are escalated to the expensive path."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.55",
+     "quote": "5.50 vs 10.0"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.50",
+     "quote": "5.50 vs 10.0"
+    },
+    {
+     "value": "1.37",
+     "quote": "1.37 vs 1.85"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "High average entropy indicates generation uncertainty."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "with finite-sample guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "Assume (Xi , Zi)n+1 i=1 are exchangeable."
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "45% compute savings",
+     "quote": "45% compute savings"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "marginal",
+     "quote": "our guarantee is marginal"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

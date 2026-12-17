@@ -1,0 +1,367 @@
+{
+ "id": "Q3-00792",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 79833,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "tune LLMs to refrain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refrain from responding to questions beyond its parametric knowledge"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal ability",
+     "quote": "the refusal ability was found to be a meta-skill"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "knowledge encompassed by pre-trained parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertainty",
+     "quote": "express uncertainty toward questions"
+    },
+    {
+     "value": "certainty",
+     "quote": "appending \"I am sure\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "willingly answered questions",
+     "quote": "# of willingly answered questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on your internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "output either the answer or an unknown expression"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "willingly answered questions",
+     "quote": "questions that our model is willing to answer"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinated wrong answers",
+     "quote": "the hallucinated wrong answers with relatively low confidence"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Nvidia A100-40GB GPUs",
+     "quote": "All the experiments are implemented on Nvidia A100-40GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "align with the model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "The refusal rate of R-Tuning"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "improves the calibration and prediction",
+     "quote": "Uncertainty learning improves the calibration and prediction"
+    }
+   ],
+   "cost": [
+    {
+     "value": "avoids the extensive overhead",
+     "quote": "avoids the extensive overhead of repeatedly calculating uncertainty during testing"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "out of their parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "teach LLMs to refuse unknown questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "R-Tuning strategy on D0 and D1 teaches the model to answer easy questions with certainty while being conservative in answering difficult questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "difference between instruction tuning data and parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirically, RTuning outperforms the traditional finetuning baseline"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, partially supported, not supported",
+     "quote": "decide whether the evidence supports, partially supports, or doesn’t support the claim"
+    },
+    {
+     "value": "SUPPORTED, REFUTES, or NOT ENOUGH INFO",
+     "quote": "claims are classified as SUPPORTED, REFUTES, or NOT ENOUGH INFO"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "unanswerable questions",
+     "quote": "evaluate the unanswerable questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "requires extensive world knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refusing the unanswerable questions"
+    },
+    {
+     "value": "answer",
+     "quote": "willingly answered questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "the answer rate means the percentage of willingly answered questions"
+    },
+    {
+     "value": "refusal rate",
+     "quote": "The refusal rate of R-Tuning-R on the unanswerable datasets is extremely high"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "prevents them from making hallucinated answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the replacement method throws away valuable labels which could be leveraged for training"
+    }
+   ],
+   "cost": [
+    {
+     "value": "GPU hours",
+     "quote": "All the experiments are implemented on Nvidia A100-40GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "those selected questions are within parametric knowledge of the pre-trained model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "expresses its unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "R-Tuning-R Answer Rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "prevents the fine-tuned model from making too many mistakes"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "out of the model’s knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "The answer is unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "its answer rate is much lower"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "inevitably make more mistakes"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "throwing away valuable labels"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "intrinsic parametric knowledge of the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

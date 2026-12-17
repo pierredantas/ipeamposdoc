@@ -1,0 +1,11 @@
+{
+ "id": "Q8-00296",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36631,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "PROTEUS, an on-premise retrieval-augmented generation"
+ },
+ "chunks": []
+}

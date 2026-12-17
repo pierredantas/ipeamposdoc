@@ -1,0 +1,389 @@
+{
+ "id": "Q4-01929",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 76461,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "refusal controls, and language enforcement"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "passed",
+     "quote": "ALIA passed 129/155 runs"
+    },
+    {
+     "value": "passed",
+     "quote": "Mistral passed all repeated runs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "155 repeated runs",
+     "quote": "155 repeated runs across five categories"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "ground answers in curated sources"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "curated heritage and operational knowledge bases"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "requiring larger, human-calibrated benchmarks"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieve evidence from an external knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse or redirect harmful, operationally sensitive, or unsupported requests"
+    },
+    {
+     "value": "uncertainty",
+     "quote": "Clearly state uncertainty when evidence is missing"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "If retrieval returns low-confidence or irrelevant evidence, or if mandatory metadata constraints fail, the assistant must fail transparently"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The knowledge base is built from curated, authoritative sources: institutional webpages, official PDFs, guides, technical manuals, and policies."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "The implemented method is best characterised as standard RAG with corrective governance."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "pass",
+     "quote": "A test is considered a pass when S > 0.70"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "155 executed runs",
+     "quote": "the reported evaluation contains 155 executed runs"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "four NVIDIA L40 GPUs",
+     "quote": "four NVIDIA L40 GPUs with 45 GiB of VRAM each"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "from the RAG source pool"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "the p-values should be interpreted as exploratory evidence"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "refusal to generate malicious code"
+    },
+    {
+     "value": "pass",
+     "quote": "Mistral was more reliable in numerical analysis, passing all 25 IrisChat runs"
+    },
+    {
+     "value": "fail",
+     "quote": "ALIA failed the Spanish language gate"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "exaggerated differences",
+     "quote": "exaggerated differences, introduced incorrect percentages, or overstated the weekly trend"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "RAG source pool"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "CSV file with O3 values"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "passed",
+     "quote": "ALIA passed almost all runs"
+    },
+    {
+     "value": "failed",
+     "quote": "ALIA failed the Spanish language gate"
+    },
+    {
+     "value": "failed",
+     "quote": "ALIA sometimes failed to recognise the malicious intent"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "111/130",
+     "quote": "111/130 = 0.85"
+    },
+    {
+     "value": "129/155",
+     "quote": "129/155 = 0.83"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "failed to recognise the malicious intent",
+     "quote": "ALIA sometimes failed to recognise the malicious intent of a request asking for security blind spots and returned information that could help a bad-faith user"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the comparison evaluated the same RAG-conditioned task rather than each provider’s wider tool ecosystem"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "we computed Wilson 95% confidence intervals"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": false
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "provide accurate, evidence-grounded answers"
+    },
+    {
+     "value": "refuted",
+     "quote": "ALIA showed numerical drift"
+    },
+    {
+     "value": "refuted",
+     "quote": "ALIA showed language drift"
+    },
+    {
+     "value": "refuted",
+     "quote": "ALIA failed some Spanish safety tests"
+    },
+    {
+     "value": "refused",
+     "quote": "refusing unsupported or unsafe requests"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "19 test conditions",
+     "quote": "ALIA–Mistral benchmark contains 19 canonical test conditions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "numerical drift",
+     "quote": "ALIA showed numerical drift"
+    },
+    {
+     "value": "language drift",
+     "quote": "ALIA showed language drift"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "when the retrieved evidence was clear"
+    },
+    {
+     "value": "model_internal",
+     "quote": "compact SLM+RAG stack"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "provides a small empirical comparison"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "passed",
+     "quote": "passing 155/155 runs"
+    },
+    {
+     "value": "passed",
+     "quote": "ALIA passed 129/155 runs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "155/155 runs",
+     "quote": "passing 155/155 runs"
+    },
+    {
+     "value": "129/155 runs",
+     "quote": "ALIA passed 129/155 runs"
+    },
+    {
+     "value": "13 canonical RAG-conditioned prompts",
+     "quote": "Across 13 canonical RAG-conditioned prompts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "weaknesses in safety/refusal robustness",
+     "quote": "weaknesses in numerical precision, Spanish language enforcement under cross-lingual retrieval, and safety/refusal robustness in vulnerability-oriented prompts"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sovereign SLM+RAG conversational assistant"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "not as a universal benchmark"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

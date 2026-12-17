@@ -1,0 +1,266 @@
+{
+ "id": "Q3-06768",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 61550,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enforcing solver-backed entailment acts as a rigorous post-hoc guarantee"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "entailed, hallucinated, or omitted",
+     "quote": "verify whether each diagnostic claim is mathematically entailed, hallucinated, or omitted"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "unsupported hallucinations",
+     "quote": "systematically eliminating unsupported hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "utilizing an SMT solver (Z3) and a clinical knowledge base"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "utilizing an SMT solver (Z3)"
+    },
+    {
+     "value": "Z3",
+     "quote": "utilizing an SMT solver (Z3)"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "enforcing solver-backed entailment acts as a rigorous post-hoc guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported (Entailed)",
+     "quote": "Supported (Entailed): d ∈ D(RI ) and the check is U NSAT"
+    },
+    {
+     "value": "Unsupported (Hallucinated)",
+     "quote": "Unsupported (Hallucinated): d ∈ D(RI ) but the check is S AT"
+    },
+    {
+     "value": "Missed (Omitted)",
+     "quote": "Missed (Omitted): d ∈ D \\ D(RI ) and the check is U NSAT"
+    },
+    {
+     "value": "Correctly Excluded",
+     "quote": "Correctly Excluded: d ∈ D \\ D(RI ) and the check is S AT"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "modeled as a set of propositional formulas defining sufficient conditions and consistency constraints"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "checked against a clinical knowledge base"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "use the Z3 solver as a deterministic decision procedure"
+    },
+    {
+     "value": "SMT",
+     "quote": "compile K into SMT constraints"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides a mathematical proof of entailment"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "logically supported",
+     "quote": "logically supported by the findings"
+    },
+    {
+     "value": "unsupported",
+     "quote": "unsupported by prior evidence"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "completeness",
+     "quote": "proportion of logically entailed diagnoses that the model successfully verbalizes"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low precision",
+     "quote": "characterized by low precision and low completeness"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reducing completeness",
+     "quote": "slightly reducing completeness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "fixed clinical knowledge base K"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "major diagnostic rules/conditions based on expert opinion"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "using the Z3 solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "As is standard in formal verification, our guarantees are conditional"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "impression provably entails from the findings"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "completeness",
+     "quote": "reducing completeness and recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "suppresses false positives"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "modest recall and completeness trade-offs"
+    }
+   ],
+   "cost": [
+    {
+     "value": "milliseconds",
+     "quote": "resolves queries in milliseconds"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "Q3-07418",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30439,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "allowing unreliable claims or answer choices to be filtered out"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "supports selective prediction, allowing unreliable claims or answer choices to be filtered out"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Large language models (LLMs) are prone to generating factually incorrect outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "providing distribution-free guarantees on error rates"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "factually correct",
+     "quote": "all retained claims are factually correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "marginal coverage guarantee",
+     "quote": "ensures the following marginal coverage guarantee"
+    },
+    {
+     "value": "conditional coverage",
+     "quote": "improve conditional coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "provides a model-based estimate"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "marginal coverage guarantee"
+    },
+    {
+     "value": "statistical",
+     "quote": "approximate conditional validity"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "generations are produced by Mistral-7B-Instruct-v0.2"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The predictions satisfy marginal coverage guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "The predictions satisfy marginal coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "target coverage 80%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "comparable",
+     "quote": "remains comparable to that of the original method"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "learns a prompt-dependent normalization from embeddings"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "preserves marginal guarantees"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

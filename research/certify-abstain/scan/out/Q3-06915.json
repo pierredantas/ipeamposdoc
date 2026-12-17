@@ -1,0 +1,287 @@
+{
+ "id": "Q3-06915",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 60699,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstention mechanism that allows the system to decline to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstention mechanism that allows the system to decline to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "assesses retrieval performance, citation correctness, hallucination rates, abstention behaviour"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rates",
+     "quote": "assesses retrieval performance, citation correctness, hallucination rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "evaluated on a corpus of real-world, publicly available tax documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "withhold answers when retrieved evidence is insufficient"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounded in retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "curated evaluation subset of 298 fiscal documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system defaults to abstention"
+    },
+    {
+     "value": "abstain",
+     "quote": "the system is instructed to state limitations explicitly"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the system defaults to abstention rather than producing a potentially misleading answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low inference latency",
+     "quote": "low inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "All content provided to the model during generation is drawn from retrieved document chunks"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This behaviour supports the use of similarity-based thresholds as a coarse but effective signal"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answered or abstained",
+     "quote": "categorised as either answered or abstained"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "subset of queries",
+     "quote": "declined to answer a subset of queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "from the indexed fiscal corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system declined to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention did not occur uniformly"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "lacked explicit coverage in the corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "declines to answer when"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "abstention prevents the model"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported claims",
+     "quote": "reduction in unsupported claims"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "leverages retrieval confidence as"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "An empirical evaluation of"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "declines to answer when"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "declines to answer when document support is insufficient"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false acceptance rate",
+     "quote": "reduces unsupported claims"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "utility",
+     "quote": "maintaining practical usefulness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "real-world IRS and state tax documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "An empirical evaluation"
+    }
+   ]
+  }
+ ]
+}

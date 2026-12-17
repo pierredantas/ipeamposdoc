@@ -1,0 +1,309 @@
+{
+ "id": "Q3-05485",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 68956,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "guides LLMs to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from answering questions"
+    },
+    {
+     "value": "answer",
+     "quote": "retain answers within high-confidence clusters"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "beyond their knowledge scope"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sure",
+     "quote": "confidence in sure or unsure"
+    },
+    {
+     "value": "unsure",
+     "quote": "confidence in sure or unsure"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "unsure confidence as an act of abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect answer",
+     "quote": "both types of error: incorrect answer (N2 , N3 )"
+    },
+    {
+     "value": "over-abstention",
+     "quote": "and over-abstention (N4 )"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "unnecessary abstention",
+     "quote": "preventing unnecessary abstention and forgetting"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the initial LLM answers correctly"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "to answer when semantic confidence is high and to abstain otherwise"
+    },
+    {
+     "value": "unsure",
+     "quote": "we treat a response as an abstention if the confidence part is unsure"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s expressed confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answering",
+     "quote": "answering known questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "G = 10",
+     "quote": "we select G = 10 as the default setting"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rates",
+     "quote": "show higher hallucination rates than SE-Tuning"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "unnecessary refusals",
+     "quote": "at the cost of unnecessary refusals on answerable cases"
+    }
+   ],
+   "cost": [
+    {
+     "value": "computational efficiency",
+     "quote": "maximize performance while maintaining computational efficiency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "fine-grained confidence reward"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sure vs. unsure",
+     "quote": "binary confidence elicitation (“sure” vs. “unsure”)"
+    },
+    {
+     "value": "abstain",
+     "quote": "as a proxy for abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverage internal model representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "threshold of abstention",
+     "quote": "threshold of abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "self-reflective abstention or answering"
+    },
+    {
+     "value": "answering",
+     "quote": "self-reflective abstention or answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "overaggressive",
+     "quote": "demonstrates overaggressive behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect answers",
+     "quote": "retaining all incorrect answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "discards five of them"
+    }
+   ],
+   "cost": [
+    {
+     "value": "increased computation",
+     "quote": "at the cost of increased computation"
+    },
+    {
+     "value": "3-4x increase in generation time",
+     "quote": "incurs a 3-4x increase in generation time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the knowledge that the model possesses"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "average number of tokens",
+     "quote": "average number of tokens"
+    },
+    {
+     "value": "average generation time",
+     "quote": "average generation time"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

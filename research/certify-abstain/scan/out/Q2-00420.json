@@ -1,0 +1,382 @@
+{
+ "id": "Q2-00420",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 97429,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain when neither path is reliable enough"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when neither path is reliable enough"
+    },
+    {
+     "value": "accept",
+     "quote": "Accept LLM-only Output"
+    },
+    {
+     "value": "accept",
+     "quote": "Accept RAG Output"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher coverage",
+     "quote": "preserves higher coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "system-level error rate",
+     "quote": "controlling the system-level error rate among accepted points"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "retaining more examples",
+     "quote": "while retaining more examples"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency, memory use, and token consumption",
+     "quote": "increase latency, memory use, and token consumption"
+    },
+    {
+     "value": "unnecessary retrieval calls",
+     "quote": "reduces unnecessary retrieval calls"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "The population selectionconditioned risk is bounded by 𝛼 with high probability"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system abstains by returning ∅"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "acceptance rate",
+     "quote": "the one with the largest acceptance rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "statistically certified reliability"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "certified",
+     "quote": "certifies the node whenever"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "acceptance rate",
+     "quote": "Coverage is measured by the acceptance rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "utility",
+     "quote": "Utility is measured by the number of accepted correct samples"
+    }
+   ],
+   "cost": [
+    {
+     "value": "average number of tokens and the average memory increase",
+     "quote": "Cost is measured by the average number of tokens and the average memory increase per sample"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from the model outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "use the remaining data for formal SGT calibration"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "BalanceRAG accepts more test samples",
+     "quote": "BalanceRAG accepts more test samples"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Tokens per Sample",
+     "quote": "Tokens per Sample"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "moderate decrease in coverage",
+     "quote": "moderate decrease in coverage"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample, high-probability control"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Wikipedia entity pages and web search results"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "high-probability risk control"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "A. correct – semantically equivalent to the ground-truth answer."
+    },
+    {
+     "value": "partial",
+     "quote": "B. partial – related and contains some correct information but is incomplete or partially wrong."
+    },
+    {
+     "value": "incorrect",
+     "quote": "C. incorrect – not compatible with the ground-truth answer."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "close to or even higher than that of LLM-RAG",
+     "quote": "its coverage is usually close to or even higher than that of LLM-RAG"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "mean accepted-answer risk",
+     "quote": "mean accepted-answer risk"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "high utility",
+     "quote": "BalanceRAG preserves high utility while satisfying the risk constraint."
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirical Risk < α"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reduces retrieval calls",
+     "quote": "reducing retrieval calls"
+    },
+    {
+     "value": "reduces retrieval usage",
+     "quote": "reduces retrieval usage"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "high",
+     "quote": "obtains a high guarantee success rate"
+    },
+    {
+     "value": "higher coverage",
+     "quote": "preserves higher coverage than Bonferroni"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "below the target level",
+     "quote": "achieves mean risk below the target level"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM-only branch makes an error"
+    },
+    {
+     "value": "web_search",
+     "quote": "using external evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "do not serve as standalone statistical evidence"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "total accepted ratio",
+     "quote": "total accepted ratio"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "Q3-09051",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37637,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "two layer detector"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinated",
+     "quote": "If any package comes out marked as hallucinated"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "76%",
+     "quote": "the pipeline produces hallucination free code on 76% of runs"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "half of the flagged hallucinations are packages already registered on PyPI",
+     "quote": "half of the flagged hallucinations are packages already registered on PyPI"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "free-tier budget",
+     "quote": "fit into our free‑tier budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "deterministic PyPI existence check"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The agent evaluation uses two Groqhosted models"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "62%",
+     "quote": "186 out of 300 (62%) produced code"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "most of our mistakes",
+     "quote": "In our tests these mismatches caused most of our mistakes."
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "we check the PyPI JSON API"
+    },
+    {
+     "value": "model_internal",
+     "quote": "The agent uses `llama-3.1-8b` as the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "real",
+     "quote": "644 were `real` (78.3%)"
+    },
+    {
+     "value": "hallucinated",
+     "quote": "179 were `hallucinated` (21.7%)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "76%",
+     "quote": "finished with clean code on 228 of 300 prompts (76%)"
+    },
+    {
+     "value": "28.7%",
+     "quote": "86 Out of 300 (28.7%) used up the retry budget"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "50%",
+     "quote": "Half were true 404s, meaning that no such package exists"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "the classifier is simply a metadata-based check"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "the features are deterministic functions of the package name and PyPI metadata"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This is the most surprising empirical result in the paper"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination",
+     "quote": "probably a hallucination"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "60% rate",
+     "quote": "60% rate, on the most adversarial category"
+    },
+    {
+     "value": "83.5%",
+     "quote": "83.5% failed again under the fallback"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "one of the ten bait packages was installed",
+     "quote": "Only one of the ten bait packages was installed"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5 times the Groq token budget",
+     "quote": "5 times the Groq token budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "PyPI metadata",
+     "quote": "mainly from PyPI metadata"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "suspicious",
+     "quote": "the classifier thinks are suspicious"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "28.7%",
+     "quote": "cuts the give-up rate from 79% (unmitigated) to 28.7%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "might cause false positives for small legitimate packages"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Groq token budget",
+     "quote": "did not have enough Groq token budget to do it"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The two-layer detector, with retry and fallback routing solves 76% of the 300 prompts with clean hallucination-free code."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

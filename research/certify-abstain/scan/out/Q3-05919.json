@@ -1,0 +1,491 @@
+{
+ "id": "Q3-05919",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 139713,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain when evidence is insufficient"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when evidence is insufficient"
+    },
+    {
+     "value": "answer",
+     "quote": "answer when evidence supports the answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstain when evidence is insufficient"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect answers",
+     "quote": "reduces overall incorrect answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "model utility",
+     "quote": "matches it in accuracy (model utility)"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "relies on retrieved context"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides a formal measure"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Arthur learns to abstain"
+    },
+    {
+     "value": "correct class",
+     "quote": "convince the verifier of the correct class"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Model Coverage",
+     "quote": "we define Model Coverage as the mass of the reliable region"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "soundness error",
+     "quote": "Strict Soundness Error (ϵs ): The probability that Arthur fails to defend against Morgana, i.e., does not abstain"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we adopt an interactive-proof perspective in which adversarial and supportive contexts are generated in a model-dependent manner"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "low values of ϵc and ϵs guarantee with Eq. 1, 2 that the features exchanged by the agents possess high mutual information"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "atrue",
+     "quote": "the positive class is the ground-truth answer"
+    },
+    {
+     "value": "areject",
+     "quote": "reject (areject ) or avoid incorrect answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Model Coverage",
+     "quote": "We define Model Coverage as the mass of the reliable region"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "We consider as hallucinations any non-reject answers unsupported by context evidence."
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "linear complexity",
+     "quote": "It requires a single isolated probe (linear complexity)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Arthur, an autoregressive LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "The numbers reported in this paper are thus conservative"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "FPR",
+     "quote": "FPR when the respective context was missing, i.e. a “hallucination”"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "64 GPUs",
+     "quote": "We train on 64 GPUs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Arthur learns to avoid incorrect answers and abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "Errors under Morgana inputs correspond to hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "M/A training retains model utility"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "achieving evidence based and faithful behavior"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Reject",
+     "quote": "output Reject otherwise"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fixed-x=0.6",
+     "quote": "We adopt fixed-x=0.6 (δ=0) AT M AN"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "compute grows by a factor of K",
+     "quote": "compute grows by a factor of K"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The two provers have asymmetric optima"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The empirical headroom"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "explicitly instruct all models to reject unsupported questions"
+    },
+    {
+     "value": "abstain",
+     "quote": "ability to handle incomplete, distractor-heavy evidence and abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reject rate",
+     "quote": "the model’s reject rate across all datasets"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "leading to frequent hallucinations under adversarial or insufficient evidence"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degrade core model utility",
+     "quote": "indicating that M/A supervision does not degrade core model utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "marginal",
+     "quote": "The one-time investment is marginal relative to lifecycle inference costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "targeted at the model’s internal causal reasoning"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3.5–4× that of a baseline SFT step",
+     "quote": "the total training time per step across tested architectures (Llama-3.2-1B, 3B, and Qwen3-4B) is approximately 3.5–4× that of a baseline SFT step"
+    },
+    {
+     "value": "6.5–8.5× longer than standard SFT",
+     "quote": "resulting in total step times roughly 6.5–8.5× longer than standard SFT"
+    },
+    {
+     "value": "significantly more intensive",
+     "quote": "it is significantly more intensive due to the expanded search space for the AT M AN-based prover"
+    },
+    {
+     "value": "marginal relative to lifecycle inference costs",
+     "quote": "The one-time investment is marginal relative to lifecycle inference costs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "AT M AN-based prover",
+     "quote": "expanded search space for the AT M AN-based prover"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "32 GPUs",
+     "quote": "on 32 GPUs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

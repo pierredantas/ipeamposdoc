@@ -1,0 +1,246 @@
+{
+ "id": "Q3-09622",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 58925,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "training-free abstaining prototype memory"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "restoring a calibratable abstention channel"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the retrieval readout reaches 89.43%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "attractive for latency-sensitive remote sensing deployments"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "performs retrieval-based prototype matching"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "classification",
+     "quote": "classification is nearest-neighbor retrieval"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention channel",
+     "quote": "replacing the readout restores the abstention channel"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive budgets",
+     "quote": "match different false-positive budgets"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one shared forward pass",
+     "quote": "at the total cost of K references per class and one shared forward pass"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-based",
+     "quote": "we propose RSAJEV, the retrieval-based, training-free prototype readout"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "supply the abstention channel that both lack"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.91–0.99 AUROC",
+     "quote": "0.91–0.99 AUROC on two datasets"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "fast",
+     "quote": "makes the one-pass decider fast"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "which we verify experimentally"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rejection",
+     "quote": "output rejection instead of a class"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95.77 at 10% coverage",
+     "quote": "95.77 at 10% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive budget",
+     "quote": "operating point’s falsepositive budget"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "232.49 ms average per-image latency",
+     "quote": "232.49 ms average per-image latency"
+    },
+    {
+     "value": "3.22 GiB peak memory",
+     "quote": "3.22 GiB peak memŷ"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the same cached representation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "shrinkage Mahalanobis",
+     "quote": "takes shrinkage Mahalanobis as the default readout"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "10% coverage",
+     "quote": "100% for prototype and Mahalanobis at 10% coverage"
+    },
+    {
+     "value": "50% coverage",
+     "quote": "86.88 versus 74.71 at 50% coverage"
+    },
+    {
+     "value": "full coverage",
+     "quote": "7.35 at full coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "232.49 ms per image",
+     "quote": "the pipeline averages 232.49 ms per image"
+    },
+    {
+     "value": "3.22 GiB peak memory",
+     "quote": "3.22 GiB peak memory"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "built from cached references alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Statistically, estimating a d-dimensional covariance"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": false
+  }
+ ]
+}

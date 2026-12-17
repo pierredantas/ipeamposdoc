@@ -1,0 +1,11 @@
+{
+ "id": "Q3-05615",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 94905,
+ "stage_a": {
+  "system_type": "other",
+  "abstains_or_certifies": false,
+  "quote": "spurious correlations—superficial but statistically prominent associations"
+ },
+ "chunks": []
+}

@@ -1,0 +1,175 @@
+{
+ "id": "Q7-02211",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35469,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "integrating Large Language Models and formal verification"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "A formal model of a computer network in TLA+"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "formal verification (by model checking)"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "fundamental proof of correctness"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "meets the defined network security requirements",
+     "quote": "meets the defined network security requirements"
+    },
+    {
+     "value": "inaccuracy",
+     "quote": "detects an inaccuracy"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sound and accurate",
+     "quote": "considered sound and accurate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fully automated",
+     "quote": "process of formal verification is fully automated"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "comprehensive feedback",
+     "quote": "serves as comprehensive feedback"
+    }
+   ],
+   "cost": [
+    {
+     "value": "3 seconds",
+     "quote": "took only 3 seconds"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "based on the routing policies"
+    }
+   ],
+   "solver": [
+    {
+     "value": "TLC model checker",
+     "quote": "used the TLC model checker"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal verification of our TLA+ model"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "noncompliance",
+     "quote": "did not identify any noncompliance"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "degrade the reachability",
+     "quote": "it would degrade the reachability of the network"
+    }
+   ],
+   "cost": [
+    {
+     "value": "20 minutes",
+     "quote": "took 20 minutes"
+    },
+    {
+     "value": "22 minutes",
+     "quote": "took 22 minutes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The formal model is initialized"
+    }
+   ],
+   "solver": [
+    {
+     "value": "TLA+",
+     "quote": "executed in TLA+ Toolbox"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "effectiveness of formal verification"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "id": "Q3-08841",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 117051,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "conformal filtering of subtype"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "subtype and binary cancer status predictions",
+     "quote": "subtype and binary cancer status predictions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective narrative release, diagnostic fallback, and deferral",
+     "quote": "selective narrative release, diagnostic fallback, and deferral"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero non-breast hallucinations among released outputs",
+     "quote": "zero non-breast hallucinations among released outputs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "multimodal pathology foundation model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical risk control"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the linguistic embedding space inherited from pretraining"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "retained diagnostic label",
+     "quote": "yielded a retained diagnostic label"
+    },
+    {
+     "value": "Unknown",
+     "quote": "yielded a retained diagnostic label or an “Unknown” status"
+    },
+    {
+     "value": "diagnostic fallback",
+     "quote": "diagnostic fallback was applied"
+    },
+    {
+     "value": "full rejection",
+     "quote": "and full rejection"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective release",
+     "quote": "selective release with hierarchical diagnostic fallback"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without updating model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "conformalized and risk-controlled extension"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "output “Unknown” and deferred"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective narrative release",
+     "quote": "selective narrative release"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "decrease hallucination rate",
+     "quote": "decrease hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "output “Unknown” and deferred the case"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "three-tier selective release",
+     "quote": "Three-tier selective release"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "fine-tuning PRISM on paired breast CNB WSI-report data"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Conformal calibration of diagnostic predictions"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "final \"Unknown\" outputs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "84.48%-89.06%",
+     "quote": "diagnostic fallback outputs were retained in 84.48%-89.06% of all cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0%",
+     "quote": "no non-breast hallucinations observed among its released outputs (0%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "returned “Unknown”, indicating abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective reporting",
+     "quote": "risk-controlled selective reporting"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "breast-specialized multimodal pathology foundation model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The formal guarantee applies"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "retaining subtype or binary cancer status outputs when narratives are withheld and deferring cases when neither diagnostic prediction is retained",
+     "quote": "retaining subtype or binary cancer status outputs when narratives are withheld and deferring cases when neither diagnostic prediction is retained"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective narrative release and diagnostic fallback",
+     "quote": "selective narrative release and diagnostic fallback"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "multimodal pathology foundation model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical guarantees of the conformal and LTT procedures"
+    },
+    {
+     "value": "formal",
+     "quote": "The formal guarantee applies to the auto-released report tier"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 NVIDIA RTX 3090 GPUs",
+     "quote": "conducted in a distributed manner using Distributed Data Parallel (DDP) across 8 NVIDIA RTX 3090 GPUs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "rejected predictions are represented as Unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstains",
+     "quote": "otherwise, it abstains"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "DeepSeek API",
+     "quote": "We employ the DeepSeek API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "from an external clinical database"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "strictly maintain this theoretical guarantee"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "auto-released",
+     "quote": "Any new report with a fused score S(z) ≥ τrelease is auto-released"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "auto-release coverage",
+     "quote": "maximizing auto-release coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high-risk",
+     "quote": "R(z) = 1 indicates a high-risk (clinically unacceptable) report"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "provides a finite-sample, distribution-free guarantee"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Unknown",
+     "quote": "the final output was “Unknown”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the system selected one of three output tiers"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "omitting uncertain information is strongly preferred over guessing"
+    }
+   ],
+   "cost": [
+    {
+     "value": "API calls",
+     "quote": "powered by the DeepSeek API"
+    },
+    {
+     "value": "tokens",
+     "quote": "increased maximum token limit (1024 tokens)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the candidate-report set met the release criterion"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous threshold"
+    },
+    {
+     "value": "formal",
+     "quote": "guarantees that the AI copilot never presents a highly detailed but potentially hallucinated narrative"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "144 reports",
+     "quote": "resulting in 144 reports for evaluation"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Evaluation Score assigned by the DeepSeek API"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": false
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.57%",
+     "quote": "Full Rejection Rate denotes the proportion of cases in which the narrative failed the release criterion and both the subtype and binary cancer-status predictions were rejected, resulting in an “Unknown” output and deferral for pathologist review."
+    },
+    {
+     "value": "0.00%",
+     "quote": "Full Rejection Rate denotes the proportion of cases in which the narrative failed the release criterion and both the subtype and binary cancer-status predictions were rejected, resulting in an “Unknown” output and deferral for pathologist review."
+    },
+    {
+     "value": "0.00%",
+     "quote": "Full Rejection Rate denotes the proportion of cases in which the narrative failed the release criterion and both the subtype and binary cancer-status predictions were rejected, resulting in an “Unknown” output and deferral for pathologist review."
+    },
+    {
+     "value": "0.78%",
+     "quote": "Full Rejection Rate denotes the proportion of cases in which the narrative failed the release criterion and both the subtype and binary cancer-status predictions were rejected, resulting in an “Unknown” output and deferral for pathologist review."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

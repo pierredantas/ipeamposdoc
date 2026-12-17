@@ -1,0 +1,11 @@
+{
+ "id": "Q7-01891",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35855,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Multi-modal Affordance Planner with Temporal-Context Action Policy"
+ },
+ "chunks": []
+}

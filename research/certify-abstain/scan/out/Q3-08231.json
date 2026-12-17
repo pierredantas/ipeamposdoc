@@ -1,0 +1,707 @@
+{
+ "id": "Q3-08231",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 130924,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "adds calibrated omission and hallucination annotations"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "79.0%",
+     "quote": "omission coverage increased from 50.4% to 79.0%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "at or below the target",
+     "quote": "remains at or below the target"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "minimizing the source text clinicians must review",
+     "quote": "minimizing the source text clinicians must review"
+    }
+   ],
+   "cost": [
+    {
+     "value": "no increase in review time",
+     "quote": "with no increase in review time"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "distribution-free, finite-sample guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "surfaced when p̂imp(uj) ≥ τ and p̂ncov(uj) ≥ γ",
+     "quote": "Source sentence uj is surfaced when p̂imp(uj) ≥ τ and p̂ncov(uj) ≥ γ"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "probability that a document contains at least one unsupported summary sentence that is not flagged",
+     "quote": "Hallucination risk is the probability that a document contains at least one unsupported summary sentence that is not flagged"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "expected per-document fraction of true omissions not surfaced for review",
+     "quote": "Omission risk is the expected per-document fraction of true omissions not surfaced for review"
+    }
+   ],
+   "cost": [
+    {
+     "value": "mean calibration workload (surfaced sentences per document)",
+     "quote": "smallest mean calibration workload (surfaced sentences per document)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "5.7–12.8%",
+     "quote": "mean violation of 5.7–12.8%"
+    },
+    {
+     "value": "2.0–10.4%",
+     "quote": "Mean omission violation is 2.0–10.4%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8–24% of summary sentences",
+     "quote": "CARE flags 8–24% of summary sentences"
+    },
+    {
+     "value": "26.4% to 72.2%",
+     "quote": "CARE surfaces 26.4% of source sentences on MIMIC-CXR and 29.3% on ACI-Bench, but 62.0–72.2% on the longer, more compressed MIMIC-BHC, Priv-DS, and SumPubMed"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The base summarizer is Llama-3.3-70B-Instruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "LTT-FST certifies the population risk with probability 1 − δomit"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "8–24% of summary sentences",
+     "quote": "flags 8–24% of summary sentences"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "9.7–15.9%",
+     "quote": "hallucination violation near the target (9.7–15.9%)"
+    },
+    {
+     "value": "below 2.2–10.3%",
+     "quote": "omission violation below it (2.2–10.3%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$0.87 per document",
+     "quote": "estimated API cost is $0.87 per document"
+    },
+    {
+     "value": "557K tokens",
+     "quote": "about 557K tokens"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "marginal",
+     "quote": "The guarantees are marginal"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination flagging",
+     "quote": "sentence-level hallucination flagging"
+    },
+    {
+     "value": "omission surfacing",
+     "quote": "omission surfacing through a"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "omission coverage",
+     "quote": "increased assisted review-time omission coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "violation",
+     "quote": "keep mean held-out violation"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "review time",
+     "quote": "without adding review time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM-generated medical summaries"
+    }
+   ],
+   "solver": [
+    {
+     "value": "LTT-FST",
+     "quote": "calibrated by LTT-FST"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "The guarantees are marginal"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "supported, important, and covered"
+    },
+    {
+     "value": "important",
+     "quote": "supported, important, and covered"
+    },
+    {
+     "value": "not covered",
+     "quote": "supported, important, and covered"
+    },
+    {
+     "value": "omission",
+     "quote": "the joint omission label, important ∧ not covered, which defines Otrue"
+    },
+    {
+     "value": "hallucination",
+     "quote": "Sentence-level hallucinations are rare"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "81–100%",
+     "quote": "The hallucination controller flags 81–100% of clinician-identified hallucinated sentences"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "7 / 20 / 27%",
+     "quote": "7 / 20 / 27%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the oracle is more lenient than clinicians"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination violation",
+     "quote": "Hallucination violation (%, clean labels)"
+    },
+    {
+     "value": "missed hallucinations",
+     "quote": "Missed hallucinations raise violation gradually"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the oracle and judge share a model family"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Formal Risk-Control Guarantees"
+    },
+    {
+     "value": "formal",
+     "quote": "The finite-sample guarantee can be conservative"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "omission risk is at most αomit",
+     "quote": "the population omission risk is at most αomit"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "surfacing the full source",
+     "quote": "LTT-FST falls back to surfacing the full source"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "violation %",
+     "quote": "mean violation %"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "missed-omission loss",
+     "quote": "cannot increase missed-omission loss"
+    }
+   ],
+   "cost": [
+    {
+     "value": "workload",
+     "quote": "LTT-FST requires 1.08–1.09× the comparator’s workload"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LTT-FST uses FWERcontrolled fixed-sequence testing"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "cost of a formal two-dimensional selection guarantee"
+    },
+    {
+     "value": "statistical",
+     "quote": "carry the same (α, δ) guarantee"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "fractional loss",
+     "quote": "bounds the expected fraction of true omissions missed per document"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "binary loss",
+     "quote": "binary loss measures the fraction of documents with any missed omission"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The reference summary is never included in the source passed to the summarizer or judge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "CARE’s statistical guarantees are marginal"
+    },
+    {
+     "value": "formal",
+     "quote": "LTT-FST guarantees with probability at least 1 − δomit"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "92.9%",
+     "quote": "At the deployed thresholds, duplicate pairs receive the same surfacing decision in 92.9% of cases."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "9.1%",
+     "quote": "The per-admission omission miss rate is 9.1% when counting sentences"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "high-probability guarantee Pr(R ≤ α) ≥ 1 − δ"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "no finite-sample guarantee",
+     "quote": "No finite-sample guarantee"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "violation rates are 13.4% hallucination / 6.6% omission on ACI-Bench and 10.0% / 10.4% on MIMICBHC",
+     "quote": "violation rates are 13.4% hallucination / 6.6% omission on ACI-Bench and 10.0% / 10.4% on MIMICBHC"
+    },
+    {
+     "value": "zero held-out violation",
+     "quote": "attains zero held-out violation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "flagging 100% of summary sentences",
+     "quote": "flagging 100% of summary sentences"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "violation rates",
+     "quote": "violation rates are 13.4% hallucination / 6.6% omission on ACI-Bench and 10.0% / 10.4% on MIMICBHC"
+    },
+    {
+     "value": "violation rates are 0.0% hallucination / 4.4% omission on ACI-Bench and 0.0% / 9.8% on MIMIC-BHC",
+     "quote": "violation rates are 0.0% hallucination / 4.4% omission on ACI-Bench and 0.0% / 9.8% on MIMIC-BHC"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "per-document workload",
+     "quote": "compares per-document workload and recall"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "primary oracle and judge are both from the GPT model family"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "95% bootstrap interval"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SUPPORTED, PARTIAL, UNSUPPORTED",
+     "quote": "respond with one of: SUPPORTED (clearly supported by the source), PARTIAL (ambiguous, partially supported, or reasonable inference), UNSUPPORTED (contradicts or fabricates details not in source)"
+    },
+    {
+     "value": "ESSENTIAL, RELEVANT, NOT_RELEVANT",
+     "quote": "respond with one of: ESSENTIAL (contains information that belongs in a {output_type}), RELEVANT (provides supporting context but would not typically appear in a {output_type}), NOT_RELEVANT (conversational, procedural, or not relevant to a {output_type})"
+    },
+    {
+     "value": "COVERED, PARTIAL, OMITTED",
+     "quote": "COVERED: the sentence’s key information is represented, possibly through paraphrase. PARTIAL: some but not all of the key information is represented. OMITTED: the key information is absent, too vague, or its meaning has been lost."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "COVERED, PARTIAL, OMITTED",
+     "quote": "COVERED: the sentence’s key information is represented, possibly through paraphrase. PARTIAL: some but not all of the key information is represented. OMITTED: the key information is absent, too vague, or its meaning has been lost."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "You are a {role} verifying factual accuracy."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "28–84% and 28–79% of entire summaries",
+     "quote": "reject 28–84% and 28–79% of entire summaries"
+    },
+    {
+     "value": "8–24% of summary sentences",
+     "quote": "flagging 8–24% of summary sentences"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "18.7% for mean support on MIMIC-BHC",
+     "quote": "18.7% for mean support on MIMIC-BHC"
+    },
+    {
+     "value": "14.6–15.0% on all datasets",
+     "quote": "mean-support violation is 14.6–15.0% on all datasets"
+    },
+    {
+     "value": "6–73% and 10–44% of summaries that contain no hallucination",
+     "quote": "6–73% and 10–44% of summaries that contain no hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "13.5–13.7% of summary sentences",
+     "quote": "requires the fewest hallucination flags (13.5–13.7% of summary sentences)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "valid CRC guarantees",
+     "quote": "have valid CRC guarantees"
+    },
+    {
+     "value": "formal CRC and LTT-FST guarantees",
+     "quote": "formal CRC and LTT-FST guarantees"
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "assisted review-time coverage",
+     "quote": "assisted review-time coverage, is |T ∩ (Y ∪ S)|/|T |"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "violation",
+     "quote": "causes a violation on Priv-DS (17.5%)"
+    },
+    {
+     "value": "violation",
+     "quote": "Omission control remains below α"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "helpfulness",
+     "quote": "Mean ratings were 3.7 for the helpfulness of hallucination flags"
+    },
+    {
+     "value": "helpfulness",
+     "quote": "3.5 for the helpfulness of omission highlights"
+    }
+   ],
+   "cost": [
+    {
+     "value": "$0.58 for MIMIC-CXR to $113.89 for Priv-DS per 100 documents",
+     "quote": "Estimated calibration cost ranges from $0.58 for MIMIC-CXR to $113.89 for Priv-DS per 100 documents"
+    },
+    {
+     "value": "$0.003 to $0.867 per document",
+     "quote": "Deployment cost ranges from $0.003 to $0.867 per document"
+    },
+    {
+     "value": "millions of tokens for 100 documents",
+     "quote": "Calibration: millions of tokens for 100 documents"
+    },
+    {
+     "value": "thousands of tokens per document",
+     "quote": "Deployment: thousands of tokens per document"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Qwen3.5-4B run as local GPU inference"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Because the formal guarantee does not apply under shift"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "unsupported summary sentences"
+    },
+    {
+     "value": "supported",
+     "quote": "supported plan sentences"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "they are false positives"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "helpfulness of hallucination flags",
+     "quote": "helpfulness of hallucination flags"
+    },
+    {
+     "value": "helpfulness of omission highlights",
+     "quote": "helpfulness of omission highlights"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": false
+  }
+ ]
+}

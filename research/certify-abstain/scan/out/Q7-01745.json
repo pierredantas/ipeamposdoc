@@ -1,0 +1,157 @@
+{
+ "id": "Q7-01745",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30882,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "achieve discriminative LLM hallucination triage"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "misinformation",
+     "quote": "1 denotes Misinformation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "80% prediction coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "100% operational accuracy",
+     "quote": "achieve 100% operational accuracy"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Stringent statistical testing"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Real (0)",
+     "quote": "actual AI-generated output would have a label of Real (0)"
+    },
+    {
+     "value": "Misinformation (1)",
+     "quote": "hallucinated AI-generated output would have a label of Misinformation (1)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10 stochastic MC Dropout forward passes",
+     "quote": "10 stochastic MC Dropout forward passes were run"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without requiring model internals"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "mathematically grounded epistemic uncertainty"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "with 80% coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using DeBERTa-v3 is an important future work"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Flagged",
+     "quote": "Trust Score ᵊ: 0.241 (Flagged)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "80% predictive coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "38ms/sample",
+     "quote": "38ms/sample of a deterministic baseline"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "trained solely on the HaluEval LLM corpus"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Prolog",
+     "quote": "performs logical constraint checking with Natural Language Inference"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "all empirical validation was done"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  }
+ ]
+}

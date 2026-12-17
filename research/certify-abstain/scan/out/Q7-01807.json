@@ -1,0 +1,217 @@
+{
+ "id": "Q7-01807",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37631,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "system chooses not to reply"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system chooses not to reply"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "10%",
+     "quote": "hallucinations to only 10%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "under 100 ms",
+     "quote": "under 100 ms additional latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "combining RAG with multi-signal"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirically justified through sensitivity"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don’t know",
+     "quote": "C<T “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "increase in abstention without"
+    },
+    {
+     "value": "response rate",
+     "quote": "increases response rate but"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate is minimal"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "unnecessary abstentions",
+     "quote": "increases unnecessary abstentions on"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounded in the retrieved"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "determined empirically through a"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "correct answers passed"
+    },
+    {
+     "value": "suppressed",
+     "quote": "correct responses were conservatively suppressed"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "30.0%",
+     "quote": "higher abstention rate (30.0%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10.0%",
+     "quote": "reduces hallucination to 10.0%"
+    },
+    {
+     "value": "1 hallucinated output incorrectly accepted",
+     "quote": "only one hallucinated output incorrectly accepted"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "sub-second latency",
+     "quote": "execute in sub-second latency"
+    },
+    {
+     "value": "less than 100 ms",
+     "quote": "adds less than 100 ms to total response time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieval-based factual grounding"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The 90% accuracy achieved by the proposed system"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "90% accuracy",
+     "quote": "achieved 90% accuracy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10% hallucination rate",
+     "quote": "10% hallucination rate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful content",
+     "quote": "two right answers are squelched out"
+    }
+   ],
+   "cost": [
+    {
+     "value": "less than 100 ms more in latency",
+     "quote": "insignificant increase in computational complexity (less than 100 ms more in latency)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

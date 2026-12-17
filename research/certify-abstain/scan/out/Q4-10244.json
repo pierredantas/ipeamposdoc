@@ -1,0 +1,181 @@
+{
+ "id": "Q4-10244",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36202,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "refusal mechanism that instructs"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse to answer questions"
+    },
+    {
+     "value": "answer",
+     "quote": "provide an answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal mechanism",
+     "quote": "refusal mechanism that instructs LLMs to refuse to answer challenging questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "wastage of resources",
+     "quote": "resulting in a wastage of resources"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "structured knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse to answer certain questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "structured knowledge base"
+    },
+    {
+     "value": "model_internal",
+     "quote": "internal knowledge of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "indicating that the question is unanswerable"
+    },
+    {
+     "value": "REFUSAL",
+     "quote": "the system refuses to provide an answer, and Ai = REFUSAL"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "the system refuses to provide an answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we use the simplest version of the hard refusal function"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "indicates that question Qi is refused to be answered"
+    },
+    {
+     "value": "pass",
+     "quote": "represents a pass"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "structured knowledge base"
+    },
+    {
+     "value": "model_internal",
+     "quote": "original knowledge embedded in LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "refuses to answer the question"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "822 not answered questions",
+     "quote": "822 not answered questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "medical corpus, MedRAG"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "structured knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "it cannot guarantee that the response of these system does not contain hallucination"
+    }
+   ]
+  }
+ ]
+}

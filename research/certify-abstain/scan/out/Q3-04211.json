@@ -1,0 +1,142 @@
+{
+ "id": "Q3-04211",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32318,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "preserves epistemic abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "loss of aligned epistemic abstention"
+    }
+   ],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "attractive for lightweight"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operates using only the fine-tuning dataset"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accurate",
+     "quote": "judged by humans as both accurate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective",
+     "quote": "abstention is selective rather than over-applied"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-applied",
+     "quote": "abstention is selective rather than over-applied"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "does not impair the model’s ability to learn and reproduce new knowledge effectively",
+     "quote": "does not impair the model’s ability to learn and reproduce new knowledge effectively"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model’s tendency to abstain"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "provide empirical evidence for the design hypothesis"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstention behavior on unseen queries"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base Llama3-8B-Instruct model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "an empirically grounded view"
+    }
+   ]
+  }
+ ]
+}

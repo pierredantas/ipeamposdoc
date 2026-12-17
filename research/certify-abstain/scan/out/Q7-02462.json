@@ -1,0 +1,217 @@
+{
+ "id": "Q7-02462",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39597,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "leverages formal verification feedback"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "compliance",
+     "quote": "improves the safety compliance"
+    },
+    {
+     "value": "success",
+     "quote": "improving success rates"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "fine-tuning-free",
+     "quote": "eliminates the need for costly parameter updates"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "comply with formal rules"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Experiments in robot navigation and manipulation tasks demonstrate"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "satisfied",
+     "quote": "satisfaction rate of specifications"
+    },
+    {
+     "value": "violated",
+     "quote": "percentage of specifications being violated"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational resources",
+     "quote": "need for computational resources"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "safety specifications in logic formulas"
+    }
+   ],
+   "solver": [
+    {
+     "value": "model checker",
+     "quote": "apply a model checker"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formally verifiable plans"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "satisfied",
+     "quote": "Each specification returns a binary signal (satisfied or violated)."
+    },
+    {
+     "value": "violated",
+     "quote": "Each specification returns a binary signal (satisfied or violated)."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computationally-efficient",
+     "quote": "LAD-VF is more data- and computationally-efficient"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "checked against a set of logical specifications"
+    }
+   ],
+   "solver": [
+    {
+     "value": "model checker",
+     "quote": "we apply a model checker to verify"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal verification provides mathematical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "halving the training time",
+     "quote": "halving the training time"
+    },
+    {
+     "value": "much faster convergence speed",
+     "quote": "much faster convergence speed"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without updating model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "compliance",
+     "quote": "achieves compliance comparable to"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "efficiency",
+     "quote": "with far greater efficiency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "by treating prompts as trainable parameters"
+    }
+   ],
+   "solver": [
+    {
+     "value": "NuSMV",
+     "quote": "generated automaton-based plans (in NuSMV)"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirical results indicate that"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

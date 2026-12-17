@@ -1,0 +1,98 @@
+{
+ "id": "Q2-00027",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 19792,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "predict hallucination probabilities, BIO boundaries, and a response-level abstention score"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination probability, BIO boundaries, and a response-level abstention score",
+     "quote": "predict hallucination probabilities, BIO boundaries, and a response-level abstention score"
+    },
+    {
+     "value": "five hallucination types",
+     "quote": "assign one of five hallucination types"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "response-level abstention score",
+     "quote": "a response-level abstention score"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10.7M parameters",
+     "quote": "introducing approximately 10.7M trainable parameters"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "built around the multilingual SHEEP benchmark"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination types",
+     "quote": "assigns one of five hallucination types"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention is applied if g < gthr or Top5Mean(p) < τ",
+     "quote": "Abstention is applied if g < gthr or Top5Mean(p) < τ"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false negatives",
+     "quote": "heavily penalizes false negatives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The input features include the layer-averaged frozen hidden state of the span’s tokens"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

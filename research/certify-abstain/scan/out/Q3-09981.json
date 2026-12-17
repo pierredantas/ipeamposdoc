@@ -1,0 +1,655 @@
+{
+ "id": "Q3-09981",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 122883,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "derive two finite-sample certificates"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining on uncertain queries"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "retention",
+     "quote": "useful retention gains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "SCER",
+     "quote": "selection-conditioned error rate (SCER)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Large language models often produce hallucinated answers"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample guarantees for anchored nonmonotonic threshold calibration"
+    },
+    {
+     "value": "statistical",
+     "quote": "1−δ high-probability guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "full abstention",
+     "quote": "represents full abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "SCER",
+     "quote": "marginal SCER control"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "fixed predictor's uncertainty score"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "If none passes, abstain."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "positive retention",
+     "quote": "whenever retention is positive"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "SCER",
+     "quote": "SCER is at most α"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of simultaneous deleted-sample feasibility",
+     "quote": "accounts for loss of simultaneous deleted-sample feasibility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Qwen2.57B/32B-Instruct and Qwen3-8B/32B (Qwen et al., 2025; Yang et al., 2025) models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "We prove the identity and shift invariance"
+    },
+    {
+     "value": "statistical",
+     "quote": "The simultaneous bound in Eq. (23) permits anchor selection using certification results"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SCER",
+     "quote": "empirical SCER 5.38%, 7.00%, and 7.76%"
+    },
+    {
+     "value": "SCER",
+     "quote": "empirical SCER 16.01%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "retention",
+     "quote": "Anchor retention to 74.46%"
+    },
+    {
+     "value": "retention",
+     "quote": "SC-D adds 6.43–10.28, with no loss of anchor-accepted answers"
+    },
+    {
+     "value": "retention",
+     "quote": "retention gains beyond the same safe anchor"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "2.40 errors per 100 test-question exposures"
+    },
+    {
+     "value": "error rate",
+     "quote": "23.37% empirical error exceeds the target"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O(n log n) cost",
+     "quote": "sorting dominates the O(n log n) cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theorem 5 (Certified marginal SCER)"
+    },
+    {
+     "value": "statistical",
+     "quote": "Pr{R(H) ≤ 0} ≥ 1 − δ"
+    },
+    {
+     "value": "empirical",
+     "quote": "Empirical evaluations on three QA datasets"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "74.58% retention",
+     "quote": "74.58% retention at n = 3000"
+    },
+    {
+     "value": "39.72% retention",
+     "quote": "SC-D retention from 33.74% to 39.72%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "retention",
+     "quote": "Figure A3: Sensitivity of certified expansion for Qwen2.5-32B at α = 0.20. Retention includes all failed and unavailable designs"
+    },
+    {
+     "value": "retention",
+     "quote": "Figure A4: Retention changes relative to the same anchor at α = 0.20"
+    },
+    {
+     "value": "retention",
+     "quote": "Figure A5: Separate question-disjoint evaluation of paired retention gains"
+    },
+    {
+     "value": "retention",
+     "quote": "Figure A6: Separate question-disjoint evaluation at α = 0.20"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical SCER",
+     "quote": "overall empirical SCER rises from 5.38% to 7.76%"
+    },
+    {
+     "value": "error rate",
+     "quote": "Their incremental error rate is 23.37%"
+    },
+    {
+     "value": "error rate",
+     "quote": "7,896 additional errors over 328,800 test-question exposures"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "mean linear loss",
+     "quote": "The mean linear loss increases by 0.00346"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Pointwise 95% percentile intervals describe question variability conditional on these policies, not refitting variability or PAC certificate failure."
+    },
+    {
+     "value": "empirical",
+     "quote": "We use these paired differences to describe the empirical effect of expansion."
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "nonpositive",
+     "quote": "nonpositive upper evaluation bounds"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "Pass and SC-S give anchor passes and available SC-S designs out of 100"
+    },
+    {
+     "value": "199/200",
+     "quote": "Certification passes in 199/200 datasets"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "8.03%",
+     "quote": "cheap-branch SCER 8.03%"
+    },
+    {
+     "value": "16.10%",
+     "quote": "overall hybrid error 16.10%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "ms",
+     "quote": "Single-process CPU medians (ms)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample guarantee follows from the theorem"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "Accepted answers are retained"
+    },
+    {
+     "value": "rejected",
+     "quote": "rejected queries are sent"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstain if none exists"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "32.77%",
+     "quote": "calls the strong model on 32.77% of questions"
+    },
+    {
+     "value": "8.03%",
+     "quote": "cheap-branch SCER 8.03%"
+    },
+    {
+     "value": "0.259713393",
+     "quote": "exact marginal retention is approximately 0.259713393"
+    },
+    {
+     "value": "0.459875794",
+     "quote": "Non-abstention has probability approximately 0.459875794"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "16.10%",
+     "quote": "overall hybrid error 16.10%"
+    },
+    {
+     "value": "0.022722073",
+     "quote": "E[H1 ] ≈ 0.022722073"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "18.40 ms",
+     "quote": "total scanning takes 18.40 ms"
+    },
+    {
+     "value": "21.24 ms",
+     "quote": "certification 21.24 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The law is i.i.d."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Whole-system error is an empirical"
+    },
+    {
+     "value": "statistical",
+     "quote": "Simultaneous 99% Hoeffding bounds"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "retention",
+     "quote": "Table 1 reports retention"
+    },
+    {
+     "value": "retention",
+     "quote": "mean retention 9.836%"
+    },
+    {
+     "value": "retention",
+     "quote": "SC-D retains the anchor"
+    },
+    {
+     "value": "retention",
+     "quote": "SC-S has zero retention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "SCER",
+     "quote": "aggregate empirical SCER exceeds its target"
+    },
+    {
+     "value": "SCER",
+     "quote": "aggregate SCER is always total accepted errors divided by total accepted predictions"
+    },
+    {
+     "value": "SCER",
+     "quote": "mean conditional linear risk −0.019672"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "The observed certification frequency does not convert it into unconditional exact SCER control."
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "with an empty feasible set giving abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "an unavailable SC-S design also satisfies this ordering through its abstention fallback"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "It does not order arbitrary buffer/radius policies, different anchors, or realized selective risks."
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O(n log n)",
+     "quote": "Sorting costs O(n log n)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Prediction scores the fixed label completions instead of sampling a free-form option answer."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The returned confidence endpoint is therefore verified"
+    },
+    {
+     "value": "statistical",
+     "quote": "This is a necessary feasibility check, not a sufficient sample-size guarantee"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the algorithm returns the anchor or abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the algorithm returns the anchor or abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "Neither selective error nor linear risk need be monotone"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "No retrieved context, aliases, answer key, or demonstration is included"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "with high probability over calibration data"
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "when to answer and when to decline"
+    },
+    {
+     "value": "erroneous-accepted",
+     "quote": "erroneous-accepted counts on the testing sample"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "retention",
+     "quote": "Table 11 summarizes retention relative to SC-D"
+    },
+    {
+     "value": "77.52%",
+     "quote": "versus SCD’s 77.52%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical SCER",
+     "quote": "empirical SCER (%) at five target risks"
+    },
+    {
+     "value": "15.98%",
+     "quote": "with 15.98% empirical SCER"
+    },
+    {
+     "value": "7.76%",
+     "quote": "versus SCD’s 77.52% and 7.76%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without an external database"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The explicit bounds certify a nonpositive linear-risk endpoint"
+    },
+    {
+     "value": "statistical",
+     "quote": "keeping this statistical task separate"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": false
+  }
+ ]
+}

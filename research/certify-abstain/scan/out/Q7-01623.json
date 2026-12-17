@@ -1,0 +1,127 @@
+{
+ "id": "Q7-01623",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 27559,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "mechanism of abstention that leads to escalation of uncertain cases to human review"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "decision accuracy of 0.814",
+     "quote": "has a decision accuracy of 0.814"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.33",
+     "quote": "controlled abstention rate of 0.33"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.09",
+     "quote": "unsafe decision rate is reduced from 0.55 and 0.442 to 0.09"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "policy knowledge base derived from NIST SP 800-53 security controls, with operational evidence extracted from 445 real world SRE troubleshooting playbooks"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported, Partially Supported, Insufficient Evidence",
+     "quote": "S stands for Supported, PS stands for Partially Supported and IE stands for Insufficient Evidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the combined policy and evidence document repository"
+    },
+    {
+     "value": "model_internal",
+     "quote": "language model reasoning"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "compliance relationship",
+     "quote": "determine the compliance relationship"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "operational evidence corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "compliance outcomes",
+     "quote": "predicted compliance outcomes"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.09",
+     "quote": "lowers unsafe decisions to 0.09"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "incorporating retrieval grounding"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

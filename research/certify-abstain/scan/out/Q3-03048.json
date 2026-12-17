@@ -1,0 +1,184 @@
+{
+ "id": "Q3-03048",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35531,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain from questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from questions it will likely get wrong"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using self-generated demonstrations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusals",
+     "quote": "or a refusal when no outputs match the gold response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstaining from questions they will likely get wrong",
+     "quote": "abstaining from questions they will likely get wrong"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "saving time",
+     "quote": "saving time and improving their effectiveness"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrievals from Wikipedia (Izacard et al., 2023) and CommonCrawl2"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "matches the gold answer"
+    },
+    {
+     "value": "refused",
+     "quote": "declines to answer"
+    },
+    {
+     "value": "incorrect",
+     "quote": "if the model output matches the gold answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "precision",
+     "quote": "# correct/# attempted"
+    },
+    {
+     "value": "recall",
+     "quote": "# correct/# answerable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false refusals",
+     "quote": "number of refused questions that had relevant retrievals"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented",
+     "quote": "retrieval-augmented instruction tuning"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "refusing questions that it will likely get wrong"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "increase in refusals, shown in Table 5"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "counterfactual accuracy",
+     "quote": "counterfactual accuracy on refused instances for SD-RA-IT is consistently lowest"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval",
+     "quote": "not present in the retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusals",
+     "quote": "classify these as refusals"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "recall",
+     "quote": "accuracy on answerable questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false refusal rate",
+     "quote": "false refusal rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "answer is present in the retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

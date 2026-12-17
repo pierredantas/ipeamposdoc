@@ -1,0 +1,256 @@
+{
+ "id": "Q3-04050",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 55304,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "inherently recognize and appropriately respond"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "high",
+     "quote": "refine the nuance, helpfulness, and informativeness of refusal responses"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates a discriminative unanswerability prediction head with the LLM’s generative core"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable/unanswerable",
+     "quote": "binary answerability label as y ∈ {0, 1}"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging its extensive world knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "confidence that the question is answerable"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "detect unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "binary decision",
+     "quote": "making a definitive binary decision"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "helpful responses",
+     "quote": "generate appropriate and helpful responses"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging its extensive world knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "distinguishes between truly answerable and unanswerable questions"
+    },
+    {
+     "value": "answerable",
+     "quote": "distinguishes between truly answerable and unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Refusal Rate",
+     "quote": "the proportion of times the model correctly generates a refusal response"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "high",
+     "quote": "highly informative, trustworthy, and usercentric"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM does not drift too far from its learned foundational capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerability prediction",
+     "quote": "learned unanswerability prediction capabilities"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.920",
+     "quote": "high refusal rate of 0.920"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "meaningful, user-friendly, and trustworthy refusals",
+     "quote": "provide meaningful, user-friendly, and trustworthy refusals"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s nuanced understanding"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This empirical finding conclusively"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "recognize when a question cannot be answered"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "high",
+     "quote": "RUL generates significantly longer and, more importantly, substantially more informative refusals."
+    },
+    {
+     "value": "high",
+     "quote": "RUL’s refusals consistently offer a clear explanation of why the question cannot be answered"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates a discriminative unanswerability prediction head with the LLM’s generative capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "detecting unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high",
+     "quote": "Our RUL Method"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "1.8",
+     "quote": "Avg. Informativeness Score (0-2)"
+    }
+   ],
+   "cost": [
+    {
+     "value": "380 ms",
+     "quote": "Avg. Inference Time (ms)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

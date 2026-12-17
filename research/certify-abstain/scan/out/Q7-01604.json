@@ -1,0 +1,205 @@
+{
+ "id": "Q7-01604",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37196,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling explicit refusal"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "enabling explicit refusal when evidence is missing"
+    },
+    {
+     "value": "supported",
+     "quote": "restricts responses to CWS-supported entities"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "enabling explicit refusal when evidence is missing"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinated entity mentions",
+     "quote": "substantially reducing hallucinated entity mentions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "prompt length",
+     "quote": "shortens prompt length"
+    },
+    {
+     "value": "inference latency",
+     "quote": "reduces inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "other",
+     "quote": "compiles multi-source perception facts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "premise-rejection",
+     "quote": "the system outputs a premise-rejection response"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "grounding-first, verifier-aware reasoning engine"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Consistent",
+     "quote": "V.verdict = Consistent"
+    },
+    {
+     "value": "UnsupportedPremise",
+     "quote": "V.verdict = UnsupportedPremise"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Average Inference Time (AIT; seconds per query)",
+     "quote": "Average Inference Time (AIT; seconds per query)"
+    },
+    {
+     "value": "Average Prompt Length (APL; in tokens)",
+     "quote": "Average Prompt Length (APL; in tokens)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM(Tparse , S)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "commit to a consistent grounded type"
+    },
+    {
+     "value": "unsupported",
+     "quote": "rejects unsupported entities"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "∼260",
+     "quote": "reducing prompt length from ∼1000 to ∼260 tokens"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high HR",
+     "quote": "truncated raw logs remain unreliable (high HR)"
+    },
+    {
+     "value": "premise acceptance",
+     "quote": "A typical failure mode is premise acceptance"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "∼260",
+     "quote": "reducing prompt length from ∼1000 to ∼260 tokens"
+    },
+    {
+     "value": "lowering inference latency",
+     "quote": "lowering inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "compiles heterogeneous and potentially conflicting perception logs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "hallucination-resistant driving question answering"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "supported entities, relations, and"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "structured, conflict-aware world-state prompting"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

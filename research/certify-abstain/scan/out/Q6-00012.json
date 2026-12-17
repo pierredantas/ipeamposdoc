@@ -1,0 +1,11 @@
+{
+ "id": "Q6-00012",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 24624,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "ConstraintKG, a knowledge graph"
+ },
+ "chunks": []
+}

@@ -1,0 +1,359 @@
+{
+ "id": "Q3-05096",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 75162,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "unsupervised conformal inference framework"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep-or-discard decisions",
+     "quote": "make keep-or-discard decisions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "close-to-nominal coverage",
+     "quote": "achieve close-to-nominal coverage"
+    },
+    {
+     "value": "finite-sample coverage",
+     "quote": "maintaining distribution-free, finite-sample coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reducing the severity of hallucination",
+     "quote": "consistently reducing the severity of hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reduces computation",
+     "quote": "reduces computation via bootstrapped conformal calibration"
+    },
+    {
+     "value": "computational demands",
+     "quote": "similar computational demands"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "calibrates directly on raw outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "delivering distribution-free, finite-sample guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "holds on unseen batches with probability at least 1 − α"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "1 - α",
+     "quote": "satisfies Pr{Yn+1 ∈ Cn } ≥ 1 − α"
+    },
+    {
+     "value": "1 - α",
+     "quote": "satisfies Pr{Yn+1 ∈ Cn } ≥ 1 − α"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-cost",
+     "quote": "low-cost, consistently available signal"
+    },
+    {
+     "value": "inexpensive",
+     "quote": "inexpensive scores derived from text"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived from text, vision, audio, or multimodal embeddings"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The following theorem states that e(·; G) ranges from 1 to n"
+    },
+    {
+     "value": "statistical",
+     "quote": "we have the following coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "pass",
+     "quote": "declare pass when the indicator is evaluated as 1"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "near-nominal coverage",
+     "quote": "both S-UCP and BB-UCP achieve near-nominal coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduce the risk of false confident statements",
+     "quote": "reduce the risk of false confident statements"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduces severe errors",
+     "quote": "the kept set reduces severe errors"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cheap",
+     "quote": "selecting a cheap Gram-geometry self-consistency score"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "instantiate this scheme for black-box LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "satisfies Pr PJ+1 τb = 1 ≥ 1 − α"
+    },
+    {
+     "value": "statistical",
+     "quote": "yields a 1 − α guarantee on the held-out batch"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep",
+     "quote": "keep K(τ̂ ) = {i : Qi > τ̂ }"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "88.98% vs. 95.00%",
+     "quote": "average empirical coverage falling short of the 95% target (88.98% vs. 95.00%)"
+    },
+    {
+     "value": "92.88% vs. 95.00%",
+     "quote": "median ∆FS ≈ 0.112, 92.88% vs. 95.00%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "improving factuality",
+     "quote": "highlighting the efficacy of BB-UCP in improving factuality"
+    },
+    {
+     "value": "factuality gains",
+     "quote": "delivering consistent factuality gains"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cheap score",
+     "quote": "deploy on the held-out batch using only the cheap score Q"
+    },
+    {
+     "value": "expensive signal",
+     "quote": "synchronize an expensive signal (ground truth) with a cheaper proxy"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operates entirely on sampled outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "achieves statistical efficiency as intended"
+    },
+    {
+     "value": "formal",
+     "quote": "provide distribution-free, finite-sample guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "ensuring conformal assurance for new batches"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Pr{Yn+1 ∈ Cn} ≥ 1 − α",
+     "quote": "satisfies Pr{Yn+1 ∈ Cn} ≥ 1 − α"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "satisfies Pr{Yn+1 ∈ Cn} ≥ 1 − α"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "kept",
+     "quote": "reduces factuality severity on the kept set"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "nominal coverage",
+     "quote": "Split-UCP consistently achieves nominal coverage"
+    },
+    {
+     "value": "slightly under nominal",
+     "quote": "Coverage is slightly under nominal on average"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fixed risk level",
+     "quote": "yields shorter, more reliable acceptance regions at a fixed risk level"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the Q-filtered subset achieves a statistically significant median reduction in factuality severity"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "preserves this improvement on new batches with probability at least 1 − α"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

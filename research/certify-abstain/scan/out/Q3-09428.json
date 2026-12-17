@@ -1,0 +1,451 @@
+{
+ "id": "Q3-09428",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 134585,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "improves decision accuracy by 12.2 points"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "commit",
+     "quote": "the model commits"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false abstentions",
+     "quote": "reduces false abstentions by 2.5 times"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "commit-abstain decision",
+     "quote": "the commit-abstain decision"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "partially lost",
+     "quote": "is partially lost when aggregated"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "27%",
+     "quote": "On average, 27% of unanswerable instances satisfy ∆(x) ≥ 0"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "NVIDIA H100 GPU",
+     "quote": "are run on a NVIDIA H100 GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s residual stream must carry information about unanswerability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "commit-abstain margin",
+     "quote": "causally influence the commit-abstain margin"
+    },
+    {
+     "value": "A-components",
+     "quote": "those that remain closed under retention pressure (A-components)"
+    },
+    {
+     "value": "C-components",
+     "quote": "those that remain open under removal pressure (C-components)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "2.0% to 11.8%",
+     "quote": "covering 2.0% (Gemma 12B) to 11.8% (Gemma 4B) of components"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.320",
+     "quote": "reducing FA from 0.320 to 0.210"
+    },
+    {
+     "value": "0.415",
+     "quote": "increasing FA from 0.320 to 0.415"
+    },
+    {
+     "value": "near zero",
+     "quote": "FA drops to near zero under C-component amplification"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "collapsing the separation",
+     "quote": "their removal collapsing the separation between answerable and unanswerable inputs globally"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Both attention heads and MLP sublayers participate"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "outputs P (answerable)"
+    },
+    {
+     "value": "abstention",
+     "quote": "abstention is triggered"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "mean false abstention rate is reduced from 0.320 to 0.127",
+     "quote": "mean false abstention rate is reduced from 0.320 to 0.127"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false abstention rate",
+     "quote": "mean false abstention rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The model encodes unanswerability internally"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "epistemic deferral",
+     "quote": "unambiguously initiate epistemic deferral"
+    },
+    {
+     "value": "substantive answer",
+     "quote": "substantive answer (commitment)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false commitment",
+     "quote": "false commitment (FC)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "parametric",
+     "quote": "whether the model must rely on parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "FA rate",
+     "quote": "FA rate and mean"
+    },
+    {
+     "value": "FA cases",
+     "quote": "FA cases, answerable inputs"
+    },
+    {
+     "value": "FA rate",
+     "quote": "FA rate (moderate α)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "mean false abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false abstention rate",
+     "quote": "mean false abstention rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10× inference cost",
+     "quote": "at 10× inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely solely on internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Hoeffding-calibrated threshold guarantees improvement"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "unsupported commitment",
+     "quote": "Both cases are instances of unsupported commitment"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "wall-clock times (minutes) on a single NVIDIA H100 80GB",
+     "quote": "estimated wall-clock times (minutes) on a single NVIDIA H100 80GB"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The MLP reads the full CAC decomposition"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA H100 GPU",
+     "quote": "single NVIDIA H100 GPU"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enabling models to abstain on questions they cannot answer reliably"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": false
+  }
+ ]
+}

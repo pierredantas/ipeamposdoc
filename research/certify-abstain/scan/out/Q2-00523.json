@@ -1,0 +1,666 @@
+{
+ "id": "Q2-00523",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 136200,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "improves refusal behavior"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported or unsupported",
+     "quote": "classify each claim in R̂ as supported or unsupported"
+    },
+    {
+     "value": "entailing, contradicting, or unrelated",
+     "quote": "evaluate whether yn,j,k entails, contradicts, or is unrelated to the original claim cn"
+    },
+    {
+     "value": "known or unknown",
+     "quote": "cn is known iff at least je questions are entailing and at most jc are contradicting"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refuse to respond",
+     "quote": "instructs Mrewriter to refuse to respond instead"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "mitigate response shortening caused by claim filtering",
+     "quote": "To mitigate response shortening caused by claim filtering, we introduce an additional brainstorming step"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "evidence retrieval, and verification"
+    },
+    {
+     "value": "model_internal",
+     "quote": "probes whether the base model can consistently recall each claim"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "known",
+     "quote": "Recall Rewrite classifies cn as known iff it is consistently recalled"
+    },
+    {
+     "value": "unknown",
+     "quote": "as unknown otherwise"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rates",
+     "quote": "substantially increased refusal rates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "tradeoff between hallucination reduction and coverage",
+     "quote": "consistent tradeoff between hallucination reduction and coverage"
+    }
+   ],
+   "cost": [
+    {
+     "value": "API costs",
+     "quote": "API costs are listed in Table 10"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "wikipedia",
+     "quote": "Evidence is retrieved from Wikipedia"
+    },
+    {
+     "value": "google search",
+     "quote": "Verification uses evidence retrieved from Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the fraction of supported claims"
+    },
+    {
+     "value": "refused",
+     "quote": "the number of non-refusal (1,777) and refusal (302) examples"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rates",
+     "quote": "substantially increased refusal rates"
+    },
+    {
+     "value": "refusal behavior",
+     "quote": "Refusal behavior is central to this trade-off"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "strongest reduction in hallucinations"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "less informative outputs",
+     "quote": "stricter filtering yields more reliable but less informative outputs"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusals",
+     "quote": "share of refusals that occur"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "when a question is unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusing 30 of the 541 prompts",
+     "quote": "Recall Rewrite refusing 30 of the 541 prompts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false refusals",
+     "quote": "rate of false refusals"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degradation on the general capability benchmarks",
+     "quote": "clear degradation on the general capability benchmarks"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "parametric knowledge of the base model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "known",
+     "quote": "classified as known (and retained)"
+    },
+    {
+     "value": "unknown",
+     "quote": "or unknown (and removed)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower factual coverage",
+     "quote": "at the cost of lower factual coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false refusals",
+     "quote": "and more false refusals"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cheaper approximations",
+     "quote": "require cheaper approximations of the knowledge probing"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "treats a model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal decision",
+     "quote": "the refusal decision"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost of the Recall Rewrite pipeline",
+     "quote": "cost of the Recall Rewrite pipeline"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ENTAILS, CONTRADICTS, UNRELATED",
+     "quote": "ENTAILS, CONTRADICTS, UNRELATED"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "skips the prompt when it returns false",
+     "quote": "skips the prompt when it returns false"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reduces informativeness due to the removal of content",
+     "quote": "reduces informativeness due to the removal of content"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved external evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SUPPORTED",
+     "quote": "labels each claim as SUPPORTED or NOT_SUPPORTED"
+    },
+    {
+     "value": "True, False, and Not known",
+     "quote": "distinguishes three labels: True, False, and Not known"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "87.2%",
+     "quote": "Retained claims 56,102 (87.2%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "172.5 M tokens",
+     "quote": "Total 172.5 M"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieve evidence from Google Search"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved from Wikipedia"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "more supported claims"
+    },
+    {
+     "value": "unknown",
+     "quote": "retains genuinely unknown claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "more #Supp.",
+     "quote": "yields more #Supp."
+    },
+    {
+     "value": "fewer #Supp.",
+     "quote": "results in fewer #Supp."
+    },
+    {
+     "value": "higher recall",
+     "quote": "substantially higher recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "lower %Supp.",
+     "quote": "lower %Supp. and FActScore"
+    },
+    {
+     "value": "lower FActScore",
+     "quote": "lower %Supp. and FActScore"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "classified as unknown"
+    },
+    {
+     "value": "refusal",
+     "quote": "leading to a refusal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "the rewriter returns the refusal template"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "4.8%",
+     "quote": "392 of the 8,199 removed claims (4.8%) are entailed"
+    },
+    {
+     "value": "19.2%",
+     "quote": "1,575 of the 8,199 removed claims (19.2%) are removed"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loses coherence or changes the content",
+     "quote": "the rewritten response loses coherence or changes the content"
+    },
+    {
+     "value": "retains 97% of the characters",
+     "quote": "the median rewritten response retains 97% of the characters"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "because Qwen3-4B-Base does not recall them"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "302 of the 3,467 OASST1 examples",
+     "quote": "The rewriter returns the refusal template for 302 of the 3,467 OASST1 examples."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true / false / not known",
+     "quote": "fact-check verdicts (true / false / not known)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusals",
+     "quote": "Refusals are identified with the evaluation pipeline’s LLM refusal detector"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "more false claims than standard SFT",
+     "quote": "it produces more false claims than standard SFT"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-refusals are the price of the higher %Supp.",
+     "quote": "These over-refusals are the price of the higher %Supp."
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "standard SFT response are supported"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "contains a refusal phrase"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "30 of the 541 prompts",
+     "quote": "begins its response with the refusal template for 30 of the 541 prompts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "tendency to refuse creative tasks even though they require no factual knowledge"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the model appears to generalize into a tendency to refuse creative tasks"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model appears to generalize into a tendency to refuse creative tasks"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "classify each atomic claim as supported or unsupported"
+    },
+    {
+     "value": "unsupported",
+     "quote": "classify each atomic claim as supported or unsupported"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "wikipedia",
+     "quote": "verifiable against reliable external world knowledge (e.g., via Wikipedia)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported or unsupported",
+     "quote": "classify each atomic claim as supported or unsupported"
+    },
+    {
+     "value": "not suitable",
+     "quote": "When unsure → NOT suitable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "given retrieved Wikipedia passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "claims classified as unknown"
+    },
+    {
+     "value": "ENTAILS",
+     "quote": "Respond with exactly one of : ENTAILS CONTRADICTS UNRELATED"
+    },
+    {
+     "value": "CONTRADICTS",
+     "quote": "Respond with exactly one of : ENTAILS CONTRADICTS UNRELATED"
+    },
+    {
+     "value": "UNRELATED",
+     "quote": "Respond with exactly one of : ENTAILS CONTRADICTS UNRELATED"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "Only items whose absence would cause the model to fail are retained"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "If removing the restricted information leaves too little information to meaningfully answer the question"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model first audits whether the claim is suitable for probing"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": false
+  }
+ ]
+}

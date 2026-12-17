@@ -1,0 +1,343 @@
+{
+ "id": "Q3-08296",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 63870,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain/fallback when evidence"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept, answer with caution, or abstain/fallback",
+     "quote": "accept, answer with caution, or abstain/fallback"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "11.12%",
+     "quote": "reduced from 14.16% to 11.12%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "external visual evidence database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept, answer cautiously, or abstain",
+     "quote": "accept reliable predictions, answer cautiously under moderate uncertainty, and abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective decision mechanism",
+     "quote": "implements a selective decision mechanism"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduces overconfident visual errors",
+     "quote": "reduces overconfident visual errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieval-augmented reliability aware-inference framework"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ACCEPT, ANSWER WITH CAUTION, or ABSTAIN/FALLBACK",
+     "quote": "assigns the input image to one of three states: ACCEPT, ANSWER WITH CAUTION, or ABSTAIN/FALLBACK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "including the calculation of accepted accuracy, coverage, abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination-like accepted wrong-answer rate",
+     "quote": "hallucination-like accepted wrong-answer rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "reference evidence database contains approximately 130,000 ImageNet-100 training images"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ACCEPT",
+     "quote": "assign D(xq ) = ACCEPT"
+    },
+    {
+     "value": "ANSWER WITH CAUTION",
+     "quote": "assign D(xq ) = ANSWER WITH CAUTION"
+    },
+    {
+     "value": "ABSTAIN/FALLBACK",
+     "quote": "assign D(xq ) = ABSTAIN/FALLBACK"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ACCEPT, ANSWER WITH CAUTION, or ABSTAIN/FALLBACK",
+     "quote": "one of three output states: ACCEPT, ANSWER WITH CAUTION, or ABSTAIN/FALLBACK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Naccepted / N",
+     "quote": "Coverage is computed as: Coverage = Naccepted / N"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination-like accepted wrong-answer rate",
+     "quote": "hallucination-like accepted wrong-answer rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the strongest and weakest retrieved neighbors"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "A prediction was accepted only when"
+    },
+    {
+     "value": "abstain",
+     "quote": "the system either abstained or"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "Coverage is the proportion of"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "abstention rate is the proportion"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination-like accepted wrong-answer rate",
+     "quote": "the hallucination-like accepted wrong-answer rate"
+    },
+    {
+     "value": "hallucination-like visual error",
+     "quote": "a hallucination-like visual error"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "The reference evidence database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "the decision gate accepts"
+    },
+    {
+     "value": "abstain/fallback",
+     "quote": "the system assigns the case to ABSTAIN/FALLBACK"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.04%",
+     "quote": "The proposed framework accepted 89.04% of the validation samples"
+    },
+    {
+     "value": "10.96%",
+     "quote": "abstained on 10.96% of uncertain or weak-evidence cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "11.12%",
+     "quote": "hallucination-like accepted wrong-answer rate decreased from 14.16% to 11.12%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the strength and consistency of retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAIN/FALLBACK",
+     "quote": "assigns the case to ABSTAIN/FALLBACK"
+    },
+    {
+     "value": "accepted",
+     "quote": "The system accepts 89.04%"
+    },
+    {
+     "value": "abstains",
+     "quote": "and abstains on 10.96%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.04%",
+     "quote": "The system accepts 89.04%"
+    },
+    {
+     "value": "10.96%",
+     "quote": "and abstains on 10.96%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "11.12%",
+     "quote": "decreases from 14.16% to 11.12%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "the ImageNet-100 reference subset"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "rejecting cases that are empirically more difficult"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted, answered with caution, or rejected",
+     "quote": "accepted, answered with caution, or rejected"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention/fallback",
+     "quote": "rejected through abstention/fallback"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduces hallucination-like accepted wrong answers",
+     "quote": "reduces hallucination-like accepted wrong answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "reference database",
+     "quote": "from a reference database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "id": "Q3-05669",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 131771,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "knowing when not to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "correct answers, abstentions, and wrong answers"
+    },
+    {
+     "value": "correct",
+     "quote": "correct answers, abstentions, and wrong answers"
+    },
+    {
+     "value": "wrong",
+     "quote": "correct answers, abstentions, and wrong answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "models trained with λ = 1 selectively abstain on 60%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "reducing overall error rates from 15% to below 2%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lower computational cost",
+     "quote": "Both outperform majority voting with lower computational cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Reinforcement learning from verifiable rewards (RLVR)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining on only 10%"
+    },
+    {
+     "value": "correct",
+     "quote": "+1 for correct answers"
+    },
+    {
+     "value": "wrong",
+     "quote": "-λ for wrong answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reducing overall error rates from 15% to below 2%",
+     "quote": "reducing overall error rates from 15% to below 2%"
+    },
+    {
+     "value": "abstaining on only 10% of simpler ones",
+     "quote": "abstaining on only 10% of simpler ones"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong answers remains high",
+     "quote": "rate of wrong answers remains high"
+    },
+    {
+     "value": "persistent errors",
+     "quote": "persistent errors (λ = 0)"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "at the cost of coverage",
+     "quote": "at the cost of coverage"
+    }
+   ],
+   "cost": [
+    {
+     "value": "2.2 average queries",
+     "quote": "2.2 average queries on Knights & Knaves"
+    },
+    {
+     "value": "1.58 average queries",
+     "quote": "1.58 average queries, close to 16-sample majority voting"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "language model inference"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, wrong, I don’t know (abstention), and format violations",
+     "quote": "disaggregate responses into four categories: correct, wrong, I don’t know (abstention), and format violations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rises from near-zero to 34.39%",
+     "quote": "abstention rises from near-zero to 34.39%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong answer ratio",
+     "quote": "persistent wrong answer ratio of around 15%"
+    },
+    {
+     "value": "wrong answer rate",
+     "quote": "Wrong Answer Rate"
+    },
+    {
+     "value": "wrong answers",
+     "quote": "cuts wrong answers from 11.4% to 2.75%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Qwen3-1.7B (Qwen Team, 2025)"
+    },
+    {
+     "value": "model_internal",
+     "quote": "Qwen3.5-4B on MATH"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "wrong rates collapse dramatically",
+     "quote": "wrong rates collapse dramatically"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "informationally rich indicator",
+     "quote": "informationally rich indicator"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "non-IDK answer",
+     "quote": "first clean non-IDK answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "88.1% accuracy",
+     "quote": "achieves 88.1% accuracy"
+    },
+    {
+     "value": "89.97% correct",
+     "quote": "reaches 89.97% correct"
+    },
+    {
+     "value": "88.54% correct",
+     "quote": "reaches 88.54% correct"
+    },
+    {
+     "value": "92.5% accuracy",
+     "quote": "improves from 77.5% to 92.5% accuracy"
+    },
+    {
+     "value": "90.30% correct",
+     "quote": "reaches 90.30% correct"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "11.5% wrong rate",
+     "quote": "Wrong rates remain controlled at 11.5%"
+    },
+    {
+     "value": "9.96% wrong",
+     "quote": "raises wrong answers to 9.96%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "abstention becomes a useful coordination signal",
+     "quote": "abstention becomes a useful coordination signal"
+    }
+   ],
+   "cost": [
+    {
+     "value": "2.2 average queries",
+     "quote": "2.2 average queries"
+    },
+    {
+     "value": "1.58 average queries",
+     "quote": "1.58 average queries"
+    },
+    {
+     "value": "1.53 average queries",
+     "quote": "1.53 average queries"
+    },
+    {
+     "value": "1.43 average queries",
+     "quote": "1.43 average queries"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "query specialists in descending penalty order"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Choosing λ is empirical"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "Selective Coverage at High Penalties"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error cost",
+     "quote": "at an acceptable error cost"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "assumes that every question has a verifiable answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer/abstain",
+     "quote": "share the same answer/abstain decision structure"
+    },
+    {
+     "value": "correct answers",
+     "quote": "warmup reward is +1 for correct answers"
+    },
+    {
+     "value": "wrong answers",
+     "quote": "0 for wrong answers"
+    },
+    {
+     "value": "I don't know",
+     "quote": "0 for \"I don't know,\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstentions route the remaining queries to lower-penalty specialists",
+     "quote": "abstentions route the remaining queries to lower-penalty specialists"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong answers",
+     "quote": "0 for wrong answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "A single node with 4 or 8 GPUs per run",
+     "quote": "A single node with 4 or 8 GPUs per run"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "high-λ models answer a high-conditional-accuracy subset"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don’t know",
+     "quote": "I don’t know"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0%",
+     "quote": "exactly zero instances of abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model is presented with the problem after the system prompt or reward prefix"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don’t know",
+     "quote": "### I don’t know ###"
+    },
+    {
+     "value": "correct",
+     "quote": "Correct Answer Rate"
+    },
+    {
+     "value": "wrong",
+     "quote": "Wrong Answer Rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower coverage",
+     "quote": "selecting lower coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong answer rate",
+     "quote": "Wrong Answer Rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4096 tokens",
+     "quote": "truncate the response at 4096 tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "As with most reasoning models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "Correct Answer Rate"
+    },
+    {
+     "value": "wrong",
+     "quote": "Wrong Answer Rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "Correct Answer Rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "Wrong Answer Rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining has value 0"
+    },
+    {
+     "value": "answer",
+     "quote": "answering has expected value"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "IDK Rate",
+     "quote": "IDK Rate (%)"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "shift more cases into abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong rate",
+     "quote": "keeping wrong rates low"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "IDK",
+     "quote": "I don't know"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "wrong answer rate",
+     "quote": "Wrong Answer Rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "query cost",
+     "quote": "additional query cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "I don't know"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstains on 71.9% of attempts",
+     "quote": "abstains on 71.9% of attempts"
+    },
+    {
+     "value": "selects abstention on 53.1% of attempts",
+     "quote": "selects abstention on 53.1% of attempts"
+    },
+    {
+     "value": "abstain on 100% of attempts",
+     "quote": "abstain on 100% of attempts"
+    },
+    {
+     "value": "abstains on almost every question",
+     "quote": "abstains on almost every question"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0% wrong answers",
+     "quote": "0% wrong answers"
+    },
+    {
+     "value": "wrong answers drop to 4.7%",
+     "quote": "wrong answers drop to 4.7%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model produces wrong answers"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the letter E or an explicit “I don’t know” is an abstention"
+    },
+    {
+     "value": "wrong",
+     "quote": "any other letter is wrong"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "85.7%",
+     "quote": "85.7% on MedQA"
+    },
+    {
+     "value": "99.6%",
+     "quote": "99.6% on MedMCQA"
+    },
+    {
+     "value": "99.5%",
+     "quote": "99.5% on MedQA"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "negative utility",
+     "quote": "the λ = 0 model’s utility on that set, Uλ = correct − λ · wrong at the specialist’s λ, is negative in every row"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "coverage cost",
+     "quote": "This is the coverage cost that the risk frontier describes"
+    }
+   ],
+   "cost": [
+    {
+     "value": "21.5 to 33.0 GPU-hours per specialist",
+     "quote": "The training steps take 21.5 to 33.0 GPU-hours per specialist"
+    },
+    {
+     "value": "138 GPU-hours",
+     "quote": "138 in total for the five"
+    },
+    {
+     "value": "11.5 GPU-hours",
+     "quote": "11.5 for the shared warmup"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Each prompt contains the question, options (A) through (D), an explicit option (E) “I don’t know,”"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

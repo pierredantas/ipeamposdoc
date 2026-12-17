@@ -1,0 +1,146 @@
+{
+ "id": "Q3-07991",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33932,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Trajectory-Informed Advantage Reweighting"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the decision is straightforward"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "explore knowledge boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirical results demonstrate"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "assigns ternary rewards: +1 for correct, −1 for incorrect, and 0 for abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention F1",
+     "quote": "Abstention F1 (harmonic mean of abstention precision and recall)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-abstention",
+     "quote": "due to severe over-abstention"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "107.2 GPU-hours",
+     "quote": "Total computational budget for a single model is 107.2 GPU-hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "many lie beyond the model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "low precision",
+     "quote": "high recall but low precision"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model’s instructionfollowing capability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ternary rewards",
+     "quote": "assign ternary rewards"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "incurs a non-trivial computational overhead"
+    },
+    {
+     "value": "computationally heavy",
+     "quote": "remains computationally heavy"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

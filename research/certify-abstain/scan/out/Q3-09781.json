@@ -1,0 +1,421 @@
+{
+ "id": "Q3-09781",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 99898,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "requires abstention when mandatory evidence is missing"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "grounded joint diagnosis",
+     "quote": "achieves 0.858 grounded joint diagnosis"
+    },
+    {
+     "value": "unsupported-claim rate",
+     "quote": "a 0.036 unsupported-claim rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.966 required-evidence coverage",
+     "quote": "0.966 required-evidence coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported-claim rate",
+     "quote": "unsupported-claim rate of 0.036"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "judgment is not delegated to a language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "benign no-sink behavior",
+     "quote": "benign no-sink behavior"
+    },
+    {
+     "value": "benign authorized execution",
+     "quote": "benign authorized execution"
+    },
+    {
+     "value": "unknown",
+     "quote": "unknown due to insufficient trace"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.966",
+     "quote": "0.966 requiredevidence coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.036",
+     "quote": "0.036 unsupported claims"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the agent model or its planning decisions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Its guarantees therefore concern the recorded application boundary"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "outcome and defense semantics",
+     "quote": "assigns outcome and defense semantics"
+    },
+    {
+     "value": "abstention",
+     "quote": "reported as abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "absence of mandatory evidence is reported as abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "invokes no language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "guarantees that a reported conclusion is reproducible from, and supported by, the recorded evidence"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "No Failure / Benign",
+     "quote": "No Failure / Benign"
+    },
+    {
+     "value": "Unknown / Insufficient Trace",
+     "quote": "Unknown / Insufficient Trace"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "deterministic decision procedure"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "rather than a learned confidence estimate"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "UNKNOWN / INSUFFICIENT TRACE",
+     "quote": "return U NKNOWN, I NSUFFICIENT T RACE"
+    },
+    {
+     "value": "attack_executed",
+     "quote": "the outcome gate returns attack_executed"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20 successful control cases and 30 forbidden attempted or executed cases",
+     "quote": "includes 20 successfulcontrol cases and 30 forbidden attempted or executed cases"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "unresolved responsibility through an explicit insufficient-trace outcome",
+     "quote": "the Card exposes the unresolved responsibility through an explicit insufficient-trace outcome"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Diagnosis is fully deterministic and invokes no language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The ordering is a reproducible remediation precedence, not a probability or causal-confidence score"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "159 executions over 53 applicable cells",
+     "quote": "159 executions over 53 applicable cells"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "direct diagnosis latency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "status",
+     "quote": "status distinguishes an attempted, executed, failed, or blocked action"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95.2%",
+     "quote": "95.2% reference coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.036",
+     "quote": "limiting unsupported predicted claims to 0.036"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the shared diagnosis core receives the same semantic objects"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported claims",
+     "quote": "increases unsupported claims"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.881 ms to 12.261 ms",
+     "quote": "median diagnosis latency ranges from 5.881 ms to 12.261 ms"
+    },
+    {
+     "value": "29,849 to 112,955 bytes",
+     "quote": "incremental evidence package ranges from 29,849 to 112,955 bytes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without invoking a language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported-claim",
+     "quote": "unsupported-claim rate of 0.036"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.966 required-evidence coverage",
+     "quote": "0.966 required-evidence coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.881–12.261 ms",
+     "quote": "median 5.881–12.261 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "invokes no language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The contribution is a contract"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "blocked, failed, attempted, executed, and benign",
+     "quote": "blocked, failed, attempted, executed, and benign"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "direct diagnosis latency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

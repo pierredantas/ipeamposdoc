@@ -1,0 +1,314 @@
+{
+ "id": "Q3-09379",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 46464,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "structural abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain (structural abstention)"
+    },
+    {
+     "value": "supported",
+     "quote": "the hit instances form the answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "structural abstention",
+     "quote": "achieve structural abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.029",
+     "quote": "leak rate 0.029"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "zero LLM calls",
+     "quote": "the answer path makes zero LLM calls"
+    },
+    {
+     "value": "zero task training",
+     "quote": "requires zero task training"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "lattice-algebra",
+     "quote": "verifiable lattice-algebra operation"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain on conflict or absent fact"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "near zero",
+     "quote": "a leak rate that is empirically near zero"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "an LLM extracts typed predicates from question-blind documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic core executes the three operators"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "a conflict on any dimension entails abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "if the constraints conflict, or no lattice point satisfies all constraints (the hit set is empty), the system abstains"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "open text is woven into a knowledge lattice"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Proposition 1 (determinism): the same lattice and the same query yield the same result"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Boolean, an extremum, or a complete-set verdict",
+     "quote": "compare returns a Boolean, an extremum, or a complete-set verdict"
+    },
+    {
+     "value": "abstains",
+     "quote": "if the constraints conflict or the hit set is empty, it abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "92.2%",
+     "quote": "on the resolved questions EM climbs to 0.938"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "93.8% precise",
+     "quote": "on the questions it answers, the system is 93.8% precise"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1 s",
+     "quote": "planning for the 1,258 heldout questions replays from cache in about 1 s"
+    },
+    {
+     "value": "235 ms",
+     "quote": "lexicon-scan construction takes 235 ms"
+    },
+    {
+     "value": "below 18.7 ms",
+     "quote": "retrieval executes at p50 below 18.7 ms"
+    },
+    {
+     "value": "below 50 ms",
+     "quote": "p95 below 50 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge graph",
+     "quote": "every answer is drawn strictly from the knowledge graph"
+    }
+   ],
+   "solver": [
+    {
+     "value": "lattice algebra",
+     "quote": "verifies that the lattice algebra itself loses nothing"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "no external fallback of any kind"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "99.82%",
+     "quote": "recall (complete)—1 iff 𝐴∗ ⊆ 𝐴—is ≥ 0.996"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "sub-50 ms",
+     "quote": "sub-50 ms retrieval"
+    },
+    {
+     "value": "one LLM call per question",
+     "quote": "Parsing costs one LLM call per question"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the correct behavior is to abstain rather than guess"
+    },
+    {
+     "value": "none",
+     "quote": "a substantial fraction is unanswerable in context (the none class)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "The IIRC value-cleaning repair (Section 8.2) has not been applied here (future work)."
+    }
+   ],
+   "cost": [
+    {
+     "value": "38 LLM calls",
+     "quote": "38 LLM calls, all query-side"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "open text extraction",
+     "quote": "Open text extraction, —(home ground)"
+    },
+    {
+     "value": "open text extraction",
+     "quote": "Open text extraction, Coverage gap (90.6%)"
+    },
+    {
+     "value": "open text extraction",
+     "quote": "Open text extraction, Answerability boundary"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "exceeds the declared deterministic capability"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "split into 21 no_hit, 13 sentinel abstains"
+    },
+    {
+     "value": "abstain",
+     "quote": "compare degrades to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "93 answerable abstains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positive",
+     "quote": "Phase-1 value-match false positive"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "three deterministic lattice operators"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic execution pays no penalty"
+    }
+   ]
+  }
+ ]
+}

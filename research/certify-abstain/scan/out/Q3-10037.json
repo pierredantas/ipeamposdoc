@@ -1,0 +1,11 @@
+{
+ "id": "Q3-10037",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 109578,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "conformal entropy-regularized excitation sampling"
+ },
+ "chunks": []
+}

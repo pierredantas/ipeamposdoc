@@ -1,0 +1,207 @@
+{
+ "id": "Q3-06311",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 43980,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enable an abstention mechanism"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "flagged for clinician review",
+     "quote": "flags the least-grounded sentence for clinician review"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%",
+     "quote": "withholding the least-grounded 20% of output"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "improves faithfulness from 61.7% to 72.6%",
+     "quote": "improves faithfulness from 61.7% to 72.6%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "zero additional inference cost",
+     "quote": "at zero additional inference cost"
+    },
+    {
+     "value": "no additional inference cost",
+     "quote": "no additional inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracts two clinically useful signals from the decoder attention weights"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Using groundedness scores to withhold the least-grounded 20% of output"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%",
+     "quote": "withhold the least-grounded 20% of output"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "61.7%",
+     "quote": "improves faithfulness from 61.7% to 72.6%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "clinically informative",
+     "quote": "with caveats that are themselves clinically informative"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived from the same attention weights in a single pass"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "no additional inference cost beyond enabling attention output",
+     "quote": "requiring no additional computation"
+    },
+    {
+     "value": "no additional inference cost beyond enabling attention output",
+     "quote": "requiring no additional computation"
+    },
+    {
+     "value": "no additional inference cost beyond enabling attention output",
+     "quote": "requiring no additional computation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracts two clinically useful signals from the decoder attention weights that every transformerbased MLLM already produces during generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "operationalize this observation through abstention"
+    },
+    {
+     "value": "flagged for clinician review",
+     "quote": "flagged for clinician review rather than presented as confident model output"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the same attention signal used for attribution also encodes how well-supported each generated sentence is"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, partially supported, or unsupported",
+     "quote": "label each generated summary chunk as supported, partially supported, or unsupported"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "zero additional computation",
+     "quote": "requiring zero additional computation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "decoder attentions—when properly aggregated—provide a reliable, training-free mechanism"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "withholding generated chunks",
+     "quote": "withholding generated chunks"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of chunks retained",
+     "quote": "fraction of chunks retained"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

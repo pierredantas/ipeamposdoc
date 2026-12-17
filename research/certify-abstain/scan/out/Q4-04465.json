@@ -1,0 +1,160 @@
+{
+ "id": "Q4-04465",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33940,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "captures unanswerability and uses it"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention behavior",
+     "quote": "impact on the model’s abstention behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "24%",
+     "quote": "24% of cases labeled as answerable"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal model representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "the input is classified as unanswerable"
+    },
+    {
+     "value": "answerable",
+     "quote": "otherwise, it is classified as answerable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "within a language model’s internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "either an abstention or an attempt to answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "focus on hidden activations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "detects unanswerable questions"
+    },
+    {
+     "value": "answerable",
+     "quote": "between answerable and unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "measure the abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "direction failure",
+     "quote": "the direction score led to an incorrect prediction"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the direction is robust and consistently encoded across datasets"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "classify whether a question"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "offers a lightweight method"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "interpreting internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

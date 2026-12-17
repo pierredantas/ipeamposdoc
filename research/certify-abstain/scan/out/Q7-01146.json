@@ -1,0 +1,102 @@
+{
+ "id": "Q7-01146",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 23038,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "verifies it using an SMT solver"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "logically consistent",
+     "quote": "Q is verified as logically consistent"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieve the most relevant and up-to-date information from the web"
+    },
+    {
+     "value": "model_internal",
+     "quote": "combines prior inferences Φ with default rules R"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "The logic validator employs the SAT-based Z3 solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "for formal verification by performing satisfiability checks"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctly answered",
+     "quote": "proportion of questions correctly answered"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "uses a Web-Search tool"
+    },
+    {
+     "value": "model_internal",
+     "quote": "direct reasoning without any additional tools"
+    }
+   ],
+   "solver": [
+    {
+     "value": "logic verification tools",
+     "quote": "integrating formal logic verification"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

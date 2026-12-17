@@ -1,0 +1,221 @@
+{
+ "id": "Q3-07866",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35731,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "determine whether a given LLM should abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "r(x) = 1 indicates M should abstain"
+    },
+    {
+     "value": "answer",
+     "quote": "r(x) = 0 indicates otherwise"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "minimal reliance on the oracle test cases or external references"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides a rigorous, distribution-free theoretical guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "determines whether the LLM should abstain"
+    },
+    {
+     "value": "admitted",
+     "quote": "once the code generation task is admitted"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the risk of accepting an incompetent task"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "admission risk",
+     "quote": "the risk of accepting an incompetent task"
+    },
+    {
+     "value": "admission risk",
+     "quote": "the risk that the LLM cannot generate the correct code for an admitted task"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the current LLM to generate n code samples"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "can provide statistical guarantees for machine learning models"
+    },
+    {
+     "value": "statistical",
+     "quote": "the performance of C ODE R EFUSER is theoretically guaranteed"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model implies a lack of consensus and abstains"
+    },
+    {
+     "value": "admit",
+     "quote": "If the task satisfies the criterion of the chosen mode, it is admitted"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the model implies a lack of consensus and abstains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate among the outputs the method accepts",
+     "quote": "H@k is controlled to be below α"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the abstention rule may be triggered, making LLM refuse to provide an answer, even though the model had already demonstrated its ability to solve the problem correctly"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we first use the current LLM to generate n code samples"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "our abstention rule provides the following probabilistic guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the share of inputs for which the method gives an answer or a decision",
+     "quote": "The abstention label is ture if the H@k is above the given risk tolerance."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "the error rate among the outputs the method accepts, answers, or certifies",
+     "quote": "Most of the admission risks are controlled under the given tolerance"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "PPL uses model perplexity (static)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "verify whether the risk control promised by the calibration phase is empirically supported"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "determining whether a given LLM should abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "30%",
+     "quote": "our method only needs to refuse 30% of tasks"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "trade-off between admission risk and abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "admission risk",
+     "quote": "the empirical risk is reliably controlled below the target α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the score functions and the STDF mechanism"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provides a rigorous, distribution-free theoretical guarantee"
+    }
+   ]
+  }
+ ]
+}

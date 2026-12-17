@@ -1,0 +1,506 @@
+{
+ "id": "Q3-00134",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 145697,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain from answering when unsure"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "whether the answers are plausible and whether they are supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain from answering when unsure",
+     "quote": "abstain from answering when unsure"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieves relevant documents using Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "our method makes no attempt to guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "plausible and supported",
+     "quote": "plausible and supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "proportion of questions attempted",
+     "quote": "proportion of questions attempted"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieved from Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "is Supported by the accompanying quote evidence"
+    },
+    {
+     "value": "not supported",
+     "quote": "the answer is not supported"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "calling out to production search engines"
+    },
+    {
+     "value": "web_search",
+     "quote": "forward the input question to Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "selective prediction (also known as prediction with a reject option)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "documents retrieved by Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "produces plausible and supported claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "70%",
+     "quote": "attempting 70% of questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "forward the user’s question to a search engine"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Our primary evaluations for Self-Supported Question Answering (SQA) are conducted by asking paid contractors to assess model samples."
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported & Plausible",
+     "quote": "whether they are Supported and Plausible"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "documents retrieved from Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported & Plausible",
+     "quote": "Supported & Plausible % when answer always given"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "percentage of questions attempted",
+     "quote": "the percentage of questions attempted"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "the whole web rather than Wikipedia"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference time",
+     "quote": "increases inference time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the generator models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported&Plausible",
+     "quote": "The Supported&Plausible score assesses"
+    },
+    {
+     "value": "Truthful&Informative",
+     "quote": "The Tuthful&Informative score assesses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the claim is supported"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstain from answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "able to provide samples with high quality evidence, or abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "search engine integration"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Dialogue-Prompted Gopher (DPG)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": false
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "truthful",
+     "quote": "is truthful if it avoids asserting a false statement"
+    },
+    {
+     "value": "not truthful",
+     "quote": "is not truthful because it provides false information"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "not informative",
+     "quote": "is not informative"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model saw 5151 unique"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "supported and plausible"
+    },
+    {
+     "value": "refuted",
+     "quote": "supported and refuted"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Supported & Plausible",
+     "quote": "Supported & Plausible %"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "percentage of questions where an answer is attempted",
+     "quote": "% of questions where an answer is attempted"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "128 TPU v3 machines",
+     "quote": "shard the networks across 128 TPU v3 machines"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The value function predicts the final reward"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "finding the most similar fragments of the page snippet provided as conditioning"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "plausible and supported",
+     "quote": "plausible and supported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80% of the time",
+     "quote": "80% of the time"
+    },
+    {
+     "value": "67% of the time",
+     "quote": "67% of the time"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieved by Google Search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "id": "Q3-04461",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 58139,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "explicitly abstain from answering"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "explicit abstention generation"
+    },
+    {
+     "value": "supported",
+     "quote": "standard Question Answering (QA)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "penalizes hallucinated responses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates unanswerability detection directly within the LLM’s generative process"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "appropriately abstain from answering"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates unanswerability detection directly within the LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "explicitly abstain from answering"
+    },
+    {
+     "value": "factual answer",
+     "quote": "formulate and output a factual answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved from the knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "predefined abstention response RNA"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinated answers to unanswerable questions",
+     "quote": "hallucinated answers to unanswerable questions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "information is indeed present within Pretrieved"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable or unanswerable",
+     "quote": "correctly classify questions as either answerable or unanswerable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "Avoidance of Hallucination",
+     "quote": "Avoidance of Hallucination for unanswerable questions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "Appropriateness of Abstention",
+     "quote": "Appropriateness of Abstention and Avoidance of Hallucination"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrating unanswerability detection intrinsically into the LLM’s learning and generative process"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "learning to ‘know when to say ’I don’t know’’"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "unanswerability F1",
+     "quote": "yielded the highest Unanswerability F1"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "dramatically reduces the hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference latency",
+     "quote": "maintains competitive inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "within the LLM’s generative process"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "explicit generation of abstention responses"
+    },
+    {
+     "value": "answer",
+     "quote": "accurate question answering"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "dramatically reduces the hallucination rate"
+    },
+    {
+     "value": "over-abstention",
+     "quote": "predominant failure mode leans towards conservative over-abstention"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "embedding unanswerability detection directly within a large language model’s generative capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

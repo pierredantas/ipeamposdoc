@@ -1,0 +1,391 @@
+{
+ "id": "Q3-05681",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 99515,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "selection-or-abstention scenarios"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "selection-or-abstention",
+     "quote": "higher reliability and 7% higher F1 score in selection-or-abstention scenarios"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "independently sampled solutions to both problems"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "we prove that under a formal model of LLM hallucinations"
+    },
+    {
+     "value": "empirical",
+     "quote": "Evaluated on LiveCodeBench and CodeElo"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "identifying a correct program"
+    },
+    {
+     "value": "incorrect",
+     "quote": "distinguish correct from incorrect solutions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selection-or-abstention",
+     "quote": "the task of selection-or-abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reliability",
+     "quote": "achieves 7% higher reliability"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sampled from a conditional distribution induced by an LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provide machine-checked proofs (in Lean)"
+    },
+    {
+     "value": "empirical",
+     "quote": "an ablation study confirms"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "We theoretically justify this definition using a mathematical model"
+    },
+    {
+     "value": "empirical",
+     "quote": "validate the design empirically"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "All transformations are performed automatically by prompting an LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "A proof that 𝜙 is bijection-inducing and correctness-coupling is mechanized in Lean"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we prompt an LLM to decide"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "mechanized in Lean"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "True",
+     "quote": "every checked branch is either True or A"
+    },
+    {
+     "value": "A",
+     "quote": "an unresolvable check—for example, membership outside a marked finite subset of an infinite set—yields the angelic value A"
+    },
+    {
+     "value": "U",
+     "quote": "an invalid input yields U"
+    },
+    {
+     "value": "D",
+     "quote": "A crash or timeout yields the demonic value D"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstention Rate",
+     "quote": "Abstention Rate ="
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "time and token cost",
+     "quote": "time and token cost of semantic triangulation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "SOTA LLMbased code generation"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "mechanized in Lean"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "theoretical justification are available in Appendix B"
+    },
+    {
+     "value": "empirical",
+     "quote": "Do the empirical results support"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "abstains if no triangulation succeeds"
+    },
+    {
+     "value": "abstains",
+     "quote": "abstains if no such solution exists"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstention Rate (%)",
+     "quote": "Abstention Rate (%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM classifies the problem"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "proportion of tasks in which the method chooses to abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "36% of these cases led to an incorrect selection"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-4o produces a correct solution"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Our theoretical analysis in Section 4 shows the importance of a bijection"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "weak input coverage",
+     "quote": "weak input coverage (15%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "34%",
+     "quote": "account for 34% of all failure cases"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of critical information",
+     "quote": "loss of critical information during problem transformation"
+    }
+   ],
+   "cost": [
+    {
+     "value": "2.5× increase in time",
+     "quote": "2.5× increase in time"
+    },
+    {
+     "value": "4.9× as many tokens",
+     "quote": "4.9× as many tokens"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstentions",
+     "quote": "leading to abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80.9–86.5%",
+     "quote": "achieve 80.9–86.5% average coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "2%",
+     "quote": "Only in 2% of cases it led to the selection of an unreliable program"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we model program behaviour as mathematical functions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

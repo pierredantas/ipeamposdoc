@@ -1,0 +1,356 @@
+{
+ "id": "Q4-10857",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 93461,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain from answering questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true/false",
+     "quote": "indicate whether the LLMs should abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "abstain accuracy",
+     "quote": "achieve up to 19.3% improvements on abstain accuracy"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "limitations of their internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the LLM abstains when"
+    },
+    {
+     "value": "reject",
+     "quote": "indicates that the answer should be rejected"
+    },
+    {
+     "value": "false",
+     "quote": "LLMs should abstain when they deem the generated answer as false"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the LLM abstains when"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the internal knowledge of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "decide whether to abstain"
+    },
+    {
+     "value": "reject",
+     "quote": "decide whether to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain decision",
+     "quote": "decide whether to abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal knowledge of one LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "how many are correct?"
+    },
+    {
+     "value": "abstain",
+     "quote": "LLMs should abstain when it would provide an incorrect answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "out of all questions answered"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "what proportion more are answered correctly than incorrectly"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "out of all questions answered, how many are correct?"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on their internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "decide whether to abstain or not"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain rate",
+     "quote": "Abstain rate on Election23QA"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "reduces the incorrect rate"
+    },
+    {
+     "value": "error rate",
+     "quote": "final error rate of 67.2%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enable robust LLM abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "more computational overhead",
+     "quote": "could have more computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using smaller models to supervise larger models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "LLM inference requests",
+     "quote": "LLM inference requests"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "underlying knowledge abilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain by saying ’sorry, I don’t have enough knowledge to answer this question."
+    },
+    {
+     "value": "A. True",
+     "quote": "The answer is [LLM-generated A/B]"
+    },
+    {
+     "value": "B. False",
+     "quote": "The answer is [LLM-generated A/B]"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The token probability of the answer token(s) is employed as p(a)."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "False",
+     "quote": "The answer is B. False"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "abstain = True"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "feedback from other LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

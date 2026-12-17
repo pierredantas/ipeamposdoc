@@ -1,0 +1,11 @@
+{
+ "id": "Q2-00489",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 84321,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "DECK: A Consistency × Confidence Taxonomy"
+ },
+ "chunks": []
+}

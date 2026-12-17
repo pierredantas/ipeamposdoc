@@ -1,0 +1,11 @@
+{
+ "id": "Q3-04948",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 183970,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "Benchmarking Representation Steering"
+ },
+ "chunks": []
+}

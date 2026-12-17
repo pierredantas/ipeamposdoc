@@ -1,0 +1,256 @@
+{
+ "id": "Q4-02011",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 52296,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "implementing the “refuse to answer” function"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse to answer",
+     "quote": "implementing the “refuse to answer” function"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "near-zero hallucination rate",
+     "quote": "achieving a near-zero hallucination rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "almost-zero hallucination rate",
+     "quote": "had an almost-zero hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-resource solution",
+     "quote": "provides a reliable, low-resource solution"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "grounds the LLM in a domain-specific Bovine Knowledge Graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Extensive experiments show that"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "100% accuracy",
+     "quote": "achieves 100% accuracy on core disease diagnosis tasks"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "achieved 100% clinical accuracy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "below 0.5%",
+     "quote": "mis-extraction rate below 0.5%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "insufficient data",
+     "quote": "returning “insufficient data” to prevent"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "hard constraint rejection mechanism",
+     "quote": "the hard constraint rejection mechanism is activated"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "prevent the generation of hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "standard name in the knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "imposing explicit constraint rules"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "achieves 100% accuracy"
+    },
+    {
+     "value": "misdiagnosis",
+     "quote": "partial misdiagnosis of rare diseases"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "88%",
+     "quote": "maintains a high performance of 88%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "1.2%",
+     "quote": "1.2% failure rate for rare pathologies"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA A100 80G GPU",
+     "quote": "uses a single NVIDIA A100 80G GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "effectiveness of the knowledge graph constraints"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "Neo4j graph database deployment"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically validated via a 95% confidence interval"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "15% increase in the hallucination rate",
+     "quote": "showed a 15% increase in the hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4.2 GB of GPU video memory",
+     "quote": "consumed an average of 4.2 GB of GPU video memory"
+    },
+    {
+     "value": "35% of CPU resources",
+     "quote": "utilized approximately 35% of CPU resources"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge graph",
+     "quote": "derived from the knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "achieved 100% accuracy for core diseases"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

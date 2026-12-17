@@ -1,0 +1,414 @@
+{
+ "id": "Q3-07232",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 79439,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "select an appropriate action: Answer, Ask, or Abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Ask, or Abstain",
+     "quote": "select an appropriate action: Answer, Ask, or Abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstain recall rising from 13.3% to 58.1%",
+     "quote": "Abstain recall rising from 13.3% to 58.1%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate falling from 42.7% to 33.8%",
+     "quote": "hallucination rate falling from 42.7% to 33.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge graph-grounded context",
+     "quote": "knowledge graph-grounded context"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "100% structured output compliance"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "three-action routing decision",
+     "quote": "three-action routing decision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "13.3% to 58.1%",
+     "quote": "13.3% to 58.1%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "100% across 5,218 test samples",
+     "quote": "100% across 5,218 test samples"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2 epochs over 9,000 samples",
+     "quote": "2 epochs over 9,000 samples"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Ask, Abstain",
+     "quote": "The three actions partition the response space into non-overlapping epistemic commitments."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate, clarification rate, abstention rate",
+     "quote": "The three actions partition the response space into non-overlapping epistemic commitments."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high penalty for hallucination",
+     "quote": "high penalty for hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "avoids harm but provides no useful information",
+     "quote": "avoids harm but provides no useful information"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge graph",
+     "quote": "constructing a decision-reinforced knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Ask, Abstain",
+     "quote": "The label space maps directly onto the three actions: Yes/No responses map to Answer (13,830 samples); Follow-on responses — where the system must request additional information — map to Ask; and Irrelevant labels map to Abstain (1,256 samples)."
+    },
+    {
+     "value": "Answer, Ask, Abstain",
+     "quote": "The achieved action distribution after trimming settled at Answer 49.9% / Ask 28.9% / Abstain 21.2%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Answer 65.1%, Ask 22.4%, Abstain 12.5%",
+     "quote": "The final merged training set comprises 203,096 samples with the distribution: Answer 65.1%, Ask 22.4%, Abstain 12.5%."
+    },
+    {
+     "value": "Answer 33% · Ask 37% · Abstain 30%",
+     "quote": "A balanced 61K subset was constructed with the target distribution: Answer 33% · Ask 37% · Abstain 30%."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "Each edge e in the knowledge graph receives a final weight"
+    },
+    {
+     "value": "model_internal",
+     "quote": "The hard gate uses per-signal thresholds rather than the product form"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer / Ask / Abstain",
+     "quote": "Answer 49.9% / Ask 28.9% / Abstain 21.2%"
+    },
+    {
+     "value": "ANSWERABLE, NEEDS CLARIFICATION, or NOT ANSWERABLE",
+     "quote": "The classifier outputs one of three labels: ANSWERABLE, NEEDS CLARIFICATION, or NOT ANSWERABLE"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "42.7%",
+     "quote": "hallucination rate: 42.7%"
+    },
+    {
+     "value": "51.7%",
+     "quote": "Hallucination rate rose to 51.7%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The baseline follows a standard retrieve-then-generate design"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ANSWERABLE, NEEDS CLARIFICATION, or NOT ANSWERABLE",
+     "quote": "The classifier outputs one of three labels: ANSWERABLE, NEEDS CLARIFICATION, or NOT ANSWERABLE"
+    },
+    {
+     "value": "Ask",
+     "quote": "1. Conflict > 0.70 ⇒ Ask"
+    },
+    {
+     "value": "Abstain",
+     "quote": "2. Conf(q) < 0.35 ∧ Coverage(q) < 0.30 ⇒ Abstain"
+    },
+    {
+     "value": "Answer",
+     "quote": "6. None of the above ⇒ Answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "33.8%",
+     "quote": "hallucination rate 33.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "The knowledge graph is built through a three-phase pipeline"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Ask, Abstain",
+     "quote": "Answer 23%, Ask 39%, Abstain 37%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "57.1%",
+     "quote": "Of 60,995 input samples, 34,831 survive (57.1% yield)."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single GPU",
+     "quote": "loaded in bfloat16 on a single GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "graph context is retrieved via two parallel search paths"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "every variable node guaranteed to be anchored to a spaCy-verified named entity"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer, Ask, Abstain",
+     "quote": "targeting Answer 30% / Ask 38% / Abstain 32%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "54.0%",
+     "quote": "Baseline coverage 67.3%, enhanced 78.7%, v3 54.0%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "51.7%",
+     "quote": "hallucination rate was higher than baseline (51.7% vs. 42.7%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "the knowledge graph and planner finetuning approach"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Answer",
+     "quote": "routes to Answer"
+    },
+    {
+     "value": "Abstain",
+     "quote": "routes cleanly to Abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "present and non-empty in 100% of ASK-routed outputs"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "misclassified",
+     "quote": "misclassified as Abstain"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2 epochs on a 9K subsample",
+     "quote": "2 epochs on a 9K subsample"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ANSWER | ASK | ABSTAIN",
+     "quote": "ANSWER | ASK | ABSTAIN"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "search the knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ASK",
+     "quote": "action: \"ANSWER | ASK | ABSTAIN\""
+    },
+    {
+     "value": "ABSTAIN",
+     "quote": "action: \"ANSWER | ASK | ABSTAIN\""
+    },
+    {
+     "value": "ANSWER",
+     "quote": "action: \"ANSWER | ASK | ABSTAIN\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "graph has content but"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "absent from the KB"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

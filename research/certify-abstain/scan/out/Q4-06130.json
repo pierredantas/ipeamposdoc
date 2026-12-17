@@ -1,0 +1,249 @@
+{
+ "id": "Q4-06130",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 114781,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Chat-RGIE, a rice germplasm data extraction strategy"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.9265 and 0.911",
+     "quote": "Restraint Rate, a statistic used to quantify the degree of limits placed by the prompt on LLM replies, with values of 0.9265 and 0.911"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.0015 and 0.005",
+     "quote": "the incidence of hallucinations in the two evaluations being 0.0015 and 0.005"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on conversational large language models (LLM)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "api calls",
+     "quote": "Chat-RGIE uses LLMs via contacting api interfaces"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Chat-RGIE by combining LLM and prompt engineering"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Not in Detail",
+     "quote": "the specified character “Not in Detail” is output"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost-effective",
+     "quote": "the more cost-effective prompt engineering is chosen"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "multiple LLMs are allowed to participate"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Positive",
+     "quote": "proportion of results predicted to be Positive"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false positive",
+     "quote": "every extracted data from an abstract that does not contain relevant data is considered a false positive"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "less than 8 h",
+     "quote": "it took less than 8 h to use Chat-RGIE"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "false positive",
+     "quote": "abnormal false positive responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.4533",
+     "quote": "restraint rate of 0.4533"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.0015",
+     "quote": "frequency of “hallucinations” in Chat-RGIE is only 0.0015"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs in most cases tried to explain"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "1.0",
+     "quote": "recall is 1.0"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without additional work such as model fine-tuning training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": false
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": false
+  }
+ ]
+}

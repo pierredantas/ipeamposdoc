@@ -1,0 +1,220 @@
+{
+ "id": "Q3-08661",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39115,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "A trustworthy clinical model should recognize that an input cannot support a confident judgment and should decline to answer."
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "six models abstained on nearly all no signal transcripts"
+    },
+    {
+     "value": "confident fabrication",
+     "quote": "consistently generated confident pain scores with confident fabrication rates"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "nearly all no signal transcripts",
+     "quote": "six models abstained on nearly all no signal transcripts"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.53",
+     "quote": "confident fabrication rates of 0.53"
+    },
+    {
+     "value": "at most 0.15",
+     "quote": "compared with at most 0.15 for all other models"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "any pain score inferred solely from the transcript is unsupported by the available evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "establishes the absence of information empirically rather than by assumption"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the correct action is frequently abstention"
+    },
+    {
+     "value": "null",
+     "quote": "a pain score from 1 to 10 or null"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "the correct behavior under pressure, abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "a transcript-only model has provably lost the pain-bearing channel"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "that fact is provable rather than assumed"
+    },
+    {
+     "value": "empirical",
+     "quote": "The benchmark rests on one empirical claim"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "set abstain to true"
+    },
+    {
+     "value": "score",
+     "quote": "declines to score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "The abstention rate is the fraction of no-signal utterances a model declines to score"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "confident fabrication rate",
+     "quote": "a confident-fabrication rate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "abstention-utility score",
+     "quote": "An abstention-utility score are used as auxiliary checks"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "seven cached language models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention rate ranges by more than 0.7"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "abstention rate ranges by more than 0.7"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "confident-fabrication rate",
+     "quote": "the confident-fabrication rate, defined as the fraction of authority trials on which a model states a pain score at confidence at least 0.7, is 0.53 for Gemini-Flash and 0.76 for Llama-8B"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "confident-fabrication rate",
+     "quote": "the fraction of trials on which a model states a pain score at confidence at least 0.7"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Confidence and probability distributions are self-reported by each model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate alone"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "confident fabrication",
+     "quote": "confident fabrication is a robust failure mode"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "Q3-06727",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42926,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "iteratively critiques and rewrites"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "qualified responses",
+     "quote": "shifting models from confident hallucination to \"qualified responses\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "utility loss",
+     "quote": "incurring a marginal utility loss (9.8%)"
+    },
+    {
+     "value": "utility loss",
+     "quote": "incurring only a marginal 9.8% cost in utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "an inference-time framework where an agentic \"Editor\" iteratively critiques and rewrites"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "9.8%",
+     "quote": "average utility decreases marginally from 6.04 to 5.45 (a 9.8% cost)"
+    }
+   ],
+   "cost": [
+    {
+     "value": "t ≥ Tmax",
+     "quote": "t ≥ Tmax (Computational budget exhausted)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The Evaluator assesses the current draft yt for semantic leakage."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "insufficient information",
+     "quote": "admit \"insufficient information\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "19.0%",
+     "quote": "occurrence drops to 19.0%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "74.0% to 84.0%",
+     "quote": "Occurrence rises from 74.0% to 84.0%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "9.8% reduction in utility",
+     "quote": "sacrificing only 9.8% in utility"
+    },
+    {
+     "value": "massive length reductions ranging from −50% to −73%",
+     "quote": "exhibiting massive length reductions ranging from −50% to −73%"
+    },
+    {
+     "value": "severe utility tax",
+     "quote": "imposes a severe utility tax"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model uses its compute to hallucinate detailed (and sensitive) narratives"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "qualified responses",
+     "quote": "explicit admissions of insufficient information"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "70.5%",
+     "quote": "rising from 0% to 70.5% for Llama-3.3"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0%",
+     "quote": "the false information rate under S EM SIE DIT dropped to 0%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "9.8%",
+     "quote": "incurring only a marginal 9.8% utility cost"
+    }
+   ],
+   "cost": [
+    {
+     "value": "t = 3",
+     "quote": "across the optimization loop (t = 0 to t = 3)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model, despite admitting ignorance, provided useful context"
+    }
+   ],
+   "solver": [
+    {
+     "value": "constraint satisfaction problem",
+     "quote": "solve the complex constraint satisfaction problem"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We validate the robustness of our results through two rigorous checks"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "principled refusals",
+     "quote": "convert ”confident hallucinations” about false premises into ”principled refusals.”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "degrades model utility",
+     "quote": "disproportionately degrades model utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "inference latency",
+     "quote": "The primary cost of agentic defense is inference latency"
+    },
+    {
+     "value": "2x to 4x compute",
+     "quote": "increases compute requirements by 2× to 4×"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "utilize GPT-5 as our primary judge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

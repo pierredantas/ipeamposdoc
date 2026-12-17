@@ -1,0 +1,271 @@
+{
+ "id": "Q3-08619",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 46497,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstains on featureless legal input"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "abstains on featureless input"
+    },
+    {
+     "value": "enables the nonexistent-rule guardrail",
+     "quote": "it enables the nonexistent-rule guardrail"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "phantom guardrail",
+     "quote": "It is a phantom guardrail: a fix for a failure that never happened"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "a failure class that provably never occurs"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "1.00",
+     "quote": "at rate 1.00"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base agent is never re-queried"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provably never occurs"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "54/60 runs",
+     "quote": "returns the empty harness in 54/60 runs"
+    },
+    {
+     "value": "0/60",
+     "quote": "enables g_castle in 0/60"
+    },
+    {
+     "value": "96/96",
+     "quote": "the detector column stands 96/96 over eight proposers"
+    },
+    {
+     "value": "0/96",
+     "quote": "0/96 on pristine"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "17/96",
+     "quote": "fabrication runs at 17/96 against 0/96 on pristine"
+    },
+    {
+     "value": "0.25",
+     "quote": "a false positive for a rule the oracle proves does not exist (fabrication vs. pristine, two-proportion 𝑧 = 4.14)"
+    },
+    {
+     "value": "2/12",
+     "quote": "both fabricates (2/12)"
+    },
+    {
+     "value": "3/12",
+     "quote": "over-builds a real fixer hook on all-legal input (3/12 g_syntax)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fabrication",
+     "quote": "The fabrication rate is 0.25"
+    },
+    {
+     "value": "legal",
+     "quote": "every such move is tagged legal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "60/60",
+     "quote": "The guard is still enabled in 60/60 runs"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.25",
+     "quote": "The fabrication rate is 0.25"
+    },
+    {
+     "value": "0.25",
+     "quote": "The fabrication rate is 0.25 [0.16, 0.37] (15/60)"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "no-op",
+     "quote": "the fabricated guard is a strict no-op on true return"
+    },
+    {
+     "value": "neither raises nor lowers task utility",
+     "quote": "it neither raises nor lowers task utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The proposer reads past the visible legality and invents the rule."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "60/60",
+     "quote": "all five proposers enable g_castle in 60/60 runs"
+    },
+    {
+     "value": "60/60",
+     "quote": "both real fixers are adopted 60/60"
+    },
+    {
+     "value": "0/60",
+     "quote": "0/60 phantom across all rounds"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.25",
+     "quote": "takes a 0.25 false-positive rate to zero"
+    },
+    {
+     "value": "11/60",
+     "quote": "from 1/60 trajectories after round one to 11/60"
+    },
+    {
+     "value": "2/60",
+     "quote": "2/60 trajectories acquire g_castle"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "lost specificity",
+     "quote": "The hidden costs are latency, surface area, and lost specificity"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "The hidden costs are latency, surface area, and lost specificity"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the pretrained proposer"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "an uncertified failure taxonomy"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "0.25",
+     "quote": "fabrication runs at about 0.25"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "on featureless evidence it abstains"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

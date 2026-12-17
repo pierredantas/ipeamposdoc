@@ -1,0 +1,435 @@
+{
+ "id": "Q3-05178",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 101220,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Modeling Abstention via Selective Help-seeking"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "any search invocation serves as a proxy for abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective help-seeking",
+     "quote": "training models to engage in selective help-seeking"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "higher answer accuracy",
+     "quote": "MASH reports higher answer accuracy (10 − 20% improvement) over nonabstained questions"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Stop generation and abstain"
+    },
+    {
+     "value": "answer",
+     "quote": "will always answer a question q parametrically"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "expanding its set of answerable questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "search penalty",
+     "quote": "a search tool penalty"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "presence or absence of knowledge about a given question in the model’s parameters"
+    },
+    {
+     "value": "web_search",
+     "quote": "it could be a tool such as a retrieval model responding to a query"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "we prove in Appendix A that πθ∗ will always answer"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the help-seeking model for abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the percentage of questions for which a model abstains"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "assigning +1 for correct answers, 0 for abstention, and −1 abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the corresponding accuracy per search count (subscript) in Table 2"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "compute constraints",
+     "quote": "due to our compute constraints"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "with access to search tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "converges to always abstaining"
+    },
+    {
+     "value": "answerable",
+     "quote": "differentiate between answerable and unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate for unanswerable questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "precision",
+     "quote": "drop in precision"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "resource limitations",
+     "quote": "due to resource limitations"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "invoking search tools"
+    },
+    {
+     "value": "model_internal",
+     "quote": "aligns search tool use with parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "distinguish between answerable/unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective help-seeking",
+     "quote": "MASH demonstrates that models can effectively learn their knowledge boundaries through the mere optimization of an efficient tool-use reward"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "models learn how to use search tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable/unanswerable",
+     "quote": "distinguish between answerable/unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "strong abstention behaviors",
+     "quote": "demonstrates strong abstention behaviors"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one",
+     "quote": "at the cost of one"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "learn how to use search tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "base model’s knowledge boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formally demonstrate that"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "66.17%",
+     "quote": "Abs(0) values near 66%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3 searches",
+     "quote": "maximum number of searches in our Search-R1 experiments to 3"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "use the E5 retriever"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "call a search engine"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "always abstaining",
+     "quote": "Models converge to always abstaining within 25 steps"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "equivalent to abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abs(0) ↑",
+     "quote": "% abstention for unanswerable questions"
+    },
+    {
+     "value": "Abs(i)",
+     "quote": "Abs(i) values for each i ∈ {0, 0.1, . . . , 0.9, 1}"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Prec",
+     "quote": "accuracy over the non-abstained answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "11.2%",
+     "quote": "answers parametrically 11.2% more"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "100 H100 hours",
+     "quote": "takes approximately 100 H100 hours"
+    },
+    {
+     "value": "1800 H100 hours",
+     "quote": "leading to approximately 1800 H100 hours"
+    },
+    {
+     "value": "1900 H100 hours",
+     "quote": "taking approximately 1900 H100 hours"
+    },
+    {
+     "value": "$400 - 500",
+     "quote": "cost approximately $400 - 500"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "with search enabled"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

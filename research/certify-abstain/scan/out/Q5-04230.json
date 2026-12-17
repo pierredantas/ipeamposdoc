@@ -1,0 +1,11 @@
+{
+ "id": "Q5-04230",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 87415,
+ "stage_a": {
+  "system_type": "survey",
+  "abstains_or_certifies": false,
+  "quote": "qualitative content analysis"
+ },
+ "chunks": []
+}

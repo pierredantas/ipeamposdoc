@@ -1,0 +1,159 @@
+{
+ "id": "Q3-04075",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39546,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "allows the model to refuse unreliable outputs"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "success",
+     "quote": "improves success rates"
+    },
+    {
+     "value": "refuse",
+     "quote": "allows the model to refuse unreliable outputs"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "precision",
+     "quote": "substantially improving the precision of the final outputs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "through an internal environment model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "positive",
+     "quote": "classifies a completion ŷ as positive"
+    },
+    {
+     "value": "negative",
+     "quote": "it is classified as negative"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "13.33%",
+     "quote": "refuse rate decreases notably from 23.79%(k = 1) to 13.33%(k = 64)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refuse",
+     "quote": "the model tends to “over-refuse” its own completions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "inference compute budget",
+     "quote": "operate under the same inference compute budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "effectiveness of the model’s internal environment model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "allowing the model to refuse"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "93%",
+     "quote": "over 93% of prompts"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging the model’s internal"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

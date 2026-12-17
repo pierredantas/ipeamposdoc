@@ -1,0 +1,351 @@
+{
+ "id": "Q3-08545",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 57030,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstaining when a request is unanswerable"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "abstaining when a request is unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstaining when a request is unanswerable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero violations",
+     "quote": "hold with zero violations on every model"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5× the tokens",
+     "quote": "costs roughly 5× the tokens"
+    },
+    {
+     "value": "1.3× the latency",
+     "quote": "1.3× the latency of the direct baseline"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "constrains LLM-generated analytics to a governed semantic layer"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "GROUND's enforced guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "recognize when q is not answerable under governance and abstain appropriately"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "answered over a database D"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "88%",
+     "quote": "Realized coverage against the design targets"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model's system prompt"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The central hypothesis is that GROUND reduces enterprise hallucinations"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sql",
+     "quote": "response_type ∈ {sql, abstain}"
+    },
+    {
+     "value": "abstain",
+     "quote": "response_type ∈ {sql, abstain}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.944",
+     "quote": "GROUND handles 94% of traps correctly"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.00",
+     "quote": "GROUND never does (0.00)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token counts",
+     "quote": "prompt and completion token counts"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "All four share the same model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rejects with reject_undefined_metric",
+     "quote": "GROUND rejects with reject_undefined_metric"
+    },
+    {
+     "value": "unknown",
+     "quote": "rejects it as unknown"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "zero hallucinations",
+     "quote": "zero hallucinations in every category"
+    },
+    {
+     "value": "zero row-level-security violations",
+     "quote": "zero row-level-security violations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.0×",
+     "quote": "roughly 5× the direct baseline"
+    },
+    {
+     "value": "1.3×",
+     "quote": "latency is ~1.3× the direct baseline"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "directly against the database"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The synthetic findings replicate on real data"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.000 ± 0.000",
+     "quote": "0.000 ± 0.000 filter and security violations across every run and every model"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.000 ± 0.000",
+     "quote": "0.000 ± 0.000 filter and security violations across every run and every model"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10k-token",
+     "quote": "the ~10k-token governance packet burdens it"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "governance guarantees are model-independent and deterministic"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "near-zero hallucinations",
+     "quote": "achieves — across 100 synthetic questions and, in replication, 40 questions on real NHTSA data with independent hand-authored gold — near-zero hallucinations"
+    },
+    {
+     "value": "zero row-level-security violations",
+     "quote": "achieves — across 100 synthetic questions and, in replication, 40 questions on real NHTSA data with independent hand-authored gold — near-zero hallucinations and zero row-level-security violations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100 synthetic questions",
+     "quote": "achieves — across 100 synthetic questions"
+    },
+    {
+     "value": "40 questions on real NHTSA data",
+     "quote": "40 questions on real NHTSA data"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero hallucinations",
+     "quote": "zero hallucinations and zero security violations"
+    },
+    {
+     "value": "zero security violations",
+     "quote": "zero hallucinations and zero security violations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5× the token usage",
+     "quote": "GROUND's grounding packet drives ~5× the token usage"
+    },
+    {
+     "value": "1.3× the latency",
+     "quote": "~1.3× the latency of the direct baseline"
+    },
+    {
+     "value": "0.15 retries per query",
+     "quote": "the validation-retry loop is minor (0.15 retries per query on average)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "the indexed NHTSA database"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "the semantic layer becomes the control plane"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Only the validated properties (schema, metric formula, join, grain, filter, RLS) are enforced guarantees."
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject_undefined_metric",
+     "quote": "reject_undefined_metric, because customer_lifetime_value is not defined"
+    },
+    {
+     "value": "ask_clarification",
+     "quote": "choosing to clarify"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "query-cost proxy",
+     "quote": "on which the query-cost proxy depends"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "NHTSA gold (benchmark_nhtsa/) is hand-authored directly against the database"
+    },
+    {
+     "value": "model_internal",
+     "quote": "The judgment-dependent metrics (recognizing an undefined metric, choosing to clarify) are sampled from hosted models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "decided by a code-level validation check, not sampled from the model, and reproduce exactly"
+    }
+   ]
+  }
+ ]
+}

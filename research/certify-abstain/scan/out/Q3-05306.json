@@ -1,0 +1,357 @@
+{
+ "id": "Q3-05306",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 96449,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "formally verified by the lean proof assistant"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "telling apart the correct from the wrong"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "five out of six 2025 IMO problems",
+     "quote": "solve five out of six 2025 IMO problems"
+    },
+    {
+     "value": "almost a third of the sixty-six number theory conjectures",
+     "quote": "close almost a third of the sixty-six number theory conjectures"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "OpenAI API",
+     "quote": "involving the OpenAI Application Programming Interface (API)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "different prover and verifier instances of the gpt-5 model"
+    }
+   ],
+   "solver": [
+    {
+     "value": "lean",
+     "quote": "formally verified by the lean proof assistant"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "Our methodology is by no means complete or exact"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solved",
+     "quote": "solved five out of the six problems"
+    },
+    {
+     "value": "solved",
+     "quote": "solved several theoretical conjectures"
+    },
+    {
+     "value": "solved",
+     "quote": "solved new conjectures"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM-based computational agents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "guarantee correctness of the formal version"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "valid",
+     "quote": "the proof Pn is deemed to be valid"
+    },
+    {
+     "value": "rejected",
+     "quote": "In all other cases the proof is rejected"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Both agents are gpt-5 LLMs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "lean",
+     "quote": "we use lean [7] in our implementation"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the formalized proof was certified correct by the proof assistant"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "YES/NO",
+     "quote": "prescribes a YES/NO answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "OpenAI API",
+     "quote": "implemented using the OpenAI API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The LLM we employ is gpt-5"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "ensures a correctness guarantee"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solved",
+     "quote": "Our system solved five out of six problems"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "5/6",
+     "quote": "Our system solved five out of six problems"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "OpenAI subscription limitations and cost",
+     "quote": "of OpenAI subscription limitations and cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM in our TTVR loop cannot have been contaminated"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "number of TTVR iterations",
+     "quote": "use the number of TTVR iterations as an index of problem difficulty"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs are based on symbolic textual training"
+    }
+   ],
+   "solver": [
+    {
+     "value": "lean",
+     "quote": "a lean certification"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "proved",
+     "quote": "statements 3, 4, 5, 7, and 13. Of these, 3 and 13 were proved"
+    },
+    {
+     "value": "refuted",
+     "quote": "4, 5, and 7 were refuted"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "5 out of the 14 statements",
+     "quote": "settle 5 out of the 14 statements"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "number of TTVR iterations",
+     "quote": "number of TTVR iterations for each of the successful runs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "TTVR",
+     "quote": "The TTVR loops deployed on each"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "Our TTVR loop proved 5 out of the 13 conjectures above, and refuted none."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "5 out of 13",
+     "quote": "Our TTVR loop proved 5 out of the 13 conjectures above"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "our system did not find but inferred these conjectures"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "employs the OpenAI LLM gpt-5"
+    }
+   ],
+   "solver": [
+    {
+     "value": "theorem prover",
+     "quote": "Lean 4 theorem prover"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

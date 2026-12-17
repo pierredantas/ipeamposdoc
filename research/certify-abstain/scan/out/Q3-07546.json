@@ -1,0 +1,381 @@
+{
+ "id": "Q3-07546",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 83261,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "synthesize implementation logic alongside formal specifications"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verification success rate",
+     "quote": "90.91% verification success rate"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging massive corpora of source code"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "Satisfiability Modulo Theory (SMT) solvers"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "rigorous mathematical certainty of formal verification"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "provably correct",
+     "quote": "translate requirements into provably correct"
+    },
+    {
+     "value": "functionally accurate",
+     "quote": "and functionally accurate software"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "thousands of real-world edge cases",
+     "quote": "correct across thousands of real-world edge cases"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "evaluating seven LLM models"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "combining community-driven testing with SMT-based formal proof"
+    },
+    {
+     "value": "Z3",
+     "quote": "invoking the Z3 SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "mathematically guaranteed solution"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging the Dafny verifier to guarantee correctness"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solved",
+     "quote": "A problem is considered solved"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on the LLM itself"
+    }
+   ],
+   "solver": [
+    {
+     "value": "theorem prover",
+     "quote": "the Dafny verifier proves"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formally verified solution"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified",
+     "quote": "at least one formally verified solution"
+    },
+    {
+     "value": "failure",
+     "quote": "recorded as a failure"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "verify@k",
+     "quote": "measures the model’s ability to produce at least one formally verified solution within k attempts"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "180 seconds",
+     "quote": "implemented a response wait time of 180 seconds"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "its pretraining likely involved a higher density of formal or algorithmic logic"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "satisfy the Z3 SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This section presents the empirical findings"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "peak verify@5 rate of 72.73%",
+     "quote": "reaching a peak verify@5 success rate of 72.73%"
+    },
+    {
+     "value": "peak verify@5 rate of 90.91%",
+     "quote": "achieved a peak verify@5 rate of 90.91%"
+    },
+    {
+     "value": "peak of 81.82% success",
+     "quote": "rising to a peak of 81.82% success"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "deep latent knowledge of formal verification and Dafny logic"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "satisfy the Z3 SMT solver"
+    },
+    {
+     "value": "SMT",
+     "quote": "satisfy the SMT solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "81.82%",
+     "quote": "peak of 81.82% success"
+    },
+    {
+     "value": "90.91%",
+     "quote": "near-perfect 90.91% success rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "functional failures",
+     "quote": "identifying these as functional failures"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "large-scale general purpose models"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "satisfy the SMT solver"
+    },
+    {
+     "value": "Z3",
+     "quote": "required for the Z3 solver"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified solutions",
+     "quote": "verified solutions are not only"
+    },
+    {
+     "value": "success rate",
+     "quote": "achieving a near-perfect 90.91% success rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high success",
+     "quote": "transition from total failure in RQ1 (0% for most models) to high success in RQ3b"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "vacuous verification",
+     "quote": "A specific threat to external validity is vacuous verification"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "several-thousand-fold cost reduction",
+     "quote": "represent a several-thousand-fold cost reduction compared to human expert synthesis"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying verification logic"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "the Z3 SMT solver as a groundtruth reward signal"
+    },
+    {
+     "value": "SMT",
+     "quote": "utilizing direct SMT-solver output"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the Dafny verifier’s acceptance and the success of the uDebug test suite"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  }
+ ]
+}

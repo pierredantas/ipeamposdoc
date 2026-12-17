@@ -1,0 +1,99 @@
+{
+ "id": "Q3-04894",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 18925,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enable a practical abstention mechanism"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination",
+     "quote": "identify hallucinations in the outputs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90% cov",
+     "quote": "90% cov F1=0.800"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "ensemble of two frozen, off-the-shelf Natural Language Inference (NLI) models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when its confidence is low"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical fraction hallucinated"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "effective abstention mechanism"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "by abstaining on the 10% of examples"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "minor dip in the F1 -score"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "introduce significant latency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

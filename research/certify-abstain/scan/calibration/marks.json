@@ -1,0 +1,257 @@
+{
+  "Q3-01218": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "wrong",
+    "informativeness": "ok",
+    "fact_base": "partial",
+    "verdicts": "ok",
+    "note": "false_acceptance quote is about reward model overestimation, not error rate on accepted answers. fact_base is mostly about familiar/unfamiliar examples, not a clear claim-check base."
+  },
+  "Q4-04736": {
+    "stage_a": "ok",
+    "note": "Paper is about trade-offs in alignment, disentangling refusal features; does not abstain/certify in the sense of the taxonomy."
+  },
+  "Q3-07664": {
+    "stage_a": "ok",
+    "coverage": "partial",
+    "informativeness": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "m1/m2 are diagnostic rates over retrieved chunks, not directly the method's answer/abstain rate on user inputs. Rest looks solid for conformal RAG."
+  },
+  "Q3-08685": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "guarantee": "partial",
+    "verdicts": "ok",
+    "note": "guarantee mixes empirical results with a formal identity; main claims are empirical/detection-limited. Strong match overall for gated verification."
+  },
+  "Q2-01147": {
+    "stage_a": "ok",
+    "coverage": "partial",
+    "false_acceptance": "ok",
+    "informativeness": "wrong",
+    "cost": "partial",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "coverage quotes mix dataset stats with evaluation set sizes. informativeness quote is about synthetic data helpfulness, not loss from abstention. cost is mostly high-level 'cost-effective'."
+  },
+  "Q3-06789": {
+    "stage_a": "ok",
+    "note": "Clearly a benchmark paper, not a method that abstains or certifies."
+  },
+  "Q3-08576": {
+    "stage_a": "ok",
+    "note": "Activation analysis of familiarity; no abstention or certification mechanism."
+  },
+  "Q3-04093": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "wrong",
+    "fact_base": "partial",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "cost field has no real cost numbers in the quotes. fact_base leans model_internal / capability alignment rather than external check."
+  },
+  "Q7-01571": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Looks consistent with a conformal or selective method; quotes support the fields."
+  },
+  "Q2-00489": {
+    "stage_a": "ok",
+    "note": "Stage A only; appears not an abstain/certify method."
+  },
+  "Q3-07595": {
+    "stage_a": "ok",
+    "note": "Stage A only."
+  },
+  "Q2-00561": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "informativeness": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "solver": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Neuro-symbolic with SMT/Z3; quotes match formal guarantees and solver use."
+  },
+  "Q7-02056": {
+    "stage_a": "ok",
+    "note": "Stage A only."
+  },
+  "Q7-01807": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Quotes appear to track the paper's own metrics."
+  },
+  "Q3-00600": {
+    "stage_a": "ok",
+    "fact_base": "ok",
+    "solver": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "SMT-based planning/synthesis paper; formal guarantees and solver use look correctly extracted."
+  },
+  "Q3-08398": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "verdicts": "ok",
+    "note": "Gradient-based detector; abstention prediction accuracy and single forward-backward cost match."
+  },
+  "Q9-00830": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "verdicts": "ok",
+    "note": "Hybrid medical hallucination detection; numbers and labels look on-point."
+  },
+  "Q3-09927": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Consistent with selective prediction / conformal style method."
+  },
+  "Q3-08661": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Quotes support the extracted fields."
+  },
+  "Q3-10037": {
+    "stage_a": "ok",
+    "note": "Stage A only; method does not appear to abstain/certify."
+  },
+  "Q3-09826": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "fact_base": "ok",
+    "verdicts": "ok",
+    "note": "Targeted paper; extraction looks reasonable."
+  },
+  "Q3-06018": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "verdicts": "ok",
+    "note": "Looks fine."
+  },
+  "Q3-09439": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Consistent."
+  },
+  "Q7-01906": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "verdicts": "ok",
+    "note": "Extraction matches the paper's reported rates and costs."
+  },
+  "Q3-05506": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Good match."
+  },
+  "Q6-00086": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Solid."
+  },
+  "Q7-00195": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "cost": "ok",
+    "fact_base": "ok",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "TrustEndo conformal safety layer; 95% coverage and hallucination rate quotes are on-target. fact_base includes retrieval + model components, acceptable."
+  },
+  "Q3-02317": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "ok",
+    "fact_base": "partial",
+    "verdicts": "ok",
+    "note": "AUTO-CEI explicitly balances refusal vs hallucination; refusal rates 18-36% and precision gains are correctly pulled. fact_base is internal capability rather than external fact check."
+  },
+  "Q7-02050": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "informativeness": "ok",
+    "cost": "partial",
+    "fact_base": "ok",
+    "solver": "wrong",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "NLI verifier is not an SMT/SAT/prover; solver field is mis-tagged. latency mentioned but no concrete numbers. Everything else tracks the modular RAG + NLI rejector well."
+  },
+  "Q3-08591": {
+    "stage_a": "ok",
+    "coverage": "ok",
+    "false_acceptance": "ok",
+    "cost": "ok",
+    "fact_base": "partial",
+    "guarantee": "ok",
+    "verdicts": "ok",
+    "note": "Split-conformal guard on citation faithfulness is correctly identified. fact_base mixes verifier model and retrieval/passage check; partial is fair."
+  }
+}

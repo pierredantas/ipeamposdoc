@@ -1,0 +1,153 @@
+{
+ "id": "Q3-09499",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29569,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "assign a refusal target"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CANNOT DETERMINE",
+     "quote": "the target yt is the phrase CANNOT DETERMINE"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "rare",
+     "quote": "keeping false refusals on clean audio rare"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relies on self-distillation instead of ground-truth labels"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the two refusal-target conditions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "3.3 h for Qwen2.5-Omni",
+     "quote": "Training takes 3.3 h for Qwen2.5-Omni"
+    },
+    {
+     "value": "2.7 h for AF3",
+     "quote": "and 2.7 h for AF3"
+    },
+    {
+     "value": "8.8 h for Qwen3-Omni",
+     "quote": "8.8 h for Qwen3-Omni"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the student is the frozen LALM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "A refusal counts as incorrect"
+    },
+    {
+     "value": "selected option",
+     "quote": "the model selects the same option"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "Answer rate and over-refusal"
+    },
+    {
+     "value": "percentage of questions answered with an option",
+     "quote": "percentage of questions answered with an option"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model declines"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "decline",
+     "quote": "learning to decline"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rates drop to 0%–6.7%",
+     "quote": "answer rates drop to 0%–6.7%"
+    },
+    {
+     "value": "3.3%–13.4%",
+     "quote": "fall to 3.3%–13.4%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "near zero",
+     "quote": "refusal rates remain near zero"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "adapts frozen LALMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

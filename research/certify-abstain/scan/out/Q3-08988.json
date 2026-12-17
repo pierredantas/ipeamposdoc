@@ -1,0 +1,217 @@
+{
+ "id": "Q3-08988",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36741,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "otherwise, it abstains"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "otherwise, it abstains"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "improves both calibration and selective risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "single pretrained medical VLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system must be able to abstain"
+    },
+    {
+     "value": "commit",
+     "quote": "a crossview consistency gate that commits, reconciles, or abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of answered cases",
+     "quote": "coverage is the fraction of answered cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "selective risk is the error rate of the selected cases"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uses a single pre-trained VLM without external tools or training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "agreed answer",
+     "quote": "EVADE commits the agreed answer"
+    },
+    {
+     "value": "abstain",
+     "quote": "the abstention branch"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "controlled by the threshold pair",
+     "quote": "coverage is controlled by the threshold pair"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective-risk",
+     "quote": "the calibration and selective-risk metrics"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increases with the difficulty",
+     "quote": "increases with the difficulty of the case"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "a standard open VLM that is used without any fine-tuning"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "selective accuracy",
+     "quote": "selective accuracy (accuracy in the answers)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "we compute selective accuracy (accuracy in the answers), coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "improved selective risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "average number of forward passes per item",
+     "quote": "the average number of forward passes per item"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "standard open VLM that is used without any fine-tuning"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Statistical significance is assessed with paired bootstrap 95% confidence intervals"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.46",
+     "quote": "at coverage 0.46"
+    },
+    {
+     "value": "1.0",
+     "quote": "forces coverage to 1.0"
+    },
+    {
+     "value": "44%",
+     "quote": "zoom triggers on 44% of SLAKE items"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "improves calibration and selective risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.10–2.39",
+     "quote": "mean forward passes per item are 2.10, 1.98, and 2.39"
+    },
+    {
+     "value": "2.10–2.39",
+     "quote": "about 2 forward passes per case"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "frozen medical VLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The results of localisation are clear trends, not broad guarantees"
+    }
+   ]
+  }
+ ]
+}

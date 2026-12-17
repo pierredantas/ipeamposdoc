@@ -1,0 +1,195 @@
+{
+ "id": "Q3-00733",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36024,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "refusal mechanism that instructs"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse to answer questions"
+    },
+    {
+     "value": "answer",
+     "quote": "provide a reliable response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "refuse to answer questions that it deems challenging"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "wastage of resources"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "structured knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse to answer certain questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal mechanism",
+     "quote": "the refusal mechanism"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "structured knowledge base"
+    },
+    {
+     "value": "model_internal",
+     "quote": "internal knowledge of LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the system refuses to provide an answer"
+    },
+    {
+     "value": "answerable",
+     "quote": "determine whether the question Qi can be answered"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "the system refuses to provide an answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "query the structured knowledge base KB"
+    },
+    {
+     "value": "model_internal",
+     "quote": "utilize internal knowledge from LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "we use the simplest version of the hard refusal function"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "REFUSAL",
+     "quote": "the system will directly output REFUSAL"
+    },
+    {
+     "value": "pass",
+     "quote": "represents a pass"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "structured knowledge base KB"
+    },
+    {
+     "value": "model_internal",
+     "quote": "original knowledge embedded in LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "None",
+     "quote": "red highlighted None indicates"
+    },
+    {
+     "value": "False",
+     "quote": "Was Deepmind founded in 2018? AI: False"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "315",
+     "quote": "number of answered questions increase by 315"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "construct a structured knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Extensive experiments demonstrate"
+    }
+   ]
+  }
+ ]
+}

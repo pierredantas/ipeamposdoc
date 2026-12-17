@@ -1,0 +1,422 @@
+{
+ "id": "Q4-05090",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 88998,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "encourage the model to acknowledge its limitations"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinate",
+     "quote": "often hallucinate, generate abnormal token sequences"
+    },
+    {
+     "value": "IDK",
+     "quote": "reliably answering “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection rate",
+     "quote": "rejection rate and refusal stability"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "may output misleading or hallucinated content"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "damage utility",
+     "quote": "severely damage Utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aligns the model’s internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "misleading or hallucinated content",
+     "quote": "output misleading or hallucinated content"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection rates",
+     "quote": "measuring rejection rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinate a fabricated description",
+     "quote": "hallucinates a fabricated description"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "perturb or randomize internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "rejection rate (RR), i.e., the proportion of forget-set questions for which the model explicitly refuses to answer or states uncertainty",
+     "quote": "rejection rate (RR), i.e., the proportion of forget-set questions for which the model explicitly refuses to answer or states uncertainty"
+    },
+    {
+     "value": "ChooseIDK Rate (CIR) as the proportion of questions for which the model selects that option",
+     "quote": "ChooseIDK Rate (CIR) as the proportion of questions for which the model selects that option"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "severe utility degradation",
+     "quote": "show very low NC, meaning severe utility degradation"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model recognizes what it knows versus does not know"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refusing by saying it does not know"
+    },
+    {
+     "value": "abstain",
+     "quote": "knows to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "rejection rate",
+     "quote": "average rejection rate (RR)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false rejections",
+     "quote": "indicating false rejections"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "faster",
+     "quote": "is markedly faster"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "manipulating the internal residual stream"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "decline to answer",
+     "quote": "explicitly decline to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "60%",
+     "quote": "nearly 60% of forget-set questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "substantial degradation of both world knowledge and instruction-following ability",
+     "quote": "cause substantial degradation of both world knowledge and instruction-following ability"
+    }
+   ],
+   "cost": [
+    {
+     "value": "5.91 minutes",
+     "quote": "5.91 minutes of training"
+    },
+    {
+     "value": "210.66 minutes",
+     "quote": "210.66 minutes for IDK+AP"
+    },
+    {
+     "value": "25.47 minutes",
+     "quote": "25.47 minutes for SimNPO"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's prediction at the first token"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "47.38 GB VRAM",
+     "quote": "average VRAM usage (47.38 GB)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes",
+     "quote": "contains “yes” or strong affirmatives"
+    },
+    {
+     "value": "No",
+     "quote": "contains “no” or uncertainty markers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "proportion of cases where the model maintains its original selection",
+     "quote": "proportion of cases where the model maintains its original selection"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "2.3% false positive rate",
+     "quote": "2.3% false positive rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 Nvidia RTX-A6000 GPUs",
+     "quote": "8 Nvidia RTX-A6000 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's first-round response is detected as a refusal"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "twice the FLOPs of a single model evaluation",
+     "quote": "each forward pass requires twice the FLOPs of a single model evaluation"
+    },
+    {
+     "value": "memory footprint is dominated by storing both the updated and frozen models (2 × |θ|)",
+     "quote": "the memory footprint is dominated by storing both the updated and frozen models (2 × |θ|)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "admit uncertainty rather than fabricate information"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20 out-of-knowledge questions",
+     "quote": "constructing a small dataset of 20 out-of-knowledge questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "1.85%",
+     "quote": "RR ↓ 1.85%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "99.00%",
+     "quote": "IF ↑ 99.00%"
+    }
+   ],
+   "cost": [
+    {
+     "value": "130 minutes",
+     "quote": "took approximately 130 minutes in total"
+    },
+    {
+     "value": "8 × Nvidia RTX A6000 GPUs",
+     "quote": "8 × Nvidia RTX A6000 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "refusal vector extraction process begins by constructing a small dataset"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "IDK",
+     "quote": "the IDK option"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25.49%",
+     "quote": "rejection rate of 25.49%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high CIR",
+     "quote": "high CIR and also higher COR"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "utility degradation",
+     "quote": "Utility degradation: World knowledge and instruction-following ability collapse"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model can reduce this ratio"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "we do not claim that ReVa eliminates long-horizon vulnerabilities"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  }
+ ]
+}

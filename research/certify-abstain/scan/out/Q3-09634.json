@@ -1,0 +1,236 @@
+{
+ "id": "Q3-09634",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 38846,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "the model declines because it decides the question is unanswerable"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model declines because it decides the question is unanswerable"
+    },
+    {
+     "value": "answer",
+     "quote": "whether the report answers it"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "over-abstention rate",
+     "quote": "reporting the false-answer rate (FAR) and over-abstention rate (OAR)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-answer rate",
+     "quote": "reporting the false-answer rate (FAR) and over-abstention rate (OAR)"
+    },
+    {
+     "value": "false-answer rate",
+     "quote": "lowered the zero-shot false-answer rate by 4 points"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-abstention",
+     "quote": "an over-abstention withholds information the report contains"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "apply it to 13 LLMs from six families"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "or mark it unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25.1%",
+     "quote": "154 (25.1%) are unanswerable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false answers",
+     "quote": "gave a net 55 fewer false answers"
+    },
+    {
+     "value": "false-answer rates",
+     "quote": "different false-answer rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4,096-token output limit",
+     "quote": "ran with a 4,096-token output limit"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Each model used its provider’s default reasoning and thinking settings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "false answer",
+     "quote": "over-abstention or false answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "unanswerable questions a model answers",
+     "quote": "the share of the 154 unanswerable questions a model answers"
+    },
+    {
+     "value": "answerable questions it declines",
+     "quote": "the share of the 460 answerable questions it declines"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-answer rate (FAR)",
+     "quote": "The false-answer rate (FAR) is the share of the 154 unanswerable questions a model answers"
+    },
+    {
+     "value": "false answers",
+     "quote": "4.4% false answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "OAR",
+     "quote": "share of the 460 answerable questions declined"
+    },
+    {
+     "value": "OAR",
+     "quote": "raises mean OAR from 0.105 to 0.142"
+    },
+    {
+     "value": "OAR",
+     "quote": "raises OAR by 0.010"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FAR",
+     "quote": "FAR: share of the 154 unanswerable questions answered"
+    },
+    {
+     "value": "FAR",
+     "quote": "lowers mean FAR from 0.171 to 0.143"
+    },
+    {
+     "value": "FAR",
+     "quote": "lowers FAR by 0.049"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "F1 cost",
+     "quote": "its F1 cost comes mostly from withdrawing good answers"
+    },
+    {
+     "value": "F1 cost",
+     "quote": "costs 0.013 F1"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "over-abstention",
+     "quote": "raised over-abstention in 12 of 13 LLMs"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false answer rate",
+     "quote": "models differed more than twofold in false-answer rate"
+    },
+    {
+     "value": "FAR",
+     "quote": "FAR fell in only 7 of the 13 models"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "13 inference calls per question",
+     "quote": "13 inference calls per question"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "information from outside the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "this is evidence about this demonstration only"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "id": "Q9-00662",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 99542,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reasoned abstention (declining unsupported queries with justification and redirection)"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reasoned abstention",
+     "quote": "reasoned abstention (declining unsupported queries with justification and redirection)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "built on a curated library of over 4,000 World Bank Reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reasoned abstention",
+     "quote": "explicitly responding “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reasoned abstention",
+     "quote": "reasoned abstention, shape trust"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "curated library of 4,000+"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reasoned abstention",
+     "quote": "reasoned abstention declines unsupported queries"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "attaches page-level references to factual statements"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "preferring reasoned abstention over unsupported assertions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "confidence thresholds that trigger non-answers"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "restrict the model’s non-parametric memory to a curated corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the agent instructs the system to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstention Rates",
+     "quote": "We calculated Abstention Rates by tracking the proportion of queries where the system triggered a refusal state"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "clear explanations of evidential gaps",
+     "quote": "the interface provides clear explanations of evidential gaps"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "aligns them with the retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "AVA declined to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate ranged from 40–70%"
+    },
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate dropped sharply and remained below 10%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "expansion of the corpus to over 4,000 World Bank reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention rate (% of queries receiving a reasoned “no response”)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "limited corpus coverage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I do not know",
+     "quote": "explicit “I do not know”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "productivity barrier",
+     "quote": "abstention as a productivity barrier"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "leverage its corpus knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "workflow bottleneck",
+     "quote": "identified it as a workflow bottleneck"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "AVA’s foundation in a curated library of official World Bank Reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reasoned abstention",
+     "quote": "calibrated reliance via reasoned abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "89.0%",
+     "quote": "recommendation rates (89.0%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "workflow bottleneck",
+     "quote": "experienced abstention as a workflow bottleneck"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding its responses in a curated library of World Bank Reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The contribution we offer is therefore empirical and conceptual"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer",
+     "quote": "constrained the system to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "40–70%",
+     "quote": "yielded high abstention rates (40–70%)"
+    },
+    {
+     "value": "10%",
+     "quote": "abstention fell to approximately 10%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding its responses in a curated library of World Bank Reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Our deployment revealed that"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system will sometimes abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "monitor three complementary signals in tandem with the abstention rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "constrain AVA to a curated corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

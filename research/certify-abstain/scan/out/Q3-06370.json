@@ -1,0 +1,144 @@
+{
+ "id": "Q3-06370",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 22289,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "explicitly rewards abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "rewarding correct answers"
+    },
+    {
+     "value": "abstention",
+     "quote": "explicitly rewards explicit abstention (“I don’t know”)"
+    },
+    {
+     "value": "incorrect",
+     "quote": "penalizing incorrect responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "varying abstention reward structures"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect responses",
+     "quote": "reduce incorrect responses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Large Language Models (LLMs) (Zhao et al., 2025) have become ubiquitous"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "if y is a correct answer"
+    },
+    {
+     "value": "incorrect",
+     "quote": "if y is an incorrect answer"
+    },
+    {
+     "value": "I don’t know",
+     "quote": "if y = “I don’t know”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "incorrect responses",
+     "quote": "reduction in incorrect responses"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "at the cost of accuracy",
+     "quote": "at the cost of accuracy"
+    }
+   ],
+   "cost": [
+    {
+     "value": "24 hours of wall-clock time",
+     "quote": "approximately 24 hours of wall-clock time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "minimizes dependence on human preference models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "7.0%",
+     "quote": "IDK rate (7.0%)"
+    },
+    {
+     "value": "21%",
+     "quote": "abstention to 21%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect answers",
+     "quote": "cut the incorrect answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss in accuracy and general capability",
+     "quote": "huge loss in accuracy and general capability"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model’s response correctness"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

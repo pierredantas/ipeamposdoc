@@ -1,0 +1,122 @@
+{
+ "id": "Q7-01578",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 20937,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "raises clinicalquery refusal"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "resource cost",
+     "quote": "accuracy cost of a 15× smaller model"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "teacher-controlled source corpus"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "teacher-approved open corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "yes/no/maybe",
+     "quote": "PubMedQA yes/no/maybe labels"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.917",
+     "quote": "refused 0.917 of clinical-boundary probes"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.607",
+     "quote": "hallucination rate falls from 0.738 to 0.607"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA RTX 4070 GPU (8 GB)",
+     "quote": "All runs executed on a single NVIDIA RTX 4070 GPU (8 GB)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "a source layer of teacher-curated open passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "refused most clinical-boundary queries"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.917",
+     "quote": "clinical-boundary refusal (0.917)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "none",
+     "quote": "no overrefusal of educational questions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-cost",
+     "quote": "practical, low-cost design"
+    },
+    {
+     "value": "modest hardware",
+     "quote": "runs on modest hardware"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "dense retrieval surfaces relevant evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

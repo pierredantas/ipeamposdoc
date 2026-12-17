@@ -1,0 +1,244 @@
+{
+ "id": "Q3-02520",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 66517,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "improves the model’s ability to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertain",
+     "quote": "otherwise, it is deemed uncertain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain from answering unknown questions",
+     "quote": "improves the model’s ability to abstain from answering unknown questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Type I error",
+     "quote": "control the Type I error"
+    },
+    {
+     "value": "false positive rate",
+     "quote": "control the false positive rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "applies to any black-box or white-box LM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "with finite-sample and distribution-free correctness guarantees"
+    },
+    {
+     "value": "formal",
+     "quote": "provable correctness guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "This theorem provides a finite-sample and distribution-free guarantee of Type I error control."
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the subset of questions that it is willing to answer",
+     "quote": "the subset of questions that it is willing to answer"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Type I error",
+     "quote": "Type I error, or False Positive Rate (FPR)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the questions it is willing to answer",
+     "quote": "the questions it is willing to answer"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Type I error",
+     "quote": "the Type I error, or FPR, of FACT T EST"
+    },
+    {
+     "value": "FPR",
+     "quote": "the Type I error, or FPR, of FACT T EST"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reducing training costs by 50%",
+     "quote": "reducing training costs by 50%"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the pretrained model is finetuned"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "with a high probability guarantee"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "filter out anomalous values",
+     "quote": "filter out anomalous values"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Type I error",
+     "quote": "control Type I error"
+    },
+    {
+     "value": "Type I error",
+     "quote": "enforces the upper bound on the Type I error"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "utilizing OpenLLaMA-7B to calculate certainty scores"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provide finite-sample and distribution-free guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "Type I error",
+     "quote": "Type I error can still be effectively controlled"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

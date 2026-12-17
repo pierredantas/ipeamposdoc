@@ -1,0 +1,234 @@
+{
+ "id": "Q6-00086",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35452,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "selective claim rewriting, and abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "accepting the original answer to RAG regeneration, chain-of-verification, selective claim rewriting, and abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "routes the response to the cheapest mitigation action"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "11.9%",
+     "quote": "achieves a mean hallucination rate of 11.9%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.02 s",
+     "quote": "mean end to end latency of 1.02 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves per-claim evidence via Amazon Kendra"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "all claims accepted"
+    },
+    {
+     "value": "abstain",
+     "quote": "system abstains entirely"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "only risky claims are regenerated"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "minimize expected hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "mean latency ≤ L_max"
+    },
+    {
+     "value": "cost",
+     "quote": "mean cost per query ≤ C_max"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "fetches the k most relevant evidence passages from a trusted knowledge source K"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "Some responses that Guardrails marks as overall acceptable"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstention only for the highest risk claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive routing",
+     "quote": "Full ClaimGuard with adaptive routing"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "Cross benchmark hallucination rate (%) heatmap"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "safe answer utility",
+     "quote": "safe answer utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "$0.0072",
+     "quote": "estimated per-query cost of $0.0072"
+    },
+    {
+     "value": "1.02 s",
+     "quote": "mean latency of 1.02 s"
+    },
+    {
+     "value": "2.03 s",
+     "quote": "At p95, ClaimGuard reaches 2.03 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "targeted per-claim retrieval is more precise"
+    },
+    {
+     "value": "model_internal",
+     "quote": "the passage set is scoped to the specific subfact being checked"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "confirming statistical significance of all pairwise differences"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "individual claims being unsupported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "system will flag retrieval sparse risk and abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "11.9%",
+     "quote": "achieves a mean hallucination rate of 11.9%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "inefficiency",
+     "quote": "avoids the inefficiency of applying retrieval and verification uniformly"
+    }
+   ],
+   "cost": [
+    {
+     "value": "1.02 s mean latency",
+     "quote": "1.02 s mean latency"
+    },
+    {
+     "value": "$0.0072 per query",
+     "quote": "$0.0072 per query"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "integration with domain knowledge graphs"
+    },
+    {
+     "value": "other",
+     "quote": "enterprise knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "rely on retrieval quality alone as a guarantee"
+    }
+   ]
+  }
+ ]
+}

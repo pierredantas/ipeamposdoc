@@ -1,0 +1,11 @@
+{
+ "id": "Q9-00773",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 53246,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "We introduce LLMScholarBench, a benchmark"
+ },
+ "chunks": []
+}

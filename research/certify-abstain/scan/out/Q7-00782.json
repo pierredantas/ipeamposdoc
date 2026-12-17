@@ -1,0 +1,138 @@
+{
+ "id": "Q7-00782",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29091,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "allows the blackbox LLMs to output their confidence levels"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective generation",
+     "quote": "through selective generation"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "high computational efficiency",
+     "quote": "it has high computational efficiency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true",
+     "quote": "Output the probability that the response is true"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective generation",
+     "quote": "the correctness of abstention rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increased inference time",
+     "quote": "comes at the cost of increased inference time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "use the verbalized method to let LLMs itself judge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "as the abstention rate increases"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "COVO guides LLMs to determine the source of the generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "confidence scores",
+     "quote": "eliciting confidence from black-box LLMs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective generation",
+     "quote": "through selective generation"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfidence",
+     "quote": "mitigate the overconfidence phenomenon"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "higher overall quality",
+     "quote": "the remaining samples get higher overall quality"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "making LLMs judge whether responses are from reliable sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "conduct experiments on TruthfulQA"
+    }
+   ]
+  }
+ ]
+}

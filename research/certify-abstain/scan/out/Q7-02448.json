@@ -1,0 +1,168 @@
+{
+ "id": "Q7-02448",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49817,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "In cases of ambiguity or missing information, the human requirements engineer is automatically asked to provide the necessary details."
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "violating",
+     "quote": "manually labelled as violating or not violating"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "75 requirements",
+     "quote": "improving 75 requirements"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "semantic changes",
+     "quote": "found no semantic changes in 92 %"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reasonable cost",
+     "quote": "at a reasonable cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We evaluate this approach"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": false
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": false
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fixed",
+     "quote": "Violating before, not after"
+    },
+    {
+     "value": "not fixed",
+     "quote": "Violating before and after"
+    },
+    {
+     "value": "added violation",
+     "quote": "Not violating before, but violating after"
+    },
+    {
+     "value": "ok",
+     "quote": "Neither violating the INCOSE rule before, nor after"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "75 requirements",
+     "quote": "leaving us with a final number of 75 requirements to refactor"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original requirements’ total"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fixed",
+     "quote": "whether an issue is fixed or not"
+    },
+    {
+     "value": "not fixed",
+     "quote": "would have received the not fixed label"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "75 requirements",
+     "quote": "across 75 requirements"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "added violations",
+     "quote": "new violation of the rule was introduced"
+    },
+    {
+     "value": "semantic changes",
+     "quote": "six included semantics changes"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "400,000 tokens",
+     "quote": "approximately 400,000 tokens were used"
+    },
+    {
+     "value": "USD 1.30",
+     "quote": "total costs of USD 1.30"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "majority of the original requirements were likely in the LLM’s training data"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "There is no way for us to guarantee"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "Q2-00061",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36401,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Explanatory Abstention for Reliable"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "structured abstention labels"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "78.9%",
+     "quote": "improves the overall response pass rate from 68.5% to 78.9%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "actionable failure state",
+     "quote": "exposes an actionable failure state"
+    },
+    {
+     "value": "actionable coordinator signals",
+     "quote": "return category-specific abstention decisions and rationales as actionable coordinator signals"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sub-agents built on smaller fine-tuned models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solvable",
+     "quote": "If the sub-agent can complete the request, the instance is marked as solvable."
+    },
+    {
+     "value": "Ambiguous Query",
+     "quote": "annotators label it as Ambiguous Query"
+    },
+    {
+     "value": "Insufficient Input",
+     "quote": "assign it to one of the abstention categories: Insufficient Input"
+    },
+    {
+     "value": "Missing Capability",
+     "quote": "Missing Capability, or Misrouting"
+    },
+    {
+     "value": "Misrouting",
+     "quote": "Missing Capability, or Misrouting"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "refusal rationales",
+     "quote": "enabling sub-agents to abstain and provide refusal rationales"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "detects them from intermediate model representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Ambiguous Query, Insufficient Input, Missing Capability, and Misrouting",
+     "quote": "Ambiguous Query, Insufficient Input, Missing Capability, and Misrouting"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token usage",
+     "quote": "computational cost by token usage"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "information available to the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "93% accuracy",
+     "quote": "abstention decisions achieved 93% accuracy"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "improves not only sub-agent correctness but also final system behavior",
+     "quote": "improves not only sub-agent correctness but also final system behavior"
+    }
+   ],
+   "cost": [
+    {
+     "value": "$3,293",
+     "quote": "one-time offline cost of $3,293"
+    },
+    {
+     "value": "$90K",
+     "quote": "recurring monthly cost of approximately $90K"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "fine-tunes the sub-agents on data curated by an ensemble of four LLM-as-a-Judge models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "improves the overall response pass rate by 15.2% relatively",
+     "quote": "improves the overall response pass rate by 15.2% relatively"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "explanatory abstention provides an effective coordination signal",
+     "quote": "explanatory abstention provides an effective coordination signal"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using calibrated LLM-as-a-Judge curation and supervised fine-tuning"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "our empirical evaluation focuses on"
+    }
+   ]
+  }
+ ]
+}

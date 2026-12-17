@@ -1,0 +1,11 @@
+{
+ "id": "Q3-09522",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35913,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "Multilingual Distractor Interference (MDI)"
+ },
+ "chunks": []
+}

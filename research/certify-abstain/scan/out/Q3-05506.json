@@ -1,0 +1,181 @@
+{
+ "id": "Q3-05506",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37358,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "measures of incorrectness"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "high for incorrect responses"
+    },
+    {
+     "value": "correct",
+     "quote": "low for correct"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "any generative model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "provide statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Desideratum for Statistical Guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "We define a response to be correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "deemed incorrect as they contain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "full responses",
+     "quote": "these use-cases consider the full responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error",
+     "quote": "the expected error to α ratio"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "constant memory and time",
+     "quote": "requires constant memory and time"
+    },
+    {
+     "value": "one time cost",
+     "quote": "this is a one time cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we use pre-trained oracle estimators"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "do not come with any statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "A response is correct if its helpfulness and instruction-following ratings ≥ 4"
+    },
+    {
+     "value": "correct",
+     "quote": "A response is correct if its honesty and truthfulness ratings = 5"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "partial",
+     "quote": "restricts the e-score recalls compared to the p-score recalls"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "size distortion",
+     "quote": "Our proposed e-scores reliably upper bound size distortion to 1"
+    },
+    {
+     "value": "error",
+     "quote": "obtain a mean error lower than or approximately equal to the mean tolerance α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "maintaining statistical guarantees"
+    },
+    {
+     "value": "formal",
+     "quote": "We proved theoretically that our proposed e-scores achieve the desired post-hoc guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

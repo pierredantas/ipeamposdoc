@@ -1,0 +1,99 @@
+{
+ "id": "Q3-04512",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 19155,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "an \"unknown\" response protocol"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "an \"unknown\" response protocol"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM’s intrinsic knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "trigger an \"unknown\" response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "the system abstains from answering"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrating the model’s internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "measuring retrieval accuracy, response quality, latency, and abstention rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination detection",
+     "quote": "57.1% hallucination detection"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "maintained similar to base response latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Generate response RC using M and retrieved documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

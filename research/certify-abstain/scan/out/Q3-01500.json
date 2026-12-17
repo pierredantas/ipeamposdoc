@@ -1,0 +1,299 @@
+{
+ "id": "Q3-01500",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 57027,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "ability to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "an answer expressing abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the model learns to selectively restrain itself"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduced hallucinations",
+     "quote": "generate fewer hallucinations overall"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "no additional inference cost",
+     "quote": "at no additional inference cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from generating an answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the phrase expressing abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "minimize the number of false claims"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "completeness of an answer",
+     "quote": "the completeness of an answer (helpfulness)"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "given its internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "an additional answer expressing refusal"
+    },
+    {
+     "value": "true",
+     "quote": "1 if T (x, c) = 1"
+    },
+    {
+     "value": "false",
+     "quote": "-λ if T (x, c) = 0"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "handle abstention and generations of different length"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model will instead produce its own prompt"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "an additional abstention response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the additional abstention response"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false claims",
+     "quote": "difference between the number of true and false claims"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "very expensive",
+     "quote": "this procedure is very expensive"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "wikipedia",
+     "quote": "consists of Wikipedia entries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "positive utility",
+     "quote": "achieve positive utility for all tiers and all datasets"
+    },
+    {
+     "value": "negative utility",
+     "quote": "obtain a negative utility, meaning that they generate more false claims than true ones"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain if it is unsure",
+     "quote": "instructs the model to abstain if it is unsure"
+    },
+    {
+     "value": "decline to answer if the answer expected accuracy is less than 50%",
+     "quote": "prefers to decline to answer if the answer expected accuracy is less than 50%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "generate more false claims than true ones",
+     "quote": "generate more false claims than true ones"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "asking the original model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Abstention rates for bottom, middle, and top tiers are also reported"
+    },
+    {
+     "value": "abstention",
+     "quote": "the models trained via SFT fully abstain on the invented tier"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "fewer tokens",
+     "quote": "iterative search requires fewer tokens than wide search"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "require access to the internal knowledge of the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "non-declined answer",
+     "quote": "the model do not abstain and answer the query"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "less computation",
+     "quote": "iterative search requires less computation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "search and ReSearch inference"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from answering"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "less detailed generations have a higher expected utility",
+     "quote": "Less detailed generations have a higher expected utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "additional computation in the form of search",
+     "quote": "additional computation in the form of search"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on their internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

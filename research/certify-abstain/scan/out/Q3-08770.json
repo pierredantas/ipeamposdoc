@@ -1,0 +1,89 @@
+{
+ "id": "Q3-08770",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 11083,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "deterministic code validates, clamps, and encodes"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "success",
+     "quote": "kind:intent with pattern fields and args"
+    },
+    {
+     "value": "refusal",
+     "quote": "kind:refusal with enumerated reason"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "100% semantic accuracy, 0% wrong-send"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic code validates, clamps, and encodes"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "refusal recall is 100%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "refusal recall is 100%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong-send",
+     "quote": "0% wrong-send for B0–B3"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "LLM latency ∼3–4 s"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "without it, LLM backends"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic Tier 3 validation"
+    }
+   ]
+  }
+ ]
+}

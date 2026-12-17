@@ -1,0 +1,427 @@
+{
+ "id": "Q4-00598",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 88978,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain when evidence-supported grounding cannot be established"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when evidence-supported grounding cannot be established"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "filters incoming user feedback to remove reviews that are irrelevant"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves evidence from a three-category hierarchy"
+    },
+    {
+     "value": "web_search",
+     "quote": "targeted web sources"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "historical bug reports"
+    },
+    {
+     "value": "model_internal",
+     "quote": "reuse prior reports via memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "decides whether to generate a structured issue report, perform additional retrieval, or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "AGR excludes such feedback from subsequent reasoning"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "official documentation, and historical bug reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "relevance/sufficiency",
+     "quote": "judges evidence relevance/sufficiency"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "local vector database"
+    },
+    {
+     "value": "web_search",
+     "quote": "issue web queries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "generate",
+     "quote": "generate an issue specification"
+    },
+    {
+     "value": "search",
+     "quote": "collect additional evidence"
+    },
+    {
+     "value": "store",
+     "quote": "store the feedback for deferred processing"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive control",
+     "quote": "adaptively control whether the system should"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "Category 1 and Category 2 databases"
+    },
+    {
+     "value": "web_search",
+     "quote": "invoke an online search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "triage, verification, and generation-trigger decisions",
+     "quote": "triage, verification, and generation-trigger decisions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "build a documentation corpus"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "historical bug reports"
+    },
+    {
+     "value": "model_internal",
+     "quote": "use only is:issue state:open label:bug items"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "useful or useless",
+     "quote": "deciding whether each message is useful or useless"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "118 reviews as useless",
+     "quote": "the agent labeled 118 reviews as useless"
+    },
+    {
+     "value": "678 cases",
+     "quote": "From the 678 cases that were structured into generation-ready reports"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "15 out of the 100 sampled cases that were ultimately deemed misclassified as useful",
+     "quote": "expert review identified 15 out of the 100 sampled cases that were ultimately deemed misclassified as useful"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "small, inexpensive model",
+     "quote": "this level of accuracy is achieved using a small, inexpensive model"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "triggering an online search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "relevance and sufficiency",
+     "quote": "assigns two binary labels to each candidate: relevance (whether the candidate addresses the same user-reported issue) and sufficiency (whether the candidate alone contains enough concrete information to support a faithful, generation-ready report)"
+    },
+    {
+     "value": "generate or store",
+     "quote": "subsequently made a binary generate or store decision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "the system selected generate in 40 cases (80%)"
+    },
+    {
+     "value": "20%",
+     "quote": "and store in 10 cases (20%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "rarely over-accepts weak evidence",
+     "quote": "it rarely over-accepts weak evidence"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "the pipeline invoked the online search agent"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high-confidence decisions",
+     "quote": "favoring high-confidence decisions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-generation",
+     "quote": "indicating occasional over-generation"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "online evidence",
+     "quote": "online evidence is generally leveraged appropriately"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "287 user reviews",
+     "quote": "The evaluation dataset comprises 287 user reviews"
+    },
+    {
+     "value": "209 cases",
+     "quote": "conducted on a processed batch of 209 cases"
+    },
+    {
+     "value": "214 structured cases",
+     "quote": "performed at the retrieval layer on 214 structured cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fewer hallucinated details",
+     "quote": "AGR produces more complete and well-supported reports with fewer hallucinated details"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-corpus",
+     "quote": "an official documentation index and (ii) a historical bug report index"
+    },
+    {
+     "value": "web_search",
+     "quote": "the online-search analysis is conducted"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "86.1%",
+     "quote": "the final pipeline produced 180 reports (86.1%)"
+    },
+    {
+     "value": "52.6%",
+     "quote": "the online search module was triggered in 110 cases (52.6%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "30 seconds",
+     "quote": "processing a single feedback instance requires approximately 30 seconds"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "the online search module was triggered"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding generation in external artifacts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstains when adequate evidence-supported grounding cannot be established"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the additional gains of AGR come from agentic governance over evidence use, search triggering, reuse, and abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "triggers additional retrieval or online search when needed"
+    },
+    {
+     "value": "model_internal",
+     "quote": "reuses prior validated reports via memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "Q4-08870",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40226,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "By abstaining from high-uncertainty reports"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "By abstaining from high-uncertainty reports"
+    },
+    {
+     "value": "rejecting",
+     "quote": "achieved by rejecting 20% of reports"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%",
+     "quote": "rejecting 20% of reports"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10% boost in factuality scores",
+     "quote": "improves factuality scores by 10%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "does not require modifications to the underlying model or access to its inner state"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O(n) calls",
+     "quote": "reduces this complexity to O(n) calls"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "top 20%",
+     "quote": "excluding the top 20% most uncertain reports"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high-uncertainty",
+     "quote": "high-uncertainty (red) sentence"
+    },
+    {
+     "value": "moderate-uncertainty",
+     "quote": "moderate-uncertainty (orange) sentence"
+    },
+    {
+     "value": "low-uncertainty",
+     "quote": "low-uncertainty (green) sentence"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%",
+     "quote": "rejecting 20% of high-uncertainty reports"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "82.9% accuracy",
+     "quote": "flagged sentences with the lowest factual precision at 82.9% accuracy"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the Radialog model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

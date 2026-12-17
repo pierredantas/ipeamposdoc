@@ -1,0 +1,402 @@
+{
+ "id": "Q3-07374",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 107858,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "allowing the model to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "confidence estimates",
+     "quote": "explicit confidence estimates"
+    },
+    {
+     "value": "abstain",
+     "quote": "abstain from uncertain claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "calibrated confidences enable selective prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "competitive factual recall",
+     "quote": "maintains competitive factual recall"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reflecting its internal belief"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, inconclusive, or unsupported",
+     "quote": "assign high (>0.8), moderate (∼0.5), or low (near 0) confidence based on whether a claim is supported, inconclusive, or unsupported"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "distinguish correct from incorrect"
+    },
+    {
+     "value": "incorrect",
+     "quote": "distinguish correct from incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "enable selective prediction"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low-confidence ones",
+     "quote": "many incorrect or low-confidence ones"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model tends to assign uniformly low confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reliable and uncertain claims",
+     "quote": "distinguish between reliable and uncertain claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective prediction",
+     "quote": "enable selective prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "access to their Google Search API"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Confidence : 0.99",
+     "quote": "Confidence : 0.99"
+    },
+    {
+     "value": "Confidence : 1.0",
+     "quote": "Confidence : 1.0"
+    },
+    {
+     "value": "Confidence : 0.98",
+     "quote": "Confidence : 0.98"
+    },
+    {
+     "value": "Confidence : 0.95",
+     "quote": "Confidence : 0.95"
+    },
+    {
+     "value": "Confidence : 0.85",
+     "quote": "Confidence : 0.85"
+    },
+    {
+     "value": "Confidence : 0.4",
+     "quote": "Confidence : 0.4"
+    },
+    {
+     "value": "Confidence : 0.9",
+     "quote": "Confidence : 0.90"
+    },
+    {
+     "value": "Confidence : 0.95",
+     "quote": "Confidence : 0.95"
+    },
+    {
+     "value": "Confidence : 0.3",
+     "quote": "Confidence : 0.3"
+    },
+    {
+     "value": "Confidence : 0.98",
+     "quote": "Confidence : 0.98"
+    },
+    {
+     "value": "Confidence : 1.0",
+     "quote": "Confidence : 1.0"
+    },
+    {
+     "value": "Confidence : 0.99",
+     "quote": "Confidence : 0.99"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "0.99",
+     "quote": "Confidence : 0.99"
+    },
+    {
+     "value": "1.0",
+     "quote": "Confidence : 1.0"
+    },
+    {
+     "value": "0.90",
+     "quote": "Confidence : 0.90"
+    },
+    {
+     "value": "0.95",
+     "quote": "Confidence : 0.95"
+    },
+    {
+     "value": "0.3",
+     "quote": "Confidence : 0.3"
+    },
+    {
+     "value": "0.98",
+     "quote": "Confidence : 0.98"
+    },
+    {
+     "value": "0.99",
+     "quote": "Confidence : 0.99"
+    },
+    {
+     "value": "0.95",
+     "quote": "Confidence : 0.95"
+    },
+    {
+     "value": "0.4",
+     "quote": "Confidence : 0.4"
+    },
+    {
+     "value": "0.98",
+     "quote": "Confidence : 0.98"
+    },
+    {
+     "value": "0.98",
+     "quote": "Confidence : 0.98"
+    },
+    {
+     "value": "0.5",
+     "quote": "Confidence : 0.5"
+    },
+    {
+     "value": "0.98",
+     "quote": "Confidence : 0.98"
+    },
+    {
+     "value": "0.99",
+     "quote": "Confidence : 0.99"
+    },
+    {
+     "value": "0.4",
+     "quote": "Confidence : 0.4"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "I remember reading"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "Claim 1: Correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "Claim 2: Incorrect"
+    },
+    {
+     "value": "incorrect",
+     "quote": "Claim 3: Incorrect"
+    },
+    {
+     "value": "correct",
+     "quote": "Claim 4: Correct"
+    },
+    {
+     "value": "correct",
+     "quote": "Claim 5: Correct"
+    },
+    {
+     "value": "correct",
+     "quote": "Claim 6: Correct"
+    },
+    {
+     "value": "correct",
+     "quote": "Claim 7: Correct"
+    },
+    {
+     "value": "correct",
+     "quote": "Claim 8: Correct"
+    },
+    {
+     "value": "correct",
+     "quote": "Claim 9: Correct"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "I ' ll break down the core components and processes involved"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": false
+  }
+ ]
+}

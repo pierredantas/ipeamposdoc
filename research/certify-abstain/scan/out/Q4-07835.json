@@ -1,0 +1,141 @@
+{
+ "id": "Q4-07835",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36544,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "decline infeasible tasks"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "decline infeasible tasks"
+    },
+    {
+     "value": "decline",
+     "quote": "decline to respond"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal capabilities",
+     "quote": "refusal capabilities of LLMs"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operate independently of external tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM might rely on task length as a factor"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "refusal expressions for infeasible queries"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "calculate the refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "drop in general helpfulness",
+     "quote": "there is a drop in general helpfulness"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "its inherent capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "infeasible",
+     "quote": "distinguish feasible from infeasible tasks"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "drop in helpfulness",
+     "quote": "win rate of select and random methods dropped nearly 2%"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "verbalized method in feasibility detection"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

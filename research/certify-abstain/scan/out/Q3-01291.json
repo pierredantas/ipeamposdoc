@@ -1,0 +1,196 @@
+{
+ "id": "Q3-01291",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37212,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "training LLMs to refuse unknown questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "the rejection of out-of-knowledge questions"
+    },
+    {
+     "value": "response",
+     "quote": "a response is preferred over a refusal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aligning target model with its own knowledge boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "helpful, truthful, and untruthful responses",
+     "quote": "helpful, truthful, and untruthful responses"
+    },
+    {
+     "value": "correct, rejections, and incorrect answers",
+     "quote": "correct answers, rejections, and incorrect answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "the answer rate is low"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "external knowledge",
+     "quote": "through external knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusing",
+     "quote": "refusing is more preferred"
+    },
+    {
+     "value": "answer",
+     "quote": "preferring to provide an answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "as the internal model knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "learns how to refuse"
+    },
+    {
+     "value": "reject",
+     "quote": "trains it to reject questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination errors",
+     "quote": "reducing the model’s hallucination errors"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "performance loss",
+     "quote": "leading to some performance loss"
+    }
+   ],
+   "cost": [
+    {
+     "value": "inference cost",
+     "quote": "at the same inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "increase in precision reflects the model’s increase in self-knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "tends to choose reply rather than reject"
+    },
+    {
+     "value": "correct",
+     "quote": "Percentage of Rensponse Types"
+    },
+    {
+     "value": "wrong",
+     "quote": "Percentage of Rensponse Types"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reject rate",
+     "quote": "the rejection rate decreased"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rates",
+     "quote": "achieves significantly lower error rates"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "performance loss",
+     "quote": "causing more performance loss"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "outside their knowledge boundary"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

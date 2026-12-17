@@ -1,0 +1,83 @@
+{
+ "id": "Q3-08242",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 17799,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "assigns a confidence score and abstains"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "confidence score",
+     "quote": "assigns a confidence score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstains when a confidence score falls below a threshold",
+     "quote": "abstains when a confidence score falls below a threshold"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "hidden state generation trajectories"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "separates correct from hallucinated generations"
+    },
+    {
+     "value": "hallucinated",
+     "quote": "separates correct from hallucinated generations"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "hidden state trajectory sequences"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

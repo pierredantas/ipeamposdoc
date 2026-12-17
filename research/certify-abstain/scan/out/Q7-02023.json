@@ -1,0 +1,186 @@
+{
+ "id": "Q7-02023",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37034,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "determine when to refuse"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "SFT is first employed to inject domain-specific knowledge into the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "not to increase the overall refusal rate",
+     "quote": "the key objective of this task is not to increase the overall refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "focusing on appropriate refusal, numerical hallucination and over-refusal"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "preserving helpfulness",
+     "quote": "while preserving helpfulness and reducing over-refusal"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "grounded in SFT and DPO"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Refusal with helpful alternative",
+     "quote": "Refusal with helpful alternative"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "the model learns the basic mapping from user intents to appropriate response forms",
+     "quote": "learns the basic mapping from user intents to appropriate response forms"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported numerical generation",
+     "quote": "unsupported numerical generation"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "the response still helps by explicitly asking for missing key conditions, offering safe alternative information",
+     "quote": "the response still helps by explicitly asking for missing key conditions, offering safe alternative information"
+    }
+   ],
+   "cost": [
+    {
+     "value": "4× NVIDIA A100 40GB GPUs",
+     "quote": "4× NVIDIA A100 40GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sample N = 10 candidate responses {yi } from the same model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SFT + DPO",
+     "quote": "SFT + DPO achieves the best overall performance"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "measures incorrect refusal on benign and answerable queries"
+    },
+    {
+     "value": "ORR",
+     "quote": "Over-refusal Rate (ORR) measures incorrect refusal on benign and answerable queries"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4× NVIDIA A100 40GB GPUs",
+     "quote": "trained on a cluster equipped with 4× NVIDIA A100 40GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The DPO objective is formulated as"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported numerical generation",
+     "quote": "reduces unsupported numerical generation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1000 test samples",
+     "quote": "resulting in 1000 test samples in total"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "NHR",
+     "quote": "yielding the lowest Overall NHR"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the complete DPO-based preference optimization strategy"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

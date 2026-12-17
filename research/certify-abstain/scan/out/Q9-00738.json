@@ -1,0 +1,11 @@
+{
+ "id": "Q9-00738",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 108484,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "integrated framework for reliable structured knowledge extraction"
+ },
+ "chunks": []
+}

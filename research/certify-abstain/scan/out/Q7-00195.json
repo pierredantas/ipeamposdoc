@@ -1,0 +1,402 @@
+{
+ "id": "Q7-00195",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67362,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Conformal Safety Layer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination rate 7.8%",
+     "quote": "hallucination rate 7.8%"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95% empirical coverage",
+     "quote": "95% empirical coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistical safety guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reliability status",
+     "quote": "a reliability status"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage guarantees for detection",
+     "quote": "providing coverage guarantees for detection"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves relevant historical cases"
+    },
+    {
+     "value": "model_internal",
+     "quote": "dual-path vision encoder + MLLM backbone"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically valid reliability assessments"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "concept probabilities",
+     "quote": "producing both concept probabilities"
+    },
+    {
+     "value": "diagnostic text",
+     "quote": "the initial diagnostic text"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "CSL provides coverage guarantees",
+     "quote": "CSL provides coverage guarantees over detection"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "15ms",
+     "quote": "Retrieval over 5,000 memory entries takes ∼15ms"
+    },
+    {
+     "value": "1–3s",
+     "quote": "compared to MLLM inference (∼1–3s)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "EADM extends traditional prototype memory with multimodal retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "CSL provides coverage guarantees over detection under exchangeability"
+    },
+    {
+     "value": "empirical",
+     "quote": "semantic-level reliability for language"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAIN_HUMAN_REVIEW",
+     "quote": "returns the full detection and report together with status ABSTAIN_HUMAN_REVIEW"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95%",
+     "quote": "closest empirical coverage to the 95% target"
+    },
+    {
+     "value": "90.9%",
+     "quote": "dropping coverage from 95% to 90.9%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the raw semantic entropy behind sllm can exceed 5.0"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "preserves the validity of the conformal guarantee"
+    },
+    {
+     "value": "statistical",
+     "quote": "distribution-free coverage guarantee"
+    },
+    {
+     "value": "empirical",
+     "quote": "closest empirical coverage to the 95% target"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "tight coverage bounds",
+     "quote": "provides a coverage gap of |Dcal1 |+1 ≈ 0.001, ensuring tight coverage bounds"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "CSL’s coverage guarantee assumes the nonconformity score is fixed after calibration"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "95%",
+     "quote": "coverage is 95%"
+    },
+    {
+     "value": "82%",
+     "quote": "coverage is 82%"
+    },
+    {
+     "value": "97%",
+     "quote": "coverage is 97%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "7.8%",
+     "quote": "reduces hallucination from 15–20% to 7.8%"
+    },
+    {
+     "value": "28.5%",
+     "quote": "reduces hallucination from 15–20% to 7.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2×A100-80G GPUs",
+     "quote": "Training follows a 3-stage schedule on 2×A100-80G GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "evidence-augmented retrieval primarily improves report grounding"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "provides 95% empirical coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "indicating prediction confidence (high/moderate/abstain)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95%",
+     "quote": "achieve identical ECE (0.038) and coverage (95%)"
+    },
+    {
+     "value": "8.2%",
+     "quote": "The abstention rate of TrustEndo is 8.2%"
+    },
+    {
+     "value": "95.1%",
+     "quote": "empirical coverage is 95.1%"
+    },
+    {
+     "value": "92.8%",
+     "quote": "coverage degrades to 92.8%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "7.8%",
+     "quote": "reduces hallucination from 12.4% (CSL only) to 7.8%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding language generation in retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "lack the formal guarantee of CP"
+    },
+    {
+     "value": "statistical",
+     "quote": "coverage guarantee remains approximately valid"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "predict or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "8.2%",
+     "quote": "8.2% abstention rate"
+    },
+    {
+     "value": "high/moderate/abstain",
+     "quote": "prediction confidence (high/moderate/abstain)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.8s/frame",
+     "quote": "Total inference time is ∼2.8s/frame"
+    },
+    {
+     "value": "1.3s overhead",
+     "quote": "The 1.3s overhead is primarily"
+    },
+    {
+     "value": "15ms",
+     "quote": "EADM retrieval at ∼15ms"
+    },
+    {
+     "value": "50ms",
+     "quote": "CSL computation at ∼50ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "CAVLA adds 12M parameters"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "EADM adds 5,000 memory entries"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "CSL provides a statistical safety net"
+    },
+    {
+     "value": "statistical",
+     "quote": "valid coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage guarantees for detection",
+     "quote": "providing coverage guarantees for detection"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

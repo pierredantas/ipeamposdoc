@@ -1,0 +1,312 @@
+{
+ "id": "Q3-05146",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 84829,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling abstention when uncertain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answers, hallucinations, and abstentions",
+     "quote": "distinguishes correct answers, hallucinations, and abstentions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "significantly reduces hallucinations",
+     "quote": "significantly reduces hallucinations (e.g., 43.5% → 19.4%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval and non-retrieval settings",
+     "quote": "multiple knowledge-intensive benchmarks in both retrieval and non-retrieval settings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "if y is correct"
+    },
+    {
+     "value": "uncertain",
+     "quote": "if y is uncertain"
+    },
+    {
+     "value": "incorrect",
+     "quote": "if y is incorrect"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate (H)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the ability of abstention"
+    },
+    {
+     "value": "uncertain",
+     "quote": "assigns +1 to uncertain responses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "achieves the highest overall accuracy and the lowest hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertain",
+     "quote": "generating uncertain responses"
+    },
+    {
+     "value": "abstain",
+     "quote": "rather than abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "84.5%",
+     "quote": "generating uncertain responses for most cases (84.5%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "15.5%",
+     "quote": "produces minimal hallucinations (15.5%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "over-reliance on parametric memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accurate answers",
+     "quote": "encourages accurate answers"
+    },
+    {
+     "value": "abstention",
+     "quote": "abstention when uncertain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "reduction in hallucinations",
+     "quote": "40.1% reduction in hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "directly optimizes LLM truthfulness"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "generate “I don’t know” responses"
+    },
+    {
+     "value": "correct",
+     "quote": "+1 for correct"
+    },
+    {
+     "value": "hallucination",
+     "quote": "-1 for hallucination"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "calibrated abstention",
+     "quote": "striking a balance between factual accuracy and calibrated abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "-1 for hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "improves the backbone model Llama3.3-70B-Instruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "If you are uncertain or don’t know the answer, answer “I don’t know”."
+    },
+    {
+     "value": "invalid question",
+     "quote": "If the question contains a false premise or assumption, answer “invalid question”."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 NVIDIA H100 GPUs",
+     "quote": "Our models are trained on 8 NVIDIA H100 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "using up to 50 web pages as retrieval documents"
+    },
+    {
+     "value": "model_internal",
+     "quote": "based on factual information in your own knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  }
+ ]
+}

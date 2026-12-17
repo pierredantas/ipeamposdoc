@@ -1,0 +1,472 @@
+{
+ "id": "Q3-08978",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 76105,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Judge, Retrieve, or Abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct or incorrect",
+     "quote": "answers are either correct or incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher coverage",
+     "quote": "achieving substantially higher coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false discovery rate",
+     "quote": "false discovery rate among accepted verdicts"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "evaluates using only its parametric knowledge"
+    },
+    {
+     "value": "web_search",
+     "quote": "retrieves relevant evidence from the web"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary verdict v ∈ {0, 1}",
+     "quote": "producing a binary verdict v ∈ {0, 1}"
+    },
+    {
+     "value": "correct",
+     "quote": "v = 1 means the judge deems ŷ correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selection size",
+     "quote": "the number of instances the judge would evaluate (selection size)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR",
+     "quote": "The false discovery rate (FDR) is"
+    },
+    {
+     "value": "error rate among the judge’s non-abstained outputs",
+     "quote": "the error rate among the judge’s non-abstained outputs is at most α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web search",
+     "quote": "we equip the judge with web search"
+    },
+    {
+     "value": "parametric knowledge",
+     "quote": "the judge uses only its parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal FDR guarantees",
+     "quote": "it provides formal FDR guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "True/False",
+     "quote": "Each judge outputs a binary verdict (True/False)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "maximizes coverage",
+     "quote": "maximizes coverage subject to the risk constraint"
+    },
+    {
+     "value": "m̂cal",
+     "quote": "the selection size counts instances accepted via either mode"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error count",
+     "quote": "The error count among selected instances is"
+    },
+    {
+     "value": "r̂cal",
+     "quote": "The empirical FDR and UCB follow as before"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "recovers coverage",
+     "quote": "This recovers coverage on exactly the instances that the single-mode framework would abstain on"
+    }
+   ],
+   "cost": [
+    {
+     "value": "zero retrieval cost",
+     "quote": "confident instances incur zero retrieval cost"
+    },
+    {
+     "value": "nearly half of evaluations incur zero retrieval cost",
+     "quote": "nearly half of evaluations incur zero retrieval cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "we equip the judge with web search as a tool"
+    },
+    {
+     "value": "model_internal",
+     "quote": "using only its internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The central theoretical question is whether the single-mode Clopper–Pearson guarantee (Eq. 4) extends to the two-mode routing setting. It does"
+    },
+    {
+     "value": "statistical",
+     "quote": "Pr( R(t) ≤ R̂1−δ (t)) ≥ 1 − δ"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "rather than abstained on"
+    },
+    {
+     "value": "accepted",
+     "quote": "fraction of accepted instances"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "scales smoothly with α",
+     "quote": "Coverage scales smoothly with α"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR",
+     "quote": "the fraction of accepted instances with incorrect verdicts"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "the FDR guarantee holds empirically"
+    },
+    {
+     "value": "statistical",
+     "quote": "satisfying the finite-sample guarantee"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted verdicts",
+     "quote": "reliability of accepted verdicts"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high coverage",
+     "quote": "already achieves high coverage"
+    },
+    {
+     "value": "increases from 7% to 82%",
+     "quote": "coverage for Qwen3-8B increases from 7% to 82%"
+    },
+    {
+     "value": "increases from 40% to 85%",
+     "quote": "coverage for Llama-8B increases from 40% to 85%"
+    },
+    {
+     "value": "increasing from 4% to 100%",
+     "quote": "coverage increasing from 4% to 100%"
+    },
+    {
+     "value": "remains largely stable",
+     "quote": "coverage remains largely stable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR remains below the target level",
+     "quote": "empirical FDR remains below the target level"
+    },
+    {
+     "value": "observed FDR remains at or below the specified target",
+     "quote": "observed FDR remains at or below the specified target"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web search",
+     "quote": "Web search results change"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample guarantees on the reliability"
+    },
+    {
+     "value": "formal",
+     "quote": "Clopper–Pearson FDR guarantee"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Mode 1 / Mode 2",
+     "quote": "Verdict from Mode 1 / Mode 2"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Coverage(t)",
+     "quote": "Coverage: |{i : Ui ≤ t}|/Ntest"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieval relies on a non-stationary web index"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provable risk guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "satisfies Pr( R(t) ≤ R̂1−δ (t)) ≥ 1 − δ"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "True/False",
+     "quote": "choose ‘True’, otherwise, choose ‘False’"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "per-dataset coverage and FDR curves"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR",
+     "quote": "FDR and Coverage Across Risk Levels"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single forward pass",
+     "quote": "we perform a single forward pass"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieved web search results"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Clopper–Pearson upper UCB constraint"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the highest coverage",
+     "quote": "The LLM evaluator consistently achieves the highest coverage"
+    },
+    {
+     "value": "coverage is stable",
+     "quote": "Coverage and FDR are stable across retrieval depths"
+    },
+    {
+     "value": "coverage degrades gracefully",
+     "quote": "on HotpotQA it degrades gracefully as the calibration set shrinks"
+    },
+    {
+     "value": "coverage increases",
+     "quote": "coverage increases from 0.04 to 0.44 on HotpotQA"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR is controlled",
+     "quote": "FDR is controlled at the target α"
+    },
+    {
+     "value": "FDR is controlled",
+     "quote": "FDR is controlled at the target α for every size"
+    },
+    {
+     "value": "FDR is controlled",
+     "quote": "FDR is controlled at the target α for all three"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "finite-sample FDR guarantee",
+     "quote": "the finite-sample FDR guarantee is preserved"
+    },
+    {
+     "value": "formal",
+     "quote": "FDR is controlled at the target α"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "substantial coverage loss",
+     "quote": "costs substantial coverage"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "theoretically valid alternative"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "sends many such cases to abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Retrieved evidence (k = 3)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

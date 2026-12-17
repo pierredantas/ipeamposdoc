@@ -1,0 +1,262 @@
+{
+ "id": "Q7-01751",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42123,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "confidence-gated abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "conditional hallucinations",
+     "quote": "reduction in conditional hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "Cancer Information Service (CIS) database"
+    },
+    {
+     "value": "web_search",
+     "quote": "open-domain Google search results"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "confidence-gated abstention",
+     "quote": "how confidence-gated abstention can"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "mitigate these specific baseline hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "indexed within a persistent ChromaDB vector database"
+    },
+    {
+     "value": "web_search",
+     "quote": "A Google search of the query"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Faithful response grounded in context",
+     "quote": "Faithful response grounded in context"
+    },
+    {
+     "value": "Hallucinated response that contains unsupported claims",
+     "quote": "Hallucinated response that contains unsupported claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "N = 13 queries",
+     "quote": "the system only provided a response for N = 13 queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "7.69%",
+     "quote": "the hallucination rate for CIS-RAG using GPT3.5 rose slightly from 6.67% to 7.69%"
+    },
+    {
+     "value": "8.82%",
+     "quote": "from 26.67% to 2.17% for the GPT-4 models. For the CIS-RAG configuration, the proposed approach slightly increased the hallucination rate for the GPT-3.5 model, from 6.67% to 7.69%"
+    },
+    {
+     "value": "2.17%",
+     "quote": "from 26.67% to 2.17% for the GPT-4 models"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "side effect of our safety filter being incredibly strict",
+     "quote": "This is mainly a side effect of our safety filter being incredibly strict"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "using SerpAPI interface, which returned the top (k=5) search results"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The visual representation of the data indicates the effectiveness of the proposed architecture"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "faithful",
+     "quote": "each system’s responses as faithful (0) or hallucinated (1)"
+    },
+    {
+     "value": "hallucinated",
+     "quote": "each system’s responses as faithful (0) or hallucinated (1)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "13 queries",
+     "quote": "As the system only provided answers for 13 queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "11.7 seconds per query",
+     "quote": "total latency of approximately 11.7 seconds per query"
+    },
+    {
+     "value": "$95.42 per 1,000 queries",
+     "quote": "$95.42 per 1,000 queries"
+    },
+    {
+     "value": "$4.62 per 1,000 queries",
+     "quote": "$4.62 per 1,000 queries"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "open-domain retrieval systems"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "domain-specific retrieval systems"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "conducted a two-tier statistical analysis"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "reduced sample sizes",
+     "quote": "reduced sample sizes caused by the safety-oriented abstention mechanism"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "reducing hallucinations from the Google-RAG"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$95.42 per 1,000 queries",
+     "quote": "$95.42 per 1,000 queries"
+    },
+    {
+     "value": "$4.62 per 1,000 queries",
+     "quote": "$4.62 per 1,000 queries"
+    },
+    {
+     "value": "540.96 ms",
+     "quote": "approximately 540.96 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "utilizes the Japanese Cancer Information Service database"
+    },
+    {
+     "value": "web_search",
+     "quote": "using Google as a retrieval engine"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Wilson 95% confidence intervals"
+    },
+    {
+     "value": "statistical",
+     "quote": "Statistical analysis using McNemar’s exact test"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "95.1% reduction in operational costs",
+     "quote": "achieved a 95.1% reduction in operational costs"
+    },
+    {
+     "value": "48.9% improvement in re-ranking latency",
+     "quote": "48.9% improvement in re-ranking latency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

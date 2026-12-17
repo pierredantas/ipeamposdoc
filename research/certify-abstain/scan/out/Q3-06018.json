@@ -1,0 +1,118 @@
+{
+ "id": "Q3-06018",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 16873,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "choose a retrieval depth"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "or refuse immediately"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "satisfy service-level objectives (SLOs) such as cost, refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination risk",
+     "quote": "satisfy service-level objectives (SLOs) such as cost, refusal rate, and hallucination risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token cost",
+     "quote": "token cost and latency are first-class constraints"
+    },
+    {
+     "value": "latency",
+     "quote": "token cost and latency are first-class constraints"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The retrieval corpus consists of SQuAD 2.0 context paragraphs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate (incorrect answer given when a refusal would be appropriate)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "avg cost tokens",
+     "quote": "avg cost tokens (prompt+completion tokens)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The retrieval corpus consists of SQuAD 2.0 context paragraphs."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "If the answer is not in CONTEXT, respond with: \"I don’t know.\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "which is counted toward refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token cost",
+     "quote": "incurs minimal token cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Use ONLY the information in CONTEXT"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

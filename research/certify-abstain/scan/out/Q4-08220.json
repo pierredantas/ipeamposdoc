@@ -1,0 +1,233 @@
+{
+ "id": "Q4-08220",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 73927,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Uncertainty-and-Sensitivity-Aware Tuning"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "identify questions outside the knowledge boundaries"
+    },
+    {
+     "value": "supported",
+     "quote": "answering unknown questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "incorrect answers",
+     "quote": "reduces the frequency of incorrect answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "faithful to their parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": false
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Sufficient",
+     "quote": "classify its confidence as either \"Sufficient\" or \"Insufficient\""
+    },
+    {
+     "value": "Insufficient",
+     "quote": "classify its confidence as either \"Sufficient\" or \"Insufficient\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "binary classification",
+     "quote": "we formalise this task as a binary classification problem"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "recognise its knowledge boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "correct, wrong, and unknown"
+    },
+    {
+     "value": "wrong",
+     "quote": "correct, wrong, and unknown"
+    },
+    {
+     "value": "unknown",
+     "quote": "correct, wrong, and unknown"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "<Sufficient> or <Insufficient>",
+     "quote": "append either ’<Sufficient>’ or ’<Insufficient>’ after your answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "accuracy of the sufficiency tags",
+     "quote": "focusing solely on the accuracy of the sufficiency tags"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "Accunknown of Honesty-Alignment"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "improving the Accunknown of Honesty-Alignment"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Not Provided",
+     "quote": "responds with \"Not Provided.\""
+    },
+    {
+     "value": "Sufficient",
+     "quote": "either ’<Sufficient>’ or ’<Insufficient>’"
+    },
+    {
+     "value": "Insufficient",
+     "quote": "either ’Sufficient’ or ’Insufficient’"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Not Provided",
+     "quote": "If the context is not sufficient to answer the question, please answer it with ’Not Provided’"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low wrong answer rate",
+     "quote": "a low wrong answer rate is essential"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "not using any additional knowledge that is not mentioned in the contexts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

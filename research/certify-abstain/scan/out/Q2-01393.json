@@ -1,0 +1,429 @@
+{
+ "id": "Q2-01393",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 90184,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "employs an Abstention mechanism"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "it automatically abstains from answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "increased abstention rate",
+     "quote": "increased abstention rate, particularly in complex KGs"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost-efficient",
+     "quote": "This design is cost-efficient for LLM inference"
+    },
+    {
+     "value": "reduced inference cost",
+     "quote": "achieves significantly higher-than-baseline reliability with reduced inference cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "executable",
+     "quote": "Evaluation : Executable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "increased abstention rate",
+     "quote": "trade-off of increased abstention rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reduced inference cost",
+     "quote": "reduces inference cost significantly"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "complex KGs with temporal"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer",
+     "quote": "If the Supervisor gives back an answer"
+    },
+    {
+     "value": "Abstention",
+     "quote": "the system returns an Abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "higher T enhances coverage",
+     "quote": "a higher T enhances coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reduce computational costs",
+     "quote": "To reduce computational costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "explores the KG via helper functions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": false,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Abstention",
+     "quote": "if no agreement is reached or if Abstention appears in any attempt, the final prediction is also Abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reduced coverage",
+     "quote": "stricter filtering inevitably leads to reduced coverage"
+    },
+    {
+     "value": "lower coverage",
+     "quote": "leading to lower coverage but higher accuracy"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reduced overall utility",
+     "quote": "stricter filtering inevitably leads to reduced coverage and overall utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "13.06 s",
+     "quote": "Total 13.06 s"
+    },
+    {
+     "value": "18,987 tokens",
+     "quote": "used a total of 18,987 tokens"
+    },
+    {
+     "value": "4,912 tokens",
+     "quote": "4,912 for the Supervisor"
+    },
+    {
+     "value": "19,309 tokens",
+     "quote": "used 19,309 tokens in total"
+    },
+    {
+     "value": "1.28 calls per q",
+     "quote": "average of 1.28 calls per q"
+    },
+    {
+     "value": "5.94–8.63 and 1.04–1.43 calls per q",
+     "quote": "average 5.94–8.63 and 1.04–1.43 calls per q"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "complex KGs like CRONQUESTIONS"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "guarantees both high coverage and reliability"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "with an abstention mechanism"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reduced",
+     "quote": "its coverage is somewhat reduced"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost-effective",
+     "quote": "leading to a cost-effective solution"
+    },
+    {
+     "value": "high",
+     "quote": "increasing computational costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "general KG-based reasoning framework"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "ensuring the reliability for various KG-based reasoning tasks"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "high coverage",
+     "quote": "exhibited strong performance with high coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "based on the KG"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hit",
+     "quote": "the hit rate was significantly higher"
+    },
+    {
+     "value": "unknown",
+     "quote": "Entries labeled as “Unknown” indicate that the information is not publicly available"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower",
+     "quote": "coverage was lower compared to using dualagent R2-KG alone"
+    },
+    {
+     "value": "lower",
+     "quote": "coverage was generally lower or similar compared to the main experiment"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the final prediction lacked sufficient labels"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "R2-KG employs both Operator and Supervisor agents"
+    },
+    {
+     "value": "model_internal",
+     "quote": "the Supervisor struggled to appropriately combine the necessary components of the query"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Abstentions",
+     "quote": "treated cases where ToG relied on internal knowledge after KG retrieval as Abstentions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "USD 0.0153 per query",
+     "quote": "dual-agent version (18,987 tokens with GPT-4o-mini + 4,912 tokens with GPT-4o) costs USD 0.0153 per query"
+    },
+    {
+     "value": "USD 0.0483",
+     "quote": "single-agent version (19,309 tokens with GPT-4o) costs about USD 0.0483"
+    },
+    {
+     "value": "USD 0.033 per query saving",
+     "quote": "we achieve a USD 0.033 per query saving compared to using a high-capacity LLM"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "retrieve supporting evidence from the KG"
+    },
+    {
+     "value": "model_internal",
+     "quote": "relies on internal knowledge when its KG exploration fails"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Firearm",
+     "quote": "the answer to the claim about what Jesse James was killed with is 'Firearm'"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "extract a more relevant answer for the question"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "True or False",
+     "quote": "Executable (True or False)"
+    },
+    {
+     "value": "Not executable (Insufficient evidence)",
+     "quote": "Not executable (Insufficient evidence)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "Final reasoning result or Abstain"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "based on the graph data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  }
+ ]
+}

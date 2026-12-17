@@ -1,0 +1,11 @@
+{
+ "id": "Q4-09474",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33890,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "Benchmark Dataset for Financial"
+ },
+ "chunks": []
+}

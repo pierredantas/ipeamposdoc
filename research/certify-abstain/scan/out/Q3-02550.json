@@ -1,0 +1,351 @@
+{
+ "id": "Q3-02550",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 77959,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "guided abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sufficient or not",
+     "quote": "classify instances as sufficient or not"
+    },
+    {
+     "value": "generates or abstains",
+     "quote": "determine when the model generates or abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of answered queries",
+     "quote": "accuracy over the fraction of answered queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "does not easily reduce the hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "combined with the model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sufficient context",
+     "quote": "Sufficient Context. The context is sufficient"
+    },
+    {
+     "value": "insufficient context",
+     "quote": "Insufficient Context. Otherwise, a context"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective generation",
+     "quote": "general method for selective generation"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sufficient context",
+     "quote": "labeling whether instances have sufficient context"
+    },
+    {
+     "value": "insufficient context",
+     "quote": "otherwise, it’s labeled as insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "77.4%",
+     "quote": "FreshQA has hand-curated URLs that support the answers and exhibits high sufficient context."
+    },
+    {
+     "value": "63.7%",
+     "quote": "HotpotQA and Musique have lower sufficient context"
+    },
+    {
+     "value": "46.2%",
+     "quote": "HotpotQA and Musique have lower sufficient context"
+    },
+    {
+     "value": "44.6%",
+     "quote": "HotpotQA and Musique have lower sufficient context"
+    },
+    {
+     "value": "33.4%",
+     "quote": "HotpotQA and Musique have lower sufficient context"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cheaper alternative",
+     "quote": "FLAMe can be a cheaper alternative"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Gemini 1.5 Pro can serve as an accurate autorater"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, abstain, hallucinate",
+     "quote": "rate it as “correct” or “abstain” or “hallucinate”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of instances that our autorater classifies as having sufficient context",
+     "quote": "fraction of instances that our autorater classifies as having sufficient context"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinate rather than abstain",
+     "quote": "all models hallucinate rather than abstain in many cases with insufficient context"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "generate a correct response from parametric memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining when the score is below a chosen threshold"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "tune a selective accuracy-coverage trade-off"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Known from pre-training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "increase their ability to abstain"
+    },
+    {
+     "value": "correct",
+     "quote": "higher rate of correct answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "70% coverage region",
+     "quote": "70% coverage region"
+    },
+    {
+     "value": "coverage level",
+     "quote": "estimate a coverage level"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "reduce hallucinations by 2–10%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "self-rated confidence alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "sufficient context",
+     "quote": "classify as ‘sufficient context’"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "urls provided in the FreshQA dataset"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "Our retrieval corpus is based on the wiki-18 dataset"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct",
+     "quote": "classify responses as Correct (%C)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinate less",
+     "quote": "hallucinate less than with Data Mix 1"
+    },
+    {
+     "value": "hallucination",
+     "quote": "significant hallucination rates (15-40%) persist"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "We use the urls provided in the FreshQA dataset as retrieval for the context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, abstain, or hallucinated",
+     "quote": "correct, abstain, and incorrect responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "the % of responses that contain an answer",
+     "quote": "the % of responses that contain an answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uses an LLM to assess semantic correctness"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  }
+ ]
+}

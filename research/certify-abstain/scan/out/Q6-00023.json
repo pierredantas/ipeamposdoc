@@ -1,0 +1,179 @@
+{
+ "id": "Q6-00023",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 25178,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstention with explanation"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "abstention with explanation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80--88% coverage",
+     "quote": "maintaining 80--88% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduces hallucination rates among answered queries by 24--31%",
+     "quote": "reduces hallucination rates among answered queries by 24--31%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval augmentation",
+     "quote": "triggers tiered mitigation actions: retrieval augmentation"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical evidence across four benchmarks"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain with explanation"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The current single-model experiments"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Its empirical ECE objective"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain with explanation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "82%",
+     "quote": "answering 82% of queries"
+    },
+    {
+     "value": "70%",
+     "quote": "at 70% coverage"
+    },
+    {
+     "value": "55%",
+     "quote": "coverage drop to approximately 55%"
+    },
+    {
+     "value": "85%",
+     "quote": "maintain 85% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate reduced by 28%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "explanations",
+     "quote": "through explanations that enhance transparency"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "increases inference latency proportionally"
+    },
+    {
+     "value": "factor K",
+     "quote": "increasing inference cost by factor K"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Retrieval uses Contriever [37] over Wikipedia abstracts"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The superior ECE of Calib-Abstain"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "decisions about when to answer, seek additional information, or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "coverage-accuracy trade-offs",
+     "quote": "well-defined Pareto frontiers for coverage-accuracy trade-offs"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increased inference cost",
+     "quote": "increasing inference cost by factor K"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval",
+     "quote": "benefited from retrieval augmentation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

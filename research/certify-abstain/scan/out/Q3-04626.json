@@ -1,0 +1,156 @@
+{
+ "id": "Q3-04626",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29752,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "significance testing-enhanced conformal prediction"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "prediction set inclusion",
+     "quote": "governing answer choice inclusion in the prediction set"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "user-specified empirical miscoverage rates",
+     "quote": "achieves user-specified empirical miscoverage rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical error rate",
+     "quote": "maintains an average empirical error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs’ black-box nature"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous marginal coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "guaranteed coverage probability (≥ 1 − α)",
+     "quote": "guaranteed coverage probability (≥ 1 − α)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous paradigms"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "marginal coverage guarantees",
+     "quote": "Marginal coverage guarantees for MCQA prediction sets are implemented through integrated significance testing and Split Conformal Prediction (SCP)."
+    },
+    {
+     "value": "target coverage levels",
+     "quote": "confirming their capability to reliably achieve target coverage levels across user-specified miscoverage rates."
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "Empirical error rates are calculated against ground-truth labels."
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "option probabilities derived from model outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Marginal coverage guarantees for MCQA prediction sets are implemented through integrated significance testing and Split Conformal Prediction (SCP)."
+    },
+    {
+     "value": "formal",
+     "quote": "the obtained results meet the marginal guarantee."
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "user-specified miscoverage rates (α)",
+     "quote": "consistently achieves user-specified miscoverage rates (α)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "empirical error rates",
+     "quote": "Empirical error rates consistently decrease"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "large language models (LLMs)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous and interpretable"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  }
+ ]
+}

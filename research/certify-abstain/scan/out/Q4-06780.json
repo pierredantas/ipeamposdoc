@@ -1,0 +1,231 @@
+{
+ "id": "Q4-06780",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49010,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enhanced CP framework"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness error miscoverage",
+     "quote": "reflect the correctness error miscoverage"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "marginal (average) coverage",
+     "quote": "offering statistically rigorous guarantees of marginal (average) coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "marginal error rate",
+     "quote": "achieves strict control over the marginal error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "access to the model’s internal information"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "offering statistically rigorous guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "strictly guaranteeing the coverage of correct options"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "marginal error rate",
+     "quote": "achieves strict control over the marginal error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "offer formal statistical coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "statistically guaranteed to contain the true label",
+     "quote": "statistically guaranteed to contain the true label"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically guaranteed to contain"
+    },
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous coverage guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "miscoverage rate",
+     "quote": "control of the miscoverage rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the proposed method provides flexible support for task-specific metric control"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "offering robust theoretical assurances"
+    },
+    {
+     "value": "statistical",
+     "quote": "conformal guarantees for medical MCQA tasks"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "desired coverage level",
+     "quote": "achieves the desired coverage level"
+    },
+    {
+     "value": "correctness coverage rate",
+     "quote": "control over the correctness coverage rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "maximum allowable error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Statistical Guarantees of the EMR Metric"
+    },
+    {
+     "value": "empirical",
+     "quote": "Empirical Coverage Guarantees"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "Empirical Error Rate (EMR)",
+     "quote": "Empirical Error Rate (EMR)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "user-specified miscoverage rates",
+     "quote": "consistently achieved user-specified miscoverage rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "EMR",
+     "quote": "variability in EMR and APSS"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "access to the model’s internal logits"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically rigorous and interpretable method"
+    }
+   ]
+  }
+ ]
+}

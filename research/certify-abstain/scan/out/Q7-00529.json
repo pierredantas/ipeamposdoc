@@ -1,0 +1,11 @@
+{
+ "id": "Q7-00529",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 41317,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Hallucination Augmented Contrastive Learning"
+ },
+ "chunks": []
+}

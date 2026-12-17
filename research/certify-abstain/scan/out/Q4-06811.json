@@ -1,0 +1,195 @@
+{
+ "id": "Q4-06811",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34631,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "leverages conformal prediction to provide a theoretical guarantee"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "any pre-defined coverage rate",
+     "quote": "achieve any pre-defined coverage rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "manage the error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "Uncertainty Aware Knowledge-Graph Reasoning"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provide a theoretical guarantee"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "theoretically guaranteed coverage rate",
+     "quote": "achieve the theoretically guaranteed coverage rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "user-specified error rate α",
+     "quote": "contain the ground-truth labels with a user-specified error rate α"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge graph",
+     "quote": "knowledge graph question answering"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "theoretically guaranteed coverage rate"
+    },
+    {
+     "value": "statistical",
+     "quote": "guarantees the error rate of the prediction set"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "bounded error rate",
+     "quote": "maintaining a bounded error rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "the error rate in the system"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge graph",
+     "quote": "Errors from the knowledge graph traversal"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Coverage Guarantee of UAG"
+    },
+    {
+     "value": "statistical",
+     "quote": "ensures the type-I error rate is controlled by a pre-defined value δ"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Empirical Coverage Rate (ECR)",
+     "quote": "Empirical Coverage Rate (ECR)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "satisfies the error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "prediction set size",
+     "quote": "average prediction set size"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge graph",
+     "quote": "underlying knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Empirical Coverage Rate"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "prediction set sizes",
+     "quote": "practical prediction set sizes"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "user-defined error rate",
+     "quote": "maintaining the user-defined error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge graphs",
+     "quote": "challenge of uncertainty quantification in knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "integrating conformal prediction"
+    }
+   ]
+  }
+ ]
+}

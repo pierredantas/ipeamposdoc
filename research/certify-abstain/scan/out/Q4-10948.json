@@ -1,0 +1,189 @@
+{
+ "id": "Q4-10948",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36518,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "proactively refuse to answer"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep or discard",
+     "quote": "decide whether to keep or discard"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective output",
+     "quote": "produce the final decision for selective output"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "four risk-related metrics - risk"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "carefulness",
+     "quote": "in terms of carefulness and risk"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "quality of the retrieved results"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep",
+     "quote": "the judgment label J is set as 1, indicating that the RAG answer could be kept"
+    },
+    {
+     "value": "discard",
+     "quote": "J = 0 is set for those uncertain output of RAG, which should be discarded"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "14.76% improvement in carefulness",
+     "quote": "up to a 14.76% improvement in carefulness"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "a 2.88% reduction in risk on average"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieving relevant documents from a grounding corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep",
+     "quote": "the decision is made as follow: (i) Keep"
+    },
+    {
+     "value": "discard",
+     "quote": "ii) Discard: Answer changing"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "percentage of samples to be kept",
+     "quote": "Coverage (%) measures the percentage of samples to be kept"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "Risk (%) measures the percentage of risky cases (UK) among kept samples"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational efficiency",
+     "quote": "To balance computational efficiency, we have set N to 1"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the RAG answer is of relatively high confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "performance of coverage is inferior",
+     "quote": "performance of coverage is inferior"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "abstains from providing an answer"
+    },
+    {
+     "value": "reject",
+     "quote": "effectively reject unanswerable samples"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "increased",
+     "quote": "coverage score increases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "the risk and coverage scores"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "quality of the retrieved results"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,681 @@
+{
+ "id": "Q3-08632",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 134328,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "residual outputs are honest ABSTAIN with a replayable audit trail"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "the sole minter of V ERIFIED claims"
+    },
+    {
+     "value": "ABSTAIN",
+     "quote": "residual outputs are honest A BSTAIN"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "120/120",
+     "quote": "EGVAR attains 120/120"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "3.3% on Sonnet and 1.7% on Opus",
+     "quote": "residual semantic-formalization error is 3.3% on Sonnet and 1.7% on Opus"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "unverified claims abstain rather than guess",
+     "quote": "unverified claims abstain rather than guess"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "with tables as the first end-to-end instantiation"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean 4",
+     "quote": "a Lean 4-based toolcalling architecture"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the Lean kernel is the sole minter of V ERIFIED claims"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "labeled V ERIFIED"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "EG-VAR attains 120/120 (100%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "instantiated here on tables"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean 4",
+     "quote": "L3, Lean 4 kernel"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "This is a structural guarantee, not a statistical one."
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAIN",
+     "quote": "system abstains rather than"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "honest abstention on rejection",
+     "quote": "honest abstention on rejection"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "none",
+     "quote": "no other path to Evidence Verified"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the kernel reasons only over L2 evidence"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean 4",
+     "quote": "Lean 4 + tool attest."
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The safety guarantees are stated"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "verdict V ERIFIED"
+    },
+    {
+     "value": "ABSTAIN",
+     "quote": "A BSTAIN if kernel rejects"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100.0%",
+     "quote": "EG-VAR attains 120/120 (100%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "data/tier1 table formalizations.json"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean 4 kernel",
+     "quote": "Lean 4’s kernel"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal safety axis"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "every V ERIFIED proof"
+    },
+    {
+     "value": "SUPPORTED",
+     "quote": "V ERIFIED → S UPPORTED"
+    },
+    {
+     "value": "unknown",
+     "quote": "Ambiguous claim (logged)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "3.3%",
+     "quote": "bounds formalizer error at 3.3%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "Lean 4",
+     "quote": "The Lean 4 kernel"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "unsupported V ERIFIED outputs"
+    },
+    {
+     "value": "PLAUSIBLE",
+     "quote": "A P LAUSIBLE output"
+    },
+    {
+     "value": "ABSTAIN",
+     "quote": "user-visible A BSTAIN"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate is measurable per-source",
+     "quote": "the abstention rate is measurable per-source"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "knowledge graphs, and sensor"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "SQL views, knowledge graphs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "replayable per-claim Lean proofs"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "every accepted deduction typechecks"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Speculative, Plausible, Supported, Verified",
+     "quote": "Speculative ≺ Plausible ≺ Supported ≺ Verified"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "L1 storage-vocabulary shells"
+    },
+    {
+     "value": "other",
+     "quote": "deterministic external sources"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "EG-VAR Lean 4 library"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "kernel-trusted portion of the trust ledger"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Verified",
+     "quote": "Evidence grades, ordered Verified > ... > Speculative"
+    },
+    {
+     "value": "Supported",
+     "quote": "Evidence grades, ordered Verified > ... > Speculative"
+    },
+    {
+     "value": "Plausible",
+     "quote": "Evidence grades, ordered Verified > ... > Speculative"
+    },
+    {
+     "value": "Speculative",
+     "quote": "Evidence grades, ordered Verified > ... > Speculative"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original generation pipeline being available"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the boundary between trusted and untrusted artifacts is mechanically checkable offline"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "prior-override",
+     "quote": "prior-override counts for Sonnet"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "parametric priors are strongest"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "table",
+     "quote": "According to the table below"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "120/120",
+     "quote": "Curator yield (entries that survived stages 1–3) was 120/120 for Tier 1"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The formalizer is memoryless across claims but has access to a working dictionary"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "The primary safety gate at generation time is the Lean kernel call"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The kernel’s interpretation function lifts the payload to two L2 facts"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "the system abstains"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "per-source lift audit",
+     "quote": "the audit cost is the per-source lift audit"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the kernel mints an Evidence Verified witness"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "The generated Lean file"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "conditional",
+     "quote": "The guarantee is conditional"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "A BSTAIN",
+     "quote": "returned A BSTAIN rather than a wrong formalization"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ABSTAIN",
+     "quote": "The system reports A BSTAIN"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "3 honest abstentions",
+     "quote": "3 honest abstentions (B6)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "formalizer error",
+     "quote": "pure formalizer error"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loses one match-counted claim",
+     "quote": "EG-VAR loses one match-counted claim"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the kernel’s job is to accept any consistent commitment"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean 4",
+     "quote": "Lean 4 makes definitionally transparent"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the kernel guarantee stays the same"
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted answer-matches",
+     "quote": "converts four B3/B7 cases to accepted answer-matches"
+    },
+    {
+     "value": "honest abstention",
+     "quote": "one B5b case to honest abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "residual subset",
+     "quote": "The formalizer-error rate on this residual subset"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "residual semantic formalizer error",
+     "quote": "reports residual semantic formalizer error at 3.3%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "All evaluations are over single TableBench tables"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Lean",
+     "quote": "current Lean encoding"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the theorem-level safety invariant"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified",
+     "quote": "the certified surface answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "VERIFIED",
+     "quote": "The verdict V ERIFIED is produced"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the declared axiom set used during elaboration is exactly the union of (a) axioms from imported modules (the EG-VAR prelude loaded via the import preamble at the top of leanFile) and (b) axioms introduced by top-level axiom declarations in leanFile itself"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "the runtime solver loop in run pipeline"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "accepted = True"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "Lean 4’s dependent type theory"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theorem P.1, proof type-checks"
+    }
+   ]
+  }
+ ]
+}

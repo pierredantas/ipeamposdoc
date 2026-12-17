@@ -1,0 +1,181 @@
+{
+ "id": "Q3-02731",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39210,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "refuse to answer user queries"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse to answer",
+     "quote": "refuse to answer user queries"
+    },
+    {
+     "value": "refuse",
+     "quote": "refuse to answer when necessary"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "intrinsic limitations in their knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Refusal Rate (RefR)",
+     "quote": "Refusal Rate (RefR)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "multimodal knowledge embedded in its parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "select the correct answer"
+    },
+    {
+     "value": "refusal",
+     "quote": "select a refusal response"
+    },
+    {
+     "value": "incorrect",
+     "quote": "collect an incorrect response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "exclude",
+     "quote": "the exclusion of mixed data"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "estimate the model’s confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "increases the model’s refusal rate"
+    },
+    {
+     "value": "refusal rate",
+     "quote": "improving the refusal rate"
+    },
+    {
+     "value": "refusal rate",
+     "quote": "increasing the refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s knowledge and visual information"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "refusal responses on these out-of-domain datasets"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "Refusal Rate on unanswerable VQA datasets"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "misinformation",
+     "quote": "significantly reducing the risk of generating misinformation"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "whether the model’s internal representations encode features"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

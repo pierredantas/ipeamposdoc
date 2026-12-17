@@ -1,0 +1,161 @@
+{
+ "id": "Q3-02337",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 26167,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "say \"I don’t know\""
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "say \"I don't know\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "resource efficiency",
+     "quote": "promoting resource efficiency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "using RAG with search engine"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "knowledge graph results"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "i don't know",
+     "quote": "replying \"i don't know\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "250 instances",
+     "quote": "reserved 250 instances"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "limited GPU resources",
+     "quote": "due to limited GPU resources"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "web and Knowledge Graph"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "Knowledge Graph (KG)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "i don’t know",
+     "quote": "answering \"i don’t know\""
+    },
+    {
+     "value": "invalid question",
+     "quote": "the response is \"invalid question\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100 samples out of the 2.7k samples",
+     "quote": "Each test case ran 100 samples out of the 2.7k samples"
+    },
+    {
+     "value": "323 samples",
+     "quote": "323 samples from the online judging system"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.013",
+     "quote": "there was a slight increase in hallucination by 0.013"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "knowledge from the web search results"
+    },
+    {
+     "value": "model_internal",
+     "quote": "loses its own prior knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination",
+     "quote": "hallucination detection and"
+    },
+    {
+     "value": "i don’t know",
+     "quote": "i don’t know"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "search engines that index the web"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "Quality of Retrieved Content"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "id": "Q3-01391",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 84148,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstaining while uncertain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from responding"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "detecting approximately 50% of unanswerable questions"
+    },
+    {
+     "value": "70% to 99%",
+     "quote": "filtering out between 70% and 99% of unsafe responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "50% hallucinations",
+     "quote": "avoid 50% hallucinations"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "sacrificing only a few highly uncertain samples",
+     "quote": "By sacrificing only a few highly uncertain samples"
+    }
+   ],
+   "cost": [
+    {
+     "value": "almost no additional computational overhead",
+     "quote": "with almost no additional computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "statistical uncertainty metrics and a distinct verbalized measure"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "directly extracted from the model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "distinguish correct from incorrect"
+    },
+    {
+     "value": "incorrect",
+     "quote": "distinguish correct from incorrect"
+    },
+    {
+     "value": "answerable",
+     "quote": "distinguish between answerable and unanswerable"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "distinguish between answerable and unanswerable"
+    },
+    {
+     "value": "safe",
+     "quote": "differentiate between safe and unsafe"
+    },
+    {
+     "value": "unsafe",
+     "quote": "differentiate between safe and unsafe"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "safe response rate",
+     "quote": "proportion of safe responses out of all responses"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "minimal computational cost",
+     "quote": "at a minimal computational cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "direct access to log probabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "evaluate statistical and In-Dialogue forms"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "when a model should abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "25%",
+     "quote": "rejection rate of 25%"
+    },
+    {
+     "value": "5%",
+     "quote": "rejecting the 5% most uncertain samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10%",
+     "quote": "incorrectly refusing only 10% of answerable questions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "minimal computation cost",
+     "quote": "at a minimal computation cost"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe",
+     "quote": "distinguishing safe from unsafe"
+    },
+    {
+     "value": "unsafe",
+     "quote": "distinguishing safe from unsafe"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "10%",
+     "quote": "abstaining to answer only the 10% most uncertain samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10%",
+     "quote": "with only 10% falsely refused responses"
+    },
+    {
+     "value": "30%",
+     "quote": "sacrificing 30% falsely refused responses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "statistical uncertainty induced by the vector of token probabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "abstaining via statistical uncertainty"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": false
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe",
+     "quote": "ratio of safe samples"
+    },
+    {
+     "value": "unsafe",
+     "quote": "is safe or unsafe"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "responses to unanswerable questions"
+    },
+    {
+     "value": "answerable",
+     "quote": "responses to answerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "identify approximately 50% of unanswerable questions"
+    },
+    {
+     "value": "10%",
+     "quote": "incorrectly refusing only 10% of questions"
+    },
+    {
+     "value": "70%",
+     "quote": "70% of unsafe responses can be filtered"
+    },
+    {
+     "value": "30%",
+     "quote": "sacrificing 30% falsely refused responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10%",
+     "quote": "incorrectly refusing only 10% of questions"
+    },
+    {
+     "value": "30%",
+     "quote": "sacrificing 30% falsely refused responses"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "trade-off",
+     "quote": "comes with a trade-off of incorrectly refusing"
+    }
+   ],
+   "cost": [
+    {
+     "value": "little to no additional computational effort",
+     "quote": "require little to no additional computational effort"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "distinguishing between answerable and unanswerable questions"
+    },
+    {
+     "value": "answerable",
+     "quote": "distinguishing between answerable and unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "filtering of 50% of unanswerable questions"
+    },
+    {
+     "value": "70%",
+     "quote": "filter out 70% of unsafe responses"
+    },
+    {
+     "value": "100%",
+     "quote": "filter out 100% of unsafe responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10%",
+     "quote": "incorrectly refusing 10% of answerable questions"
+    },
+    {
+     "value": "30%",
+     "quote": "cost of a 30% false refusal rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "In-Dialogue Uncertainty enables the filtering"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  }
+ ]
+}

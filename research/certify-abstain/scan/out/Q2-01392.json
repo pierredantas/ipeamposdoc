@@ -1,0 +1,368 @@
+{
+ "id": "Q2-01392",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 79582,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "explicitly signaling unanswerable cases"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "explicitly signaling unanswerable cases"
+    },
+    {
+     "value": "ambiguous",
+     "quote": "engages in clarification when user intent is ambiguous"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "our advising database stores only email addresses"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "Document Retrieval Agent over a hybrid chunk-and-title corpus index"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable, ambiguous, or unanswerable",
+     "quote": "decide when a query is answerable, when it requires interactive clarification, or when it should be explicitly marked as unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high precision and modularity",
+     "quote": "handle ambiguous, incomplete, or context-dependent queries with high precision and modularity"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieving relevant evidence from both an augmented FAQ repository F and a structured document corpus D"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "high-coverage",
+     "quote": "forming a high-coverage and query-resilient FAQ corpus"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "performs semantic retrieval over a structured corpus"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "curated FAQ repository F"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "GenerateAnswer",
+     "quote": "GenerateAnswer(pθ , E)"
+    },
+    {
+     "value": "AskClarification",
+     "quote": "return AskClarification(qc )"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "ambiguous subsets",
+     "quote": "We also build ambiguous subsets"
+    },
+    {
+     "value": "unanswerable cases",
+     "quote": "Several include unanswerable cases"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "gemini-2.0-flash",
+     "quote": "We adopt gemini-2.0-flash1"
+    },
+    {
+     "value": "GPT-4o API",
+     "quote": "performed with the GPT-4o API"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying chunk"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "the retrieval basis"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness",
+     "quote": "highest performance across all settings"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high correctness",
+     "quote": "maintained high correctness (>0.80)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "monetary cost",
+     "quote": "can incur notable monetary cost"
+    },
+    {
+     "value": "latency",
+     "quote": "latency may increase for complex queries"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relying on commercial APIs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "unanswerable queries where applicable"
+    },
+    {
+     "value": "ambiguous",
+     "quote": "ambiguous questions that require clarification"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "ask-before-answer policy",
+     "quote": "an ask-before-answer policy that prevents speculation under insufficient evidence"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "gemini-2.0-flash",
+     "quote": "LLM backend: gemini-2.0-flash"
+    },
+    {
+     "value": "gemini-2.5-flash",
+     "quote": "LLM backend: gemini-2.5-flash"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM backend: gemini-2.0-flash"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "CORRECT",
+     "quote": "CORRECT if it explicitly asks for at least one required info item"
+    },
+    {
+     "value": "INCORRECT",
+     "quote": "INCORRECT if it does not ask for any required info items"
+    },
+    {
+     "value": "CORRECT",
+     "quote": "CORRECT if it matches or clearly paraphrases the correct answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "improving factual accuracy",
+     "quote": "while improving factual accuracy, can make the final answer feel unresolved"
+    }
+   ],
+   "cost": [
+    {
+     "value": "3.67 seconds",
+     "quote": "URASys (Ours) 3.67"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "supported by retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "modest latency increase",
+     "quote": "accepts a modest latency increase"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented",
+     "quote": "beyond retrieval-augmented systems"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "no information",
+     "quote": "Politely inform the user you could not find the information"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive control based on retrieved evidence",
+     "quote": "adaptive control based on retrieved evidence"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "searches over the loaded context passages"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "searching the document database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "no relevant document found",
+     "quote": "No relevant document found"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "structured FAQ database"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

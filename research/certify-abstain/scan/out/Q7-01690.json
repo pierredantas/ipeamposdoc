@@ -1,0 +1,220 @@
+{
+ "id": "Q7-01690",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 31989,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "agentic self-reflection loop triggers a rigid 50% refusal rate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "rigid 50% refusal rate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50% refusal rate",
+     "quote": "rigid 50% refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false negatives",
+     "quote": "leading to critical false negatives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.2 times slower",
+     "quote": "operating 5.2 times slower"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "standard MedCPT dense retrieval"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "yes",
+     "quote": "labeled “yes” are passed on"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "Only documents labeled “yes” are passed on"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal on answerable inputs",
+     "quote": "If the system hits this limit, a Rejection (Give_up) node will safely display the message \"Sorry, I don't know\""
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "to protect medical information"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "trade-off [26] between latency ( 50, 95)"
+    },
+    {
+     "value": "total token consumption",
+     "quote": "total token consumption"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "compiled from 55 authoritative clinical guidelines"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "information loss",
+     "quote": "creates an information bottleneck in complex reasoning scenarios. Consequently, the Document Grader module fails to identify complementary leading to information loss."
+    },
+    {
+     "value": "over-filtering phenomenon",
+     "quote": "this module is the primary cause of the overfiltering phenomenon."
+    }
+   ],
+   "cost": [
+    {
+     "value": "5.2x slower",
+     "quote": "operates with 5.2x more latency"
+    },
+    {
+     "value": "5.3x more tokens",
+     "quote": "consumes 5.3x more tokens"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "simply gives up and responds, \"Sorry, I don't know.\""
+    },
+    {
+     "value": "correcting",
+     "quote": "actively corrected the premise"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "rejection rates escalating to 50%"
+    },
+    {
+     "value": "0%",
+     "quote": "rejecting them at all (0% ARR)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overfiltering",
+     "quote": "Overfiltering occurs where documents that are semantically relevant but do not contain explicit keywords are incorrectly discarded"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "omission is often just as dangerous",
+     "quote": "failing to provide correct information (omission) is often just as dangerous"
+    }
+   ],
+   "cost": [
+    {
+     "value": "5.2 times longer",
+     "quote": "takes about 5.2 times longer to run"
+    },
+    {
+     "value": "5.3 times more tokens",
+     "quote": "burns through 5.3 times more tokens"
+    },
+    {
+     "value": "12.36s to 4.58s",
+     "quote": "reduced processing time by 63% (from 12.36s to 4.58s)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "relies on a small sample consisting of 30 test cases"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "achieved a \"Very Good\" reliability score"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "balance latency and"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "data structure and retrieval mechanism"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

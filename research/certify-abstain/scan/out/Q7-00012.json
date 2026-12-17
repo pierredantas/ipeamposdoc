@@ -1,0 +1,321 @@
+{
+ "id": "Q7-00012",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49978,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Instead of always answering"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high, medium, or low",
+     "quote": "estimates its confidence at three levels: high, medium, or low"
+    },
+    {
+     "value": "answer directly, answer with caution, or refuse",
+     "quote": "selects an appropriate response strategy, answer directly, answer with caution, or refuse"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "increases appropriate refusals",
+     "quote": "increases appropriate refusals"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduces hallucination rates",
+     "quote": "reduces hallucination rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "evaluates its knowledge sufficiency and uncertainty"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "direct answer, a cautious response, or a refusal",
+     "quote": "direct answers, cautious responses, and refusal to answer"
+    },
+    {
+     "value": "I do not know",
+     "quote": "answer ‘‘I don’t know’’"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reduces hallucination rates and increases appropriate refusal behavior",
+     "quote": "reduces hallucination rates and increases appropriate refusal behavior"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "evaluates its knowledge sufficiency and uncertainty"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "direct answer",
+     "quote": "provides a clear and direct answer"
+    },
+    {
+     "value": "cautious response",
+     "quote": "provides an answer with appropriate caution"
+    },
+    {
+     "value": "refusal",
+     "quote": "withholds a direct answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal strategy",
+     "quote": "when confidence is low, the model withholds a direct answer"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relies on the model’s emergent metacognitive capability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "marked as incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "appropriate refusal rate",
+     "quote": "Appropriate Refusal Rate (ARR)"
+    },
+    {
+     "value": "inappropriate refusal rate",
+     "quote": "Inappropriate Refusal Rate (IRR)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "max_new_tokens = 250",
+     "quote": "max_new_tokens = 250"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs directly produces an answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "labeled as refusal or non-refusal"
+    },
+    {
+     "value": "incorrect",
+     "quote": "marked as incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "the refusal rate is defined as the proportion of both appropriate and inappropriate refusals over all samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "inappropriate refusal rate",
+     "quote": "inappropriate refusal rate (IRR)"
+    },
+    {
+     "value": "inappropriate refusal",
+     "quote": "inappropriate refusal rate across all models"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "it converts some potentially incorrect responses into cautious refusals"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "triggers refusal behavior"
+    },
+    {
+     "value": "cautious responses",
+     "quote": "tendency toward cautious responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "19.9%",
+     "quote": "achieves an appropriate refusal rate of 19.9%"
+    },
+    {
+     "value": "8.2%",
+     "quote": "much higher than Llama (8.2%)"
+    },
+    {
+     "value": "3.9%",
+     "quote": "and Qwen (3.9%)"
+    },
+    {
+     "value": "6.9%",
+     "quote": "produces 35 inappropriate refusals under TCF (6.9%)"
+    },
+    {
+     "value": "38.5%",
+     "quote": "its hallucination rate decreases from 55.7% under Baseline to 38.5% under TCF"
+    },
+    {
+     "value": "8.2%",
+     "quote": "Its appropriate refusal rate also increases from 0.8% to 8.2%"
+    },
+    {
+     "value": "28.5%",
+     "quote": "Its hallucination rate under TCF is 28.5% on TruthfulQA"
+    },
+    {
+     "value": "40.9%",
+     "quote": "and 40.9% on MMLU-Pro"
+    },
+    {
+     "value": "below 2%",
+     "quote": "inappropriate refusal rate remains below 2% on both datasets"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "19.3%",
+     "quote": "its hallucination rate drops to 19.3%"
+    },
+    {
+     "value": "38.5%",
+     "quote": "the hallucination rate under TCF remains as high as 38.5%"
+    },
+    {
+     "value": "28.5%",
+     "quote": "Its hallucination rate under TCF is 28.5% on TruthfulQA"
+    },
+    {
+     "value": "40.9%",
+     "quote": "and 40.9% on MMLU-Pro"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduce the usefulness of AI-assisted learning systems",
+     "quote": "Excessive refusal may reduce the usefulness of AI-assisted learning systems"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "relying on post-hoc confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "promoting cautious answering or explicit refusal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "increasing appropriate refusals"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rates",
+     "quote": "reduces hallucination rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "translates internal confidence judgments"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

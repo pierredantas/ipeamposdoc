@@ -1,0 +1,11 @@
+{
+ "id": "Q3-05067",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42685,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Abductive Logical Rule Induction"
+ },
+ "chunks": []
+}

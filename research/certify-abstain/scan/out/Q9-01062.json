@@ -1,0 +1,186 @@
+{
+ "id": "Q9-01062",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29923,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "teaches models to generate explicit reasoning"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "correctly refusing calls"
+    },
+    {
+     "value": "tool-calling",
+     "quote": "improving tool-calling capability"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "3,641 samples",
+     "quote": "3,641 non-Multi-Turn samples"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "live hallucination",
+     "quote": "live hallucination -21pp"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.77-1.91× fewer reasoning tokens",
+     "quote": "1.77-1.91× fewer reasoning tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internalizing the reasoning process"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "minimal inference overhead",
+     "quote": "with minimal inference overhead"
+    }
+   ],
+   "cost": [
+    {
+     "value": "1.77-1.91× fewer reasoning tokens",
+     "quote": "generating 1.77-1.91× fewer reasoning tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the decision of when to call remains largely implicit"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse and explain"
+    },
+    {
+     "value": "ask for clarification",
+     "quote": "ask for clarification"
+    },
+    {
+     "value": "ask user to confirm",
+     "quote": "ask user to confirm"
+    },
+    {
+     "value": "respond without tools",
+     "quote": "respond without tools"
+    },
+    {
+     "value": "call tools and note limitations",
+     "quote": "call tools and note limitations"
+    },
+    {
+     "value": "defer and explain unavailability",
+     "quote": "defer and explain unavailability"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "live hallucination 24→56% (+32pp)",
+     "quote": "live hallucination 24→56% (+32pp)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "150-200 token overhead",
+     "quote": "150-200 token overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "models generate reasoning forms internally"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "decision of when to refuse"
+    },
+    {
+     "value": "irrelevance detection",
+     "quote": "higher irrelevance detection"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1.2-1.3%",
+     "quote": "corresponding to 1.2-1.3% probability"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "1.2-1.3%",
+     "quote": "corresponding to 1.2-1.3% probability"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.77-1.91× fewer reasoning tokens",
+     "quote": "generates 1.77-1.91× fewer reasoning tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reasoning alters decision-making at the representational level"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  }
+ ]
+}

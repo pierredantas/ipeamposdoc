@@ -1,0 +1,167 @@
+{
+ "id": "Q6-00042",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29017,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstention strategy which avoids"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unverified",
+     "quote": "how unverified claims are handled"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "avoids partially verified output generation"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "information from external sources"
+    },
+    {
+     "value": "model_internal",
+     "quote": "relying solely on parametric memory"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ENTAILMENT, CONTRADICTION, or NEUTRAL",
+     "quote": "labeling each claim as ENTAILMENT, CONTRADICTION, or NEUTRAL"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "configurable abstention threshold",
+     "quote": "through a configurable abstention threshold"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "text passages collected from the Wikipedia December 2023 dump"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "NON-ENTAILMENT",
+     "quote": "predicted as NON-ENTAILMENT"
+    },
+    {
+     "value": "ENTAILMENT",
+     "quote": "includes ENTAILMENT, CONTRADICTION, and NEUTRAL"
+    },
+    {
+     "value": "CONTRADICTION",
+     "quote": "includes ENTAILMENT, CONTRADICTION, and NEUTRAL"
+    },
+    {
+     "value": "NEUTRAL",
+     "quote": "includes ENTAILMENT, CONTRADICTION, and NEUTRAL"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention threshold θ",
+     "quote": "Given an abstention threshold θ"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "tradeoff between coverage and hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4× NVIDIA A100 80GB GPUs",
+     "quote": "4× NVIDIA A100 80GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Wikipedia December 2023 passage corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ENTAILMENT, CONTRADICTION, or NEUTRAL",
+     "quote": "verification labels: ENTAILMENT, CONTRADICTION, or NEUTRAL"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "31.4% abstention rate",
+     "quote": "it leads to a 31.4% abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "18.2%",
+     "quote": "lowers the hallucination rate to 18.2%"
+    },
+    {
+     "value": "17.3%",
+     "quote": "achieved an average hallucination rate of 17.3%"
+    },
+    {
+     "value": "18%",
+     "quote": "found an 18% classification error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Wikipedia December 2023 passage corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

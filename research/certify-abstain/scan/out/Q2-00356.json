@@ -1,0 +1,275 @@
+{
+ "id": "Q2-00356",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 78764,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Uncertainty-guided Retrieval-augmented Generation"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounding answers in authoritative external evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "overconfident errors",
+     "quote": "significantly reduces overconﬁdent errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "constructed from expert resources and clinical consensus documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "from the public guideline XML structure"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "NVIDIA 4090 GPU (24 GB memory)",
+     "quote": "NVIDIA 4090 GPU (24 GB memory)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "ZARD retrieval depth"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "errors occur more frequently at higher uncertainty scores"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive retrieval",
+     "quote": "illustrate its adaptive retrieval mechanism"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4.33 GPUs/question",
+     "quote": "The measured runtime is 4.33 GPUs/question"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "evidence absent from its corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "URGen’s uncertainty is a triage signal rather than a correctness guarantee"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.59 GPU-s",
+     "quote": "The shared 2.59 GPU-s ranking cost"
+    },
+    {
+     "value": "0.55 GPU-s/question",
+     "quote": "URGen therefore costs 0.55 GPU-s/question"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The keypoint corpus is not produced by an additional learned model."
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "0.55 GPU-s/question more than Fixed-1 but 1.15 less than Fixed-5",
+     "quote": "costs 0.55 GPU-s/question more\nthan Fixed-1 but 1.15 less than Fixed-5"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the decisive keypoints are clear"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive depth",
+     "quote": "entropy-guided adaptive depth"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high uncertainty",
+     "quote": "its uncertainty remains high"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "redundant or weakly relevant context",
+     "quote": "introduce redundant or weakly relevant context"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "keypoint ranking",
+     "quote": "Multi-temperature keypoint ranking"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "B. Noncontrast CT",
+     "quote": "Answer: B. Noncontrast CT"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive depth selection",
+     "quote": "URGen’s adaptive depth selection"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

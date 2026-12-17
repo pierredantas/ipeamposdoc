@@ -1,0 +1,196 @@
+{
+ "id": "Q2-00387",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33246,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "reframes query-aware abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "flagged for abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "practical inference cost",
+     "quote": "achieves highly competitive abstention performance among methods with practical inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracting intermediate hidden-state representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "flagged for abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operate on intermediate hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "Abstain if s(qnew) < τ"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the fraction of queries warranting abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive rate",
+     "quote": "achieve a desired false-positive rate"
+    },
+    {
+     "value": "FPR@95%TPR",
+     "quote": "FPR@95%TPR is the false positive rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "negligible",
+     "quote": "this additional computation is negligible"
+    },
+    {
+     "value": "0.5 hours",
+     "quote": "requires approximately 0.5 hours"
+    },
+    {
+     "value": "1 hour",
+     "quote": "and 1 hour for the 14B model"
+    },
+    {
+     "value": "under 5 minutes",
+     "quote": "converges in under 5 minutes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extract the hidden state"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "the answerable manifold"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "unseen forms of unanswerability"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "FPR@95",
+     "quote": "exhibits higher FPR@95"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "incurs substantially higher inference latency"
+    },
+    {
+     "value": "latency",
+     "quote": "added latency per query"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the hidden-state extraction itself incurs zero additional cost"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "query-aware abstention in"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-abstention",
+     "quote": "potentially leading to over-abstention"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "negligible inference latency",
+     "quote": "adding negligible inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "density estimation in the model’s latent representation space"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

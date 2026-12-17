@@ -1,0 +1,139 @@
+{
+ "id": "Q7-02050",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 22169,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "verify answerability before the"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "successfully rejected all unanswerable questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "98% accuracy",
+     "quote": "the system achieved 98% accuracy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.92",
+     "quote": "yielded a Faithfulness score of 0.92"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "based on the available regulatory documents"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Natural Language Inference (NLI)",
+     "quote": "based on Natural Language Inference (NLI)"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "entailment, neutral, and contradiction",
+     "quote": "entailment, neutral, and contradiction"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "reject/abstain decisions",
+     "quote": "high-accuracy reject/abstain decisions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "extrinsic hallucination",
+     "quote": "mitigate extrinsic hallucination"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "polite and informative rejection response",
+     "quote": "polite and informative rejection response"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved regulatory documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirically determined threshold"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "answerable and 100 unanswerable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "successfully rejected all questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low false rejection rate",
+     "quote": "low false rejection rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "overall system latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "regulatory documents of the Graduate Program"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "fixed empirical calibration threshold"
+    }
+   ]
+  }
+ ]
+}

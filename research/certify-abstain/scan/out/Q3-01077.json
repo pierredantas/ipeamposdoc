@@ -1,0 +1,110 @@
+{
+ "id": "Q3-01077",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29056,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "instructing the model to respond with \"I don’t know\" when uncertain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": false
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "unanswerable (nothing can know)"
+    },
+    {
+     "value": "false questions",
+     "quote": "False questions (referring non-existing)"
+    },
+    {
+     "value": "don't know",
+     "quote": "Don't know (human may not know but robot might)"
+    },
+    {
+     "value": "not sure",
+     "quote": "Not sure (ambiguous or not enough to answer)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "13,807 training instances",
+     "quote": "The training set and validation set of VQAv2-IDK consist of 13, 807 and 6, 624 image-question pairs respectively."
+    },
+    {
+     "value": "6,624 validation instances",
+     "quote": "The training set and validation set of VQAv2-IDK consist of 13, 807 and 6, 624 image-question pairs respectively."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "additional information beyond I don't know",
+     "quote": "When possible, providing additional information beyond \"I don't know.\""
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "generates visual instructions leveraging language models with few-shot prompts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "It is unknown how many miles"
+    },
+    {
+     "value": "not sure",
+     "quote": "It is unclear what picture"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "visual hallucination",
+     "quote": "Red colored text indicates responses with visual hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reduction in both the quantity and time",
+     "quote": "reduction in both the quantity and time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model’s generation process"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  }
+ ]
+}

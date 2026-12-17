@@ -1,0 +1,126 @@
+{
+ "id": "Q7-01571",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30258,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstention and evidence-citation templates"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enforced abstention rules"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "retrieval-confidence thresholds tied to incident severity levels"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false acceptance rate",
+     "quote": "reduces unsupported statements by 41%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieve top-k chunks most relevant"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system abstains rather than speculate"
+    },
+    {
+     "value": "unknown",
+     "quote": "return I do not know"
+    },
+    {
+     "value": "escalate",
+     "quote": "Escalate to analyst with missing evidence list"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "When retrieval confidence or similarity thresholds are unmet, the system abstains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported statement rate",
+     "quote": "Frequency of hallucinated or unverifiable content"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Every analytical claim must contain an explicit citation to a retrieved chunk ID"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We evaluate across technical and operational dimensions"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  }
+ ]
+}

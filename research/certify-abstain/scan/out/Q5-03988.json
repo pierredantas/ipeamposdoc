@@ -1,0 +1,273 @@
+{
+ "id": "Q5-03988",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 46289,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "explicit abstention policy"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "respond only with supported statements or to decline"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer faithfulness and coverage",
+     "quote": "measures retrieval quality, answer faithfulness and coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "predictable",
+     "quote": "keep costs and latency predictable"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "tied to a curated, versioned corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "make empirical evaluation routine"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "prompted to cite its sources and to abstain when retrieved support is insufficient"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost-efficient",
+     "quote": "a cost-efficient generator (Gemma2)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "grounded answers via dense retrieval over curated, versioned corpora"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "affirmed by statistically-grounded macro-averaged results"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "enforce citation and abstention requirements"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "privacy and latency"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertain",
+     "quote": "mark any sentence lacking support as [uncertain]"
+    },
+    {
+     "value": "nonanswers",
+     "quote": "prefer nonanswers over speculative claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention policy",
+     "quote": "enforce an explicit abstention policy"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-latency",
+     "quote": "supporting low-latency, on-prem domain-specific retrieval"
+    },
+    {
+     "value": "low-latency",
+     "quote": "predictable, low-latency search"
+    },
+    {
+     "value": "latency",
+     "quote": "on both accuracy and latency grounds"
+    },
+    {
+     "value": "latency budget",
+     "quote": "meet a single GPU latency budget"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Gemma 2 model as the default generator"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "strictly dependent on retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "a sentence is counted as “supported” when at least one citation points to a passage that contains (or entails) the corresponding claim"
+    },
+    {
+     "value": "abstain",
+     "quote": "the system's ability to cite or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "attribution-coverage",
+     "quote": "the fraction of gold evidence units that the answer explicitly cites"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "end-to-end p95 latency",
+     "quote": "efficiency via end-to-end p95 latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieves the top-k passages"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirically validate the preregistered evaluation plan"
+    },
+    {
+     "value": "statistical",
+     "quote": "Statistical uncertainty is reported via paired bootstrap confidence intervals"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system abstains rather than"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increased inference latency",
+     "quote": "increased inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieved passages (k)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical trade-offs between"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "generator abstain or cite"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single GPU server",
+     "quote": "on a single GPU server"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "maintain local indexes and embeddings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

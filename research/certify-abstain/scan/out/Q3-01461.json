@@ -1,0 +1,300 @@
+{
+ "id": "Q3-01461",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 53948,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "ability to abstain appropriately"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination",
+     "quote": "factual hallucinations to acceptable paraphrases"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Abstention Rate (AR)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "Hallucination Rate (HR)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieval-augmented, and adversarial settings"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "return the author list or Abstain if uncertain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "sentence-level",
+     "quote": "REASONS (REtrieval and Automated citationS Of scieNtific Sentences) is a sentencelevel citation attribution benchmark"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "tradeoff between abstention and hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the abstention token Abstain (PASS)"
+    },
+    {
+     "value": "attribution",
+     "quote": "either an attribution or the abstention token"
+    },
+    {
+     "value": "hallucination",
+     "quote": "incorrect attribution (hallucination)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstention Rate (AR)",
+     "quote": "AR measures abstention frequency"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Hallucination Rate (HR)",
+     "quote": "HR measures incorrect attribution frequency conditional on responding"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "utility",
+     "quote": "provides no utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Let D denote the retrieval corpus"
+    },
+    {
+     "value": "model_internal",
+     "quote": "rely on parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "AR (refusal rate)",
+     "quote": "AR (refusal rate)"
+    },
+    {
+     "value": "AR approaching 90%",
+     "quote": "AR approaching 90%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "HR (error rate when answering)",
+     "quote": "HR (error rate when answering)"
+    },
+    {
+     "value": "substantial HR (>30%)",
+     "quote": "substantial HR (>30%)"
+    },
+    {
+     "value": "HR drops but remains nontrivial",
+     "quote": "HR drops but remains nontrivial"
+    },
+    {
+     "value": "HR remains high",
+     "quote": "HR remains high"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Retrieval indices and re-ranking components remain fixed across all generator models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "pass",
+     "quote": "pass instances (50%)"
+    },
+    {
+     "value": "non-pass",
+     "quote": "non-pass instances (50%)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "500 non-pass instances (50%)"
+    },
+    {
+     "value": "50%",
+     "quote": "500 pass instances (50%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "45.8%",
+     "quote": "229 (45.8%) unnecessary"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "derived from arXiv"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Human evaluation validates automated HR measurement"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "PASS",
+     "quote": "If you are uncertain, output PASS."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "rigorous evaluation of abstention and hallucination behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "Adversarial metadata substantially increases hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$1614.98",
+     "quote": "In total, the expenses for APIs were $1614.98."
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model produces an attribution"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "271 abstentions (54.2%) as appropriate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal on answerable inputs",
+     "quote": "229 (45.8%) as unnecessary"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduced utility",
+     "quote": "can lead to unnecessary abstentions (reduced utility)"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

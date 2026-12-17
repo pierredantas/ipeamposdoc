@@ -1,0 +1,253 @@
+{
+ "id": "Q7-01145",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 61890,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "hierarchical hybrid-intelligence architecture"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "increased the accuracy of NL-to-PPTL conversion"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "curated aerospace knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "On a dataset of real-world aerospace requirements"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "integrating real-time information retrieval from external knowledge sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "strong consensus",
+     "quote": "achievement of a Strong Consensus"
+    },
+    {
+     "value": "medium consensus",
+     "quote": "medium consensus, and weak consensus"
+    },
+    {
+     "value": "weak consensus",
+     "quote": "medium consensus, and weak consensus"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging a heterogeneous set of “worker” agents (Three LLMs)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "serves as an exceptionally strong heuristic"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "FAST TRACK",
+     "quote": "return (cf inal , ’FAST TRACK’)"
+    },
+    {
+     "value": "REQUIRE REFLECTION",
+     "quote": "return (cwinner , ’REQUIRE REFLECTION’)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational resources and processing time",
+     "quote": "optimize for both computational resources and processing time"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "is_correct",
+     "quote": "containing a boolean is_correct flag"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "difficult sentence",
+     "quote": "it is considered that the natural language cannot obtain effective results and is a difficult sentence"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "actionable feedback",
+     "quote": "the quality of its feedback. The validation output is a structured JSON object containing a boolean is_correct flag and, if the proposal is flawed, a feedback string"
+    }
+   ],
+   "cost": [
+    {
+     "value": "high-cost resources",
+     "quote": "ensuring that the high-cost resources of the Referee Agent are reserved"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "equipped with a comprehensive, rule-based system prompt"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "successful",
+     "quote": "A conversion is considered successful"
+    },
+    {
+     "value": "incorrect",
+     "quote": "results in the formula being marked as incorrect"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "inject a rich, domain-specific context directly into the agents’ operational instructions"
+    },
+    {
+     "value": "other",
+     "quote": "loads and formats all entries from this knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The experimental comparison results are shown in Table II"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness",
+     "quote": "achieved a Correctness Rate of 92.9%"
+    },
+    {
+     "value": "correctness",
+     "quote": "reported a Success Rate and Correctness Rate of 88.4%"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "annotation time",
+     "quote": "each case required approximately [e.g., 1-5 minutes]"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "other",
+     "quote": "manually crafted challenging examples"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": false
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

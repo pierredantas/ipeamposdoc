@@ -1,0 +1,287 @@
+{
+ "id": "Q9-00558",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 49984,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enabling effective risk-aware abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "enabling effective risk-aware abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "risk-aware abstention",
+     "quote": "enabling effective risk-aware abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "negligible inference latency",
+     "quote": "with negligible inference latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "grounding model outputs in external, verifiable knowledge bases"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct decision",
+     "quote": "maintain the correct decision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refuses to answer",
+     "quote": "the system refuses to answer"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "biased hallucination",
+     "quote": "risking a biased hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "efficiency of standard rerankers",
+     "quote": "efficiency of standard rerankers"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval corpus",
+     "quote": "access to a retrieval corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "safety threshold",
+     "quote": "exceeding a safety threshold"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "If the top score is below the safety threshold 𝛾, the system abstains"
+    },
+    {
+     "value": "pass",
+     "quote": "otherwise, it generates the answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "risk-aware abstention mechanism",
+     "quote": "we describe the training of the Evidence Critic, a specialized scoring model trained to predict decision robustness. Finally, we detail the inference procedure, which includes a risk-aware abstention mechanism."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computationally prohibitive",
+     "quote": "Directly computing Eq. (2) during inference is computationally prohibitive"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "transfer the counterfactual reasoning capabilities of the large generator M into the efficient Evidence Critic"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system immediately abstains from answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the system strictly gates the inclusion of every candidate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "preventing a high-confidence hallucination"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "trade-off between inference latency and performance"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the Critic’s output behaves like a calibrated estimator"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "demonstrated an 80% probability of withstanding"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Abstain: Insufficient reliable evidence",
+     "quote": "Return “Abstain: Insufficient reliable evidence”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "100% coverage",
+     "quote": "evaluate all models under a forced-generation setting (100% coverage)"
+    },
+    {
+     "value": "50%",
+     "quote": "reducing coverage to 50%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The top-100 documents using Contriever"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "selective accuracy to 78.0%"
+    },
+    {
+     "value": "accuracy",
+     "quote": "improves accuracy from 52.6% to"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50%",
+     "quote": "reducing coverage to 50%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "fatal hallucinations",
+     "quote": "rare “fatal hallucinations” persist"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "doubling the context length",
+     "quote": "effectively doubling the context length"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the initial Contriever top-100 candidate pool"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "To empirically validate this gap"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "robust",
+     "quote": "robust and fragile documents"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "215ms",
+     "quote": "low latency of ∼ 215ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the student’s predicted distribution"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "offering the safety guarantees"
+    }
+   ]
+  }
+ ]
+}

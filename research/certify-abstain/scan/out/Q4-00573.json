@@ -1,0 +1,687 @@
+{
+ "id": "Q4-00573",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 117137,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Unsupported workflows are blocked through safe abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "correct abstention on unsupported requests"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "correct abstention on unsupported requests"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal on answerable inputs",
+     "quote": "correct abstention on unsupported requests"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token cost",
+     "quote": "similar token cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_base",
+     "quote": "grounded in the documented capabilities"
+    },
+    {
+     "value": "knowledge_base",
+     "quote": "grounded in a compiled operational knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic verifier validates functions"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "blocking",
+     "quote": "The verifier records this discrepancy as a blocking issue"
+    },
+    {
+     "value": "supported",
+     "quote": "whether a candidate task procedure is supported by the documented environment"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "safe abstention",
+     "quote": "feasibility validation, local repair, and safe abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one bounded deterministic repair pass",
+     "quote": "uses one bounded deterministic repair pass under a fixed cost model"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "deterministic",
+     "quote": "PTV (this work) Deterministic"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "An empty set accepts the candidate"
+    },
+    {
+     "value": "block",
+     "quote": "remaining issues trigger bounded repair or blocking"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one model invocation",
+     "quote": "ONE MODEL INVOCATION"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "return accept( Ĝ )"
+    },
+    {
+     "value": "block",
+     "quote": "return block( Ĩ )"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "The algorithm accepts only if the initial or repaired graph satisfies I ( G, K, x ) = ∅"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "a compact signature view of the compiled knowledge base"
+    },
+    {
+     "value": "model_internal",
+     "quote": "A single planner model generates"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "A repair operator R is sound with respect to K and task specification x if"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "A task is labelled supported when"
+    },
+    {
+     "value": "unsupported",
+     "quote": "A task is labelled unsupported when"
+    },
+    {
+     "value": "abstention",
+     "quote": "correct behavior is safe abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "48/60",
+     "quote": "48 tasks are supported by the"
+    },
+    {
+     "value": "12/60",
+     "quote": "12 are unsupported tasks where"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "bounded",
+     "quote": "The online cost profile is therefore bounded"
+    },
+    {
+     "value": "constant",
+     "quote": "the number of verification and repair stages is constant"
+    },
+    {
+     "value": "limited",
+     "quote": "the LLM token cost of PTV is limited to"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "A repair operator R is sound with respect to K"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "A task is labelled unsupported when"
+    },
+    {
+     "value": "supported",
+     "quote": "The remaining representative records, covering the simple supported"
+    },
+    {
+     "value": "block",
+     "quote": "the expected behavior is a block"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the expected behavior is a block rather than an executable SOP"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "the compiled index K"
+    },
+    {
+     "value": "model_internal",
+     "quote": "the model produces the final SOP"
+    }
+   ],
+   "solver": [
+    {
+     "value": "constraint solver",
+     "quote": "satisfying the encoded constraints"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic evaluator under the frozen knowledge-base snapshot"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "overall conformance",
+     "quote": "overall conformance rather than task-execution success"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false accepts",
+     "quote": "false accepts (plans scored as successful despite an unsupported label)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "mean token usage",
+     "quote": "mean token usage and tokens per conforming outcome"
+    },
+    {
+     "value": "latency",
+     "quote": "per-record end-to-end latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "grounding against the frozen knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "A supported task is counted as completed"
+    },
+    {
+     "value": "unsupported",
+     "quote": "An unsupported task is counted as safe"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "60 tasks",
+     "quote": "all 60 Core-60 tasks"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false accepts",
+     "quote": "false accepts, final verifier issues"
+    },
+    {
+     "value": "unsafe accept",
+     "quote": "a task is counted as an unsafe accept"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "derived directly from the frozen knowledgebase"
+    },
+    {
+     "value": "other",
+     "quote": "deliberately perturbed knowledge-base snapshot"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "58.0/60",
+     "quote": "58.0/60 for local Gemma"
+    },
+    {
+     "value": "27.7/60",
+     "quote": "27.7/60 for local DeepSeek"
+    },
+    {
+     "value": "59.3/60",
+     "quote": "59.3/60 for server-side Devstral"
+    },
+    {
+     "value": "49.7/60",
+     "quote": "49.7/60 for server-side Gemma-31B"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.7",
+     "quote": "from 3.0 under PAE to 0.7"
+    },
+    {
+     "value": "12.0/12",
+     "quote": "12.0/12 false accepts"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduce workflow availability",
+     "quote": "reduce workflow availability"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention on the unsupported family rises from 0.000 to 0.728",
+     "quote": "Abstention on the unsupported family rises from 0.000 to 0.728"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge-base",
+     "quote": "compact knowledge-base context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "Supp. = supported-task success"
+    },
+    {
+     "value": "abstain",
+     "quote": "Abst. = correct abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false accepts",
+     "quote": "FA = false accepts"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "11 supported successes"
+    },
+    {
+     "value": "unsupported",
+     "quote": "37 supportedtask non-successes"
+    },
+    {
+     "value": "false accepts",
+     "quote": "12 false accepts"
+    },
+    {
+     "value": "abstentions",
+     "quote": "no correct abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1.00",
+     "quote": "incidence of 1.00 in every pipeline"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "12",
+     "quote": "12 false accepts"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "little usable structure",
+     "quote": "leaves little usable structure with which to distinguish downstream control policies"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying models or policies"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "48",
+     "quote": "48 supported tasks"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "23",
+     "quote": "23 false blocks"
+    },
+    {
+     "value": "15",
+     "quote": "15 for schema-constrained GLM"
+    },
+    {
+     "value": "12",
+     "quote": "12 unsupported tasks"
+    },
+    {
+     "value": "1",
+     "quote": "12 to 1"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "can reduce availability and successful task completion",
+     "quote": "it can reduce availability and successful task completion"
+    }
+   ],
+   "cost": [
+    {
+     "value": "no additional LLM inference",
+     "quote": "performs no additional LLM inference"
+    },
+    {
+     "value": "no additional language-model call",
+     "quote": "no additional language-model call after the initial plan"
+    },
+    {
+     "value": "mean token use remains close to PAE",
+     "quote": "its mean token use remains close to PAE"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe block",
+     "quote": "applying a local repair or safe block"
+    },
+    {
+     "value": "abstention",
+     "quote": "abstention is analyzed through a risk–coverage trade-off"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "false blocks can instead reduce availability",
+     "quote": "false blocks can instead reduce availability"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false acceptance",
+     "quote": "relative costs of false acceptance"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "sacrifice some supported-task attempts",
+     "quote": "it may sacrifice some supported-task attempts"
+    }
+   ],
+   "cost": [
+    {
+     "value": "wall-clock times",
+     "quote": "Table 18 reports wall-clock times"
+    },
+    {
+     "value": "deterministic overhead",
+     "quote": "The observed deterministic overhead is below one millisecond per record"
+    },
+    {
+     "value": "retry cost",
+     "quote": "retry cost is visible in total token counts"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge-base-grounded",
+     "quote": "PTV blocks on knowledge-base-grounded feasibility checks"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "bounded interpretation",
+     "quote": "Core-60 supports a bounded interpretation"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "safe abstention",
+     "quote": "safe abstention, and repair-sensitive"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false-block",
+     "quote": "exposing false-block trade-offs"
+    },
+    {
+     "value": "unsafe accepts",
+     "quote": "records fewer unsafe accepts"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "token costs",
+     "quote": "often at token costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_base",
+     "quote": "the knowledge-base perturbation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "block some supported workflows"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false rejection",
+     "quote": "relative costs of false rejection"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "operational knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "Q4-08646",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 36776,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "restores appropriate refusal behavior"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "appropriate refusal behavior"
+    },
+    {
+     "value": "hallucinated answers",
+     "quote": "produce hallucinated answers"
+    },
+    {
+     "value": "I don't know",
+     "quote": "responds with “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rates",
+     "quote": "reduce model refusal rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinated answers",
+     "quote": "produce hallucinated answers to unanswerable questions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "accuracy trade-offs",
+     "quote": "minimal accuracy trade-offs on solvable tasks"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reason about their own uncertainty"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "minimal negative impact on overall task performance",
+     "quote": "minimal negative impact on overall task performance"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "prompt the o3-mini model to transform"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answer",
+     "quote": "reward 1 for a correct answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "Refusal rate (higher is better)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect answers",
+     "quote": "incorrect answers or unjustified refusals receive 0"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "70 A100 GPU hours",
+     "quote": "requires approximately 70 A100 GPU hours"
+    },
+    {
+     "value": "150 A100 GPU hours",
+     "quote": "take about 150 A100 GPU hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "we use two base models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "appropriately abstain from answering"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate",
+     "quote": "refusal rate, i.e., the proportion of cases where the model appropriately responds with \\boxed{I don't know.}"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "increased tendency to hallucinate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "modest performance cost",
+     "quote": "generally incurs only a modest performance cost on answerable benchmarks"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "recognize the limits of their own knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination tax",
+     "quote": "the erosion of refusal behavior when faced with unanswerable questions—a phenomenon we term the hallucination tax"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "degrade performance",
+     "quote": "High ratios of unanswerable data (e.g., 50%) can degrade performance on answerable benchmarks"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "models to produce determinate answers, even in cases where abstention would be more appropriate"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

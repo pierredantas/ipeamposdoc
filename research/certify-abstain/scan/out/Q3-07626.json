@@ -1,0 +1,155 @@
+{
+ "id": "Q3-07626",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34136,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Conformal Abstention (CA)"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "determine whether to abstain from answering a query"
+    },
+    {
+     "value": "participate",
+     "quote": "probability that the model participates (i.e., an LLM provides an informative answer)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "75% conditional correctness",
+     "quote": "achieving the highest average conditional correctness of 75.0%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "75% conditional correctness",
+     "quote": "achieving the highest average conditional correctness of 75.0%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverage useful internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "establishes two theoretical finite-sample guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "if yb is correct for x"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging representation geometry"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "standard conformal arguments"
+    },
+    {
+     "value": "statistical",
+     "quote": "conditional correctness guarantee"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "selectively abstain when"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "model participation rate 1 − α",
+     "quote": "model participation rate 1 − α ranging from 0.1 to 0.9"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect predictions receive higher uncertainty scores and are more likely to be abstained from",
+     "quote": "incorrect predictions receive higher uncertainty scores and are more likely to be abstained from"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "how strongly model knowledge contributes to responses"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "conformal abstention framework"
+    }
+   ]
+  }
+ ]
+}

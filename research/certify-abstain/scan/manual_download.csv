@@ -1,0 +1,221 @@
+id,year,source,title,doi,link
+Q4-00012,2026,Scopus,InkGuard: A hallucination mitigation framework for Traditional Chinese Painting appreciation under uncertainty,10.1016/j.cag.2026.104816,https://doi.org/10.1016/j.cag.2026.104816
+Q4-00037,2027,Scopus,TRACE-PSG: Traceable Sleep Diagnosis Support with Pointer-Grounded Evidence,10.1007/978-3-032-38098-2_61,https://doi.org/10.1007/978-3-032-38098-2_61
+Q4-00102,2027,Scopus,Situational Context Embedding and Knowledge-Based Grounding for LLMs in Surgical Training Assistance,10.1007/978-3-032-38233-7_47,https://doi.org/10.1007/978-3-032-38233-7_47
+Q4-00115,2027,Scopus,Accuracy is not reliability: abstention-aware evaluation of large language models on bio-bibliographic claim verification in classical Islamic scholarship,10.1016/j.ipm.2026.105225,https://doi.org/10.1016/j.ipm.2026.105225
+Q4-00127,2027,Scopus,MedConf-RAG: Reliable Medical LLMs with Gated Graph Integration and Conformal Factuality Guarantees,10.1007/978-981-92-2856-0_39,https://doi.org/10.1007/978-981-92-2856-0_39
+Q4-00136,2027,Scopus,Composable CVE-Component Catalogs for Open-Source LLM-Driven Cyber Range Generation with Two-Tier Verification,10.1007/978-981-92-6837-5_13,https://doi.org/10.1007/978-981-92-6837-5_13
+Q4-00340,2027,Scopus,E3: Unified Architecture for Hallucination-Resistant Language Generation,10.1007/978-3-032-28469-3_19,https://doi.org/10.1007/978-3-032-28469-3_19
+Q4-00419,2027,Scopus,Controlling Hallucinations in RAG: A Comparative Study of Structured System Prompts for Factual Grounding,10.1007/978-3-032-31523-6_8,https://doi.org/10.1007/978-3-032-31523-6_8
+Q4-00437,2026,Scopus,Context-aligned representation editing and tuning with procedural priors for truthfulness improvement in large language models,10.1016/j.eswa.2026.133433,https://doi.org/10.1016/j.eswa.2026.133433
+Q4-00495,2027,Scopus,Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic–English edge RAG voice assistants on NVIDIA Jetson,10.1016/j.eswa.2026.133857,https://doi.org/10.1016/j.eswa.2026.133857
+Q4-00614,2026,Scopus,The Chunking Crisis in Hierarchical Structural Law: Bridging the Ontological Gap in Legal RAG via Deterministic Ontology-Driven Ingestion,10.3390/app162110617,https://doi.org/10.3390/app162110617
+Q4-00671,2026,Scopus,Uncertainty-guided claim-level verification with adaptive retrieval for hallucination mitigation in LLMs,10.1016/j.compeleceng.2026.111514,https://doi.org/10.1016/j.compeleceng.2026.111514
+Q4-00849,2026,Scopus,GT-833 and NeuSys: an auditable neuro-symbolic framework for nuclear regulatory constraint extraction and consistency checking,10.1016/j.nucengdes.2026.115242,https://doi.org/10.1016/j.nucengdes.2026.115242
+Q4-00948,2026,Scopus,Towards higher quality and fewer hallucinations: A multi-agent collaboration framework for LLMs,10.1016/j.ipm.2026.104953,https://doi.org/10.1016/j.ipm.2026.104953
+Q4-01106,2026,Scopus,CurriculumGenesis: A neuro-symbolic multi-agent framework for degree programme curriculum generation,10.1016/j.eswa.2026.132748,https://doi.org/10.1016/j.eswa.2026.132748
+Q4-01318,2026,Scopus,A Deterministic Procedure-Aware Bilingual Retrieval-Augmented Generation Framework for Trustworthy High-Stakes AI Systems,10.3390/app16178779,https://doi.org/10.3390/app16178779
+Q4-01330,2026,Scopus,TempFinRAG: Multimodal Temporal Retrieval-Augmented Generation for Point-in-Time Financial Question Answering,10.3390/sym18091498,https://doi.org/10.3390/sym18091498
+Q4-01732,2026,Scopus,Knowing When Not to Answer: Mitigating Social Bias in LLMs via Epistemic Abstention,,
+Q4-02049,2026,Scopus,Bridging the gap between LLMs and structured program vulnerability analysis: An agent reasoning approach with first-order logic modeling,10.1016/j.eswa.2025.130105,https://doi.org/10.1016/j.eswa.2025.130105
+Q4-02220,2026,Scopus,Evaluating large languagemodels for accuracy incentivizes hallucinations,10.1038/s41586-026-10549-w,https://doi.org/10.1038/s41586-026-10549-w
+Q4-02439,2026,Scopus,Boosting Generative Rule Extraction via Negative-aware Approach; [负例感知的生成式规则抽取提升方法],10.11896/jsjkx.250400141,https://doi.org/10.11896/jsjkx.250400141
+Q4-02549,2026,Scopus,Structured Relevance Assessment for Robust Retrieval-Augmented Language Models,10.1007/978-3-032-06691-6_8,https://doi.org/10.1007/978-3-032-06691-6_8
+Q4-02589,2026,Scopus,Domain-Shift-Aware Conformal Prediction for Large Language Models,,
+Q4-02650,2026,Scopus,The role of prompt engineering in controlling LLM hallucinations,10.1117/12.3097532,https://doi.org/10.1117/12.3097532
+Q4-03413,2026,Scopus,Reducing Hallucinations in Language Model-based SPARQL Query Generation Using Post-Generation Memory Retrieval,10.18653/v1/2026.findings-eacl.243,https://doi.org/10.18653/v1/2026.findings-eacl.243
+Q4-03597,2026,Scopus,Divergence-Aware Selective Data-to-Text Generation with LLMs for Factual Consistency,10.1007/978-3-032-18480-1_57,https://doi.org/10.1007/978-3-032-18480-1_57
+Q4-03653,2026,Scopus,Rethinking Post-Unlearning Behavior of Large Vision-Language Models,,
+Q4-03686,2026,Scopus,Dynamic PMI-Guided Contrastive Decoding Reduces Hallucination in Large Language Models: A Unified Framework of Fine-Grained Input Transformations,,
+Q4-03833,2026,Scopus,Prolog-Driven Rule-Based Diagnostics with Large Language Models for Precise Clinical Decision Support,10.1007/978-3-032-05127-1_40,https://doi.org/10.1007/978-3-032-05127-1_40
+Q4-03938,2026,Scopus,Principled Detection of Hallucinations in Large Language Models via Multiple Testing,,
+Q4-03970,2026,Scopus,Explainable Knowledge Access: Recursive and Rerank-Based RAG for Interpretable QA,10.1007/978-3-032-15638-9_13,https://doi.org/10.1007/978-3-032-15638-9_13
+Q4-03988,2026,Scopus,Hallucinate Less by Thinking More: Aspect-Based Causal Abstention for Large Language Models,10.1609/aaai.v40i38.40532,https://doi.org/10.1609/aaai.v40i38.40532
+Q4-04024,2026,Scopus,ARREST: Adversarial Resilient Regulation Enhancing Safety and Truth in Large Language Models,10.18653/v1/2026.eacl-long.212,https://doi.org/10.18653/v1/2026.eacl-long.212
+Q4-04055,2026,Scopus,Reducing Hallucinations in Retrieval-Augmented LLM Question Answering for Indian Code-Mixed Queries,10.1007/978-3-032-27754-1_37,https://doi.org/10.1007/978-3-032-27754-1_37
+Q4-04100,2026,Scopus,Purging the Gray Zone: Latent-Geometric Denoising for Precise Knowledge Boundary Awareness,,
+Q4-04137,2026,Scopus,Conflict-Aware Adaptive Alignment for LLM Hallucination Mitigation,,
+Q4-04261,2026,Scopus,Multi-agents Based User Values Mining for Recommendation,10.1007/s41019-026-00349-7,https://doi.org/10.1007/s41019-026-00349-7
+Q4-04337,2026,Scopus,Pallas: Optimizing LLM-Based Anomaly Traffic Classification with Compressed Prompt Engineering,10.1007/978-3-032-10459-5_3,https://doi.org/10.1007/978-3-032-10459-5_3
+Q4-04340,2026,Scopus,Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models,,
+Q4-04355,2026,Scopus,"Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Large Language Models for Postoperative Decision Support: Comparative Analysis",10.2196/90692,https://doi.org/10.2196/90692
+Q4-04494,2026,Scopus,Test-Time Counterfactual Calibration for Hallucination-Resistant Temporal Grounding,10.1007/978-3-032-37196-6_11,https://doi.org/10.1007/978-3-032-37196-6_11
+Q4-04555,2026,Scopus,Faithful Mobile GUI Agents with Guided Advantage Estimator,,
+Q4-04561,2026,Scopus,Caïssa AI: A Neuro-Symbolic Chess Agent for Explainable Move Suggestion and Grounded Commentary,10.1007/978-3-032-02813-6_11,https://doi.org/10.1007/978-3-032-02813-6_11
+Q4-04650,2026,Scopus,Are vision language models robust to classic uncertainty challenges?,,
+Q4-04699,2026,Scopus,Beyond Reactivity: Proactive Adaptive Conformal Inference for Online LLM Factuality,,
+Q4-04708,2026,Scopus,From RAG to Agentic RAG for Faithful Islamic Question Answering,,
+Q4-04711,2026,Scopus,Differentiable Conformal Training for LLM Reasoning Factuality,,
+Q4-04726,2026,Scopus,Chance-Constrained Inference for Hallucination Risk Control in Large Language Models,,
+Q4-04835,2026,Scopus,CITEGUARD: Conformal False-Discovery Control for Faithful Retrieval-Augmented Generation,,
+Q4-04884,2026,Scopus,CGH-QA: Confidence Gated Hybrid Fine Tuning and Retrieval for Simulated University 5G Laboratory Question Answering,10.1109/icnccom69117.2026.11736285,https://doi.org/10.1109/icnccom69117.2026.11736285
+Q4-05014,2026,Scopus,Abstain-R1: Calibrated Abstention and Post-Refusal Clarification via Verifiable RL,,
+Q4-05096,2026,Scopus,BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs,,
+Q4-05164,2026,Scopus,Concept Tokens: Learning Behavioral Embeddings Through Concept Definitions,,
+Q4-05214,2026,Scopus,NSF-CoT: Neuro-Symbolic Formal Verification of Chain-of-Thought Faithfulness in Contextual Question Answering,,
+Q4-05238,2026,Scopus,Variational Visual Question Answering for Uncertainty-Aware Selective Prediction,,
+Q4-05297,2026,Scopus,TruthRL: Incentivizing Truthful LLMs via Reinforcement Learning,,
+Q4-05598,2026,Scopus,MASH: Modeling Abstention via Selective Help-Seeking,,
+Q4-05924,2026,Scopus,Exploring the Benefits of Iterative Retrieval-Augmented Generation for Risk Mitigation in LLM Responses,10.1007/978-3-032-02003-1_1,https://doi.org/10.1007/978-3-032-02003-1_1
+Q4-05957,2026,Scopus,COIN: Uncertainty-Guarding Selective Question Answering for Foundation Models with Provable Risk Guarantees,10.1609/aaai.v40i40.40667,https://doi.org/10.1609/aaai.v40i40.40667
+Q4-05962,2026,Scopus,Improving Knowledge-Based Visual Question Answering via Meta-Reasoning in Multimodal Large Language Models,10.1109/icsscna68616.2026.11546829,https://doi.org/10.1109/icsscna68616.2026.11546829
+Q4-06216,2026,Scopus,LatentRefusal: Latent-Signal Refusal for Unanswerable Text-to-SQL Queries,,
+Q4-06369,2026,Scopus,Automatic Knowledge Gap Detection and Plan Validation Using Counterfactual Justifications,10.1007/978-981-92-0184-6_13,https://doi.org/10.1007/978-981-92-0184-6_13
+Q4-06412,2025,Scopus,DeepVulHunter: enhancing the code vulnerability detection capability of LLMs through multi-round analysis,10.1007/s10844-025-00982-0,https://doi.org/10.1007/s10844-025-00982-0
+Q4-06452,2026,Scopus,SteeringSafety: Benchmarking Representation Steering in LLMs Across Safety Perspectives,,
+Q4-06919,2025,Scopus,Prefix-tuning-based Consistency Learning Framework for Machine Reading Comprehension with unanswerable questions,10.1016/j.compeleceng.2025.110567,https://doi.org/10.1016/j.compeleceng.2025.110567
+Q4-07030,2025,Scopus,Conformal Arbitrage: Risk-Controlled Balancing of Competing Objectives in Language Models,,
+Q4-07036,2025,Scopus,LLMASP: A Framework for Mitigating Hallucinations and Supporting Symbolic Reasoning in Large Language Models,,
+Q4-07053,2025,Scopus,Analyzing Logical Fallacies in Large Language Models: A Study on Hallucination in Mathematical Reasoning,10.1007/978-981-96-7071-0_12,https://doi.org/10.1007/978-981-96-7071-0_12
+Q4-07212,2025,Scopus,LLM+Reasoning+Planning for Supporting Incomplete User Queries in Presence of APIs,10.4204/eptcs.416.3,https://doi.org/10.4204/eptcs.416.3
+Q4-07394,2025,Scopus,Identifying large language model hallucinations in health communication,10.1016/b978-0-443-30046-2.00012-0,https://doi.org/10.1016/b978-0-443-30046-2.00012-0
+Q4-07437,2025,Scopus,Construction and Application of Multi-Agent Large Language Model for Power Transformer Fault Diagnosis,10.7652/xjtuxb202510002,https://doi.org/10.7652/xjtuxb202510002
+Q4-07651,2025,Scopus,On the Translation of ASP Rules to (Controlled) Natural Language Sentences,,
+Q4-07680,2025,Scopus,FactBench: A Dynamic Benchmark for In-the-Wild Language Model Factuality Evaluation,,
+Q4-07823,2025,Scopus,"FAITHEVAL: CAN YOUR LANGUAGE MODEL STAY FAITHFUL TO CONTEXT, EVEN IF “THE MOON IS MADE OF MARSHMALLOWS”",,
+Q4-07839,2025,Scopus,CONFORMAL LANGUAGE MODEL REASONING WITH COHERENT FACTUALITY,,
+Q4-08079,2025,Scopus,End-to-End Deployment of the Educational AI Hub for Personalized Learning and Engagement: A Case Study on Environmental Science Education,10.1109/access.2025.3554222,https://doi.org/10.1109/access.2025.3554222
+Q4-08430,2025,Scopus,FACTTEST: Factuality Testing in Large Language Models with Finite-Sample and Distribution-Free Guarantees,,
+Q4-08592,2025,Scopus,RoleBreak: Character Hallucination as a Jailbreak Attack in Role-Playing Systems,,
+Q4-08624,2025,Scopus,DO I KNOW THIS ENTITY? KNOWLEDGE AWARENESS AND HALLUCINATIONS IN LANGUAGE MODELS,,
+Q4-08663,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-08701,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-08703,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-08768,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-08844,2025,Scopus,Measuring Faithfulness and Abstention: An Automated Pipeline for Evaluating LLM-Generated 3-ply Case-Based Legal Arguments,,
+Q4-08853,2025,Scopus,Enabling retrieval-augmented generation and knowledge graphs with discourse analysis,10.1016/b978-0-443-30046-2.00003-x,https://doi.org/10.1016/b978-0-443-30046-2.00003-x
+Q4-08941,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-08942,2025,Scopus,CERTAINLY UNCERTAIN: A BENCHMARK AND METRIC FOR MULTIMODAL EPISTEMIC AND ALEATORIC AWARENESS,,
+Q4-08980,2025,Scopus,MANITWEET: A New Benchmark for Identifying Manipulation of News on Social Media,,
+Q4-08984,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-09096,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-09128,2025,Scopus,"36th IFIP WG 6.1 International Conference on Testing Software and Systems, ICTSS 2024",,
+Q4-09146,2025,Scopus,SUFFICIENT CONTEXT: A NEW LENS ON RETRIEVAL AUGMENTED GENERATION SYSTEMS,,
+Q4-09211,2025,Scopus,VECSR: Virtually Embodied Common Sense Reasoning System,10.4204/eptcs.439.7,https://doi.org/10.4204/eptcs.439.7
+Q4-09223,2025,Scopus,UNCERTAINTY-AWARE DECODING WITH MINIMUM BAYES RISK,,
+Q4-09241,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-09257,2025,Scopus,CAP: Conformalized Abstention Policies for Context-Adaptive Risk Management for LLMs and VLMs,,
+Q4-09267,2025,Scopus,LLMs can learn self-restraint through iterative self-reflection,,
+Q4-09274,2025,Scopus,"11th International Conference on Computational Science and Computational Intelligence, CSCI 2024",,
+Q4-09286,2025,Scopus,TFAR: A Training-Free Framework for Autonomous Reliable Reasoning in Visual Question Answering,,
+Q4-09468,2025,Scopus,AUTOMATIC CURRICULUM EXPERT ITERATION FOR RELIABLE LLM REASONING,,
+Q4-09496,2025,Scopus,Conformal Linguistic Calibration: Trading-off between Factuality and Specificity,,
+Q4-09630,2024,Scopus,Toward Robust RALMs: Revealing the Impact of Imperfect Retrieval on Retrieval-Augmented Language Models,10.1162/tacl_a_00724,https://doi.org/10.1162/tacl_a_00724
+Q4-09708,2024,Scopus,Microsoft Bing outperforms five other generative artificial intelligence chatbots in the Antwerp University multiple choice medical license exam,10.1371/journal.pdig.0000349,https://doi.org/10.1371/journal.pdig.0000349
+Q4-09740,2025,Scopus,Learning to Steer: Input-dependent Steering for Multimodal LLMs,,
+Q4-09798,2024,Scopus,Benchmarking Hallucination in Large Language Models based on Unanswerable Math Word Problem,,
+Q4-09864,2024,Scopus,Conformal Prediction for Natural Language Processing: A Survey,10.1162/tacl_a_00715,https://doi.org/10.1162/tacl_a_00715
+Q4-10000,2024,Scopus,C-RAG: Certified Generation Risks for Retrieval-Augmented Language Models,,
+Q4-10039,2024,Scopus,CONFORMAL LANGUAGE MODELING,,
+Q4-10112,2024,Scopus,Automated Question-Answer Generation for Evaluating RAG-based Chatbots,,
+Q4-10483,2024,Scopus,JDocQA: Japanese Document Question Answering Dataset for Generative Language Models,,
+Q4-10534,2024,Scopus,BEYOND TASK PERFORMANCE: EVALUATING AND REDUCING THE FLAWS OF LARGE MULTIMODAL MODELS WITH IN-CONTEXT LEARNING,,
+Q4-10569,2024,Scopus,MMLONGBENCH-DOC: Benchmarking Long-context Document Understanding with Visualizations,,
+Q4-10573,2024,Scopus,Introspective Planning: Aligning Robots' Uncertainty with Inherent Task Ambiguity,,
+Q4-10601,2024,Scopus,"NELLIE: A Neuro-Symbolic Inference Engine for Grounded, Compositional, and Explainable Reasoning",,
+Q4-10612,2024,Scopus,I Don't Know: Explicit Modeling of Uncertainty with an [IDK] Token,,
+Q4-10653,2024,Scopus,Non-Exchangeable Conformal Language Generation with Nearest Neighbors,,
+Q4-10782,2023,Scopus,Learning to Prompt in the Classroom to Understand AI Limits: A Pilot Study,10.1007/978-3-031-47546-7_33,https://doi.org/10.1007/978-3-031-47546-7_33
+Q4-10792,2024,Scopus,Selective Generation for Controllable Language Models,,
+Q4-10900,2024,Scopus,Perception of Knowledge Boundary for Large Language Models through Semi-open-ended Question Answering,,
+Q4-10933,2024,Scopus,LLMDFA: Analyzing Dataflow in Code with Large Language Models,,
+Q4-10964,2024,Scopus,Lyra: Orchestrating Dual Correction in Automated Theorem Proving,,
+Q4-11019,2023,Scopus,Text Alignment Is An Efficient Unified Model for Massive NLP Tasks,,
+Q4-11199,2023,Scopus,Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners,,
+Q5-02942,2026,Web of Science,From Sampling to Cognition: Modeling Internal Cognitive Confidence in Language Models for Robust Uncertainty Calibration,,
+Q5-03206,2026,Web of Science,VISTA: Verification In Sequential Turn-based Assessment,,
+Q5-03619,2026,Web of Science,MessToClean: Evidence-Grounded Structure-Preserving Reconstruction for Real-World Degraded Exam Paper Images,,
+Q5-04034,2025,Web of Science,Winning Big with Small Models: Knowledge Distillation vs. Self-Training for Reducing Hallucination in Product QA Agents,,
+Q5-04500,2026,Web of Science,Beyond Case Law: Evaluating Structure-Aware Retrieval and Safety in Statute-Centric Legal QA,,
+Q5-04842,2026,Web of Science,KnowRL: Exploring Knowledgeable Reinforcement Learning for Factuality,,
+Q5-05365,2026,Web of Science,CEBC: Conformal Evidence-Bounded Control for Low-Hallucination Vision-Language Generation,,
+Q5-06169,2025,Web of Science,Integrating Generative AI Tools by Students in the Preparation of Final Qualification Research Papers in Foreign Language Teaching Methodology,10.17223/19996195/72/13,https://doi.org/10.17223/19996195/72/13
+Q6-00012,2026,IEEE Xplore,ConstraintKG: Knowledge Graph-Grounded Detection and Repair of Structured Output Hallucinations in LLMs,10.1109/iri69576.2026.00093,https://doi.org/10.1109/iri69576.2026.00093
+Q6-00023,2026,IEEE Xplore,Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning,10.1109/icaici70322.2026.11780868,https://doi.org/10.1109/icaici70322.2026.11780868
+Q6-00042,2026,IEEE Xplore,Mitigating Hallucinations in LLMs Through RAG with Fact Verification,10.1109/incect72370.2026.11742716,https://doi.org/10.1109/incect72370.2026.11742716
+Q6-00050,2026,IEEE Xplore,LAVENDER: Lightweight Abstention-Aware Verification for Behavioural and Factual Hallucination Detection in Large Language Models,10.1109/gcon69192.2026.11648944,https://doi.org/10.1109/gcon69192.2026.11648944
+Q6-00054,2026,IEEE Xplore,TRACE-Med: Policy-based Abstention to Mitigate Hallucinations in LLM-Generated Clinical Case Analysis,10.1109/ichi69079.2026.00243,https://doi.org/10.1109/ichi69079.2026.00243
+Q6-00067,2026,IEEE Xplore,Mitigating Bias and Hallucinations in LLMs Through Prompt Engineering and Knowledge-Grounded Approaches in Healthcare Domain,10.1109/icarc68737.2026.11453821,https://doi.org/10.1109/icarc68737.2026.11453821
+Q6-00086,2026,IEEE Xplore,Adaptive Claim Level Hallucination Detection and Mitigation for BlackBox LLMs on Amazon Bedrock,10.1109/aic70896.2026.11717234,https://doi.org/10.1109/aic70896.2026.11717234
+Q6-00149,2026,IEEE Xplore,E³-Guarded Generation: Provably Mitigating Hallucinations in Large Language Models,10.1109/icnc68183.2026.11416906,https://doi.org/10.1109/icnc68183.2026.11416906
+Q7-00195,2026,IEEE Xplore,TrustEndo: A Conformal-Calibrated MLLM With Retrieval-Augmented Reasoning for Trustworthy Gastroscopic Diagnosis,10.1109/jbhi.2026.3718239,https://doi.org/10.1109/jbhi.2026.3718239
+Q7-00204,2026,IEEE Xplore,RACE: Risk-Aware Cloud-Edge Orchestration With Online Adaptive Calibration for Trustworthy LLM Services,10.1109/tsc.2026.3726297,https://doi.org/10.1109/tsc.2026.3726297
+Q7-00210,2026,IEEE Xplore,Automated Repair of Alloy Specifications in the Era of Large Language Models,10.1109/tse.2026.3682711,https://doi.org/10.1109/tse.2026.3682711
+Q7-00609,2025,IEEE Xplore,Persona Vectors in Controlling Hallucination of Small Large Language Models: A Safety-Oriented Analysis,10.1109/cars67163.2025.11337402,https://doi.org/10.1109/cars67163.2025.11337402
+Q7-00643,2025,IEEE Xplore,Optimizing Confidence Scoring in RAG-Based LLM Chatbots for Technical Support Services: A Prompt Engineering Approach,10.1109/iscaie64985.2025.11081158,https://doi.org/10.1109/iscaie64985.2025.11081158
+Q7-00741,2025,IEEE Xplore,Detecting Token-Level Hallucinations Using Variance Signals: A Reference-Free Approach,10.23919/fruct67853.2025.11239326,https://doi.org/10.23919/fruct67853.2025.11239326
+Q7-00782,2024,IEEE Xplore,Confidence Elicitation Improves Selective Generation in Black-Box Large Language Models,10.1109/smc54092.2024.10831438,https://doi.org/10.1109/smc54092.2024.10831438
+Q7-00845,2024,IEEE Xplore,5G Specifications Formal Verification with Over-the-Air Validation: Prompting is All You Need,10.1109/milcom61039.2024.10773849,https://doi.org/10.1109/milcom61039.2024.10773849
+Q7-01075,2025,IEEE Xplore,StructReason: A Multi-hop Retrieval-Augmented Generation Framework via Iterative Reasoning Chains and PCST Structural Refinement,10.1109/icctit68197.2025.11406504,https://doi.org/10.1109/icctit68197.2025.11406504
+Q7-01142,2023,IEEE Xplore,Counterexample Guided Inductive Synthesis Using Large Language Models and Satisfiability Solving,10.1109/milcom58377.2023.10356332,https://doi.org/10.1109/milcom58377.2023.10356332
+Q7-01145,2025,IEEE Xplore,"A Hierarchical Hybrid-Intelligence Architecture with Consensus, Debate, and Reflection for High-Fidelity NL-to-PPTL Conversion",10.1109/apsec66846.2025.00018,https://doi.org/10.1109/apsec66846.2025.00018
+Q7-01146,2025,IEEE Xplore,LoT-Reasoner: Enhancing Model Reasoning with Logic-Check Tool and Multi-Tool Coordination,10.1109/icaice68195.2025.11382455,https://doi.org/10.1109/icaice68195.2025.11382455
+Q7-01199,2025,IEEE Xplore,ShadowPlay: Engineering Defenses Against Role-Based Prompt Injection and Dependency Hallucination in LLM-Powered Development,10.1109/cyber-ai66431.2025.11233258,https://doi.org/10.1109/cyber-ai66431.2025.11233258
+Q7-01339,2024,IEEE Xplore,KB2Bench: Toward a Benchmark Framework for Large Language Models on Medical Knowledge,10.1109/ictai62512.2024.00075,https://doi.org/10.1109/ictai62512.2024.00075
+Q7-01563,2026,IEEE Xplore,Self-Verifying and Abstaining Agentic RAG System for Turkish Question Answering,10.1109/ubmk71847.2026.11745320,https://doi.org/10.1109/ubmk71847.2026.11745320
+Q7-01571,2026,IEEE Xplore,RAGSec: Retrieval-Augmented Generation for Cybersecurity Threat Intelligence in Enterprise Networks,10.1109/icaic67076.2026.11395762,https://doi.org/10.1109/icaic67076.2026.11395762
+Q7-01578,2026,IEEE Xplore,A Retrieval-Augmented Generative AI Tutor for Sustainable Pathology Education in Resource-Constrained Higher Education,10.1109/cisat71030.2026.11682109,https://doi.org/10.1109/cisat71030.2026.11682109
+Q7-01581,2026,IEEE Xplore,SATH-RAG: A Self Adaptive Trust-Aware Adaptive Hybrid RAG Framework with Knowledge Graph Verification and Explainable Hallucination Mitigation,10.1109/icsit70359.2026.11765226,https://doi.org/10.1109/icsit70359.2026.11765226
+Q7-01592,2026,IEEE Xplore,Quorum-Inspired Multi-Agent Consensus for Detecting Reasoning Hallucinations in Retrieval-Augmented Generation: A Cautionary Study,10.1109/iccvbic71195.2026.11688311,https://doi.org/10.1109/iccvbic71195.2026.11688311
+Q7-01604,2026,IEEE Xplore,CoherentDrive: Conflict-Aware World-State Grounding for Hallucination-Resistant Autonomous Driving Reasoning,10.1109/ijcnn69854.2026.11729391,https://doi.org/10.1109/ijcnn69854.2026.11729391
+Q7-01623,2026,IEEE Xplore,"Policy-to-Evidence Generative AI for Continuous Governance, Risk, and Compliance Monitoring in Secure Enterprise Systems",10.1109/gaiss66401.2026.11779574,https://doi.org/10.1109/gaiss66401.2026.11779574
+Q7-01629,2026,IEEE Xplore,"LightweightRAG: A Statistically Validated, Training-Free Hybrid Retrieval-Augmented Generation Framework for Hallucination Reduction on CPU-Only Infrastructure",10.1109/icsit70359.2026.11765393,https://doi.org/10.1109/icsit70359.2026.11765393
+Q7-01632,2026,IEEE Xplore,"NeethiMithra: A Tamil-First, Voice-Enabled, Safety-Constrained Legal Assistance System for Citizens using RAG",10.1109/etcc69750.2026.11682017,https://doi.org/10.1109/etcc69750.2026.11682017
+Q7-01642,2026,IEEE Xplore,A Query-Aware RAG-Based Conversational Agent for Voting Advice Applications,10.1109/icedeg70169.2026.11695442,https://doi.org/10.1109/icedeg70169.2026.11695442
+Q7-01690,2026,IEEE Xplore,Agentic Self-RAG: An Ablation Study for Zero-Shot Biomedical Question Answering,10.1109/iaict71158.2026.11621038,https://doi.org/10.1109/iaict71158.2026.11621038
+Q7-01698,2026,IEEE Xplore,PLUME: A Retrieval-Grounded Large Language Model Framework for Personalised Learning in Massive Open Online Courses,10.1109/icic71916.2026.11798747,https://doi.org/10.1109/icic71916.2026.11798747
+Q7-01717,2026,IEEE Xplore,VERIFY-RAG: An Agentic Framework for Trustworthy Cybersecurity Knowledge Graph Retrieval-Augmented Generation,10.1109/icaims70921.2026.11767137,https://doi.org/10.1109/icaims70921.2026.11767137
+Q7-01724,2026,IEEE Xplore,An Encyclopedic Knowledge Graph of Islamic Scholarly History with a Local-LLM Information-Extraction Benchmark,10.1109/aibthings71029.2026.11771223,https://doi.org/10.1109/aibthings71029.2026.11771223
+Q7-01745,2026,IEEE Xplore,Uncertainty-Calibrated Trust Modelling for LLM-Generated Misinformation Detection,10.1109/icdsaai69492.2026.11505140,https://doi.org/10.1109/icdsaai69492.2026.11505140
+Q7-01751,2026,IEEE Xplore,Reducing Hallucinations in Oncology Question Answering Using Confidence-Gated Retrieval-Augmented Generation,10.1109/icscst70031.2026.11709521,https://doi.org/10.1109/icscst70031.2026.11709521
+Q7-01769,2026,IEEE Xplore,Hallucination-Resistant Security Planning with a Large Language Model,10.1109/noms69089.2026.11668410,https://doi.org/10.1109/noms69089.2026.11668410
+Q7-01807,2026,IEEE Xplore,When Not to Answer: Confidence-Aware Response Control for Hallucination Reduction in Consumer Rights Question Answering,10.1109/icisc69558.2026.11681841,https://doi.org/10.1109/icisc69558.2026.11681841
+Q7-01817,2026,IEEE Xplore,A Lightweight Document-Grounded Question Answering Architecture for Medical Guidelines,10.1109/comsci71283.2026.11782700,https://doi.org/10.1109/comsci71283.2026.11782700
+Q7-01838,2026,IEEE Xplore,Large Language Models for Radiology QA: Benchmarking and Error Taxonomy on RadQA,10.1109/ichi69079.2026.00034,https://doi.org/10.1109/ichi69079.2026.00034
+Q7-01891,2026,IEEE Xplore,Multi-modal Affordance Planner with Temporal-Context Action Policy for Long-Horizon Bimanual Robot Manipulation,10.1109/icra57385.2026.11695814,https://doi.org/10.1109/icra57385.2026.11695814
+Q7-01905,2026,IEEE Xplore,Security-Aware Retrieval-Augmented Generation System for Post-Quantum Cryptography Intelligence,10.1109/southeastcon63549.2026.11476026,https://doi.org/10.1109/southeastcon63549.2026.11476026
+Q7-01906,2026,IEEE Xplore,Grounded Refusal in Dialogue Troubleshooting Agents via Constrained Reinforcement Learning,10.1109/cicse70286.2026.11620948,https://doi.org/10.1109/cicse70286.2026.11620948
+Q7-01912,2026,IEEE Xplore,Reading between the Tokens: Entropy as a Predictor of Hallucinations in Small-Scale Language Models,10.1109/tqcebt67648.2026.11681169,https://doi.org/10.1109/tqcebt67648.2026.11681169
+Q7-01951,2026,IEEE Xplore,"Safe-by-Design Governance for LLM-Assisted Emergency Call Triage: Auditability, Human Oversight, and Degraded-Mode Resilience",10.1109/3scea68071.2026.11603160,https://doi.org/10.1109/3scea68071.2026.11603160
+Q7-02000,2026,IEEE Xplore,Hallucination-aware Retrieval Augmented Generation with Evidence-based Semantic Clustering,10.1109/aisns67921.2026.11440643,https://doi.org/10.1109/aisns67921.2026.11440643
+Q7-02023,2026,IEEE Xplore,Reducing Numerical Risk while Avoiding Over-Refusal: A Preference Optimization Framework for Automotive Sales Assistants,10.1109/acmlc70381.2026.11700495,https://doi.org/10.1109/acmlc70381.2026.11700495
+Q7-02050,2026,IEEE Xplore,NLI-Based Verification for Answerability in Modular RAG: A Case Study in Public Services at UM,10.1109/isemantic71495.2026.11742895,https://doi.org/10.1109/isemantic71495.2026.11742895
+Q7-02056,2026,IEEE Xplore,Inference Optimization of Small Language Models Using RAG for Standard Operating Procedure Retrieval,10.1109/isemantic71495.2026.11742792,https://doi.org/10.1109/isemantic71495.2026.11742792
+Q7-02154,2026,IEEE Xplore,Synergizing LLM-Driven Semantic Reasoning with Assertion-Guided Analysis for Enhanced Vulnerability Detection,10.1109/saner67736.2026.00075,https://doi.org/10.1109/saner67736.2026.00075
+Q7-02180,2026,IEEE Xplore,On the Reliability of Targeted Unlearning in 4-Bit Quantized LLMs,10.1109/dsn-w70714.2026.00034,https://doi.org/10.1109/dsn-w70714.2026.00034
+Q7-02187,2026,IEEE Xplore,A Method for Autogeneration of Formally Verified Flight Software Using Large Language Models,10.1109/space70111.2026.11742287,https://doi.org/10.1109/space70111.2026.11742287
+Q7-02189,2026,IEEE Xplore,A Neuro-Symbolic Middleware Architecture for Just-In-Time Formal Verification of Edge-Deployed Network Firewall Configurations,10.1109/icasc71360.2026.11815676,https://doi.org/10.1109/icasc71360.2026.11815676
+Q7-02211,2026,IEEE Xplore,Towards Verified Security: Formal Methods for LLM-Based Defenses,10.1109/icc59461.2026.11587351,https://doi.org/10.1109/icc59461.2026.11587351
+Q7-02378,2026,IEEE Xplore,Permission-Aware NL-to-SQL Compilation for Intent-Driven Enterprise Analytics,10.1109/ieeeiemcon202670252.2026.11794679,https://doi.org/10.1109/ieeeiemcon202670252.2026.11794679
+Q7-02428,2026,IEEE Xplore,Multimodal Vision-Language Models for High- Stakes Decision Making,10.1109/gseact68539.2026.11620182,https://doi.org/10.1109/gseact68539.2026.11620182
+Q7-02448,2026,IEEE Xplore,Semi-Automated Requirement Refactoring for INCOSE Guideline Compliance,10.1109/rew72749.2026.00018,https://doi.org/10.1109/rew72749.2026.00018
+Q7-02541,2026,IEEE Xplore,ORI : Ordinal-feedback for Refining and Instructing LLMs toward Alignment,10.1109/cscwd68734.2026.11582773,https://doi.org/10.1109/cscwd68734.2026.11582773
+Q7-02558,2026,IEEE Xplore,A Posture of Cybersecurity - Red Teaming AI Systems for Security Validation,10.1109/gaiss66401.2026.11779658,https://doi.org/10.1109/gaiss66401.2026.11779658
+Q7-02650,2026,IEEE Xplore,Domain-Adapted Retrieval for Evidence-Grounded Rare-Disease Question Answering,10.1109/icaita71179.2026.11737061,https://doi.org/10.1109/icaita71179.2026.11737061
+Q7-02834,2026,IEEE Xplore,RACER: Risk-Aware Conformal Expert Routing for Efficient and Trustworthy Mixture-of-Experts Language Models,10.1109/ijcnn69854.2026.11729084,https://doi.org/10.1109/ijcnn69854.2026.11729084
+Q8-00090,2026,IEEE Xplore,Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales,10.1109/asyu71790.2026.11772291,https://doi.org/10.1109/asyu71790.2026.11772291
+Q8-00107,2026,IEEE Xplore,Guardrailed Financial Decision Support with LLMs: A Practical Architecture and Pilot Evaluation on Public U.S. Regulatory Data,10.1109/amlds69611.2026.11723810,https://doi.org/10.1109/amlds69611.2026.11723810
+Q8-00166,2026,IEEE Xplore,A Handbook-Grounded Retrieval-Augmented Generation Chatbot for Family Planning: Comparative Evaluation of Qwen3-4B and Llama-3.1-8B,10.1109/iciice69672.2026.11565138,https://doi.org/10.1109/iciice69672.2026.11565138
+Q8-00296,2026,IEEE Xplore,PROTEUS: Privacy-Preserving On-Premise RAG for Biomedical Text Understanding,10.1109/ictiia70925.2026.11717316,https://doi.org/10.1109/ictiia70925.2026.11717316
+Q9-00065,2024,ACM Digital Library,The Factuality of Large Language Models in the Legal Domain,10.1145/3627673.3679961,https://doi.org/10.1145/3627673.3679961
+Q9-00093,2025,ACM Digital Library,Large Language Models for Safe Minimization,10.1109/icse55347.2025.00203,https://doi.org/10.1109/icse55347.2025.00203
+Q9-00343,2024,ACM Digital Library,Truth-O-Meter: Handling Multiple Inconsistent Sources Repairing LLM Hallucinations,10.1145/3626772.3657679,https://doi.org/10.1145/3626772.3657679
+Q9-00447,2025,ACM Digital Library,LLMs and Memorization: On Quality and Specificity of Copyright Compliance,,
+Q9-00517,2026,ACM Digital Library,ViSAGE: Constructing Self-Correcting Memories for Long-Form Video Understanding,10.1145/3767308.3835852,https://doi.org/10.1145/3767308.3835852
+Q9-00558,2026,ACM Digital Library,Beyond Semantic Relevance: Counterfactual Risk Minimization for Robust Retrieval-Augmented Generation,10.1145/3805712.3809631,https://doi.org/10.1145/3805712.3809631
+Q9-00595,2026,ACM Digital Library,Hallucination in Retrieval-Augmented Generation is a Context Construction Problem: A Constraint-Driven Cross-Modal Framework,10.1145/3816713.3819507,https://doi.org/10.1145/3816713.3819507
+Q9-00622,2026,ACM Digital Library,RoSafetyBench: A Culturally-Native Safety Benchmark for Romanian Language Models,10.1145/3799682.3840712,https://doi.org/10.1145/3799682.3840712
+Q9-00641,2026,ACM Digital Library,Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI,,
+Q9-00666,2026,ACM Digital Library,MARVEL: Multi-Agent RTL Vulnerability Extraction using Large Language Models,10.1145/3832325,https://doi.org/10.1145/3832325
+Q9-00672,2026,ACM Digital Library,LPO: Discovering Missed Peephole Optimizations with Large Language Models,10.1145/3779212.3790184,https://doi.org/10.1145/3779212.3790184
+Q9-00730,2026,ACM Digital Library,How Linguistic Variation Shapes Hallucination Risk in Large Language Models: A Psychometric Perspective,10.1145/3793638.3793643,https://doi.org/10.1145/3793638.3793643
+Q9-00773,2026,ACM Digital Library,Whose Name Comes Up? II: Benchmarking and Intervention-Based Auditing of LLM-Based Scholar Recommendation,10.1145/3770855.3817543,https://doi.org/10.1145/3770855.3817543
+Q9-00776,2026,ACM Digital Library,Faithful LLM-Assisted Question Answering for Technical and Academic Search,10.1145/3805712.3808357,https://doi.org/10.1145/3805712.3808357
+Q9-00784,2026,ACM Digital Library,ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support,10.1145/3774904.3792143,https://doi.org/10.1145/3774904.3792143
+Q9-00786,2026,ACM Digital Library,A Three-Stage LLM Evaluation Framework for RAG Systems in Power Marketing Scenarios,,
+Q9-00854,2026,ACM Digital Library,Risk-Aware Medical Question Answering as a Reliability-Critical Decision Process,,
+Q9-00866,2026,ACM Digital Library,PredicateFix: Repairing Static Analysis Alerts with Bridging Predicates,10.1145/3744916.3773159,https://doi.org/10.1145/3744916.3773159
+Q9-00928,2026,ACM Digital Library,Do LLM Recommenders Know When They're Hallucinating? Auditing Confidence Calibration in Catalog Faithfulness,10.1145/3799682.3839848,https://doi.org/10.1145/3799682.3839848
+Q9-01062,2026,ACM Digital Library,Teaching Small Models When Not to Call Functions: Structured Reasoning for Tool Refusal in Low-Resource Languages,10.1145/3805712.3809979,https://doi.org/10.1145/3805712.3809979
+Q9-01229,2026,ACM Digital Library,SCORE: Soccer Curriculum for Ordinal Affect Recognition with Evidence,,
+Q9-01265,2026,ACM Digital Library,How Faithfully Do LLMs Implement Mutated Specifications? An Empirical Study of Grammar-Guided Protocol Testing,10.1145/3842650.3843177,https://doi.org/10.1145/3842650.3843177

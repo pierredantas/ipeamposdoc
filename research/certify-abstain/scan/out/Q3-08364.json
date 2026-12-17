@@ -1,0 +1,142 @@
+{
+ "id": "Q3-08364",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 35412,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enables abstention, retrieval augmentation"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "risk estimate",
+     "quote": "predict the probability that the model hallucinates"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-cost",
+     "quote": "enabling early, low-cost intervention"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extract hallucination-relevant signal from hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "unbiased minimum-variance estimator"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "applying it to prompt-side hidden states instead"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "the error rate consistently performs best"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracting this risk signal from prompt-side hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "theoretical grounding as an UMVUE"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "empirical error rate",
+     "quote": "the empirical error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cheaper signal",
+     "quote": "provides an earlier and cheaper signal"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "access to intermediate layer activations"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "direct empirical evidence"
+    }
+   ]
+  }
+ ]
+}

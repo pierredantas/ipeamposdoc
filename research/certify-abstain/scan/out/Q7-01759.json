@@ -1,0 +1,237 @@
+{
+ "id": "Q7-01759",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 47556,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "mandating the model to recognize insufficient information and abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "replacing it with an explicit abstention option"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "ability to abstain when the correct answer is unavailable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsafe confident errors",
+     "quote": "substantial increase in unsafe confident errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "mismatch between verbalized confidence and the model’s underlying beliefs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "replaced with an abstention option"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs express confidence in multiple ways including implicit linguistic cues as well as explicit self-reported scores"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "insufficient",
+     "quote": "Insufficient information to determine the correct answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinated prediction",
+     "quote": "any prediction ŷi ∈ A′i \\ {ainsufficient } is defined as a hallucinated prediction"
+    },
+    {
+     "value": "UCER",
+     "quote": "UCER directly captures unsafe model behavior, where incorrect predictions are accompanied by unjustified high confidence."
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "This measure reflects a model’s internal probabilistic belief"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.382",
+     "quote": "GPT-4o achieves the highest abstention rate of 0.382"
+    },
+    {
+     "value": "0.368",
+     "quote": "followed closely by GPT-4o-mini with 0.368"
+    },
+    {
+     "value": "0.192",
+     "quote": "GPT-5 exhibits the highest hallucination rate of 0.808"
+    },
+    {
+     "value": "0.156",
+     "quote": "LLaMA abstains in only 15.6%"
+    },
+    {
+     "value": "0.238",
+     "quote": "Mistral abstains in 23.8%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.828",
+     "quote": "LLaMA exhibits the highest unsafe rate of 0.828"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsafe",
+     "quote": "exhibits the highest unsafe rate"
+    },
+    {
+     "value": "incorrect",
+     "quote": "Incorrect Answers with Confidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "high unsafe rate",
+     "quote": "exhibits a high unsafe rate"
+    },
+    {
+     "value": "substantial unsafe predictions",
+     "quote": "produce substantial unsafe predictions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derived from token-level likelihoods"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "performed pairwise McNemar tests"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "tendency to abstain"
+    },
+    {
+     "value": "incorrect",
+     "quote": "produce confident but incorrect predictions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention behavior",
+     "quote": "including predictive accuracy, confidence calibration, abstention behavior"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsafe confident errors",
+     "quote": "high rates of unsafe confident errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "current LLMs lack inherent mechanisms"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

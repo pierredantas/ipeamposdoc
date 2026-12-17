@@ -1,0 +1,233 @@
+{
+ "id": "Q2-00569",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37738,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "produces calibrated answer-or-abstain decisions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer-or-abstain",
+     "quote": "makes a selective decision: answer or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective decision",
+     "quote": "makes a selective decision: answer or abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "substantially reduce selective risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "estimates answer trustworthiness from testtime trace signals"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Extensive experiments show that"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ANSWER, ABSTAIN",
+     "quote": "selective answer-or-abstain decision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective answer-or-abstain decision",
+     "quote": "selective answer-or-abstain decision"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "A base table reasoner produces sampled or perturbed traces"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "calibration-set quantile over a learned structural reliability score"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted answer or an abstention",
+     "quote": "either an accepted answer ŷ or an abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "calibrated threshold for selective prediction",
+     "quote": "converts the reliability score into a calibrated threshold for selective prediction"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "bound the conditional error (selective risk)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Qwen3-8B is the default backbone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "49%",
+     "quote": "approximately 49% coverage"
+    },
+    {
+     "value": "0.16",
+     "quote": "Coverage (fraction answered) 0.16±0.02"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.16",
+     "quote": "Risk@50% 0.16 ± 0.02"
+    },
+    {
+     "value": "0.08",
+     "quote": "ECE 0.08 ± 0.02"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on answer likelihood, answer agreement, semantic dispersion, or sample consistency"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Later transfer experiments show that the same signals do not fully generalize"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer-or-abstain",
+     "quote": "calibrated answer-or-abstain decisions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "49%",
+     "quote": "approximately 49% coverage reported for the diagnostic setting"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Risk@50%",
+     "quote": "Risk@50% is computed by ranking examples by reliability and answering the top 50%"
+    },
+    {
+     "value": "selective risk",
+     "quote": "substantially reduce selective risk under the controlled structural failure families"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "MIRAGE is applied without retraining or recalibration"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "does not guarantee semantic correctness or bound the conditional error rate"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "trade coverage against selective risk"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "trade coverage against selective risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "does not guarantee semantic correctness"
+    }
+   ]
+  }
+ ]
+}

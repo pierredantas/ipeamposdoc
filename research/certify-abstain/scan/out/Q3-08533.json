@@ -1,0 +1,267 @@
+{
+ "id": "Q3-08533",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40595,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "converts arbitrary uncertainty scores"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "responds only when its prediction appears reliable and abstains otherwise"
+    },
+    {
+     "value": "accept",
+     "quote": "the system accepts a response when its uncertainty is sufficiently low"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answering rate",
+     "quote": "maximizes the answering rate among certified thresholds"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We consider a frozen LLM equipped with any user-chosen uncertainty estimator"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "CIC guarantees with probability at least 1 − δ"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the system either returns a single LLM response or abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "acceptance probability",
+     "quote": "denote the acceptance probability"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate among accepted answers",
+     "quote": "controls the error rate among accepted answers"
+    },
+    {
+     "value": "selection-conditioned error rate",
+     "quote": "our target is to control the acceptance-conditioned error rate among retained outputs"
+    },
+    {
+     "value": "error proportion among accepted predictions",
+     "quote": "This quantity measures the error proportion among accepted predictions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We consider a frozen deployed LLM L"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "can serve as a practical statistical layer"
+    },
+    {
+     "value": "formal",
+     "quote": "finite-sample, high-probability guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "NULL",
+     "quote": "If the feasible set is empty, we return NULL"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstains",
+     "quote": "otherwise, it abstains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selection-conditioned error rate",
+     "quote": "upper confidence bound on the corresponding selection-conditioned error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying model quality and uncertainty discriminability"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically certified decision rule"
+    },
+    {
+     "value": "formal",
+     "quote": "formalize the validity of the proposed calibration rule"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "power",
+     "quote": "proportion of test samples accepted by the calibrated threshold"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "FDR",
+     "quote": "proportion of incorrect responses among accepted outputs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "finite-sample reliability guarantees",
+     "quote": "finite-sample reliability guarantees"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "successfully keep the empirical FDR below the user-specified target α"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high answering coverage",
+     "quote": "achieving high power"
+    },
+    {
+     "value": "higher answering coverage",
+     "quote": "leading to higher answering coverage"
+    },
+    {
+     "value": "full or near-full power",
+     "quote": "often reaches full or near-full power"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "higher error rate among accepted outputs",
+     "quote": "a higher error rate among accepted outputs"
+    },
+    {
+     "value": "empirical FDR",
+     "quote": "reports the test-time FDR"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the underlying model and uncertainty estimator"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically reliable selective answering rules"
+    },
+    {
+     "value": "empirical",
+     "quote": "the observed performance does not degrade substantially"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "statistically certified abstention threshold"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answering efficiency",
+     "quote": "balancing answering efficiency"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate among accepted answers",
+     "quote": "control of the error rate among accepted answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "heuristic LLM uncertainty estimates"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "high-probability guarantees under exchangeability"
+    }
+   ]
+  }
+ ]
+}

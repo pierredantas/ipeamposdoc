@@ -1,0 +1,340 @@
+{
+ "id": "Q3-05409",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 80738,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "learns calibrated abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary reward of one only when the model’s output is entirely factually correct, and zero otherwise",
+     "quote": "assigns a reward of one only when the model’s output is entirely factually correct, and zero otherwise"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "calibrated abstention",
+     "quote": "the model learns calibrated abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduction in hallucination rates",
+     "quote": "achieves a 39.3% reduction in hallucination rates"
+    },
+    {
+     "value": "fewer incorrect answers",
+     "quote": "yields 44.4% and 21.7% fewer incorrect answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "without performance degradation on instruction following, math, or code",
+     "quote": "without performance degradation on instruction following, math, or code"
+    },
+    {
+     "value": "retain informativeness while eliminating incorrect content selectively",
+     "quote": "retain informativeness while eliminating incorrect content selectively"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "A pair is considered correct if all information in y is supported by evidence"
+    },
+    {
+     "value": "incorrect",
+     "quote": "We assign low scores to incorrect outputs"
+    },
+    {
+     "value": "abstaining",
+     "quote": "preserving correct or abstaining responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "increasing abstention",
+     "quote": "increasing abstention, showing more controlled"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect answers",
+     "quote": "reducing incorrect answers and increasing"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "without compromising general capability",
+     "quote": "without compromising general capability"
+    },
+    {
+     "value": "without degrading general capabilities",
+     "quote": "without degrading general capabilities"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "1",
+     "quote": "1 if no contradictions are found"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "instances with fewer than three retrieved documents are discarded",
+     "quote": "Instances with fewer than three retrieved documents are discarded"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2x–4x throughput improvement",
+     "quote": "achieves a 2×–4× throughput improvement"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "query the Google Search API"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect",
+     "quote": "producing 61.9% incorrect claims"
+    },
+    {
+     "value": "incorrect",
+     "quote": "60.6% incorrect answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%-50% of responses that were previously incorrect are replaced by “I do not know,”",
+     "quote": "20%-50% of responses that were previously incorrect are replaced by “I do not know,”"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "lowest hallucination rate in short-form question answering"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "cuts the total number of claims but keeps correct claims nearly the same",
+     "quote": "Binary RAR cuts the total number of claims but keeps correct claims nearly the same"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, incorrect, and abstaining",
+     "quote": "categorize the answers into three types: correct, incorrect, and abstaining"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "accuracy increases from 22.3% to 40.2% on PopQA and from 49.4% to 60.9% on GPQA",
+     "quote": "accuracy increases from 22.3% to 40.2% on P OP QA and from 49.4% to 60.9% on GPQA"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "informativeness of correct content remains largely unchanged",
+     "quote": "the informativeness of correct content remains largely unchanged"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the initial checkpoint already has the capacity to express uncertainty in its output space"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary correctness reward",
+     "quote": "using a binary correctness reward"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "low KL penalties enable reward hacking",
+     "quote": "low KL penalties enable reward hacking"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "preserving both factuality and general capability",
+     "quote": "preserving both factuality and general capability"
+    },
+    {
+     "value": "without sacrificing informative content",
+     "quote": "without sacrificing informative content"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval-augmented",
+     "quote": "binary retrieval-augmented reward"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when uncertain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "abstain when uncertain in short-form question answering"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reduced factual errors",
+     "quote": "effectively reduces factual errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "verifying outputs against retrieved evidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": false
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary",
+     "quote": "The reward is binary"
+    },
+    {
+     "value": "0 or 1",
+     "quote": "Your evaluation will result in a binary score: 0 or 1"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "instances with fewer than three reliable documents are discarded",
+     "quote": "Instances with fewer than three reliable documents are discarded"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2,000 steps",
+     "quote": "Training typically runs for 2,000 steps"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "pre-cache retrieved documents using the Google Search API"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  }
+ ]
+}

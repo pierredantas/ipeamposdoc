@@ -1,0 +1,368 @@
+{
+ "id": "Q3-09263",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67913,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "accept answers judged reliable"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "original score",
+     "quote": "the original score is retained"
+    },
+    {
+     "value": "learned reliability score",
+     "quote": "replace the original score with a learned reliability score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective VideoQA deployment",
+     "quote": "improve VLM answer ranking for selective VideoQA deployment"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate among the answers kept so far",
+     "quote": "at each coverage level, risk is the error rate among the answers kept so far"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "additional runs",
+     "quote": "It does require additional runs to collect the response set"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "This black-box design requires neither hidden model states nor further training of the answering model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "A learned score is enabled only when its conservative improvement estimate exceeds a threshold fixed during development"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "original score",
+     "quote": "the original score is retained"
+    },
+    {
+     "value": "learned score",
+     "quote": "a learned score is enabled"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of answers kept",
+     "quote": "Coverage is the fraction of answers kept"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate among those answers",
+     "quote": "risk is the error rate among those answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uses observable option probabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Bonferroni-adjusted video-bootstrap lower bound"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "the one with the larger lower bound",
+     "quote": "the method chooses the one with the larger lower bound"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "the method leaves this answer unchanged and modifies only the score used to rank or defer it",
+     "quote": "The method leaves this answer unchanged and modifies only the score used to rank or defer it"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original score, namely the probability assigned to the chosen answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "it does not provide a distribution-free guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "original score",
+     "quote": "the returned score equals the original score"
+    },
+    {
+     "value": "target-pilot logistic-regression score",
+     "quote": "Keep the target-pilot logistic-regression score"
+    },
+    {
+     "value": "development-trained HGB score",
+     "quote": "Keep the development HGB score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "original score for every question",
+     "quote": "the returned score equals the original score for every question"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O NK[M 2 + M(V − 1)]",
+     "quote": "constructing the feature vectors with each model evaluated in turn costs O NK[M 2 + M(V − 1)]"
+    },
+    {
+     "value": "twelve model calls per question",
+     "quote": "small compared with the twelve model calls per question"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base answer is fixed before pilot evaluation"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "the Bonferroni split keeps the chance that either candidate passes by sampling error alone near 5%"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "risk at 50% coverage",
+     "quote": "risk at 50% coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "twelve model calls per question",
+     "quote": "twelve model calls per question"
+    },
+    {
+     "value": "several model evaluations per question",
+     "quote": "several model evaluations per question"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base video-language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "95% lower video-level bootstrap bound"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "85.3%",
+     "quote": "the error rate is 85.3%"
+    },
+    {
+     "value": "16.5%",
+     "quote": "16.5% for questions with key visual evidence hidden"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "model-call and frame counts",
+     "quote": "both model-call and frame counts reported"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "original score",
+     "quote": "the original score"
+    },
+    {
+     "value": "learned score",
+     "quote": "a learned score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50% coverage",
+     "quote": "At 50% coverage"
+    },
+    {
+     "value": "full coverage",
+     "quote": "At full coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "the error rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "12 model calls per question",
+     "quote": "12 model calls per question"
+    },
+    {
+     "value": "41.6 GPU seconds per question",
+     "quote": "41.6 GPU seconds per question"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model being evaluated alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reliability score",
+     "quote": "measures the reliability score"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "50% coverage",
+     "quote": "error rate at 50% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "error rate",
+     "quote": "the error rate at"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "additional forward calls",
+     "quote": "requires labeled target videos and additional forward calls"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "uses option distributions from peer models"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The method ranks existing answers"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  }
+ ]
+}

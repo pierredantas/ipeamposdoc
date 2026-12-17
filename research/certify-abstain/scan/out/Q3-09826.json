@@ -1,0 +1,202 @@
+{
+ "id": "Q3-09826",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 46938,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "allow abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answers",
+     "quote": "reward correct answers"
+    },
+    {
+     "value": "incorrect answers",
+     "quote": "penalize incorrect answers"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "excessive abstention",
+     "quote": "excessive abstention withholds answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "reliability of retrieval-augmented generation (RAG) in web search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answers, incorrect answers, or abstentions",
+     "quote": "Responses are categorized as correct answers, incorrect answers, or abstentions."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "assigns +1 to correct answers"
+    },
+    {
+     "value": "incorrect",
+     "quote": "and -1 to incorrect answers"
+    },
+    {
+     "value": "abstain",
+     "quote": "IDK denotes “I don’t know”, indicating abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "non-abstaining responses",
+     "quote": "For a non-abstaining response"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "We use raw confidence scores without post-hoc calibration"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Top-5 Wikipedia passages retrieved by ContrieverMS MARCO"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answered",
+     "quote": "on answered questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "ER",
+     "quote": "improving the balance between correct and incorrect answers"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect outputs",
+     "quote": "lower proportion of incorrect outputs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "applying CalibraRL directly to the Instruct backbone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "precision and truthfulness",
+     "quote": "precision and truthfulness"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "ER of 14.40%",
+     "quote": "ER of 14.40%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "precision",
+     "quote": "precision of 68.65%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reusing training rollouts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

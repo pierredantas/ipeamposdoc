@@ -1,0 +1,151 @@
+{
+ "id": "Q4-06565",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34267,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Certainty Represented Knowledge Flow"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "refuse to answer unknown questions"
+    },
+    {
+     "value": "correct",
+     "quote": "questions they could have correctly answered"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "over-refusal",
+     "quote": "LLMs to excessively refuse answering questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "misclassify known questions as unknown"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-refusal",
+     "quote": "excessively refuse answering questions they could have correctly answered"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "questions beyond their internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "respond with “I don’t know”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "issue of over-refusal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the LLM’s natural knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "refusal rates (Pr)",
+     "quote": "accuracy (Pc ), error (Pw ), and refusal rates (Pr )"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "NVIDIA A100-80GB GPUs",
+     "quote": "All experiments were run on NVIDIA A100-80GB GPUs."
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rejection capability",
+     "quote": "improve the model’s rejection capability"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "mitigate the over-refusal of LLMs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "capture knowledge flow trends in LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

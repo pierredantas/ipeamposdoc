@@ -1,0 +1,344 @@
+{
+ "id": "Q3-08398",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 77373,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "predicting multiple dimensions of LLM reliability"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct, Incorrect, Did Not Answer",
+     "quote": "For each behavioral category (Correct, Incorrect, Did Not Answer)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single forward-backward pass",
+     "quote": "The entire pipeline requires only a single forward-backward pass"
+    },
+    {
+     "value": "less inference cost",
+     "quote": "adding significantly less inference cost than sampling-based alternatives"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "analyzing layer-wise gradient patterns"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct / Incorrect / Did Not Answer",
+     "quote": "Correct, Incorrect, or Did Not Answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "94–99% accuracy on abstention prediction",
+     "quote": "achieves 94–99% accuracy on abstention prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "examining the model’s internal signals"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct, Incorrect, Did Not Answer (DNA)",
+     "quote": "Correct, Incorrect, or Did Not Answer (DNA)"
+    },
+    {
+     "value": "Correct vs. Incorrect",
+     "quote": "Correct vs. Incorrect responses"
+    },
+    {
+     "value": "Answered vs. Did Not Answer",
+     "quote": "Answered vs. Did Not Answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "15 minutes on a single GPU",
+     "quote": "converging in approximately 15 minutes on a single GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s actual generation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct, Incorrect, and Did Not Answer",
+     "quote": "classifies Correct, Incorrect, and Did Not Answer simultaneously"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "94%+",
+     "quote": "All models exceed 94%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.5x inference cost",
+     "quote": "at approximately 1.5× inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "external analysis of internal computation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness and abstention",
+     "quote": "predict both correctness and abstention"
+    },
+    {
+     "value": "three-way classification",
+     "quote": "Three-way classification confirms that"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention prediction",
+     "quote": "94–99% accuracy on abstention prediction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.5× inference cost",
+     "quote": "deployment at 1.5× inference cost"
+    },
+    {
+     "value": "2.0× inference time",
+     "quote": "roughly doubling inference time to 2.0×"
+    },
+    {
+     "value": "50–100% inference time",
+     "quote": "the backward pass adds 50–100% inference time"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "requires white-box access to model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2–4 hours on a single NVIDIA A100 (40 GB)",
+     "quote": "Processing 1,000 samples on a 3B-parameter model takes 2–4 hours on a single NVIDIA A100 (40 GB)."
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct",
+     "quote": "The response is semantically equivalent to the ground truth."
+    },
+    {
+     "value": "Incorrect",
+     "quote": "The response is factually wrong, contradicts the ground truth, or contains hallucinated information."
+    },
+    {
+     "value": "Did Not Answer (DNA)",
+     "quote": "The model explicitly refuses to answer, expresses uncertainty without committing to a response, or provides no substantive content."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "near-perfect accuracy (94–99%)",
+     "quote": "The Response task achieves near-perfect accuracy (94–99%)"
+    },
+    {
+     "value": "73–78%",
+     "quote": "the Correctness task ranges from 73–78% across models"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "external analysis of internal computation is necessary"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct, Incorrect, or Did Not Answer",
+     "quote": "Correct, Incorrect, or Did Not Answer"
+    },
+    {
+     "value": "Correct vs. Incorrect",
+     "quote": "Correct vs. Incorrect"
+    },
+    {
+     "value": "Answered vs. Did Not Answer",
+     "quote": "Answered vs. Did Not Answer"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "92 ms",
+     "quote": "total of 92 ms"
+    },
+    {
+     "value": "68 ms",
+     "quote": "total time to 68 ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "standard forward pass"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "abstention is the most"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "gradient-based behavioral signatures"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

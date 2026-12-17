@@ -1,0 +1,216 @@
+{
+ "id": "Q3-04663",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 38379,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "advanced refusal training"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "output \"I don't know\""
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "image-indexed knowledge graphs",
+     "quote": "image-indexed knowledge graphs"
+    },
+    {
+     "value": "web_search",
+     "quote": "web search knowledge source"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "true or false",
+     "quote": "Output only 'true' or 'false'"
+    },
+    {
+     "value": "Yes or No",
+     "quote": "output Yes, otherwise, output No"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "LLM inference cost",
+     "quote": "minimize the LLM inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "image-indexed knowledge graph"
+    },
+    {
+     "value": "web_search",
+     "quote": "text-indexed web source"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes",
+     "quote": "output Yes, otherwise, output No"
+    },
+    {
+     "value": "No",
+     "quote": "otherwise, output No"
+    },
+    {
+     "value": "relevant",
+     "quote": "A candidate is labeled as relevant only if"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "from the image-indexed knowledge graph"
+    },
+    {
+     "value": "web_search",
+     "quote": "text-indexed web page source"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "retrieve the text chunks using the bge-large-en-v1.5 index"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "label → I don’t know"
+    },
+    {
+     "value": "correct answer",
+     "quote": "better = correct answer"
+    },
+    {
+     "value": "hallucinated answer",
+     "quote": "worse = hallucinated answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high missing rate (70%-90%)",
+     "quote": "exhibiting a high missing rate (70%-90%)"
+    },
+    {
+     "value": "lower missing rate (60%-80%)",
+     "quote": "demonstrating a lower missing rate (60%-80%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "multiple rounds of inference",
+     "quote": "requires multiple rounds of inference"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "create a search query"
+    },
+    {
+     "value": "model_internal",
+     "quote": "the base VLM normally"
+    }
+   ],
+   "solver": [
+    {
+     "value": "APIs",
+     "quote": "provide APIs for these tools"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "output \"I don’t know\""
+    }
+   ],
+   "coverage": [
+    {
+     "value": "maximizing correct responses",
+     "quote": "maximizing correct responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "refusal optimization",
+     "quote": "with refusal optimization"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

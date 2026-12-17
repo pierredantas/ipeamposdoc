@@ -1,0 +1,11 @@
+{
+ "id": "Q3-04304",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 69354,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "proposes a neurosymbolic approach"
+ },
+ "chunks": []
+}

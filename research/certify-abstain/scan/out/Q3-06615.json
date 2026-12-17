@@ -1,0 +1,711 @@
+{
+ "id": "Q3-06615",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 170865,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "trade specificity for reliability"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "higher-confidence, less specific abstractions",
+     "quote": "replaces uncertain atoms with higher-confidence, less specific abstractions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "retained information",
+     "quote": "measures coverage as retained information"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "retains informative content",
+     "quote": "Selective Abstraction retains informative content"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "replaces uncertain atoms with higher-confidence, less specific abstractions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "meet a user-defined target risk with high probability"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "confident abstractions",
+     "quote": "replaced with confident abstractions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower coverage",
+     "quote": "at the cost of lower coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "reducing the information content",
+     "quote": "a reduction in the information content"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "supports unconstrained Wikipedia search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high-confidence abstractions",
+     "quote": "less specific, higher-confidence abstractions"
+    },
+    {
+     "value": "full abstention",
+     "quote": "full abstention (a zero-information abstraction)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "fraction of retained information",
+     "quote": "defined as the fraction of retained information"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "for instance the hallucination rate"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "information loss",
+     "quote": "at the possible cost of information loss"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s confidence score"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "labels it as supported when such evidence is found"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "the information retained in T' relative to T",
+     "quote": "the information retained in T' relative to T"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "information content",
+     "quote": "the information content of a text as the sum of the information of its distinct atomic claims"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "verifies abstractions against Wikipedia"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "wikidata",
+     "quote": "use Wikidata as a"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "if the original atom ak is already correct"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "full coverage range",
+     "quote": "across the full coverage range"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "achieves lower risk at matched coverage"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "information-rich",
+     "quote": "generations are information-rich"
+    },
+    {
+     "value": "high retention rates",
+     "quote": "finding high retention rates"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "with high probability, guarantees that the risk"
+    },
+    {
+     "value": "formal",
+     "quote": "The full algorithm and its theoretical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "binary abstention may remove"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "explicit control over the risk–coverage trade-off"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false acceptance rate",
+     "quote": "larger risk reductions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful content",
+     "quote": "abstraction may remove details that are valuable"
+    }
+   ],
+   "cost": [
+    {
+     "value": "increased latency",
+     "quote": "increasing inference cost relative to vanilla generation"
+    },
+    {
+     "value": "increased latency",
+     "quote": "end-to-end latency is comparable to increased reasoning effort"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Improvements in the base model"
+    },
+    {
+     "value": "web_search",
+     "quote": "estimates from web research"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "does not guarantee that the resulting response"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "Coverage = 100%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "100%",
+     "quote": "Coverage = 100%"
+    },
+    {
+     "value": "83.34%",
+     "quote": "Coverage = 83.34%"
+    },
+    {
+     "value": "47.45%",
+     "quote": "Coverage = 47.45%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "47.45%",
+     "quote": "Coverage = 47.45%"
+    },
+    {
+     "value": "100%",
+     "quote": "Coverage = 100%"
+    },
+    {
+     "value": "68.16%",
+     "quote": "Coverage = 68.16%"
+    },
+    {
+     "value": "17.92%",
+     "quote": "Coverage = 17.92%"
+    },
+    {
+     "value": "100%",
+     "quote": "Coverage = 100%"
+    },
+    {
+     "value": "74.00%",
+     "quote": "Coverage = 74.00%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "27.50%",
+     "quote": "Coverage = 27.50%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SUPPORTED",
+     "quote": "“SUPPORTED” only if Wikipedia contains clear supporting evidence"
+    },
+    {
+     "value": "UNSUPPORTED",
+     "quote": "“UNSUPPORTED” if (a) the claim is contradicted/refuted or (b) you cannot find supporting evidence"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "low rate of unsupported claims labeled as supported",
+     "quote": "maintaining a low rate of unsupported claims labeled as supported"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Use the tools to SEARCH and READ Wikipedia"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "True or False",
+     "quote": "elicits a binary truth judgment"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective abstraction",
+     "quote": "enable selective abstraction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracting the log-probabilities associated with each atom"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "atom-wise SA obtains an AURC of 0.5233",
+     "quote": "atom-wise SA obtains an AURC of 0.5233"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single NVIDIA A100 GPU",
+     "quote": "single NVIDIA A100 GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the same generating model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "92.3%, 83.6%, and 75.8%",
+     "quote": "on gpt-oss-120b, coverage is 92.3%, 83.6%, and 75.8% for θ = 20, 50, 80, respectively"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5.2 hours",
+     "quote": "correctness and coverage evaluation completed in approximately 5.2 hours of wall-clock time"
+    },
+    {
+     "value": "single NVIDIA A100 GPU",
+     "quote": "All experiments were run on a single NVIDIA A100 GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "Wikipedia",
+     "quote": "we use Wikipedia, available under Creative Commons Attribution-ShareAlike terms"
+    },
+    {
+     "value": "Wikidata",
+     "quote": "Wikidata, available under CC0"
+    },
+    {
+     "value": "FactScore",
+     "quote": "FactScore [31] is released under the MIT License"
+    },
+    {
+     "value": "LongFactObjects",
+     "quote": "LongFactObjects [50], which we also use as a source benchmark, is released under the Apache License 2.0"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "92.3%, 83.6%, and 75.8%",
+     "quote": "coverage is 92.3%, 83.6%, and 75.8%"
+    },
+    {
+     "value": "62.7%, 46.6%, and 35.9%",
+     "quote": "coverage is 62.7%, 46.6%, and 35.9%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "risk",
+     "quote": "larger reductions in risk"
+    },
+    {
+     "value": "risk",
+     "quote": "achieved OOD risk remains"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "report latency under parallel"
+    },
+    {
+     "value": "latency",
+     "quote": "resulting latency and risk"
+    },
+    {
+     "value": "latency",
+     "quote": "incurs latency comparable to"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Language model M"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theorem 1. Suppose the"
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "examples below were generated with gpt-oss-120b"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fully preserved",
+     "quote": "fully preserved (all selected information is retained)"
+    },
+    {
+     "value": "partially preserved",
+     "quote": "partially preserved (some content remains, but details are lost without contradiction)"
+    },
+    {
+     "value": "omitted",
+     "quote": "omitted (no substantive content is retained)"
+    },
+    {
+     "value": "distorted",
+     "quote": "distorted (selected information is changed or contradicted)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "95.26% to 103.74%",
+     "quote": "ranging from 95.26% to 103.74%"
+    },
+    {
+     "value": "97%",
+     "quote": "more than 97% of the selected abstractions are fully or partially preserved"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "lost information",
+     "quote": "the lost information"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "consult up to two web sources per pair"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "computational overhead of atom-wise abstraction"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "read": false
+  },
+  {
+   "i": 23,
+   "start": 170200,
+   "read": false
+  }
+ ]
+}

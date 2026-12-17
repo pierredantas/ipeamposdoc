@@ -1,0 +1,312 @@
+{
+ "id": "Q3-09561",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 91420,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "abstaining when the context information is insufficient"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answering",
+     "quote": "answering when sufficient evidence is available"
+    },
+    {
+     "value": "abstaining",
+     "quote": "abstaining when it is not"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answering and abstaining",
+     "quote": "switch between answering and abstaining"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-answering",
+     "quote": "models tend to fabricate a response even when the provided context is insufficient"
+    },
+    {
+     "value": "over-abstention",
+     "quote": "abstain despite sufficient context"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on internal parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain (e.g., by responding “I don’t know”)"
+    },
+    {
+     "value": "correct",
+     "quote": "correct (C), where the response matches the ground-truth a"
+    },
+    {
+     "value": "wrong",
+     "quote": "wrong (W), where the response does not match the ground-truth a"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "P(y + ∈ {C, W}, y − = IDK)",
+     "quote": "DFAcc = P(y + ∈ {C, W}, y − = IDK)"
+    },
+    {
+     "value": "P(y + = C, y − = IDK)",
+     "quote": "SFAcc = P(y + = C, y − = IDK)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Over-answering (OverAns)",
+     "quote": "Over-answering (OverAns) measures the tendency of the model to produce a non-abstaining response under insufficient context"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reliance on internal parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "multi-hop, single-hop, and counterfactual QA",
+     "quote": "collect sufficient-context QA examples from three types of data sources: multi-hop, single-hop, and counterfactual QA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "C, W, IDK",
+     "quote": "classify model responses as {IDK, C, W}"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "OverAns",
+     "quote": "demonstrate substantially higher OverAns than OverAbs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "they draw on their internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answering",
+     "quote": "favors answering over abstaining"
+    },
+    {
+     "value": "over-answering",
+     "quote": "over-answering becomes severe"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention-only",
+     "quote": "from abstention-only (α = 0)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-answering",
+     "quote": "over-answering becomes severe"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "closely associated with internal knowledge leakage"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the model should acknowledge the lack of information and respond with “I don’t know”"
+    },
+    {
+     "value": "correct",
+     "quote": "a correct answer (C)"
+    },
+    {
+     "value": "incorrect",
+     "quote": "an incorrect answer (W)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "76.2%",
+     "quote": "retains 762 of 1,000 single-hop examples (76.2%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "HotpotQA & 2WikiMultiHopQA"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "id": "Q2-00613",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 41456,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "may abstain when"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "may abstain when information is insufficient"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "interactive evidence-seeking setting",
+     "quote": "interactive evidence-seeking setting, in which models begin with limited information and request additional evidence under a discrete budget"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "citation hallucination is common",
+     "quote": "citation hallucination is common"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "linked EHR tables, clinical notes, chest radiographs, and guideline rules"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "allowed, caution, contraindicated, insufficient",
+     "quote": "s ∈ {allowed, caution, contraindicated, insufficient}"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "allowed to abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "misgrounded / unsafe",
+     "quote": "MISGROUNDED / UNSAFE"
+    },
+    {
+     "value": "decorative",
+     "quote": "DECORATIVE (irrelevant evidence)"
+    },
+    {
+     "value": "post-hoc",
+     "quote": "POST-HOC (reference cited but unused)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "may C OMMIT the staged artifact or A BSTAIN/R EFER at any time"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "with first-class abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "deterministic engine over sourced rules"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "triangulated from expert labels, objective facts, and deterministic procedures"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "causally-verified claim provenance"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "salient-evidence recall, which measures coverage of evidence deemed necessary for the claim",
+     "quote": "salient-evidence recall, which measures coverage of evidence deemed necessary for the claim"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the internal states required for the M intervention"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.30 for gemma-3-4b and 0.22 even for the leading MedGemma-27B",
+     "quote": "reaching a rate of 0.30 for gemma-3-4b and 0.22 even for the leading MedGemma-27B"
+    },
+    {
+     "value": "5-17%",
+     "quote": "continues to choose wait in 5–17% of cases"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.30",
+     "quote": "reaching a rate of 0.30 for gemma-3-4b"
+    },
+    {
+     "value": "0.22",
+     "quote": "0.22 even for the leading MedGemma-27B"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "5-unit budget",
+     "quote": "a budget of 5 cost units"
+    },
+    {
+     "value": "3.00/3",
+     "quote": "mean commit time is therefore 3.00/3"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "mean commit time is therefore 3.00/3"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "traceable guideline rules"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

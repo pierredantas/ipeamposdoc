@@ -1,0 +1,306 @@
+{
+ "id": "Q3-07200",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 76438,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "appropriately abstain from answering"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "decide whether to generate an answer a or to abstain"
+    },
+    {
+     "value": "correct answers",
+     "quote": "dynamically rewarding correct answers"
+    },
+    {
+     "value": "incorrect answers",
+     "quote": "converts incorrect answers beyond the knowledge boundary into abstentions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention behavior",
+     "quote": "aligns an LLM’s abstention behavior with its evolving knowledge boundary"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "effectively suppressing hallucinations while maintaining high accuracy"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "agnostic to models’ knowledge boundaries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "if y is correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "if y is incorrect"
+    },
+    {
+     "value": "abstain",
+     "quote": "if y = ∅"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention",
+     "quote": "learning when to answer and when to abstain"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high hallucination rates",
+     "quote": "inducing high hallucination rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "directly leveraging the sampled responses"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answering",
+     "quote": "reinforce correct answering"
+    },
+    {
+     "value": "unknown",
+     "quote": "classified as unknown"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "rates of correct answers, abstentions, and hallucinations"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational overhead",
+     "quote": "reduces computational overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reinforcement of the model’s factual knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's core reasoning intelligence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct, incorrect, and abstention",
+     "quote": "distinguishes among three discrete states: correct, incorrect, and abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "significantly lower abstention rate"
+    },
+    {
+     "value": "zero abstention rate",
+     "quote": "resulting in a zero abstention rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rates",
+     "quote": "leading to higher hallucination rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "explores its knowledge boundary"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct, Incorrect, or Abstention",
+     "quote": "classified each response as Correct, Incorrect, or Abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 NVIDIA A800 GPUs",
+     "quote": "All models are trained on 8 NVIDIA A800 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s knowledge boundary"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "T (correct answers), F (incorrect answers), and U (abstentions)",
+     "quote": "T (Ò), F (Ó), and U (´) denote correct answers, incorrect answers, and abstentions, respectively"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention rate (U)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high hallucination rates (F = 51.0%)",
+     "quote": "suffers from high hallucination rates (F “ 51.0%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "substantially increases the computational overhead",
+     "quote": "substantially increases the computational overhead of the rollout process"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "eliciting the model’s internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": false
+  }
+ ]
+}

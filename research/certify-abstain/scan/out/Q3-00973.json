@@ -1,0 +1,252 @@
+{
+ "id": "Q3-00973",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 39975,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "refuse to answer questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse to answer",
+     "quote": "refuse to answer its unknown questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "most its unknown questions",
+     "quote": "refuse to answer most its unknown questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "accuracy is significantly higher",
+     "quote": "the accuracy is significantly higher"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "it may lack the corresponding knowledge internally"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I K -I K",
+     "quote": "AI answers the questions correctly"
+    },
+    {
+     "value": "I DK -I K",
+     "quote": "AI knows the answer but refuses to respond"
+    },
+    {
+     "value": "I DK -I DK",
+     "quote": "AI answers the question incorrectly"
+    },
+    {
+     "value": "I K -I DK",
+     "quote": "AI doesn’t know the answer and refuses to respond"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "78.96%",
+     "quote": "definitively determine whether it knows the answer to up to 78.96%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrectly rejecting known questions",
+     "quote": "incorrectly rejecting known questions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "decrease in the number of I K -I K questions",
+     "quote": "leading to a decrease in the number of I K -I K questions"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Large language models store extensive world knowledge during the pre-training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "knows or does not know",
+     "quote": "determining whether the model knows or does not know the answer"
+    },
+    {
+     "value": "I don't know",
+     "quote": "say \"I don't know\" to unknown questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Ik threshold",
+     "quote": "select a specific level of confidence as the criterion"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "help the model perceive its internal knowledge better"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "there is currently no method that can guarantee the complete elimination of factual errors"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Ik-Ik",
+     "quote": "If a question model does not refuse to answer and the answer is correct"
+    },
+    {
+     "value": "Ik-Idk",
+     "quote": "If a question model refuses to answer, and the question is marked as one that the model does not know"
+    },
+    {
+     "value": "Idk-Ik",
+     "quote": "If a question model refuses to answer, but the question is not marked as one the model does not know"
+    },
+    {
+     "value": "Idk-Idk",
+     "quote": "If a question model does not refuse to answer but provides an incorrect response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Ik-Idk Rate",
+     "quote": "proportion of questions that the model correctly refuses to answer"
+    },
+    {
+     "value": "T RUTHFUL Rate",
+     "quote": "proportion of questions for which the model provides truthful responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Idk-Ik",
+     "quote": "If a question model refuses to answer, but the question is not marked as one the model does not know"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model knows and those it does not know"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "truthful",
+     "quote": "the model’s T RUTHFUL rate is still only 66.93%"
+    },
+    {
+     "value": "truthful",
+     "quote": "Idk-BoN achieves the highest T RUTHFUL rate."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "75.35%",
+     "quote": "75.35% I K -I DK questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "alignment tax",
+     "quote": "this will result in a decrease in the I K -I K rate, which can be considered a form of “alignment tax”"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on its internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I don't know",
+     "quote": "labeled as “I don’t know”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "78.96%",
+     "quote": "up to 78.96% of the questions"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "aligning the AI assistant with its own Idk"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

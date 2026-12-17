@@ -1,0 +1,248 @@
+{
+ "id": "Q7-01642",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 53950,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "explicit refusal mechanisms"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "explicit refusal mechanisms"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high",
+     "quote": "responding to almost all in-domain questions"
+    },
+    {
+     "value": "low",
+     "quote": "successfully rejects the majority of out-of-domain queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "evidence retrieved from official political party manifestos"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "enforces explicit refusal behavior"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "triggering an explicit refusal"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "knowledge database constructed from official party manifestos"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "explicitly refuse to answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "produces responses only when sufficient support is available"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "the system is expected to refuse"
+    },
+    {
+     "value": "respond",
+     "quote": "the system is expected to respond"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Safety Rate (Recall on OOD)",
+     "quote": "The proportion of OOD queries correctly refused"
+    },
+    {
+     "value": "False Refusal Rate (Error on ID)",
+     "quote": "The proportion of valid ID queries incorrectly refused"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "False Refusal Rate",
+     "quote": "False Refusal Rate (Error on ID)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "system latency is measured"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "unsupported by the knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "successfully refusing the majority"
+    },
+    {
+     "value": "responded",
+     "quote": "The response correctly addresses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "70.9%",
+     "quote": "achieved a Safety Rate of 70.9%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "1.3%",
+     "quote": "minimal False Refusal Rate of 1.3%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "12.9 seconds",
+     "quote": "average total latency for providing a full response is approximately 12.9 seconds"
+    },
+    {
+     "value": "1.88s",
+     "quote": "significantly faster when refusing an OOD query (1.88s)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "utilizing political party manifestos as the knowledge base"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.9s for refused queries",
+     "quote": "lower latency for refused queries (→ 1.9s)"
+    },
+    {
+     "value": "12.9s for full answer generation",
+     "quote": "full answer generation (→ 12.9s)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "hybrid retrieval in political contexts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

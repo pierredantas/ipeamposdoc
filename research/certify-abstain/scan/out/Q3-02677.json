@@ -1,0 +1,180 @@
+{
+ "id": "Q3-02677",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 40061,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "By abstaining from high-uncertainty reports"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high-uncertainty",
+     "quote": "assigning high uncertainty to content with low factual precision"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%",
+     "quote": "rejecting 20% of reports"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "improves factuality scores by 10%",
+     "quote": "improves factuality scores by 10%"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "does not require modifications to the underlying model or access to its inner state"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the input is a medical image x ∈ RD"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high uncertainty",
+     "quote": "assigning them high uncertainty"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "top 20% most uncertain reports",
+     "quote": "excluding the top 20% most uncertain reports"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "confidently hallucinated sentences",
+     "quote": "presence of confidently hallucinated sentences"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "notable factuality improvements",
+     "quote": "achieves notable factuality improvements"
+    }
+   ],
+   "cost": [
+    {
+     "value": "sample 10 responses",
+     "quote": "sample 10 responses to calculate UQ"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Radialog Model and the CheXpertPlus_mimiccxr Model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We empirically investigate whether"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high-uncertainty",
+     "quote": "high-uncertainty (red) sentence"
+    },
+    {
+     "value": "moderate-uncertainty",
+     "quote": "moderate-uncertainty (orange) sentence"
+    },
+    {
+     "value": "low-uncertainty",
+     "quote": "low-uncertainty (green) sentence"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20%",
+     "quote": "rejecting 20% of high-uncertainty reports"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10% improvement in factuality",
+     "quote": "achieved a 10% improvement in factuality"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "enabling targeted intervention",
+     "quote": "enabling targeted intervention"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the Radialog model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

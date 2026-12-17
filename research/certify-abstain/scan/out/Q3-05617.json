@@ -1,0 +1,685 @@
+{
+ "id": "Q3-05617",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 145177,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "integrated SMT solving"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "52.2% fewer schematic errors",
+     "quote": "52.2% fewer schematic errors"
+    },
+    {
+     "value": "89% of type errors",
+     "quote": "eliminating 89% of type errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.4s average latency",
+     "quote": "2.4s average latency"
+    },
+    {
+     "value": "8.3% latency overhead",
+     "quote": "8.3% latency overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "construct comprehensive knowledge graphs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "integrates an SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal correctness guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "52.3% reduction in schematic hallucination",
+     "quote": "52.3% reduction in schematic hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.4s",
+     "quote": "2.4s vs. 5.7s for CodePlan"
+    },
+    {
+     "value": "47.1% overhead over base Code-Llama",
+     "quote": "47.1% overhead over base Code-Llama"
+    },
+    {
+     "value": "187J per task",
+     "quote": "187J per task"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge graphs",
+     "quote": "constructing comprehensive repository-scale knowledge graphs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "incremental SMT-based approach"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "deterministic performance for real-world deployment"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O(|∆R| · d · log n)",
+     "quote": "achieves O(|∆R| · d · log n) update complexity"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "SMT-guided beam search"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4.5s extraction overhead (55% increase)",
+     "quote": "The dual approach adds 4.5s extraction overhead (55% increase)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "we construct an explicit knowledge graph"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "coded as SMT formulas"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theoretical guarantee of consistency"
+    },
+    {
+     "value": "formal",
+     "quote": "provably converges to ground truth"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "2.3× better transitive dependency coverage",
+     "quote": "2.3× better transitive dependency coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reduces total training time by 52%",
+     "quote": "reduces total training time by 52%"
+    },
+    {
+     "value": "sub-second query execution",
+     "quote": "sub-second query execution"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "graph",
+     "quote": "structured graph queries"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "94%",
+     "quote": "Handles 94% of repository constraints"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "89% of type errors eliminated",
+     "quote": "eliminates 89% of type errors"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "6% latency overhead",
+     "quote": "6% latency overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "integrates Z3 SMT solver"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Z3",
+     "quote": "Z3 SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provable semantic equivalence"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "0.18-0.52 seconds",
+     "quote": "completing in 0.18-0.52 seconds"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "448%",
+     "quote": "increases latency by 448%"
+    },
+    {
+     "value": "4.1%",
+     "quote": "generation accuracy degrades by 4.1%"
+    },
+    {
+     "value": "12.7%",
+     "quote": "degrades by 4.1% after 30 days and 12.7% 174% performance improvement"
+    },
+    {
+     "value": "98%",
+     "quote": "defers 98% of updates until actually queried"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "generation latency",
+     "quote": "Generation Latency: End-to-end time from instruction to generated code"
+    },
+    {
+     "value": "context retrieval time",
+     "quote": "Context Retrieval Time: Time required for query planning and subgraph extraction."
+    },
+    {
+     "value": "constraint solving overhead",
+     "quote": "Constraint Solving Overhead: Additional time introduced by SMT-based constraint checking."
+    },
+    {
+     "value": "memory usage",
+     "quote": "Memory Usage: Peak memory consumption during generation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "pre-computed static and dynamic knowledge graphs for all 50 repositories"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "SMT-based constraint checking"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2.55s",
+     "quote": "Total average: 2.55s"
+    },
+    {
+     "value": "2.5s",
+     "quote": "ported as 2.5s"
+    },
+    {
+     "value": "1.4ms per token",
+     "quote": "reduce average checking time to 1.4ms per token"
+    },
+    {
+     "value": "100ms per beam step",
+     "quote": "Solver timeout is 100ms per beam step"
+    },
+    {
+     "value": "10ms",
+     "quote": "Query response times remain < 10ms"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "knowledge graph cache (1.8GB)"
+    },
+    {
+     "value": "model_internal",
+     "quote": "using only static analysis"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "SMT-based constraint checking"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "95% accuracy at 80% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "49.8% reduction in schematic hallucination rate",
+     "quote": "49.8% reduction in schematic hallucination rate"
+    },
+    {
+     "value": "34.7% reduction in logical hallucination rate",
+     "quote": "34.7% reduction in logical hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "knowledge graph-guided approach"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "validate the theoretical claims"
+    },
+    {
+     "value": "statistical",
+     "quote": "All performance improvements are statistically significant"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "0.2s average latency",
+     "quote": "adding only 0.2s average latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "runtime information captures semantic relationships invisible to static analysis alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "547 seconds",
+     "quote": "taking 547 seconds for"
+    },
+    {
+     "value": "sub-second",
+     "quote": "maintain sub-second response"
+    },
+    {
+     "value": "0.8s",
+     "quote": "+0.8s construction time"
+    },
+    {
+     "value": "0.2s",
+     "quote": "+0.2s generation time"
+    },
+    {
+     "value": "0.3s",
+     "quote": "+0.3s query time"
+    },
+    {
+     "value": "0.1s",
+     "quote": "+0.1s incremental updates"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "47.1%",
+     "quote": "Our 47.1% total overhead"
+    },
+    {
+     "value": "2.50 ± 0.18s",
+     "quote": "Total S EMANTIC F ORGE 2.50 ± 0.18"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "knowledge graph infrastructure"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "SMT Constraint Checking"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.70s",
+     "quote": "code generation (1.70s)"
+    },
+    {
+     "value": "0.31s",
+     "quote": "knowledge graph queries (CPU-bound, 0.31s)"
+    },
+    {
+     "value": "0.23s",
+     "quote": "constraint verification (mixed workload, 0.23s)"
+    },
+    {
+     "value": "0.47s",
+     "quote": "34% latency reduction (0.47s → 0.31s)"
+    },
+    {
+     "value": "0.69s",
+     "quote": "67% constraint verification speedup (0.69s → 0.23s)"
+    },
+    {
+     "value": "2.1s",
+     "quote": "up to 200K LOC with 2.1s frontends"
+    },
+    {
+     "value": "187J",
+     "quote": "consumes 187J per generation task"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "explicit repository knowledge graphs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "guarantees constraint satisfaction"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "14.7%",
+     "quote": "14.7% schematic hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "40GB GPU memory",
+     "quote": "40GB GPU memory for generation"
+    },
+    {
+     "value": "5-47 seconds",
+     "quote": "5-47 seconds depending on size"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "relies on SMT solver capabilities"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "dual static-dynamic knowledge graphs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "integration of SMT solving"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "guarantees semantic correctness"
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "explicit semantic representation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

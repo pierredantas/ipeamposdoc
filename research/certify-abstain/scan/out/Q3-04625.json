@@ -1,0 +1,144 @@
+{
+ "id": "Q3-04625",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 25128,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "ensure provable coverage guarantees"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "user-specified coverage probability",
+     "quote": "ensuring user-specified coverage probability"
+    },
+    {
+     "value": "user-specified risk levels",
+     "quote": "under various user-specified risk levels"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "miscoverage rate",
+     "quote": "effectively constrain the miscoverage rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "sampling frequency can serve as a viable substitute for logit-based probabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "classical frequentist statistical framework"
+    },
+    {
+     "value": "formal",
+     "quote": "ensure provable coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "no less than the pre-specified confidence level 1 − α",
+     "quote": "no less than the pre-specified confidence level 1 − α"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Given a pre-trained classification model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "providing finite-sample coverage guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "is a statistical prediction framework"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "relying on the conformal framework"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage",
+     "quote": "alpha coverage threshold"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "miscoverage rate",
+     "quote": "control of the conformal framework over the miscoverage rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "scenarios where internal logits are inaccessible"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "aiming to ensure that the prediction sets have provable coverage guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "control the empirical miscoverage rate"
+    }
+   ]
+  }
+ ]
+}

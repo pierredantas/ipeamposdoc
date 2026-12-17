@@ -1,0 +1,411 @@
+{
+ "id": "Q3-09652",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 87149,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "the on-device model handled and certified"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "the small model is accepted on 26.8%"
+    },
+    {
+     "value": "rejected",
+     "quote": "escalate what the verifier rejects"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "98.4%",
+     "quote": "98.4% over 250 encounters"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "1.6%",
+     "quote": "99.6% vs. 98.4% acceptance"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "on-device",
+     "quote": "generating entirely on-device"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "4B-parameter model with a QLoRA adapter"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "We test that claim empirically"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accepted",
+     "quote": "accepts, discards, or returns the note"
+    },
+    {
+     "value": "discard",
+     "quote": "failing any axis at round N is a hard discard"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "32.4%",
+     "quote": "the composite gate admits only 32.4%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero critical hallucinations",
+     "quote": "zero critical hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "third-party API",
+     "quote": "third-party API on-device"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "rejected",
+     "quote": "every rejected note is caught"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "98.4%",
+     "quote": "against 98.4% for the frontier generator"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero",
+     "quote": "zero of them is one of the four acceptance conditions"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "nothing",
+     "quote": "the routed system loses nothing"
+    }
+   ],
+   "cost": [
+    {
+     "value": "$0.73",
+     "quote": "$2.50 to $0.73"
+    },
+    {
+     "value": "3.4×",
+     "quote": "Frontier generation spend falls 3.4×"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verifier-accepted",
+     "quote": "yields verifier-accepted outputs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "99.6%",
+     "quote": "verifier-accepted outputs for 99.6% of encounters"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "6 critical hallucinations",
+     "quote": "all 13 critical hallucinations fall in the escalated set"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "dominant cost line",
+     "quote": "the dominant cost line at once"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "a 4B-parameter generator"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "is an empirical question"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "critical hallucinations",
+     "quote": "Critical hallucinations (total)"
+    },
+    {
+     "value": "unsupported critical claims",
+     "quote": "flags unsupported critical claims"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "98.5%",
+     "quote": "GPT-4.1’s completeness (98.5%)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "10",
+     "quote": "flags unsupported critical claims in 10 instances"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.9×",
+     "quote": "refinement prompt costs ≈ 1.9×"
+    },
+    {
+     "value": "171.6 s",
+     "quote": "SLM takes a median 171.6 s"
+    },
+    {
+     "value": "60.5 s",
+     "quote": "against 60.5 s"
+    },
+    {
+     "value": "9,779 tokens",
+     "quote": "median 9,779 tokens per round"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "short structured verdicts",
+     "quote": "short structured verdicts"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model was loaded"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "SLM (Gemma-3-4B + QLoRA)"
+    },
+    {
+     "value": "model_internal",
+     "quote": "Frontier model (GPT-4.1)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "SUPPORTED",
+     "quote": "A claim is SUPPORTED (1) ONLY if"
+    },
+    {
+     "value": "NOT SUPPORTED",
+     "quote": "A claim is NOT SUPPORTED (0) if"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "You are a clinical message analysis assistant"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "PRESENT",
+     "quote": "A fact is PRESENT if the SOAP note"
+    },
+    {
+     "value": "MISSING",
+     "quote": "A fact is MISSING if it is absent"
+    },
+    {
+     "value": "INACCURATE_DATA",
+     "quote": "The claim states something objectively wrong"
+    },
+    {
+     "value": "MISSING_FROM_TRANSCRIPT",
+     "quote": "The claim may reflect clinical reality but was not discussed"
+    },
+    {
+     "value": "CLINICAL_REASONING",
+     "quote": "A reasonable clinical conclusion from the dialogue"
+    },
+    {
+     "value": "NEEDS_REVIEW",
+     "quote": "Insufficient information to classify confidently"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "99.6% vs. 98.4% routed-system acceptance",
+     "quote": "99.6% vs. 98.4% routed-system acceptance over 250 encounters"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "26.8% → 83.2% ablation contrast",
+     "quote": "the 26.8% → 83.2% ablation contrast"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "synthetic corpus",
+     "quote": "a synthetic corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical results often depend on implicit assumptions"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "API-based verification cost",
+     "quote": "API-based verification cost is accounted for in full"
+    },
+    {
+     "value": "call counts, token volumes, and dollar cost",
+     "quote": "call counts, token volumes, and dollar cost"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": false
+  }
+ ]
+}

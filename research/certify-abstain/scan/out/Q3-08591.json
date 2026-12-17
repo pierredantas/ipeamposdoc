@@ -1,0 +1,313 @@
+{
+ "id": "Q3-08591",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42504,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "a split-conformal layer placing a distribution-free, finite-sample bound"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "agree on which citations are supported"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "unsupported citations that slip past a chosen flagging rule",
+     "quote": "unsupported citations that slip past a chosen flagging rule"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one 80GB GPU",
+     "quote": "one 80GB GPU"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal analysis (a distribution-free finite-sample guarantee with a proof)"
+    },
+    {
+     "value": "statistical",
+     "quote": "distribution-free, finite-sample bound"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supports",
+     "quote": "1 = supports"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "catch-rate",
+     "quote": "guarantee the catch-rate with conformal calibration"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported-citation slip-through rate",
+     "quote": "place a distribution-free bound on the passage-level unsupported-citation slip-through rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one 80GB GPU or on CPU",
+     "quote": "The protocol and guard run on one 80GB GPU or on CPU"
+    },
+    {
+     "value": "one GPU",
+     "quote": "The adopted guard (verify → re-attribute → flag) runs on one GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "BM25 (CPU) ⋅ Gemma (GPU)"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "distribution-free, finite-sample bound"
+    },
+    {
+     "value": "statistical",
+     "quote": "distribution-free, finite-sample guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "separating supported from unsupported"
+    },
+    {
+     "value": "unsupported",
+     "quote": "separating supported from unsupported"
+    },
+    {
+     "value": "flag",
+     "quote": "what cannot be repaired it flags"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1 - α",
+     "quote": "catches at least a 1 − α fraction"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported-citation rate",
+     "quote": "The unsupported-citation rate of a system"
+    },
+    {
+     "value": "false-flag",
+     "quote": "Review cost (false-flag on supported)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "locally",
+     "quote": "it runs locally"
+    },
+    {
+     "value": "single GPU",
+     "quote": "run locally on a single GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "adopt the attribution-tuned 3B model AttrScore"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "finite-sample, distribution-free guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "recall on the supported class"
+    },
+    {
+     "value": "unsupported",
+     "quote": "flag as unsupported"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "catch rate",
+     "quote": "the conformal flag rule’s achieved catch rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false rejection",
+     "quote": "the strict verifiers falsely rejecting genuinely supported citations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "comparable",
+     "quote": "at any common catch rate their review cost is comparable"
+    },
+    {
+     "value": "low",
+     "quote": "because it runs locally on one GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the verifier is a swappable instrument"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "the distribution-free bound is empirical"
+    },
+    {
+     "value": "statistical",
+     "quote": "the conformal rule holds"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unsupported",
+     "quote": "most genuinely flagged claims are unsupported"
+    },
+    {
+     "value": "N UNVERIFIED",
+     "quote": "the guard marks the citation [N UNVERIFIED]"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "3% random baseline",
+     "quote": "all crush the 3% random baseline"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single-digit",
+     "quote": "stays single-digit at the bare floor"
+    },
+    {
+     "value": "review budget",
+     "quote": "declaring a guaranteed catch rate fixes the review budget in advance"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the open generators run locally on GPU"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "The conformal guarantee, calibrated on QASA gold"
+    },
+    {
+     "value": "statistical",
+     "quote": "The guarantee holds"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unverified",
+     "quote": "marks the citation [N UNVERIFIED]"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "QASA coverage",
+     "quote": "The QASA coverage we report"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported-citation rate",
+     "quote": "The unsupported-citation rate is"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "single-GPU kit",
+     "quote": "released as an open single-GPU kit"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "verify each claim against the full cited passage"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "distribution-free conformal guarantee"
+    }
+   ]
+  }
+ ]
+}

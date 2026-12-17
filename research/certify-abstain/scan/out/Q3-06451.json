@@ -1,0 +1,264 @@
+{
+ "id": "Q3-06451",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 44406,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "decide whether to answer or abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "decide whether to answer or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer coverage",
+     "quote": "balance between hallucination reduction and answer coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rates",
+     "quote": "reduces factual hallucination rates"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "modest reduction on recall",
+     "quote": "only modest reduction on recall"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "decide if the model should abstain or not"
+    },
+    {
+     "value": "supportive or inconsistent",
+     "quote": "whether the two responses to the original query, a0 and a1 , are mutually supportive or inconsistent"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer coverage",
+     "quote": "explicit tradeoff between factual reliability and answer coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "risks reinforcing hallucinations"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "withholding correct answers",
+     "quote": "at the cost of withholding correct answers"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "ensuring alignment of verification behavior and the model’s intrinsic uncertainty signals"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "initial response is correct"
+    },
+    {
+     "value": "incorrect",
+     "quote": "initial response is incorrect"
+    },
+    {
+     "value": "abstain",
+     "quote": "the model's decision to answer or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "proportion of questions that were attempted",
+     "quote": "proportion of questions that were attempted"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "questions predicted known by the model but are truly unknown"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "at the cost of discarding additional supervision"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "whether the answer is known or unknown to a model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "incorrect answers",
+     "quote": "eliminating incorrect answers"
+    },
+    {
+     "value": "correct answers",
+     "quote": "preserving a substantially larger fraction of correct"
+    },
+    {
+     "value": "uncertain",
+     "quote": "reasoning about factual uncertainty"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high recall",
+     "quote": "maintaining higher recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "low",
+     "quote": "lowering hallucination rates"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "all answer stages produced by the model itself"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "uncertainty and abstention signals"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "recall",
+     "quote": "higher answer recall"
+    },
+    {
+     "value": "recall",
+     "quote": "lower recall and F1"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "increased false positives and reduced precision"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's internal dimensions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "validity",
+     "quote": "reason about factual validity"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "preserving answer coverage",
+     "quote": "largely preserving answer coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinated content",
+     "quote": "prevent hallucinated content from being reinforced"
+    },
+    {
+     "value": "incorrect generations",
+     "quote": "reduces incorrect generations without"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "refusal-centric hallucination mitigation",
+     "quote": "alternative to refusal-centric hallucination mitigation"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal reasoning or agreement"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": false
+  }
+ ]
+}

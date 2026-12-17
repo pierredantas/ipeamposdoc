@@ -1,0 +1,485 @@
+{
+ "id": "Q3-08811",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 116762,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstain only at deployment"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage collapses",
+     "quote": "the curve reads as improvement while coverage collapses"
+    },
+    {
+     "value": "drifts toward refusing everything",
+     "quote": "the model drifts toward refusing everything"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model drifts toward refusing everything"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the model answers every question",
+     "quote": "the model answers every question"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the action arm deploys nothing"
+    },
+    {
+     "value": "answer",
+     "quote": "answer every question"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.000",
+     "quote": "forfeits all of weak signal (0.000"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of utility",
+     "quote": "deployment pays at most (1+λ) Ep |c− q̄| in utility"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the full model trains under the composite score"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the propositions above certify jointly"
+    },
+    {
+     "value": "empirical",
+     "quote": "The experiments meet this"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "The abstain action is a binary first-token gate"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.78–0.81",
+     "quote": "coverage 0.47 → 0.78–0.81"
+    },
+    {
+     "value": "0.98",
+     "quote": "ends at coverage 0.98"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "trained on a frozen feature of the base model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the envelope of Theorem 1(i) is falsified in no seed"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.98",
+     "quote": "ends at coverage 0.98"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "one model family (Qwen2.5)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.259",
+     "quote": "attains coverage 0.259"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.259",
+     "quote": "attains coverage 0.259"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "greedy coverage recovers only when sups v(s) crosses zero",
+     "quote": "greedy coverage recovers only when sups v(s) crosses zero"
+    },
+    {
+     "value": "greedy abstains on everything",
+     "quote": "greedy abstains on everything"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "the abstention rate on the contested band is set by the group size"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the abstention rate on the contested band is set by the group size",
+     "quote": "the abstention rate on the contested band is set by the group size"
+    },
+    {
+     "value": "an observable answer filter rate",
+     "quote": "an observable answer filter rate"
+    },
+    {
+     "value": "the answer rate P(t)",
+     "quote": "answer rate P(t)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "GRPO spends G rollouts per step",
+     "quote": "GRPO spends G rollouts per step"
+    },
+    {
+     "value": "the resampling filter spends G/ Pr[Dc] rollouts per step",
+     "quote": "the resampling filter spends G/ Pr[Dc] rollouts per step"
+    },
+    {
+     "value": "the resampling budget is capped in practice",
+     "quote": "The resampling budget is capped in practice"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the reward-only (β = 0) mean-field expected trajectories coincide pointwise"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "answer rate P(t)",
+     "quote": "answer rate P(t)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "deployment loss",
+     "quote": "deployment loss under the same margin condition"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "collapse",
+     "quote": "the initial drift of penalty-rule training points toward collapse"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.000",
+     "quote": "the action-level arm deploys utility 0.000 and coverage 0.000"
+    },
+    {
+     "value": "0.194",
+     "quote": "the report-level arm attains 0.0045/0.074/0.194"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "forfeiting up to U * = 0.199 and 46.9% coverage",
+     "quote": "forfeiting up to U * = 0.199 and 46.9% coverage"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model’s self-knowledge quality"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The empirical anchoring across deployed models"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answer/abstain",
+     "quote": "the two single-token decision symbols under an answer/abstain instruction template"
+    },
+    {
+     "value": "refusal",
+     "quote": "refusal is a single discrete action"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "error",
+     "quote": "acc − λ err"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "637.5 GPU-hours",
+     "quote": "GPU jobs total 637.5 GPU-hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Backbones (Qwen2.5-1.5B/7B-Instruct) run in bfloat16"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correctness",
+     "quote": "cohort mean correctness 0.95–0.97"
+    },
+    {
+     "value": "correctness",
+     "quote": "accuracy 0.41 → 0.57"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.466 → 0.598/0.604/0.602",
+     "quote": "moves coverage 0.466 → 0.598/0.604/0.602"
+    },
+    {
+     "value": "0.778/0.810/0.794",
+     "quote": "reaches coverage 0.778/0.810/0.794"
+    },
+    {
+     "value": "0.976",
+     "quote": "ends at 0.976"
+    },
+    {
+     "value": "0.422",
+     "quote": "opens at coverage 0.422"
+    },
+    {
+     "value": "461/433/432 of the 500 prompts certified",
+     "quote": "461/433/432 of the 500 prompts certified"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "near-absent",
+     "quote": "false positives are near-absent"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "conservative",
+     "quote": "the capability certificates are conservative"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base answers 0.51 of its answerable questions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

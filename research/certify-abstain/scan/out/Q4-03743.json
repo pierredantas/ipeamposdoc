@@ -1,0 +1,196 @@
+{
+ "id": "Q4-03743",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 45787,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enable early abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucinate",
+     "quote": "estimate whether a model is likely to hallucinate"
+    },
+    {
+     "value": "truthful",
+     "quote": "low scores align with truthful responses"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-cost",
+     "quote": "offering a practical, low-cost solution"
+    },
+    {
+     "value": "efficient",
+     "quote": "enabling efficient, generation-free risk prediction"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "probing a model’s internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination risk",
+     "quote": "predict hallucination risk"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low-cost",
+     "quote": "offering a practical, low-cost solution"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracting internal representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "binary label indicating whether any hallucination occurred",
+     "quote": "binary label indicating whether any hallucination occurred"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10 GPU-hours",
+     "quote": "took approx. 10 GPU-hours"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "query token (QT) representations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination risk",
+     "quote": "pre-generative prediction of hallucinations"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal/deferral",
+     "quote": "decide when the system should respond versus when it should decline or defer"
+    },
+    {
+     "value": "selective routing",
+     "quote": "high-risk inputs are routed from a base VLM to a stronger VLM"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "minimize false positives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10-15ms",
+     "quote": "probe inference time for a 3-layer MLP was consistently between 10-15ms"
+    },
+    {
+     "value": "<1%",
+     "quote": "relative overhead is <1% when compared against full generation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "extracting hidden states from the decoder"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

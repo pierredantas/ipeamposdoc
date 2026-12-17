@@ -1,0 +1,140 @@
+{
+ "id": "Q4-10379",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 42624,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "proactively providing explanations to the unanswerability of unknown questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown question detection",
+     "quote": "unknown question detection"
+    },
+    {
+     "value": "unknown question classification",
+     "quote": "unknown question classification"
+    },
+    {
+     "value": "open-ended response generation",
+     "quote": "open-ended response generation"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "proactively providing explanations to the unanswerability of unknown questions",
+     "quote": "proactively providing explanations to the unanswerability of unknown questions"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "utilize the LLM itself"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown question detection",
+     "quote": "unknown question detection"
+    },
+    {
+     "value": "unknown question classification",
+     "quote": "unknown question classification"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "utilize LLMs to improve its own capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "categorize why a question is unknown"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "four A5000 GPUs",
+     "quote": "conducted experiments using four A5000 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "fine-tune the base model on this curated set"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "four A5000 GPUs with a VRAM size of 24GB each",
+     "quote": "four A5000 GPUs with a VRAM size of 24GB each"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "improving the base model’s capability of recognizing its own knowledge limitations"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

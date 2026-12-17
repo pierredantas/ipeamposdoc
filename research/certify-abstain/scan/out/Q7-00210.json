@@ -1,0 +1,11 @@
+{
+ "id": "Q7-00210",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 58172,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": false,
+  "quote": "effectiveness of utilizing different LLMs"
+ },
+ "chunks": []
+}

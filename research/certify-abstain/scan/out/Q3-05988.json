@@ -1,0 +1,260 @@
+{
+ "id": "Q3-05988",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 47504,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "incentivizes the model to stochastically admit uncertainty by abstaining"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining when it is not confident"
+    },
+    {
+     "value": "refusal",
+     "quote": "output a refusal token"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "adaptively refuses an entire response"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "ratio of accurate responses to hallucinated responses among instances in which the model provides an answer"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the PPO Critic’s value function as an implicit confidence estimator"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "predictable statistical consequence"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ANS, ABS",
+     "quote": "decides on an action a(t) ∈ {ANS, ABS} to ANSWER with response y or ABSTAIN"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "adaptive abstention policy",
+     "quote": "inherently leading to adaptive abstention policy"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "the hallucination rate should monotonically decrease"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "utilizes model-internal confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ANS",
+     "quote": "a = ANS"
+    },
+    {
+     "value": "ABS",
+     "quote": "a = ABS"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rates",
+     "quote": "accuracy and abstention rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "hallucination rate proved insensitive"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s capability to distinguish"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ANS",
+     "quote": "assert the claim (ANS)"
+    },
+    {
+     "value": "ABS",
+     "quote": "highlight it as uncertain (ABS)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention behavior",
+     "quote": "focus on the abstention behavior"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model generates a final response"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "1 for correct, 0 for incorrect"
+    },
+    {
+     "value": "incorrect",
+     "quote": "1 for correct, 0 for incorrect"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstain",
+     "quote": "abstention with confidence below 0.5"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "reduction in hallucination"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "post-trained on math data"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the TP curve lies above y = x"
+    },
+    {
+     "value": "refuted",
+     "quote": "the FN curve lies below it"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention rates obtained by thresholding confidence estimates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the accuracy of Verbalized Confidence and Critic Value is maintained"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model lacks foundational knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Our research empirically supports"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Our methods are based on Qwen3-4B-Instruct"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

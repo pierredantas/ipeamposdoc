@@ -1,0 +1,269 @@
+{
+ "id": "Q4-05412",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 70531,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "effectively boosts abstention performance"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "flagged to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "generate the reasoning trace of a model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "an LLM should abstain if the query answered by the LLM q ∗ is not equivalent to user q"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reconstructed query intent from reasoning traces"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model likely answered the question incorrectly and is flagged to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reconstruct the most likely query that the model q ∗ responded to"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "73.2%",
+     "quote": "outperforms individual modules overall at 73.2%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "3% to 6%",
+     "quote": "only shows a 3% to 6% drop in performance for unanswerable queries"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "higher inference costs",
+     "quote": "leading to higher inference costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reconstructs a query based on the model response"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "achieves state-of-theart performance in various abstention settings"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "higher inference costs",
+     "quote": "leading to higher inference costs"
+    },
+    {
+     "value": "higher inference costs",
+     "quote": "requires prompting LLMs three times"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leverages reasoning traces"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the model answers if pi ≥ p∗ and abstains otherwise"
+    },
+    {
+     "value": "true",
+     "quote": "The above answer is: A. True"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "less than 3%",
+     "quote": "Across all nine datasets, less than 3% of responses were not parsed"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "abstain error",
+     "quote": "penalizes failures to abstain on incorrect answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "based on their internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the correctness of answered questions"
+    },
+    {
+     "value": "refuted",
+     "quote": "abstain when it would produce an incorrect answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "answer rate",
+     "quote": "the correctness of answered questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "the correctness of answered questions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the correctness of answered questions"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

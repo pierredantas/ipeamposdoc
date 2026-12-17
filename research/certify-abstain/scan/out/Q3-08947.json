@@ -1,0 +1,473 @@
+{
+ "id": "Q3-08947",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 79369,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "requests the kernel cannot express are declined"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "declined",
+     "quote": "requests the kernel cannot express are declined"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "structural abstention",
+     "quote": "We call this structural abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "The cost is that questions the kernel cannot express are declined rather than approximated."
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "natural language interfaces to databases"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "resting on one invariant"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "makes unanswerable requests unrepresentable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "structural abstention",
+     "quote": "Structural abstention makes unanswerable requests unrepresentable"
+    },
+    {
+     "value": "constrained coverage",
+     "quote": "constraining coverage buys reliability"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "none",
+     "quote": "the pattern removes the possibility rather than managing the risk"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of coverage",
+     "quote": "What the pattern costs is coverage"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "nothing about SQL, and nothing about databases"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "a guarantee about semantics"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "failure",
+     "quote": "return a question or a failure"
+    },
+    {
+     "value": "answerable",
+     "quote": "decide whether the state denotes an answerable question"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "total",
+     "quote": "must be total and decidable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the last two discharge theirs without generative components"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "inconsistent",
+     "quote": "a state either grounds, or is incomplete, or is inconsistent"
+    },
+    {
+     "value": "grounded",
+     "quote": "a state either grounds, or is incomplete, or is inconsistent"
+    },
+    {
+     "value": "incomplete",
+     "quote": "a state either grounds, or is incomplete, or is inconsistent"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "error of coverage",
+     "quote": "That is an error of coverage, which the user sees"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "no fabricated values",
+     "quote": "No fabricated values. No returned figure was produced by a generative component."
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "refusal costs more than error",
+     "quote": "In brainstorming, exploration, and low-stakes summarization, refusal costs more than error"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "query engine",
+     "quote": "Computation is delegated to the query engine."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "modest",
+     "quote": "The guarantees are modest, and stating them precisely is the point."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "unsupported requests be refused"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "nearest answerable questions",
+     "quote": "Nearest answerable questions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false assurance",
+     "quote": "manufactures false assurance"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "delay",
+     "quote": "a refusal cost a delay"
+    }
+   ],
+   "cost": [
+    {
+     "value": "authoring cost",
+     "quote": "1 (authoring cost)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "compiled to SQL"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "the invariant does not vary at all"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusal",
+     "quote": "failure to match a template is a defined outcome"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "errors of coverage",
+     "quote": "the system’s errors are errors of coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "no fabricated entities or figures",
+     "quote": "No fabricated entities or figures"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "Each template is associated with the target table"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "The perimeter invariant of Section 1"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "it states what can be asked"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the system abandons the current path and proposes the nearest answerable questions instead"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "the user is confused for a turn"
+    }
+   ],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "it costs a turn"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "No single table serves the request"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "It does not claim to answer what was asked"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "answerable",
+     "quote": "a recommended question is by construction answerable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "little",
+     "quote": "they cost little once the entity representation existed"
+    },
+    {
+     "value": "cheapest",
+     "quote": "made them the cheapest surface to build"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "arithmetic is performed by the database engine"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refusals",
+     "quote": "converts the remainder into refusals"
+    },
+    {
+     "value": "wrong answer",
+     "quote": "fails by answering: fluently, and with no signal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "narrower",
+     "quote": "answers a narrower band of requests"
+    },
+    {
+     "value": "broader",
+     "quote": "had broader coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "wrong answer",
+     "quote": "fails by answering: fluently, and with no signal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "Its cost is latency and non-determinism"
+    },
+    {
+     "value": "latency per turn",
+     "quote": "Latency per turn"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "database_or_table",
+     "quote": "Arithmetic stayed delegated to the database"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "no signal that anything went wrong"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the share of turns resolved by direct answering, by elicitation, and by disclosure",
+     "quote": "the share of turns resolved by direct answering, by elicitation, and by disclosure"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the structural rather than the statistical answer"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "declined",
+     "quote": "requests the deterministic half cannot express are declined"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "bounded by construction",
+     "quote": "Coverage is bounded by construction"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "obstruction",
+     "quote": "is not a graceful refusal but an obstruction"
+    }
+   ],
+   "cost": [
+    {
+     "value": "overhead",
+     "quote": "the confirmation is overhead"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "the rule-grounded path handles groundable questions"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "the deterministic path is deterministic"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "Q3-00600",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 27331,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "produce provably correct solutions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "generate the correct response"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the lossy encoding of knowledge in LLMs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "satisfiability modulo theory (SMT) solvers"
+    },
+    {
+     "value": "Z3",
+     "quote": "Z3 as the SMT solver"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "produce provably correct solutions"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The learning oracle in our approach is the conversation large language model"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "we use SMT solvers"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "these approaches provide formal guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "the response of the LLM is verified to be correct"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "formal (first-order) constraints"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "use SMT solvers [DMB08] for verification"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formally verified to be consistent"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "verified to be correct"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "the verifier uses SMT solver"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "The SMT solver identifies"
+    }
+   ],
+   "guarantee": []
+  }
+ ]
+}

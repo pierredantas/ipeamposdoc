@@ -1,0 +1,189 @@
+{
+ "id": "Q3-09304",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34345,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "raises correct abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct edits",
+     "quote": "true outcomes of correct edits"
+    },
+    {
+     "value": "over-edits",
+     "quote": "distinguishing over-edits (hallucinated optimizations on already-optimal code)"
+    },
+    {
+     "value": "false abstentions",
+     "quote": "false abstentions (failure to improve genuinely improvable code)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "44.4%",
+     "quote": "raises correct abstention from 0% to to 44.4%"
+    },
+    {
+     "value": "100%",
+     "quote": "preserving a 100% edit rate on sub-optimal code"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "zero false abstentions",
+     "quote": "with zero false abstentions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging deep semantic understanding"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "validating these predictions empirically"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Edit",
+     "quote": "Edit (True Positive): Model modifies S. Correct outcome."
+    },
+    {
+     "value": "Abstention",
+     "quote": "Abstention (True Negative): Model signals C is already optimal"
+    },
+    {
+     "value": "Over-Edit",
+     "quote": "Over-Edit (False Positive): Model modifies C. This is an Efficiency Hallucination."
+    },
+    {
+     "value": "False Abstention",
+     "quote": "False Abstention (False Negative): Model declines to improve S. Pathological refusal."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "1.000",
+     "quote": "All values are proportions."
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "each model received 20 trials"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "44.4%",
+     "quote": "abstention rate rises from 0% to 44.4%"
+    },
+    {
+     "value": "100%",
+     "quote": "edit rate on sub-optimal code is also 100%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "55.6%",
+     "quote": "over-edit (Bluff) rate falls from 100% to 55.6%"
+    },
+    {
+     "value": "89%",
+     "quote": "highest Bluff Rate (89%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the wisdom to abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "44.4%",
+     "quote": "44.4% aggregate abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0%",
+     "quote": "zero false abstentions"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "current training frameworks"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This pilot establishes directional validity"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

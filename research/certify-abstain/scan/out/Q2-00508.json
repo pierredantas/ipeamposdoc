@@ -1,0 +1,293 @@
+{
+ "id": "Q2-00508",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 73967,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "guides LLMs to abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from answering"
+    },
+    {
+     "value": "answer",
+     "quote": "answer those within it"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "beyond their knowledge scope"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining from those outside it"
+    },
+    {
+     "value": "answer",
+     "quote": "correctly answering questions within its knowledge boundary"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "abstaining from those outside it"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "over-abstention (N3 )"
+    },
+    {
+     "value": "false positives",
+     "quote": "incorrect answer (N2 , N4 )"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of useful or informative content",
+     "quote": "preventing unnecessary abstention and forgetting"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "within its knowledge boundary"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "to answer when semantic confidence is high and to abstain otherwise"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "we treat a response as an abstention if the confidence part is unsure"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Nvidia L40-48GB GPUs",
+     "quote": "All experiments are implemented on Nvidia L40-48GB GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model’s expressed confidence, either “sure” or “unsure”"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "answering known questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high F1rel score",
+     "quote": "high F1rel score of 74.3"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lower deployment costs",
+     "quote": "resulting in lower deployment costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "model's extensive knowledge capacity"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "trains the model to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "7B/8B-scale models",
+     "quote": "limited to 7B/8B-scale models"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "derives fine-grained per-sample confidence from semantic clustering"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GRPO-SE is an RL-based baseline that employs the GRPO framework"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "F I SC O R E",
+     "quote": "F I SC O R E successfully retains all correct answers while discarding all incorrect ones"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Table 9 shows the abstention rate for each method on each dataset"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overaggressive behavior by retaining all incorrect answers",
+     "quote": "GRPO-SE demonstrates overaggressive behavior by retaining all incorrect answers"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "over-abstention",
+     "quote": "both ICL-IDK and GRPO-SE exhibit over-abstention"
+    }
+   ],
+   "cost": [
+    {
+     "value": "3-4x increase in generation time",
+     "quote": "F I SC O R E incurs a roughly 3-4x increase in generation time relative to ICL"
+    },
+    {
+     "value": "increased computation",
+     "quote": "at the cost of increased computation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model performs a single greedy decoding pass"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

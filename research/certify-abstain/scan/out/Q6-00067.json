@@ -1,0 +1,141 @@
+{
+ "id": "Q6-00067",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29222,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "integrated mitigation framework"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "achieving higher F1 and ROUGE-L scores, stronger evidence grounding, and lower abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "lower abstention",
+     "quote": "achieving higher F1 and ROUGE-L scores, stronger evidence grounding, and lower abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "specifically Retrieval Augmented Generation (RAG) and the Model Context Protocol (MCP)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain with the fixed string"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "introducing latency and dependency"
+    },
+    {
+     "value": "computationally intensive",
+     "quote": "is computationally intensive"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "answered directly from its internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstaining where necessary"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "Abstention rate – fraction of questions answered with the fixed abstention string"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported answer rate",
+     "quote": "Unsupported Answer Rate – complement of EBR within grounded runs"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "question, gold answer, model answer, citations, retrieved sources, number of context chunks, latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "The RAG pipeline grounded answers in authoritative NIH text"
+    },
+    {
+     "value": "model_internal",
+     "quote": "The LLM generated answers deterministically"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "lower abstention in grounded modes",
+     "quote": "lower abstention in grounded modes"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Retrieval-Augmented Generation (RAG)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

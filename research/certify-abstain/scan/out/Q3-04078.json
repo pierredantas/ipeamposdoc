@@ -1,0 +1,237 @@
+{
+ "id": "Q3-04078",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 50260,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "excels at successful abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain when arguments are untenable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "successful abstention",
+     "quote": "excels at successful abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the provided case facts"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "promoting appropriate abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "successful abstention ratio",
+     "quote": "successful abstention ratio"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "specialized LLM-based agents"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "TERMINATE",
+     "quote": "output “TERMINATE” if argument is untenable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "employing an external LLM for factor summarization and comparison"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "TERMINATE",
+     "quote": "a “TERMINATE” signal"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Successful Abstention Ratio",
+     "quote": "Successful Abstention Ratio (𝑅𝑎𝑡𝑖𝑜 𝐴𝑏𝑠𝑡𝑎𝑖𝑛 )"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1,000",
+     "quote": "a “max_tokens” limit of 1,000"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The factor extraction step, performed by the external evaluator LLM (GPT-4.1)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "achieved 94.63% accuracy"
+    },
+    {
+     "value": "refuted",
+     "quote": "prevent models from fabricating facts"
+    },
+    {
+     "value": "abstain",
+     "quote": "refrain from generating a response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "successful abstention rates",
+     "quote": "achieved higher successful abstention rates"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "hallucination is more prevalent"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the temptation for models to invent information"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "reliably abstain when arguments were untenable"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "achieving successful abstention when arguments were ungroundable"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination accuracy",
+     "quote": "maintained or enhanced hallucination accuracy"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational cost",
+     "quote": "increased computational cost"
+    },
+    {
+     "value": "processing times",
+     "quote": "excessive processing times"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "bounded by the capabilities of the underlying LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "successful abstention, crucial"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "capabilities of the underlying LLMs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

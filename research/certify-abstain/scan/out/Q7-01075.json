@@ -1,0 +1,175 @@
+{
+ "id": "Q7-01075",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 27270,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Right of Refusal"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "reducing token consumption by approximately 40% to 70%",
+     "quote": "reducing token consumption by approximately 40% to 70%"
+    },
+    {
+     "value": "reducing token consumption by 40%–70%",
+     "quote": "reducing token consumption by 40%–70%"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "incorporate Knowledge Graphs (KG)"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Prize-Collecting Steiner Tree (PCST)",
+     "quote": "models subgraph selection as a Prize-Collecting Steiner Tree (PCST) problem"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2,450 Tokens",
+     "quote": "consumed an average of only 2,450 Tokens"
+    },
+    {
+     "value": "3.9s",
+     "quote": "end-to-end latency (3.9s)"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "PCST",
+     "quote": "redefine subgraph selection as a Prize-Collecting Steiner Tree (PCST) optimization problem"
+    },
+    {
+     "value": "Goemans-Williamson (GW) primal-dual algorithm",
+     "quote": "utilize the Goemans-Williamson (GW) primal-dual algorithm"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Right of Refusal",
+     "quote": "This \"Right of Refusal\" ensures"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "over-retrieval",
+     "quote": "avoiding the over-retrieval typical"
+    }
+   ],
+   "cost": [
+    {
+     "value": "8,500 Tokens",
+     "quote": "compared to GraphRAG (8,500 Tokens)"
+    },
+    {
+     "value": "3.9s",
+     "quote": "end-to-end latency (3.9s)"
+    },
+    {
+     "value": "1.8s",
+     "quote": "simple Semantic RAG (1.8s)"
+    },
+    {
+     "value": "6.0s",
+     "quote": "faster than GraphRAG (6.0s)"
+    },
+    {
+     "value": "1,400",
+     "quote": "Token increase of 1,400"
+    },
+    {
+     "value": "6,100",
+     "quote": "consumption to surge to 6,100"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge graphs",
+     "quote": "structure of Knowledge Graphs"
+    }
+   ],
+   "solver": [
+    {
+     "value": "mathematical programming",
+     "quote": "via mathematical programming"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "mathematically guarantees that"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "No",
+     "quote": "StructReason\n\nNo (Correct)"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "minimal",
+     "quote": "Tverif y is minimal (≈ 500 tokens)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "verifies local anchor expansions"
+    }
+   ],
+   "solver": [
+    {
+     "value": "PCST",
+     "quote": "final PCST pruning"
+    }
+   ],
+   "guarantee": []
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": "Q4-04426",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 67006,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "abstaining on 71.8% of samples"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "abstaining on 71.8% of samples"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "retains PaddleOCR output above a confidence threshold and otherwise calls Qwen"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives among accepted outputs",
+     "quote": "highest operational flag rate (14.34%)"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "reducing estimated latency from 5.009 to 1.099 s/image"
+    },
+    {
+     "value": "latency",
+     "quote": "reduces mean latency by 32.3%"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "on a 116-document internal Test set"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "an empirical study on scene text"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "no-text case",
+     "quote": "marked as a no-text case"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "explicit abstention reporting"
+    },
+    {
+     "value": "operational flag rate",
+     "quote": "the operational flag rate is reported"
+    },
+    {
+     "value": "empty-output rate",
+     "quote": "reported jointly with empty-output rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the full intended text"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "flagged",
+     "quote": "operational criticalspan flag"
+    },
+    {
+     "value": "no-text",
+     "quote": "No-text labels are assigned"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "operational flag rate",
+     "quote": "the operational flag rate is its mean"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "flag precision",
+     "quote": "flag precision was 89.0%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "latency",
+     "quote": "clipped-CER and latency aggregation"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the two references before model outputs"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "none",
+     "quote": "does not claim strict source-disjoint validation"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "empty-output rates",
+     "quote": "empty-output rates on SHC Test"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model, confidence implementation, and historical threshold are frozen"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "fallback VLM output",
+     "quote": "returns the fallback VLM output"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "16.38% call rate",
+     "quote": "The 16.38% call rate in Table 10 is the observed Test result"
+    },
+    {
+     "value": "12.64% routes",
+     "quote": "routes 11/87 images (12.64%)"
+    },
+    {
+     "value": "9.20% routes",
+     "quote": "routes fewer images (8/87; 9.20%)"
+    },
+    {
+     "value": "16.43% call rate",
+     "quote": "its 16.43% call rate at τ = 0.90 is a Dev value"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "per-image latency",
+     "quote": "and per-image latency"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "PaddleOCR v3.4.0 [6] Traditional OCR Primary engine in ConfRoute"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "16.43%",
+     "quote": "routes 57/347 Dev documents (16.43%)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Qwen fallback",
+     "quote": "Replacing the Qwen fallback with InternVL"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "16.38%",
+     "quote": "routing 19/116 documents (16.38%; Table 10)"
+    },
+    {
+     "value": "54.02%",
+     "quote": "The box-minimum signal routes 54.02%"
+    },
+    {
+     "value": "65.71%",
+     "quote": "65.71%, and 62.93% on those same splits"
+    },
+    {
+     "value": "62.93%",
+     "quote": "65.71%, and 62.93% on those same splits"
+    },
+    {
+     "value": "68.33%",
+     "quote": "route 68.33% of CC-OCR images"
+    },
+    {
+     "value": "49.68%",
+     "quote": "calls Qwen on 49.68% of SHC Test samples"
+    },
+    {
+     "value": "97.0% recall",
+     "quote": "this covers 98 cases (97.0% recall)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "3 false negatives",
+     "quote": "leaving three false negatives"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "gives up some CERfull",
+     "quote": "but gives up some CERfull (34.18% vs. 33.69%)"
+    },
+    {
+     "value": "increasing empty output",
+     "quote": "while increasing empty output from 0.64% to 15.81%"
+    }
+   ],
+   "cost": [
+    {
+     "value": "1.099 s/image",
+     "quote": "reducing estimated latency from 5.009 to 1.099 s/image"
+    },
+    {
+     "value": "35.57%",
+     "quote": "reducing VLM calls from 51.37% to 35.57%"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the frozen external replay exhibits a statistically supported transcription gap"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "ConfRoute, τ = 0.90 (replace)",
+     "quote": "ConfRoute, τ = 0.90 (replace)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "68.33%",
+     "quote": "68.33% of images"
+    },
+    {
+     "value": "16.38%",
+     "quote": "16.38% of internal Test documents"
+    },
+    {
+     "value": "19/116 documents",
+     "quote": "routes 19/116 documents"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "not a hallucination-mitigation method",
+     "quote": "is not a hallucination-mitigation method"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "transcription loss",
+     "quote": "incur a statistically supported transcription loss"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "internal Test set"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "operationally flagged",
+     "quote": "most frequently operationally flagged"
+    },
+    {
+     "value": "abstains",
+     "quote": "appears safe largely because it abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "68.33%",
+     "quote": "route 68.33% of images"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "transcription loss",
+     "quote": "incur a statistically supported transcription loss"
+    }
+   ],
+   "cost": [
+    {
+     "value": "32.3% latency reduction",
+     "quote": "reduce mean latency by 32.3%"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "routes 16.38% internally"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  }
+ ]
+}

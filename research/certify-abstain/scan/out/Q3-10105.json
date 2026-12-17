@@ -1,0 +1,724 @@
+{
+ "id": "Q3-10105",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 159812,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "enforces this judgment during generation"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "decide once at each object mention"
+    },
+    {
+     "value": "refuse",
+     "quote": "Refused objects are rolled back"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20% and 40%",
+     "quote": "refusing 20% and 40% of object mentions"
+    },
+    {
+     "value": "20% and 35%",
+     "quote": "refusing 20% and 35%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "42% and 87%",
+     "quote": "reduces the CHAIRs of LLaVA-1.5-7B by 42% and 87%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one extra prefill",
+     "quote": "one extra prefill"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "35%",
+     "quote": "q = 50% / 35%"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "22 fewer hallucinations",
+     "quote": "admit a net 22 fewer hallucinations"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from hidden states"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "refuse m ⇐⇒ r(m) > τq"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "q=20, 30, 40, 50% and 20, 28, 35%, respectively",
+     "quote": "reported at q=20, 30, 40, 50% and 20, 28, 35%, respectively"
+    },
+    {
+     "value": "refusal rate remains within 3.3 points of the target q",
+     "quote": "the refusal rate remains within 3.3 points of the target q"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "22 fewer hallucinations on COCO",
+     "quote": "admit a net 22 fewer hallucinations on COCO"
+    },
+    {
+     "value": "8 fewer on AMBER",
+     "quote": "8 fewer on AMBER"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the scorer is re-trained every 100 images, always from earlier images only"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "hallucination",
+     "quote": "captions with a hallucination drop from 36.0% to 1.8%"
+    },
+    {
+     "value": "real objects",
+     "quote": "losing 26 and 11 fewer real objects"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "q=50% / 35%",
+     "quote": "At q=50% / 35% they fall from 422 to 13 and from 313 to 14"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "reduce reachable hallucinations to 17 and 21"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "losing real objects",
+     "quote": "losing 26 and 11 fewer real objects"
+    }
+   ],
+   "cost": [
+    {
+     "value": "1.07–1.20× the original",
+     "quote": "Wall-clock is 1.07–1.20× the original’s on COCO"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The self-ask rows involve no training"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refuse",
+     "quote": "mentions refused by the judge"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "red highlight: hallucinations under the official annotation"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of real objects",
+     "quote": "24% cost in real objects"
+    }
+   ],
+   "cost": [
+    {
+     "value": "24% cost in real objects",
+     "quote": "24% cost in real objects"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The model writes objects it denies when asked separately"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Quantile decisions control the refusal rate under exchangeability"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep / refuse",
+     "quote": "Decisions (keep / refuse;"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "7 decisions (keeps 4, refuses 3)",
+     "quote": "CLOSE makes 7 decisions (keeps 4, refuses 3)"
+    },
+    {
+     "value": "6 decisions (keeps 3, refuses 3)",
+     "quote": "CLOSE makes 6 decisions (keeps 3, refuses 3)"
+    },
+    {
+     "value": "8 decisions (keeps 6, refuses 2)",
+     "quote": "CLOSE makes 8 decisions (keeps 6, refuses 2)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "loses no real object",
+     "quote": "loses no real object"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Neither fitting the verifier nor online calibration reads ground truth"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "keep",
+     "quote": "cell phone keep"
+    },
+    {
+     "value": "keep",
+     "quote": "dining table keep"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate q",
+     "quote": "refusal rate q"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "handbag hallucination of the original"
+    },
+    {
+     "value": "hallucination",
+     "quote": "beer hallucination of the original"
+    },
+    {
+     "value": "hallucination",
+     "quote": "bamboo hallucination of the original"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loses no real object",
+     "quote": "loses no real object"
+    }
+   ],
+   "cost": [
+    {
+     "value": "forward passes on the GPU",
+     "quote": "forward passes on the GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The model weights are unchanged"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "empirical quantile among values"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "55%",
+     "quote": "55% of the AMBER mentions in memory tie at P (yes) = 1 and are refused in a batch once the threshold reaches this value"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "every refused mention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "35%",
+     "quote": "refuse the same 35% of mentions"
+    },
+    {
+     "value": "50%",
+     "quote": "at q = 50% (LLaVA-1.5-7B)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "17%–29%",
+     "quote": "only 17%–29% of the real objects"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "loss of visual information",
+     "quote": "the loss of visual information during generation"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the scorer layer follows where hallucinations are most linearly readable"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "the self-asking threshold that refuses 35% of all mentions"
+    },
+    {
+     "value": "yes",
+     "quote": "confident hallucinations (P (yes) ≥ 0.5)"
+    },
+    {
+     "value": "no",
+     "quote": "The model answers no to 1%–9% of the real objects"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "35%",
+     "quote": "the self-asking threshold that refuses 35% of all mentions"
+    },
+    {
+     "value": "1%–9%",
+     "quote": "The model answers no to 1%–9% of the real objects"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "324 real objects are rescued and 302 newly refused on COCO, against 134 and 126 on AMBER",
+     "quote": "324 real objects are rescued and 302 newly refused on COCO, against 134 and 126 on AMBER"
+    },
+    {
+     "value": "the share of real objects wrongly refused rises from 5%–18% in the first fifth to 30%–50% in the last",
+     "quote": "the share of real objects wrongly refused rises from 5%–18% in the first fifth to 30%–50% in the last"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the scorer is self-trained on the unlabeled cold-start memory and then frozen"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "22.7% - 54.7%",
+     "quote": "22.7% 33.3% 43.3% 51.3%"
+    },
+    {
+     "value": "18.6% - 39.0%",
+     "quote": "18.6% 23.2% 20.8% 23.9% 28.1% 28.5% 29.2% 28.5% 36.0% 36.0% 34.8% 34.2%"
+    },
+    {
+     "value": "18.8% - 39.0%",
+     "quote": "18.8% 22.0% 19.6% 20.9% 28.1% 29.0% 27.4% 27.8% 35.8% 36.6% 33.6% 31.7%"
+    },
+    {
+     "value": "36.1% - 38.3%",
+     "quote": "36.1% 33.2% 38.0% 38.3%"
+    },
+    {
+     "value": "38.3% - 35.0%",
+     "quote": "38.3% 37.0% 33.3% 35.0%"
+    },
+    {
+     "value": "39.1% - 32.6%",
+     "quote": "39.1% 33.9% 38.0% 32.6%"
+    },
+    {
+     "value": "39.0% - 37.6%",
+     "quote": "39.0% 35.3% 31.3% 37.6%"
+    },
+    {
+     "value": "32%–55%",
+     "quote": "32%–55% of the hallucinations answered yes"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "CHAIRs drops by 50% at q=30% and by 87% at q=50%",
+     "quote": "CHAIRs drops by 50% at q=30% and by 87% at q=50%"
+    },
+    {
+     "value": "CHAIRi by 54% and 88%",
+     "quote": "CHAIRi by 54% and 88%"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "lost real as a share of the original model’s real objects is 7.2% and 25.7% with beam search and 11.7% and 33.4% with greedy decoding",
+     "quote": "lost real as a share of the original model’s real objects is 7.2% and 25.7% with beam search and 11.7% and 33.4% with greedy decoding"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "at most 20 rollbacks per image",
+     "quote": "at most 20 rollbacks per image"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.07–1.20× on COCO and 1.14–1.50× on AMBER",
+     "quote": "1.07–1.20× on COCO and 1.14–1.50× on AMBER"
+    },
+    {
+     "value": "one RTX PRO 6000 Blackwell",
+     "quote": "one RTX PRO 6000 Blackwell"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original model, which never refuses"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "refused",
+     "quote": "a refusal by the judge"
+    },
+    {
+     "value": "blocked",
+     "quote": "the token just blocked"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20 rollbacks",
+     "quote": "the cap of 20 rollbacks"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false blocks",
+     "quote": "entries that cause false blocks"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "1.29× / 1.37×",
+     "quote": "the complete wall-clock in the runs of Tab. G2 is 1.29× / 1.37×"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "wordnet",
+     "quote": "The table derived from WordNet"
+    },
+    {
+     "value": "wordnet",
+     "quote": "The build uses only WordNet"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "present/absent verdict",
+     "quote": "both give a present/absent verdict"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rate q",
+     "quote": "The refusal rate q is computed over all checked mentions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "An item counts as a hallucination only if"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "wall-clock",
+     "quote": "Wall: complete wall-clock relative to the original model"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "wordnet",
+     "quote": "is derived from WordNet by fixed rules"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "50.2 / 13.9",
+     "quote": "CHAIRs 50.2 / CHAIRi 13.9"
+    },
+    {
+     "value": "50.0 / 15.4",
+     "quote": "50.0 / 15.4"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "read": false
+  }
+ ]
+}

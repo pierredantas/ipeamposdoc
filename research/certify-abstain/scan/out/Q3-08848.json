@@ -1,0 +1,491 @@
+{
+ "id": "Q3-08848",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 92702,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "accept or reject an already-produced"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept or reject",
+     "quote": "accept or reject an already-produced yes/no answer"
+    },
+    {
+     "value": "abstain",
+     "quote": "accept or abstain from an existing spatial judgment"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "H-FPR@80",
+     "quote": "RECAP lowers H-FPR@80 over confidence"
+    },
+    {
+     "value": "rejection risk",
+     "quote": "converts these witnesses into an answer-conditioned rejection risk"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost analysis",
+     "quote": "and cost analysis"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "probed through the same frozen MLLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "target coverage γ",
+     "quote": "targets C coverage γ"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "assigns risk R for selective acceptance"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "RECAP uses only output likelihoods"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "reported 80% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "H-FPR@80",
+     "quote": "H-FPR@80 by 2.0"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "RECAP fits no learned risk model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Bonferroni-adjusted one-sided bounds"
+    },
+    {
+     "value": "none",
+     "quote": "These interpretable boundaries are not a risk guarantee"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "RECAP-Img",
+     "quote": "RECAP-Img improves ErrAUC"
+    },
+    {
+     "value": "RECAP-Selector",
+     "quote": "selects RECAP-Selector for Qwen"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80% coverage",
+     "quote": "at common 80% coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4.8–5.0 calls",
+     "quote": "optimized RECAP-Img averages 4.8– 5.0"
+    },
+    {
+     "value": "3.2 calls",
+     "quote": "reduces this to about 3.2 calls"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "RECAP receives RGB and the query"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "support",
+     "quote": "support and text-reference channels"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "common 80% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination",
+     "quote": "improves hallucination ranking"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "harmed utility",
+     "quote": "harms fixed-coverage utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "4.8–5.0 calls",
+     "quote": "averages 4.8–5.0 calls"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "The graph serves as a conservative interface"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Statistical reliability and coverage robustness"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "one NVIDIA A800 80GB GPU",
+     "quote": "Inference uses one NVIDIA A800 80GB GPU"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "yes/no",
+     "quote": "each RECAP probe is a yes/no statement"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "At 80% coverage we report"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "H-FPR",
+     "quote": "H-FPR is predicted-yes frequency among accepted negatives"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Each checkpoint uses its released preprocessing and chat template"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "storing empirical calibration CDFs"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "yes/no",
+     "quote": "Build a yes/no relation probe"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80% coverage",
+     "quote": "at pooled 80% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "retained error rates of 2.1–17.7%",
+     "quote": "retained error rates of 2.1–17.7%"
+    },
+    {
+     "value": "H-FPR",
+     "quote": "worsens fixedcoverage accuracy and H-FPR"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "RECAP instead interprets the same graph evidence conditionally on the frozen answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "yes/no",
+     "quote": "return only a yes/no continuation"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "Calibration thresholds target 80% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Hall-AUC",
+     "quote": "its Err-AUC/Hall-AUC is 57.2/48.2"
+    },
+    {
+     "value": "H-FPR",
+     "quote": "Every HFPR and Hall-AUC gain is positive"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cheaper",
+     "quote": "Bidirectional measures the cheaper constraint"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "not a causal language-prior estimate"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "paired clustered bootstrap"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "direct-yes",
+     "quote": "within direct-yes answers"
+    },
+    {
+     "value": "direct-no",
+     "quote": "within direct-no answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80% coverage",
+     "quote": "targets 80% coverage"
+    },
+    {
+     "value": "84.3/75.3 to 80.5/79.6",
+     "quote": "yes/no coverage becomes more balanced (84.3/75.3 to 80.5/79.6)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false-positive",
+     "quote": "a false-positive relation assertion"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "74.6%",
+     "quote": "reaches 0.8% H-FPR at 74.6% coverage"
+    },
+    {
+     "value": "80%",
+     "quote": "reach 80% total coverage"
+    },
+    {
+     "value": "60%",
+     "quote": "lowest-risk 60% of samples"
+    },
+    {
+     "value": "80.2±1.9",
+     "quote": "held-out coverage/accuracy/H-FPR is 80.2±1.9"
+    },
+    {
+     "value": "79.7 ± 2.4",
+     "quote": "held-out coverage/accuracy/H-FPR are 79.7 ± 2.4"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.8%",
+     "quote": "reaches 0.8% H-FPR"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the default RECAP-Img ranking is at least as stable as confidence"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the same frozen model produces the direct answer and follow-up probes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "use 80% coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination false-positive rate",
+     "quote": "hallucination false-positive rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "unmodified candidate score"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "95% interval half-widths"
+    }
+   ]
+  }
+ ]
+}

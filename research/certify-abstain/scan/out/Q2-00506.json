@@ -1,0 +1,331 @@
+{
+ "id": "Q2-00506",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 101696,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Abstention-Aware Reinforcement Learning"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the abstention or refusal action"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "equipping Large Language Models (LLMs) with search tools"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "the empirical refusal rate",
+     "quote": "the empirical refusal rate"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "Wikipedia search environment",
+     "quote": "Wikipedia search environment"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "balance between answering confidently and abstaining safely"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "refusal rates",
+     "quote": "batch-level refusal rates smoothly converge"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfidence",
+     "quote": "stubborn overconfidence (ignoring unanswerable queries"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational cost",
+     "quote": "introduces an initial computational cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "agent’s search and reasoning capabilities"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "Our current empirical evaluations are"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "refusing unsupported answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "empirical refusal rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "sustained trends in overrefusal or under-refusal"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "iterative web search"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "correct or incorrect"
+    },
+    {
+     "value": "abstain",
+     "quote": "rref for abstention"
+    },
+    {
+     "value": "refusal",
+     "quote": "return a refusal (\"not enough information\")"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "citation coverage",
+     "quote": "Citation Coverage (Rcov )"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8×NVIDIA H100 GPUs",
+     "quote": "each equipped with 8×NVIDIA H100 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "the search environment"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "the 2018 Wikipedia dump"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "judgement result (i.e., correct or incorrect)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "How many GT Atomic Evidence items are covered by the citations?",
+     "quote": "How many GT Atomic Evidence items are covered by the citations?"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": false
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unanswerable",
+     "quote": "determines that a question is unanswerable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "provides a principled abstention, supported by a clear explanation and the necessary citations",
+     "quote": "provides a principled abstention, supported by a clear explanation and the necessary citations"
+    }
+   ],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "not enough information",
+     "quote": "not enough information"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "Refusal Rate (Refuse)",
+     "quote": "Refusal Rate (Refuse)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

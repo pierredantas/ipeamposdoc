@@ -1,0 +1,514 @@
+{
+ "id": "Q3-08674",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 96240,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "provides statistical guarantees"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "scientific validity",
+     "quote": "scientific validity with formal conformal coverage guarantees"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "91.7%",
+     "quote": "providing 91.7% scientific validity"
+    },
+    {
+     "value": "formal conformal coverage guarantees",
+     "quote": "formal conformal coverage guarantees"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "reducing scientific law violations by 73%",
+     "quote": "reducing scientific law violations by 73%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "rulebased verification of fundamental laws"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal conformal coverage guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "provides statistical guarantees for scientific reasoning"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accept",
+     "quote": "Accept if σ(f𝓲 )≤τ, else reject"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "90% coverage",
+     "quote": "α = 0.1 (90% coverage)"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "rules_or_logic",
+     "quote": "integrates rule-based verification of fundamental laws"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "provides probabilistic guarantees on scientific validity"
+    },
+    {
+     "value": "formal",
+     "quote": "enabling subgraph selection with formal conformal coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computational efficiency necessary for real-time applications",
+     "quote": "maintaining computational efficiency necessary for real-time applications"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "physics textbooks or peer-reviewed literature",
+     "quote": "we choose references like physics textbooks or peer-reviewed literature as our ground truth"
+    }
+   ],
+   "solver": [
+    {
+     "value": "symbolic logical deduction",
+     "quote": "combining symbolic logical deduction, neural semantic entailment assessment"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "conformal guarantees",
+     "quote": "providing conformal guarantees"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "maintaining the theoretical requirements for calibration bounds"
+    },
+    {
+     "value": "statistical",
+     "quote": "providing formal statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "absolutecoherent-factual",
+     "quote": "Selected subgraph is absolutecoherent-factual"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "conformal coverage guarantees",
+     "quote": "maintains conformal coverage guarantees"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The generator operates through fact-option-level struct."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Theoretical Guarantee for Dynamic Graphs"
+    },
+    {
+     "value": "statistical",
+     "quote": "Statistical significance at p < 0.01"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "valid",
+     "quote": "valid reasoning chains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "80%",
+     "quote": "SFC retains 80% of generated claims"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "73%",
+     "quote": "73% of invalid claims correctly isolated"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "53 seconds",
+     "quote": "Total processing time averages 53 seconds"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "transforms a less sophisticated base model"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal conformal coverage guarantees"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "coverage guarantees",
+     "quote": "maintaining coverage guarantees"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Formal Properties of Progressive Validation"
+    },
+    {
+     "value": "statistical",
+     "quote": "Standard conformal prediction assumes independence"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "is_valid",
+     "quote": "is_valid ← σ_composite ≤ threshold"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "the maximum of risks below 1 − q̂α"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "Validation result with risk score"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Semantic assessment via LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "standard split conformal result"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "2%",
+     "quote": "Error Rate 2%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "large language models"
+    },
+    {
+     "value": "rules_or_logic",
+     "quote": "formalized domain axioms"
+    }
+   ],
+   "solver": [
+    {
+     "value": "theorem prover",
+     "quote": "resolution-based theorem provers"
+    },
+    {
+     "value": "computer algebra systems",
+     "quote": "computer algebra systems"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "deducibility",
+     "quote": "strong support from any tier is sufficient for deducibility"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "2%",
+     "quote": "Error Rate 2%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "O(n)",
+     "quote": "achieves O(n) complexity per fact-option"
+    },
+    {
+     "value": "O(n log k + nT)",
+     "quote": "achieves time complexity O(n log k + nT)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Efficient neural inference using model distillation"
+    }
+   ],
+   "solver": [
+    {
+     "value": "symbolic reasoning",
+     "quote": "Incremental symbolic reasoning with cached derivations"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "We provide a rigorous proof"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "acceptance",
+     "quote": "require consensus for acceptance"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "near-optimal",
+     "quote": "achieves near-optimal accuracy"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "minimal performance loss",
+     "quote": "preserves theoretical properties with minimal performance loss"
+    }
+   ],
+   "cost": [
+    {
+     "value": "less than $0.10 for GPT and $0.01 for Llama",
+     "quote": "each test example cost less than $0.10 for GPT and $0.01 for Llama"
+    },
+    {
+     "value": "O(n log k)",
+     "quote": "Dynamic (Ours) High Strong O(n log k)"
+    },
+    {
+     "value": "O(|X| log |vocab| + |T |)",
+     "quote": "Total classification complexity: O(|X| log |vocab| + |T |)"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "operates exclusively on syntactic, lexical, and structural features"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SymPy",
+     "quote": "uses symbolic computation with SymPy"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "strong theoretical guarantees"
+    },
+    {
+     "value": "statistical",
+     "quote": "ensures coverage guarantee: P [Coverage] ≥ 1 − α"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supports, contradicts, or is unrelated",
+     "quote": "score whether the text supports, contradicts, or is unrelated"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "the vast majority",
+     "quote": "handles the vast majority of scientific queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "8 queries comprising at most 16k tokens",
+     "quote": "requires 8 queries comprising at most 16k tokens"
+    },
+    {
+     "value": "less than $5.00 using GPT and less than $0.70 using Llama",
+     "quote": "cost less than $5.00 using GPT and less than $0.70 using Llama"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "GPT-4 was used for the generation of outputs"
+    },
+    {
+     "value": "model_internal",
+     "quote": "GPT-4o was used for graph generation"
+    },
+    {
+     "value": "model_internal",
+     "quote": "Llama-3.1-70B-Instruct (for output and graph generation)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": false
+  }
+ ]
+}

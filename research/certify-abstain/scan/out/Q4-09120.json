@@ -1,0 +1,163 @@
+{
+ "id": "Q4-09120",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32807,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "conformal prediction which acts"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "Knowledge graph (KG) and Abstract Meaning Representation (AMR)-based knowledge graph construction"
+    },
+    {
+     "value": "model_internal",
+     "quote": "LLM self-reflection series of RAG architectures"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "Conformal prediction is a statistical technique"
+    },
+    {
+     "value": "statistical",
+     "quote": "guaranteed to contain the semantically correct response with high probability"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "relevant/irrelevant",
+     "quote": "The relevance tokens ([relevant/irrelevant]) indicate if"
+    },
+    {
+     "value": "fully supported/partially supported/no support",
+     "quote": "the grounding tokens ([fully supported/p𝑠𝑠𝑠𝑠𝑅𝑅𝑅𝑅 artially supported/no support]) indicate if"
+    },
+    {
+     "value": "U:1-U:5",
+     "quote": "the utility tokens ([U:1]-[U:5]) define how useful"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "no_retrieval mode",
+     "quote": "the model starts in a no_retrieval mode"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "obtain the top-m documents S = {𝑠𝑠𝑠𝑠𝑅𝑅𝑅𝑅 }𝑘𝑘𝑘𝑘𝑅𝑅𝑅𝑅=1"
+    },
+    {
+     "value": "model_internal",
+     "quote": "returns the answer based solely on parametric knowledge"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "RAG architectures are often enhanced with nonparametric sources such as textual passages and knowledge graphs (KGs)"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "stored in a vector database"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "this conformal framework provides statistical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "RAG + KG framework"
+    },
+    {
+     "value": "knowledge_graph",
+     "quote": "Enhancing RAG and Knowledge Graphs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "KG is employed"
+    },
+    {
+     "value": "model_internal",
+     "quote": "Stand-alone Large Language Model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "integration of knowledge graphs"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

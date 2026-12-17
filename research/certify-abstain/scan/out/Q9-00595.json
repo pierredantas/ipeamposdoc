@@ -1,0 +1,11 @@
+{
+ "id": "Q9-00595",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 41440,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "proposes L-DSRAG, a constraint-driven"
+ },
+ "chunks": []
+}

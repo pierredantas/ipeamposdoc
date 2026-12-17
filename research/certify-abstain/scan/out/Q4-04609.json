@@ -1,0 +1,185 @@
+{
+ "id": "Q4-04609",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 30612,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "neuro-symbolic demonstration system"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "proved",
+     "quote": "until the property is proved"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high success in termination synthesis",
+     "quote": "high success in termination synthesis"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "large language models generate candidate specifications"
+    }
+   ],
+   "solver": [
+    {
+     "value": "SMT",
+     "quote": "symbolic verifier acts as a deterministic critic"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "Formal verification can provide strong mathematical guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the implementation satisfies the contract"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formal verification can provide stronger guarantees"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified",
+     "quote": "only verifier-approved clauses are retained"
+    },
+    {
+     "value": "satisfiable",
+     "quote": "decides which candidates are satisfiable"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs propose ACSL candidates"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Frama-C/WP",
+     "quote": "Frama-C/WP serves as a deterministic critic"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "reusable formal model"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified",
+     "quote": "number of programs verified"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "0.2 to 3.6 cents",
+     "quote": "cost ranging from 0.2 to 3.6 cents"
+    },
+    {
+     "value": "2 k to 6 k tokens",
+     "quote": "token usage is typically from 2 k to 6 k"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "The LLM is a pluggable component"
+    }
+   ],
+   "solver": [
+    {
+     "value": "Frama-C/WP",
+     "quote": "bundles the static analyzer, LLM agent, Frama-C/WP"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "termination guarantees in addition to functional correctness"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLMs propose ACSL specifications"
+    }
+   ],
+   "solver": [
+    {
+     "value": "symbolic verifier",
+     "quote": "a symbolic verifier filters"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "formally specifying the intended"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "Q4-05354",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 34850,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "incorporating the semantic diversity of incorrect answers and the model’s abstention behaviors"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "abstention behaviors",
+     "quote": "the model’s abstention behaviors"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reflect the model’s internal cognition"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "Correct Answers (C): The set of samples that match the ground-truth reference answer."
+    },
+    {
+     "value": "incorrect",
+     "quote": "Incorrect Answers (I): The set of samples that are factually incorrect."
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "This finding provides a strong empirical motivation"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Correct Answers (C)",
+     "quote": "The set of samples that match the ground-truth reference answer"
+    },
+    {
+     "value": "Incorrect Answers (I)",
+     "quote": "The set of samples that are factually incorrect"
+    },
+    {
+     "value": "Abstention Answers (U)",
+     "quote": "The set of samples expressing epistemic uncertainty"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Abstention Rate (pabstain)",
+     "quote": "This metric quantifies the model’s explicit expression of uncertainty"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "from the language model M"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": false
+  }
+ ]
+}

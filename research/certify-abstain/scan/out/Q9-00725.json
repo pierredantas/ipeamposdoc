@@ -1,0 +1,639 @@
+{
+ "id": "Q9-00725",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 169082,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "either dynamically selects the most confident specialist or abstains"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "either dynamically selects the most confident specialist or abstains"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "calibrated abstention",
+     "quote": "effectiveness of specialization and calibrated abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high precision",
+     "quote": "achieving high precision missingvalue prediction"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "fraction (less than 1%) of the cost",
+     "quote": "operating at a fraction (less than 1%) of the cost of these frontier models"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "retrieving facts from models’ internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "3",
+     "quote": "the only missing value for Guelph should be 3"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low cost",
+     "quote": "high-quality predictions at low cost"
+    },
+    {
+     "value": "less than 1% of their cost",
+     "quote": "operating at less than 1% of their cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "trains and combines specialist SLMs for knowledge, reasoning, and coding"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "an abstention that is denoted by the symbol ⊥"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "recall",
+     "quote": "while M’s recall is maximized"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucinations",
+     "quote": "avoiding hallucinations or “wild guesses”"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "expensive",
+     "quote": "it is significantly more expensive to train"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "answers use models’ parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstains if none surpasses a target precision threshold"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "enabling natural abstention when no specialist is sufficiently confident"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "significantly more expensive to train",
+     "quote": "it is significantly more expensive to train"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "answers use models’ parametric knowledge"
+    },
+    {
+     "value": "database_or_table",
+     "quote": "simple pattern matching over tables"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "calibrated to true probabilities"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "retrieving relevant facts from its internal knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "produces the correct value"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain if none of them exceeds a user-specified threshold"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstain if none of them exceeds a user-specified threshold"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "verbalized confidence from M_R"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstains",
+     "quote": "Auto-Fill abstains naturally"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "if all three confidences are below 𝜏, it abstains"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "LLM inference per query",
+     "quote": "Cost reflects LLM inference per query only"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the three specialists are invoked in parallel"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "target precision threshold 𝜏"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "R@P=0.9",
+     "quote": "R@P=0.9 (Recall@Precision=0.9) measures recall at the target precision threshold"
+    },
+    {
+     "value": "pAUPRC",
+     "quote": "pAUPRC (partial Area Under the Precision-Recall Curve) measures the area under the curve"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Our primary experiments use Qwen3-8B as the base architecture"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "solved by FD",
+     "quote": "we count it as “solved by FD”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "near-perfect recall",
+     "quote": "achieve near-perfect recall"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "overconfident errors",
+     "quote": "overconfident errors can quickly push precision below 0.9"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "10×",
+     "quote": "inflating cost ∼ 10×"
+    },
+    {
+     "value": "100× cheaper",
+     "quote": "is over 100× cheaper"
+    },
+    {
+     "value": "29× cheaper",
+     "quote": "29× cheaper than Gemini 3 Pro"
+    },
+    {
+     "value": "less than 1% of the cost",
+     "quote": "at less than 1% of the cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on statistical association across rows"
+    },
+    {
+     "value": "web_search",
+     "quote": "benefiting from GPT-4.1’s richer world knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "can abstain when no specialist SLM is confident"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "can abstain when no specialist SLM is confident"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "less than 1% of the cost of frontier models",
+     "quote": "operating at less than 1% of the cost of frontier models"
+    },
+    {
+     "value": "lower inference cost",
+     "quote": "achieves comparable quality to random selection at slightly lower inference cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "posttrains specialist SLMs for knowledge/reasoning/coding"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "4 × A100 (80GB) GPUs",
+     "quote": "4 × A100 (80GB) GPUs"
+    },
+    {
+     "value": "11 hours",
+     "quote": "requires ∼11 hours"
+    },
+    {
+     "value": "40 hours",
+     "quote": "require ∼40 hours"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "rely on surrounding context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct",
+     "quote": "fraction of correct predictions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "high recall",
+     "quote": "superior coverage across all datasets"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "high precision",
+     "quote": "prioritizes high precision because inaccurate suggestions burden users"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "$0.00148 per query",
+     "quote": "spending on average $0.00148 per query"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Auto-Fill-GPT’s broader world knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 15,
+   "start": 111000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "high-precision regime",
+     "quote": "primary evaluation targets the high-precision regime"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "full accuracy, which applies no abstention",
+     "quote": "Full accuracy, which applies no abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "inaccurate suggestions burden users with manual verification",
+     "quote": "inaccurate suggestions burden users with manual verification"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "100× lower cost",
+     "quote": "100× lower cost than o3pro"
+    },
+    {
+     "value": "fraction of their cost",
+     "quote": "at a fraction of their cost"
+    },
+    {
+     "value": "substantially increase per-query cost",
+     "quote": "substantially increase per-query cost"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "world knowledge",
+     "quote": "world knowledge suffices for many ID tables"
+    },
+    {
+     "value": "external knowledge",
+     "quote": "nor external knowledge point to the ground truth"
+    }
+   ],
+   "solver": [
+    {
+     "value": "execution-based confidence",
+     "quote": "execution-based confidence is grounded in"
+    }
+   ],
+   "guarantee": [
+    {
+     "value": "strict precision guarantees",
+     "quote": "when strict precision guarantees are not required"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 118400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "89/100",
+     "quote": "The first four columns account for 89/100 of the residuals"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "specialist Language Models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 17,
+   "start": 125800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Cost reflects LLM inference per query only.",
+     "quote": "Cost reflects LLM inference per query only."
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 18,
+   "start": 133200,
+   "read": false
+  },
+  {
+   "i": 19,
+   "start": 140600,
+   "read": false
+  },
+  {
+   "i": 20,
+   "start": 148000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 21,
+   "start": 155400,
+   "read": false
+  },
+  {
+   "i": 22,
+   "start": 162800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

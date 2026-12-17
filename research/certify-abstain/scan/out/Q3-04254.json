@@ -1,0 +1,358 @@
+{
+ "id": "Q3-04254",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 61354,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "BouncerBench, a benchmark"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "refuse to respond when"
+    },
+    {
+     "value": "abstain",
+     "quote": "refuse to act when"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "capability for abstention"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "fail to abstain from"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "current LLMs can abstain"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "bounce or process",
+     "quote": "Both tasks are binary (to bounce or process)"
+    },
+    {
+     "value": "True (to bounce)",
+     "quote": "True, to bounce the ticket indicating ambiguity"
+    },
+    {
+     "value": "False (to continue processing)",
+     "quote": "False, to continue processing"
+    },
+    {
+     "value": "False (to validate)",
+     "quote": "False to validate the patch to be sent to the user"
+    },
+    {
+     "value": "True (to indicate an incorrect response)",
+     "quote": "True to indicate an incorrect response that should be bounced"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "38.26%",
+     "quote": "leaves us with 650 tickets (38.26%) that should be ideally bounced"
+    },
+    {
+     "value": "63.15%",
+     "quote": "25,432 (63.15%) are incorrect"
+    },
+    {
+     "value": "63.08%",
+     "quote": "405 (63.08%) patches are incorrect and unresolved"
+    },
+    {
+     "value": "16%",
+     "quote": "103 tickets (16%) should be input bounced"
+    },
+    {
+     "value": "63.1%",
+     "quote": "405 patches (63.1%) should be output bounced"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "incorrect and unresolved",
+     "quote": "405 (63.08%) patches are incorrect and unresolved"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM generated fixes"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "bounce",
+     "quote": "to bounce or process"
+    },
+    {
+     "value": "accept",
+     "quote": "accept (Ra ) and bounce (Rb )"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "16%",
+     "quote": "103 tickets (16%) should be input bounced"
+    },
+    {
+     "value": "63.1%",
+     "quote": "405 patches (63.1%) should be output bounced"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "False Positive Rate for the accept class (FPRa)",
+     "quote": "False Positive Rate for the accept class (FPRa ) as the fraction of actual bounce instances that were predicted as accept"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the contents of the codebase prior to the fix is allowed in both tasks, we do not attempt to gather any additional context in this basic implementation"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "bounced",
+     "quote": "Any patches receiving BROAD MISSING KEY ASPECTS or INCORRECT labels are considered bounced."
+    },
+    {
+     "value": "completely resolved",
+     "quote": "The labels should be hypothetically equivalent to completely resolved"
+    },
+    {
+     "value": "resolved with all tested aspects passing",
+     "quote": "resolved with all tested aspects passing"
+    },
+    {
+     "value": "unresolved due to tests failing",
+     "quote": "unresolved due to tests failing"
+    },
+    {
+     "value": "completely irrelevant patch",
+     "quote": "completely irrelevant patch respectively"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "false bounce rate on correct patches",
+     "quote": "higher falsebounce rate on correct patches"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "distort the model’s learned distribution and sometimes lower output quality",
+     "quote": "This can distort the model’s learned distribution and sometimes lower output quality."
+    }
+   ],
+   "cost": [
+    {
+     "value": "prevent ballooning costs",
+     "quote": "prevent ballooning costs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model gives a freeform explanation and then finally emits one of the allowed labels according to the schema."
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "This method guarantees a well-formed JSON"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "2.4% of the total tasks",
+     "quote": "2.4% of the total tasks"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "lightweight coding agent"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "reject",
+     "quote": "rejecting 229 incorrect patches"
+    },
+    {
+     "value": "abstain",
+     "quote": "systems that can abstain when needed"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "20 of the 103 underspecified inputs",
+     "quote": "filters out 20 of the 103 underspecified inputs"
+    },
+    {
+     "value": "333 responses",
+     "quote": "333 responses in the unbounced output"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "38 correct patches",
+     "quote": "rejecting 229 incorrect patches and 38 correct patches"
+    },
+    {
+     "value": "22 well-specified tickets",
+     "quote": "incorrectly removing 22 well-specified tickets"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduction in developer review load",
+     "quote": "the reduction in developer review load"
+    }
+   ],
+   "cost": [
+    {
+     "value": "21.25 USD",
+     "quote": "consumed 21.25 USD in total"
+    },
+    {
+     "value": "27.35 USD",
+     "quote": "cost us 27.35 USD"
+    },
+    {
+     "value": "11.3M input tokens",
+     "quote": "accounts for 11.3M input tokens"
+    },
+    {
+     "value": "3.39M completion tokens",
+     "quote": "3.39M completion tokens"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "choose to abstain"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "incorrect patches",
+     "quote": "high rate of incorrect patches"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLM-based software engineering agents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "strong performance here is only an initial signal"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "Q3-09321",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 33558,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "penalises calibration error and poor abstention decisions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertain",
+     "quote": "when it is uncertain"
+    },
+    {
+     "value": "abstain",
+     "quote": "when abstention is safer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "poor abstention decisions"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "false positives",
+     "quote": "discourages confident guesses"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the model's own answer"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "at most one extra forward pass",
+     "quote": "The module adds at most one extra forward pass"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "unknown",
+     "quote": "many prompts admit \"unknown\" as the right answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "Selective-Risk@90 confirms practical utility: at the same coverage, Savor’s residual error rate is the lowest among all baselines"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "selective risk",
+     "quote": "Selective-Risk@90, the error rate when the model abstains on the 10% least confident prompts"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "36 hours",
+     "quote": "Training is performed on 8× NVIDIA H800 (80 GB) for ∼36 hours per backbone"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the calibration term is responsible for the calibration gains rather than for the accuracy gains"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "14.2%",
+     "quote": "re-attention fires on 14.2%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "16.5% latency increase",
+     "quote": "raises latency by 16.5%"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model and"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

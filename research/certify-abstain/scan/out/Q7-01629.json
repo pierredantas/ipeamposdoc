@@ -1,0 +1,185 @@
+{
+ "id": "Q7-01629",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 32481,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "augmented with evidence consistency verification and conditional abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "tunable hallucination-coverage trade-off",
+     "quote": "tunable hallucination-coverage trade-off"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "CPU-only infrastructure",
+     "quote": "operating exclusively on CPU infrastructure"
+    },
+    {
+     "value": "CPU-only infrastructure",
+     "quote": "operating exclusively on CPU infrastructure"
+    },
+    {
+     "value": "90 minutes",
+     "quote": "executable within ∼90 minutes"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "conditioning generation on externally retrieved, query-relevant documents"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "statistically significant hallucination reduction"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "fraction of supported answers"
+    },
+    {
+     "value": "unsupported",
+     "quote": "unsupported answers below it"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "The system minimizes hallucination rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "2–3 seconds per query",
+     "quote": "averaging 2–3 seconds per query"
+    },
+    {
+     "value": "less than 5 seconds",
+     "quote": "end-to-end latency < 5 s"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "abstaining on 2.6% of queries"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "2.6%",
+     "quote": "abstaining on 2.6% of queries"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "Google Colab CPU",
+     "quote": "All experiments ran on Google Colab CPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "generating from parametric memory only"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "CPU-only",
+     "quote": "a training-free, CPU-only hybrid RAG framework"
+    },
+    {
+     "value": "without GPU",
+     "quote": "all without GPU, fine-tuning, or paid infrastructure"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "BM25-only retrieval alone"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "CPU-only",
+     "quote": "CPU-only hybrid RAG"
+    },
+    {
+     "value": "no GPU",
+     "quote": "all without GPU"
+    },
+    {
+     "value": "no paid infrastructure",
+     "quote": "without GPU, fine-tuning, or paid infrastructure"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "hybrid RAG framework combining BM25, all-MiniLM-L6-v2 dense embeddings, and RRF"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

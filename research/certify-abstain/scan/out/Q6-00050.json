@@ -1,0 +1,154 @@
+{
+ "id": "Q6-00050",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 29490,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "Lightweight Abstention-Aware Verification"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "whether models abstain on"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "low",
+     "quote": "efficient and practical solution"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "without requiring model retraining"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "explicitly labelled as either answerable (1) or unanswerable (0)"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "explicitly labelled as either answerable (1) or unanswerable (0)"
+    },
+    {
+     "value": "verified",
+     "quote": "thresholds used for claim classification are set as τv = 0.75 for verified claims"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "build a lightweight, model framework"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "submitted as a query to a lightweight web search interface"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, unsupported, contradicted",
+     "quote": "identifies unsupported or fabricated statements"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "detection coverage",
+     "quote": "enabling practical hallucination analysis"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Behavioural Hallucination Rate (BHR)",
+     "quote": "proportion of unanswerable problems for which the model still produces an answer"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computationally efficient",
+     "quote": "This verification stage is intentionally designed to be computationally efficient"
+    },
+    {
+     "value": "lightweight",
+     "quote": "the proposed lightweight abstention-aware verification framework"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "Through web-based support checking"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported, unsupported, and contradicted",
+     "quote": "supported, unsupported, and contradicted"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "cost-effective",
+     "quote": "cost-effective way to detect"
+    },
+    {
+     "value": "lightweight",
+     "quote": "using lightweight mechanism"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieve logical evidence from other sources"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

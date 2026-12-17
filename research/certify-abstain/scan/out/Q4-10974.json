@@ -1,0 +1,96 @@
+{
+ "id": "Q4-10974",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 20002,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "detecting unanswerable questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable/unanswerable",
+     "quote": "predict if the question can be answered"
+    },
+    {
+     "value": "answerability estimate",
+     "quote": "arrive at a final answerability estimate"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "labeled as 1 (answer in the sentence)"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "otherwise as 0 (no answer in the sentence)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "ranking-level answerability",
+     "quote": "the ultimate task we are addressing"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "built using a BERT transformer model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "a question is answerable if"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "unanswerable, partially answerable, fully"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using a large language model"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

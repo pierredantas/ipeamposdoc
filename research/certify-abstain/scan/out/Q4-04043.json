@@ -1,0 +1,324 @@
+{
+ "id": "Q4-04043",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 107463,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "ability to withhold answers"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "withhold answers",
+     "quote": "ability to withhold answers"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "a novel lightweight method"
+    },
+    {
+     "value": "efficient training",
+     "quote": "requiring efficient training of only a few additional layers"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "keeping the original VLM weights unchanged"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "withhold answers",
+     "quote": "withhold answers to unanswerable questions"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging CLIP to enhance VLMs’ ability"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "the embeddings of “answerable” and “unanswerable” vectors"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "the embeddings of “answerable” and “unanswerable” vectors"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original VLM weights are preserved"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": false
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original model may rely on answer elimination shortcut strategy"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "answerable",
+     "quote": "separate “answerable” and “unanswerable” projected embeddings"
+    },
+    {
+     "value": "unanswerable",
+     "quote": "separate “answerable” and “unanswerable” projected embeddings"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "two NVIDIA GeForce RTX 3090 GPUs",
+     "quote": "Training was done on two NVIDIA GeForce RTX 3090 GPUs"
+    },
+    {
+     "value": "single NVIDIA RTX A6000 GPU",
+     "quote": "on a single NVIDIA RTX A6000 GPU"
+    },
+    {
+     "value": "single NVIDIA A100 GPU",
+     "quote": "on a single NVIDIA A100 GPU"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "LLaVA models use float16 precision"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": false
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "46.27%",
+     "quote": "labels only 46.27% of circular standard questions as answerable"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "leveraging the LLM component of the VLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 11,
+   "start": 81400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "23.4 minutes",
+     "quote": "training takes 23.4 minutes"
+    },
+    {
+     "value": "27.2 minutes",
+     "quote": "training takes 27.2 minutes"
+    },
+    {
+     "value": "15.1 minutes",
+     "quote": "inference time (15.1 vs. 17.8 minutes)"
+    },
+    {
+     "value": "17.8 minutes",
+     "quote": "inference time (15.1 vs. 17.8 minutes)"
+    },
+    {
+     "value": "21.4 minutes",
+     "quote": "inference takes 21.4 minutes"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 12,
+   "start": 88800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "15.1 vs. 17.8 minutes",
+     "quote": "reduces total inference time (15.1 vs. 17.8 minutes)"
+    },
+    {
+     "value": "21.4 minutes",
+     "quote": "inference takes 21.4 minutes"
+    },
+    {
+     "value": "0.0519 seconds per token",
+     "quote": "0.0519 seconds per token"
+    },
+    {
+     "value": "0.0748 seconds per token",
+     "quote": "0.0748 seconds per token"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 13,
+   "start": 96200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "I cannot answer",
+     "quote": "I cannot answer."
+    }
+   ],
+   "coverage": [
+    {
+     "value": "low abstention rates",
+     "quote": "exhibit low abstention rates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reliance on image-text alignment"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 14,
+   "start": 103600,
+   "read": false
+  }
+ ]
+}

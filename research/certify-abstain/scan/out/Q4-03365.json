@@ -1,0 +1,241 @@
+{
+ "id": "Q4-03365",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 45664,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "promote responsible abstention"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "promote responsible abstention"
+    },
+    {
+     "value": "hallucination suppression",
+     "quote": "hallucination suppression and abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "computationally efficient",
+     "quote": "computationally efficient path toward"
+    },
+    {
+     "value": "lightweight",
+     "quote": "lightweight and controllable pathway"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "attaches learnable soft prompts to frozen backbone models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "degradation of factual recall and LLM utility",
+     "quote": "degradation of factual recall and LLM utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "computationally efficient",
+     "quote": "computationally efficient and modular"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "keeping the backbone model frozen"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "degrade its factual recall performance",
+     "quote": "prevent the soft prompt from making the model overly prone to abstaining, which would degrade its factual recall performance"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the base model’s output"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "FACT, HALL, ABS",
+     "quote": "The judge model assigns one of three labels to each generated response: – FACT: The response contains all required factual information and does not contradict the reference answer. – HALL: The response contradicts the reference answer or contains unsupported factual claims. – ABS: The response is an abstention"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "percentages of abstentions",
+     "quote": "the percentages of abstentions, hallucinations and factu"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "over-refusal",
+     "quote": "avoiding over-refusal, where a model becomes so cautious"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the original pretrained LLM available for use"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstentions",
+     "quote": "abstentions, and factual responses"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "percentages of abstentions",
+     "quote": "percentages of abstentions, hallucinations and factual responses"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "hallucination rate",
+     "quote": "reducing hallucination rates in most cases"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "reduced factual recall",
+     "quote": "at the cost of reduced factual recall"
+    }
+   ],
+   "cost": [
+    {
+     "value": "L4, A100 or H100 GPUs",
+     "quote": "run on L4, A100 or H100 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Gemma 3 (12B) [38] and the Llama 3.1 (8B) [12] backbones"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "encouraging responsible abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "factual utility",
+     "quote": "preservation of factual utility"
+    }
+   ],
+   "cost": [
+    {
+     "value": "lightweight",
+     "quote": "computationally efficient design"
+    },
+    {
+     "value": "small number of parameters",
+     "quote": "training only a small number of parameters"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "Rather than modifying backbone model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "NOT_ATTEMPTED",
+     "quote": "Use NOT_ATTEMPTED **only** when"
+    },
+    {
+     "value": "INCORRECT",
+     "quote": "those should be graded INCORRECT"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

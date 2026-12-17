@@ -1,0 +1,11 @@
+{
+ "id": "Q3-04638",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 61682,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "Concept-driven RetrievalAugmented Mathematical Formalization framework"
+ },
+ "chunks": []
+}

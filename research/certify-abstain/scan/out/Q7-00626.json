@@ -1,0 +1,11 @@
+{
+ "id": "Q7-00626",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 66138,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": false,
+  "quote": "end-to-end framework for"
+ },
+ "chunks": []
+}

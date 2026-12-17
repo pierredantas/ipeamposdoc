@@ -1,0 +1,265 @@
+{
+ "id": "Q3-07131",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 64273,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "yielding a finite-sample certificate"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "set-valued outputs",
+     "quote": "returns set-valued outputs"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "conditional coverage",
+     "quote": "satisfies a conditional coverage guarantee"
+    },
+    {
+     "value": "near-target coverage",
+     "quote": "consistently attain near-target coverage"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "miscoverage",
+     "quote": "the conditional miscoverage p deviates from the target"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "treat the base generator as a black box"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "formal",
+     "quote": "provide formal reliability guarantees"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "correct answer",
+     "quote": "contain at least one correct answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "conditional coverage",
+     "quote": "target function-class conditional coverage"
+    },
+    {
+     "value": "marginal coverage",
+     "quote": "provides only marginal coverage"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "distribution-free finitesample coverage"
+    },
+    {
+     "value": "formal",
+     "quote": "PAC-certified variant CFC-PAC"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "90.3 ± 0.5",
+     "quote": "90.3 ± 0.5"
+    },
+    {
+     "value": "90.8 ± 0.6",
+     "quote": "90.8 ± 0.6"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "with probability at least 1−δ"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "supported",
+     "quote": "the target coverage 1 − α"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "ECR",
+     "quote": "ECR and GSC are reported in percent"
+    },
+    {
+     "value": "APSS",
+     "quote": "APSS can fall below 1"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "miscoverage",
+     "quote": "Groupwise miscoverage on real-world datasets"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "M = 20 samples per prompt",
+     "quote": "draw up to M = 20 samples per prompt"
+    },
+    {
+     "value": "up to two cached candidates",
+     "quote": "keeps up to 2 cached candidates"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "use L LAMA -3-8B-I NSTRUCT as the base LLM"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "applies the stability-based PAC adjustment"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "target coverage 95%",
+     "quote": "target coverage 95%"
+    },
+    {
+     "value": "target coverage level 1 − α = 97%",
+     "quote": "target coverage level 1 − α = 97%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "statistical",
+     "quote": "satisfies marginal coverage under exchangeability"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": false,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "ECR",
+     "quote": "ECR and GSC are reported in percent"
+    },
+    {
+     "value": "ECR",
+     "quote": "ECR and GSC are reported in percent"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

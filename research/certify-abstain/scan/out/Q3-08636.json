@@ -1,0 +1,284 @@
+{
+ "id": "Q3-08636",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 79907,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "more reliable abstention behavior"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "more reliable abstention behavior"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "degrade syntactic integrity",
+     "quote": "more aggressive anonymization would degrade syntactic integrity"
+    }
+   ],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "minimizing reliance on memorized entity-specific information"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "accuracy",
+     "quote": "The main evaluation metric is accuracy"
+    },
+    {
+     "value": "F1",
+     "quote": "for FEVER, we report F1"
+    },
+    {
+     "value": "abstain",
+     "quote": "the model is then required to answer using only the retrieved evidence or abstain"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "KLLMs exhibit higher abstention rates"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "reliance on parametric knowledge"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "retrieval-grounded inference, where answers must be derived from externally retrieved evidence"
+    },
+    {
+     "value": "web_search",
+     "quote": "retrieval exposed as an external search tool"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain if the evidence is insufficient"
+    },
+    {
+     "value": "unsupported answers",
+     "quote": "reducing the rate of unsupported answers"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "recall",
+     "quote": "trading off precision (correctness of attempted answers) and recall (coverage)"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "unsupported answers",
+     "quote": "reducing the rate of unsupported answers"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "web_search",
+     "quote": "fixed retriever (BM25 over Wikipedia)"
+    },
+    {
+     "value": "model_internal",
+     "quote": "reliance on parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain from answering"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "relying on externally provided, validated context"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Sparse Retrieval (BM25)"
+    },
+    {
+     "value": "retrieval_corpus",
+     "quote": "Dense Retrieval (DPR-style)"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 9,
+   "start": 66600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Not Enough Information",
+     "quote": "Not Enough Information"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 10,
+   "start": 74000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "abstain if the evidence"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "selective coverage",
+     "quote": "selective prediction and abstention"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "GPU hours",
+     "quote": "8 NVIDIA A100 GPUs"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "retrieval_corpus",
+     "quote": "Wikipedia passage index"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

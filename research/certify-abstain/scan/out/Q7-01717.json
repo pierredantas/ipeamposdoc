@@ -1,0 +1,224 @@
+{
+ "id": "Q7-01717",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 31236,
+ "stage_a": {
+  "system_type": "method",
+  "abstains_or_certifies": true,
+  "quote": "decides whether to deliver, flag, or abstain"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "deliver, flag, or abstain",
+     "quote": "decides whether to deliver, flag, or abstain"
+    },
+    {
+     "value": "insufficient evidence",
+     "quote": "returns a calibrated \"insufficient evidence\" response"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "abstention rate, and per-stage latency are reported"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "abstention precision",
+     "quote": "RAGAS faithfulness, abstention precision, abstention rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "per-stage latency",
+     "quote": "per-stage latency are reported"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "agentic retrieval-augmented generation (RAG) over cybersecurity knowledge graphs"
+    },
+    {
+     "value": "other",
+     "quote": "vector index over unstructured threat reports"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "verified",
+     "quote": "return (A, verified, s*)"
+    },
+    {
+     "value": "flagged",
+     "quote": "return (A, flagged, s*, Clow)"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0.000",
+     "quote": "ABST. IS THE ABSTENTION RATE"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "A. PREC.",
+     "quote": "A. PREC. IS THE ABSTENTION PRECISION"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "Retrieval targets the MITRE ATT&CK Enterprise knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.216",
+     "quote": "21.6% rate seen on Llama-3.1-8B"
+    },
+    {
+     "value": "0.261",
+     "quote": "Qwen2.5-7B sitting in the middle at 26.1%"
+    },
+    {
+     "value": "0.496",
+     "quote": "Phi-3-mini abstains on 49.6% of queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0.629",
+     "quote": "mean abstention precision of 0.629"
+    },
+    {
+     "value": "0.569",
+     "quote": "0.569 on Llama-3.1-8B"
+    },
+    {
+     "value": "0.676",
+     "quote": "0.676 on Phi-3-mini"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "30.7 s/query",
+     "quote": "30.7 s/query budget"
+    },
+    {
+     "value": "117 analyst queries per CPUhour",
+     "quote": "117 analyst queries per CPUhour"
+    }
+   ],
+   "fact_base": [],
+   "solver": [
+    {
+     "value": "NLI verifier",
+     "quote": "CPU-resident NLI verifier"
+    }
+   ],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "the answers we hold back"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "21.6% to 49.6%",
+     "quote": "abstention rate scaled inversely with backbone capability, ranging from 21.6% on Llama3.1-8B to 49.6% on Phi-3-mini"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "57% to 68%",
+     "quote": "57% to 68% of the answers we hold back would have been wrong"
+    }
+   ],
+   "informativeness": [
+    {
+     "value": "lowered accuracy",
+     "quote": "the reflection-only ablation actually lowered accuracy by 5–8 percentage points"
+    }
+   ],
+   "cost": [
+    {
+     "value": "16.8 s",
+     "quote": "16.8 s of the 30.7 s end-to-end budget is spent inside HHEM"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "knowledge_graph",
+     "quote": "attacks targeting the knowledge graph"
+    }
+   ],
+   "solver": [],
+   "guarantee": [
+    {
+     "value": "empirical",
+     "quote": "The empirical results back three claims"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [
+    {
+     "value": "informativeness",
+     "quote": "silences are as informative"
+    }
+   ],
+   "cost": [
+    {
+     "value": "cost",
+     "quote": "the cost of an escalation"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  }
+ ]
+}

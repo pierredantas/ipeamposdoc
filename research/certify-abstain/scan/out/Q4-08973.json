@@ -1,0 +1,164 @@
+{
+ "id": "Q4-08973",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 37500,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "Uncertainty/Error Rate (U/E)"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "multiclass automatic categorization",
+     "quote": "multiclass automatic categorization of user queries"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "11,047 user queries",
+     "quote": "categorize 11,047 user queries"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "0%",
+     "quote": "U/E equaled 0%"
+    },
+    {
+     "value": "0.05%",
+     "quote": "U/E = 0.05%"
+    }
+   ],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "expensive",
+     "quote": "Commercial APIs (e.g., GPT-4 series) remain expensive"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the use of a large multidomain parallel corpus"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the large language model GPT-4.1-mini"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "USD 0.4/USD 1.6",
+     "quote": "acceptable input/output token price of USD 0.4/USD 1.6"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the large language model GPT-4.1-mini"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "0.05%",
+     "quote": "uncertain response rate of U/E = 0.05%"
+    },
+    {
+     "value": "0.00%",
+     "quote": "U/E = 0"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "using the GPT-3.5-turbo, GPT-4-turbo, and GPT-4.1-mini models"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "uncertain",
+     "quote": "the level of uncertainty (U/E) dropped to zero"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "0%",
+     "quote": "U/E = 0%"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "increased",
+     "quote": "increase in the cost of inference"
+    },
+    {
+     "value": "increased",
+     "quote": "increase in processing costs"
+    }
+   ],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": false
+  }
+ ]
+}

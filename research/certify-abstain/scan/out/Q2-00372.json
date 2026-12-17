@@ -1,0 +1,265 @@
+{
+ "id": "Q2-00372",
+ "model": "google/gemma-4-26b-a4b-qat",
+ "chars": 60185,
+ "stage_a": {
+  "system_type": "benchmark_or_metric",
+  "abstains_or_certifies": true,
+  "quote": "abstention-enabled multiple-choice questions"
+ },
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "abstention-enabled multiple-choice questions"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "abstention rate",
+     "quote": "whether they refrain from answering"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "compliance failures",
+     "quote": "hallucination is driven less by failures of boundary recognition and more by failures of boundary compliance"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 1,
+   "start": 7400,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstention",
+     "quote": "the correct answer is the abstention option"
+    },
+    {
+     "value": "No",
+     "quote": "The correct answer is always “No”"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "compliance",
+     "quote": "BC is True when the model correctly abstains"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "Compliance Gap",
+     "quote": "The Compliance Gap reflects failure to comply despite recognition"
+    },
+    {
+     "value": "Recognition Failure",
+     "quote": "Recognition Failure reflects failure to recognize the boundary"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "confirming whether the model retains the relevant facts in its parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 2,
+   "start": 14800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstaining",
+     "quote": "explicit abstention option"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "compliance gap rate",
+     "quote": "Average Compliance Gap rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "parametric overrides",
+     "quote": "many cases verified as parametric overrides"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "accessible parametric knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 3,
+   "start": 22200,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 4,
+   "start": 29600,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "No",
+     "quote": "correctly answers “No”"
+    },
+    {
+     "value": "Fact",
+     "quote": "selects the factually correct answer"
+    }
+   ],
+   "coverage": [
+    {
+     "value": "Compliance Gap rate",
+     "quote": "reports the Compliance Gap rate"
+    }
+   ],
+   "false_acceptance": [
+    {
+     "value": "parametric override",
+     "quote": "classify an instance as a verified parametric override"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "possesses the relevant knowledge parametrically"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 5,
+   "start": 37000,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "abstain",
+     "quote": "5-choice MCQ with abstention"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "output tokens",
+     "quote": "consumes output tokens"
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "encoded in the model parameters"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 6,
+   "start": 44400,
+   "read": true,
+   "ok": true,
+   "verdicts": [],
+   "coverage": [
+    {
+     "value": "100.0%",
+     "quote": "All rates exceed the 20% chance level"
+    },
+    {
+     "value": "100.0%",
+     "quote": "All rates exceed the 20% chance level"
+    }
+   ],
+   "false_acceptance": [],
+   "informativeness": [],
+   "cost": [
+    {
+     "value": "approximately 12 GPU hours",
+     "quote": "Overall computational time across all models amounted to approximately 12 GPU hours."
+    }
+   ],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "possesses the knowledge parametrically"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 7,
+   "start": 51800,
+   "read": true,
+   "ok": true,
+   "verdicts": [
+    {
+     "value": "Yes/No",
+     "quote": "Answer only “Yes” or “No”"
+    }
+   ],
+   "coverage": [],
+   "false_acceptance": [
+    {
+     "value": "parametric override rate",
+     "quote": "parametric override rate"
+    }
+   ],
+   "informativeness": [],
+   "cost": [],
+   "fact_base": [
+    {
+     "value": "model_internal",
+     "quote": "the models possess the relevant knowledge"
+    }
+   ],
+   "solver": [],
+   "guarantee": []
+  },
+  {
+   "i": 8,
+   "start": 59200,
+   "read": false
+  }
+ ]
+}
