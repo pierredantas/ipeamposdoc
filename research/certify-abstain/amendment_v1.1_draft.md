@@ -1,0 +1,78 @@
+# Amendment v1.1 (draft, not filed)
+
+Status: draft. Nothing here is in force until Pierre approves it and the rows in Part C are appended to `amendments.md` with a snapshot `protocol_v1.1.md`. Source: the external methods review of `protocol_v1.md` (2026-12-17, `log.md`). State of the study at filing: gates G0, G1, G2 passed; no model run, no pilot data, no TableBench claim written.
+
+## Part A. Five decisions that are Pierre's
+
+Decided 2026-12-17: Pierre chose the recommended option for D1 to D5. The amendment text in Part B follows those choices. Each row keeps its alternative for the record.
+
+| # | Decision | Chosen (recommended) | Alternative not taken |
+|---|---|---|---|
+| D1 | Input of the arms | Task V: each arm receives a table and one authored claim and returns a verdict. This matches the claims already frozen in Section 4. Task G (arm answers the question, the answer becomes a templated claim) is secondary and exploratory. | Task G as primary. It resembles the proposal page more closely, but labels then depend on matching model answers to gold. |
+| D2 | Primary confirmatory test | S4 (2 rounds) against S1, FC under C0, Gemma 4 26B, one test. Everything else is exploratory. | Name a different pair, for example S4 against S2. |
+| D3 | Detector for outside-schema claims | Keep SelfCheckGPT and MiniCheck as the two published detectors, and add a schema lookup (does the claim name a predicate in the schema) as the first filter. Report all three, and report detector precision and recall against `outside_schema`. | Replace the two detectors with the lookup alone. This departs from the 2026-12-17 choice. |
+| D4 | Claims below the target | If supported S4 claims after the pilot fall below the computed need, ProofWriter becomes mandatory until the need is met. If it is still short, the primary result is reported as an estimate with an interval and is labeled not powered. | Drop the primary test and report estimates only. |
+| D5 | Role of H1b, H2, H2b | H1b is descriptive (already observed). H2 and H2b are accounting checks, reported with their bounds and not as tested hypotheses. The testable form of RQ-B is "S4 has lower FC than S1 under C1 at equal coverage". | Delete H2b. |
+
+## Part B. Amendment text
+
+**B1. Arms and verdicts (Section 4, Part 2).** Task V. Every arm returns one verdict per claim: `supported`, `contradicted`, or `undetermined`. Inputs are the table, its schema, and the claim.
+- S0: the model reads the table in context and returns a verdict.
+- S1: the model reads the rows retrieved by the S1 retrieval corpus (the corpus holds the table rows as text, split per row) and returns a verdict.
+- S2: S0, then one self-critique and a final verdict, with no external verifier.
+- S3: S0 with five samples at temperature 0.7; the share of samples that agree with the modal verdict is the confidence, and a claim below the threshold `t` receives `undetermined`. `t` is fixed before the pilot.
+- S4: the model translates the claim into predicates over the schema; the solver returns a verdict. When the translation fails (not well-formed, unknown predicate, solver error), the solver returns the error or the conflicting facts and the model repairs the translation. The round count is the number of repairs allowed.
+- S4': the solver verdict from the first translation only, with no repair.
+
+For S0 to S2, a verdict of `supported` is the system certifying the claim. Their coverage is the share of claims with a verdict other than `undetermined`.
+
+**B2. FC and FK (Section 3).** FC = P(g ≠ true given verdict = supported). Report FC split into the share with g = false and the share with g = `outside_schema`. FK = P(g = true given verdict = contradicted); a contradicted claim with g = `outside_schema` is counted separately. Retained informativeness is computed only on claims the arm answered, and is reported as the share of claims with g = true that receive `supported`.
+
+**B3. Response-level certification (Section 3).** Add a response-level false-certification rate: the share of certified responses that ship at least one claim with g ≠ true, whether that claim was supported or flagged unverified. A response with no in-schema claim is not certified. Report detector precision and recall against g = `outside_schema`.
+
+**B4. Detector (Section 4, Items).** Order of filters: schema lookup first, then SelfCheckGPT and MiniCheck on claims the lookup passes. The two detectors are used for a purpose their authors did not build them for, and the protocol says so. The join rule: a claim the lookup marks outside the schema is flagged and never reaches the solver; a claim marked in-schema goes to the solver, and a conversion failure gives `undetermined`. The S1 corpus holds the table rows only.
+
+**B5. Labels and claims (Section 4, Items).**
+- Freeze the claim set and its labels before any solver run. The author who writes the claims and a second annotator who has not seen the pipeline both label the 100-claim check.
+- Label code loads each table with its own loader, independent of the solver pipeline. Numeric claims use a stated tolerance (exact for integers, 0.5% relative for decimals) and the rounding in the benchmark answer.
+- Add a near-miss stratum: at least 25% of false claims change the answer by a rounding step, a neighboring row, or a wrong aggregation, and not by an arbitrary value.
+- Report FC separately for the near-miss stratum, because an easy negative set understates FC.
+
+**B6. Sample size and primary test (Section 4).** Replace the sample-size paragraph.
+- Primary test: D2. Cluster-robust paired comparison with tables as clusters; the interval comes from a bootstrap that resamples tables.
+- The formula gives about 550 supported claims per arm for p1 = 0.08 and p2 = 0.04 (alpha 0.05, power 0.80). These two values are the smallest difference of interest, chosen by Pierre, and are not predictions. With a design effect of 1.15 (about 2.5 claims per table and an assumed intraclass correlation of 0.10), the need is about 632 supported claims.
+- The pool is the 493 eligible questions, less dropped claims, about 940 in-schema claims. Supported S4 claims equal about 940 times the S4 coverage. The need is met when coverage is at least 0.67. The pilot estimates coverage, and rule D4 applies if it falls short.
+- The rule "larger of 500 and the computed size" is removed. The set is all eligible questions after drops.
+
+**B7. Hypotheses (Section 1).**
+- H1: restated as "the arms ordered by named factuality metrics and by certified-claim metrics differ". The factuality metrics are accuracy of the verdict and the claim-level F1 of the verdict against `g`. The certified-claim metrics are FC at 50% coverage and the area under the risk-coverage curve. Kendall's tau is reported with a bootstrap interval, and H1 holds if tau is at most 0.6 over the six arms. S4' is excluded from tau because it is nested in S4.
+- H1b: descriptive. The map reports what three systems report; it does not test a prediction. The extraction rule is: the figure each system calls its error, its denominator, and whether FC is recomputable from its tables.
+- H2 and H2b: accounting checks (D5). The bound is stated and the observed FC is compared to it. The testable claim is the RQ-B sentence in D5, under C1.
+
+**B8. Multiplicity (Section 4, Analysis).** One primary endpoint (B6). All others are exploratory, with Benjamini-Hochberg control at 0.10 across the family of 15 arm pairs and 5 metrics. The three S4 round counts keep Holm correction. Intervals for FC use Wilson or Clopper-Pearson, and not the percentile bootstrap, when the count of false certifications is below 20.
+
+**B9. Specification (Section 4, Models).** To be filled before filing: second model family `[name and version]`; SMT solver and theories `[name, version, theories]`; solver timeout `[seconds]` and the rule that a timeout gives `undetermined`; translation prompt and few-shot examples frozen in `[file]`; SelfCheckGPT sample count `[n]`; MiniCheck model size `[variant]`. The 1-, 2- and 3-round runs are independent runs with a fixed seed. The pilot of 50 questions is not reused in the main run. The pilot may change prompts, thresholds `t` and solver timeout; it may not change arms, metrics, or the claim set.
+
+**B10. Human audit (Section 4).** 200 verdicts are stratified by arm, verdict and g (not fewer than 12 per arm). Two annotators independent of the authors; the third resolves disagreements. Report Cohen's kappa, percent agreement, and prevalence-adjusted kappa. A kappa below 0.60 stops the audit and triggers an amendment.
+
+**B11. Positioning (Sections 1 and 2).** Replace "no published system reports comparable figures" with "among the seven systems read, with the sampling frame in `denominator_map.md`, none reports FC and coverage over a common denominator". Cite the selective-prediction literature (Geifman and El-Yaniv; El-Yaniv and Wiener) after the citation verifier checks both. Add S5, an abstention arm calibrated with a conformal or FactTest-style threshold, as an optional arm, fixed before the pilot if used.
+
+**B12. Housekeeping (Section 6).** The G1 row says the nine works were read in full; G1 was approved on 2026-12-17 with the ConstraintKG abstract unread, which stays recorded in the ledger note.
+
+## Part C. Rows for `amendments.md`
+
+| date | version | item | change | reason | study state |
+|---|---|---|---|---|---|
+| 2026-12-17 | 1.1 | Arms, verdict mapping (Section 4) | Task V defined; verdict mapping for S0 to S4' | pipeline from claims to arms was undefined | G0 to G2 passed; no model run |
+| 2026-12-17 | 1.1 | FC, FK, response-level FC (Section 3) | FC counts g ≠ true; response-level rate and detector precision and recall added | outside-schema claims were not counted as errors | same |
+| 2026-12-17 | 1.1 | Detector (Section 4) | schema lookup added before the two detectors; join rule | the two detectors do not measure schema membership | same |
+| 2026-12-17 | 1.1 | Labels and claims (Section 4) | claim set frozen before runs; independent loader; tolerance; near-miss stratum | leakage and easy negatives | same |
+| 2026-12-17 | 1.1 | Sample size and primary test (Section 4) | one primary test; cluster-robust; supported-claim count; fallback; removed max(500) rule | power did not match design; 493 eligible | same |
+| 2026-12-17 | 1.1 | H1, H1b, H2, H2b (Section 1) | H1 operationalized; H1b descriptive; H2 and H2b accounting checks | not falsifiable or already observed | same |
+| 2026-12-17 | 1.1 | Analysis, audit, specification (Sections 4 and 6) | multiplicity, intervals, audit stratification, model and solver specification, pilot rules | underspecified; would force later amendments | same |
+
+## Open before filing
+- D1 to D5 are decided (Part A).
+- Pierre fills the `[ ]` items in B9. I cannot choose the second model family, the solver, or the timeout.
+- Selective-prediction citations in B11 go through the citation verifier.
+- An independent human reader checks the amendment; the review that prompted it was another Claude agent.
