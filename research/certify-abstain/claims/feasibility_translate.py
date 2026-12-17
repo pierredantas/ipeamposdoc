@@ -19,7 +19,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_claims as bc  # pylint: disable=wrong-import-position
 
-PROMPT = (Path(__file__).resolve().parents[1] / "prompts" / "translate_v1.txt").read_text(encoding="utf-8")
+PROMPTS = Path(__file__).resolve().parents[1] / "prompts"
+PROMPT = ""
 Z3 = "/opt/homebrew/bin/z3"
 
 
@@ -71,6 +72,9 @@ def table_smt(columns, rows):
         for pos in range(len(rows) - 1, 0, -1):
             body = f"(ite (= r {pos}) {lit(values[pos - 1])} {body})"
         lines.append(f"(define-fun col_{name} ((r Int)) {sort} {body})")
+        lines.append("(define-fun count_%s ((v %s)) Int (+ %s))" % (
+            name, sort, " ".join(f"(ite (= {c} v) 1 0)" for c in
+                                 (f"(col_{name} {k})" for k in range(1, len(rows) + 1)))))
         if sort != "String":
             nums = list(values)
             total = sum(Fraction(str(v)) for v in nums)
@@ -128,10 +132,18 @@ def main():
         parser.add_argument(name)
     parser.add_argument("--n", type=int, default=30)
     parser.add_argument("--seed", type=int, default=1)
+    parser.add_argument("--prompt", default="translate_v1.txt")
+    parser.add_argument("--exclude", default="")
     args = parser.parse_args()
+    global PROMPT  # pylint: disable=global-statement
+    PROMPT = (PROMPTS / args.prompt).read_text(encoding="utf-8")
     bc.keep_awake()
+    skip = set()
+    if args.exclude:
+        with open(args.exclude, encoding="utf-8") as src:
+            skip = {json.loads(line)["id"] for line in src}
     with open(args.claims, encoding="utf-8") as src:
-        pairs = [r for r in map(json.loads, src) if "claim_false" in r]
+        pairs = [r for r in map(json.loads, src) if "claim_false" in r and r["id"] not in skip]
     random.Random(args.seed).shuffle(pairs)
     with open(args.source, encoding="utf-8") as src:
         wanted = {r["id"] for r in pairs[:args.n]}
