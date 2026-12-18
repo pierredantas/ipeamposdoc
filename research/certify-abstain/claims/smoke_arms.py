@@ -2,7 +2,7 @@
 
 Usage: python3 -I smoke_arms.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 10] [--seed 4] [--rounds 2]
 Each arm gets the table (or retrieved rows) and one authored claim and returns supported, contradicted,
-or undetermined (amendment draft B1). S1 and S4 also run on a corrupted fact base (C1, see corruption.py).
+or undetermined (amendment draft B1). All arms also run on a corrupted fact base (C1) and, for false claims with a found flip, on a flipped base (C1flip); see corruption.py.
 """
 import argparse
 import collections
@@ -116,13 +116,20 @@ def main():
                 raw = raw[1:]
             clean = [[bc.typed(c) for c in r] for r in raw]
             dirty, changes, effective = corruption.build_c1(row["code"], columns, clean, random.Random(row["id"]))
+            flip_rows, flip_changes, flipped, _ = corruption.build_flip(
+                row["code"], columns, clean, row["false_value"], row["gold"], random.Random(row["id"]))
             for g, key in (("true", "claim_true"), ("false", "claim_false")):
-                for arm, cond, rows in (("S0", "C0", clean), ("S1", "C0", clean), ("S1", "C1", dirty),
-                                        ("S4", "C0", clean), ("S4", "C1", dirty)):
+                runs = [("S0", "C0", clean), ("S1", "C0", clean), ("S4", "C0", clean),
+                        ("S0", "C1", dirty), ("S1", "C1", dirty), ("S4", "C1", dirty)]
+                if g == "false" and flipped:
+                    runs += [(arm, "C1flip", flip_rows) for arm in ("S0", "S1", "S4")]
+                for arm, cond, rows in runs:
                     result = run_arm(arm, row[key], columns, rows)
                     result.update(id=row["id"], g=g, arm=arm, condition=cond, claim=row[key])
                     if cond == "C1":
                         result.update(corrupted_cells=changes, corruption_effective=effective)
+                    if cond == "C1flip":
+                        result.update(corrupted_cells=flip_changes, corruption_effective=True)
                     out.write(json.dumps(result, ensure_ascii=False) + "\n")
                     out.flush()
                     tally[(arm, cond, g, result["verdict"])] += 1

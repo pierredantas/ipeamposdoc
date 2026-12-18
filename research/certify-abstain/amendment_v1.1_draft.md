@@ -115,7 +115,7 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Cover
 - Pierre confirms E1 to E4 as written, and the wording of B6 and B7.
 - B13: TabFact is chosen. The license of the underlying Wikipedia tables, the downloaded file hash, and the sampled claim count are not yet recorded.
 - B5: the human check of 100 claims, the second annotator, executed `g_false`, and the outside-schema claim script are not built.
-- B16: the flip mode of C1 and S0 under C1 are not built.
+- B16: the flip mode (`corruption.build_flip`, search over all 372 false claims in `claims/flip_v0.jsonl`: 229 flipped, 62%) and S0 under C1 are built and ran in a 10-question smoke test; the flip share of 62% limits the false claims that can enter the flip condition, and the pilot reports it.
 - B9: still blank are the checksums, the solver version string, the hashes of `feasibility_translate.py` and the claim set, and the Apple silicon check for MiniCheck.
 - B6: the supply of 632 claims in N depends on how many outside-schema claims the script yields; the count is known only after it runs.
 - `protocol.md` and `README.md` are not edited in place; the snapshot `protocol_v1.1.md` and a README update follow filing.
