@@ -1,0 +1,8 @@
+Label check, second round: how to use the form
+
+1. Read INSTRUCTIONS.md first. It defines the four labels (TRUE, FALSE, NOT_IN_TABLE, UNCLEAR) and the complete_list answer. It was written for an earlier round, so ignore its mentions of the sheets, the answer file names and the TabFact caption. Only the rules for the labels apply.
+2. Open recheck_form.html in a web browser. It works offline and holds 40 items, R001 to R040, each a claim and a table.
+3. For each item, read the claim and the table, then choose a label. Keys 1 to 4 pick the label; N or the right arrow goes to the next item; P or the left arrow goes back.
+4. Your answers save in the browser. Use the same browser and the same file location each time, and do not clear browser data before you export.
+5. When all 40 items are done, click the export button. It downloads answers_recheck.csv.
+6. Return answers_recheck.csv. Work alone, in one pass, and do not discuss items with anyone until the file is returned.

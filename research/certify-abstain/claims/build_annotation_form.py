@@ -1,7 +1,8 @@
 """Build a self-contained HTML form from the two annotation sheets (no key, no study labels).
 
-Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML
-The form keeps answers in the browser (localStorage) and exports the two answer CSVs.
+Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck]
+The form keeps answers in the browser (localStorage) and exports one answer CSV per sheet. With "recheck" it
+holds only the 40 fresh true claims (R001 to R040) and its own storage key.
 """
 import json
 import re
@@ -45,10 +46,11 @@ Answers are saved in this browser automatically; export both CSVs when you finis
 </div>
 <script>
 const SETS=__SETS__, LABELS=["TRUE","FALSE","NOT_IN_TABLE","UNCLEAR"], INSTR=__INSTR__;
-const KEY="labelcheck_v1";let ans=JSON.parse(localStorage.getItem(KEY)||"{}");let s=0,i=0;
+const KEY="__KEY__";let ans=JSON.parse(localStorage.getItem(KEY)||"{}");let s=0,i=0;
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 $("instr").innerHTML=INSTR;
+if(!SETS[1]){$("t1").style.display="none";$("export1").style.display="none"}
 SETS.forEach((x,k)=>{$("t"+k).textContent=x.name;$("t"+k).onclick=()=>{s=k;i=0;draw()};$("export"+k).textContent="Export "+x.csv;$("export"+k).onclick=()=>exp(k)});
 function get(it){return ans[it.id]||{label:"",cl:"",note:""}}
 function save(){localStorage.setItem(KEY,JSON.stringify(ans))}
@@ -123,15 +125,21 @@ def parse(text, prefix):
 def main():
     """Write the form."""
     folder, out = Path(sys.argv[1]), Path(sys.argv[2])
-    sets = [{"name": "TableBench sheet", "csv": "answers_tablebench.csv",
-             "items": parse((folder / "annotation_sheet.md").read_text(encoding="utf-8"), "A")},
-            {"name": "TabFact sheet", "csv": "answers_tabfact.csv",
-             "items": parse((folder / "tabfact_sheet.md").read_text(encoding="utf-8"), "T")}]
+    if len(sys.argv) > 3 and sys.argv[3] == "recheck":
+        sets = [{"name": "Fresh true claims", "csv": "answers_recheck.csv",
+                 "items": parse((folder / "recheck_true" / "recheck_sheet.md").read_text(encoding="utf-8"), "R")}]
+        key = "labelcheck_recheck_v1"
+    else:
+        sets = [{"name": "TableBench sheet", "csv": "answers_tablebench.csv",
+                 "items": parse((folder / "annotation_sheet.md").read_text(encoding="utf-8"), "A")},
+                {"name": "TabFact sheet", "csv": "answers_tabfact.csv",
+                 "items": parse((folder / "tabfact_sheet.md").read_text(encoding="utf-8"), "T")}]
+        key = "labelcheck_v1"
     instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
     body = "".join(f"<p>{line}</p>" if not line.startswith("|") else "" for line in
                    (re.sub(r"[`*]", "", ln) for ln in instructions.splitlines()[1:]) if line.strip())
     page = PAGE.replace("__SETS__", json.dumps(sets, ensure_ascii=False).replace("</", "<\\/"))
-    page = page.replace("__INSTR__", json.dumps(body, ensure_ascii=False))
+    page = page.replace("__KEY__", key).replace("__INSTR__", json.dumps(body, ensure_ascii=False))
     out.write_text(page, encoding="utf-8")
     print(json.dumps({"sets": {s["name"]: len(s["items"]) for s in sets}, "bytes": len(page)}))
 
