@@ -16,7 +16,7 @@ D1 to D5 were decided on 2026-12-17 and stay unless a row below changes them. E1
 | D4 | Claims below the target | ProofWriter becomes the fallback item source if the need in B6 is not met after B5 and B13. | Report estimates only. |
 | D5 | Role of H1b, H2, H2b | H1b descriptive; H2 and H2b accounting checks. | Delete H2b. |
 | E1 | Main claim | Metrics first: RQ-A is the contribution. S4 is characterized (coverage, error, cost, C1 effect) and not tested for superiority. | Solver beats baselines; both with equal weight. |
-| E2 | Claim source | Two sources: set T, the TableBench claims with the added checks of B5, and set H, human-written claims from a published table fact-verification dataset (B13). | TableBench only; template claims only. |
+| E2 | Claim source | Two sources: set T, the TableBench claims with the added checks of B5, and set H, human-written claims from TabFact (B13). | TableBench only; template claims only. |
 | E3 | Comparison of arms | Per-claim rate over a fixed pool of non-true claims (B6), paired by claim. | Matched coverage through a confidence score; subset S4 decides. |
 | E4 | Order of review | Pierre decides first, the advisor sees the finished plan. | Advisor first. |
 
@@ -80,7 +80,12 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Cover
 
 **B12. Housekeeping (Section 6).** The G1 row says the nine works were read in full; G1 was approved on 2026-12-17 with the ConstraintKG abstract unread, which stays recorded in the ledger note.
 
-**B13. Item source, set H (Section 4, Items).** Under E2, a second set of human-written claims with human labels is added so that the claims are not all written by the model that is evaluated. Candidate datasets: TabFact (labels supported and refuted) and FEVEROUS (adds not enough info). Dataset, license, size, and whether its labels fit `true`, `false`, and `outside_schema` are not yet checked in this record and are verified before filing `[to verify]`. Set H goes through the same schema step and the same human check of 100 claims (B5) before any arm runs. A set-H claim whose evidence is not a single table is dropped and counted. Arms are scored on set T and set H separately and pooled only if the per-set results agree within their intervals.
+**B13. Item source, set H (Section 4, Items).** Under E2, a second set of human-written claims with human labels is added so that the claims are not all written by the model that is evaluated. Set H is TabFact (Chen et al., arXiv:1909.02164, accepted to ICLR 2020 per the arXiv comment; repository `wenhuchen/Table-Fact-Checking`, MIT license; the Hugging Face card says cc-by-4.0, and the license of the Wikipedia tables underneath is not checked `[to verify]`). Chosen 2026-12-18 over FEVEROUS (table-only claims not countable, not-enough-info does not match `outside_schema`, labeled test set not public, share-alike terms).
+- Source: the test split (12,779 statements over 1,695 tables per the repository README; the README intro says 117,854 statements in total and its table says 118,275, so counts are re-derived from the downloaded files and recorded with the file hash). Labels: entailed maps to `true`, refuted to `false`. TabFact has no not-enough-info label, so `outside_schema` claims for set H come from the script of B5.
+- Properties relevant to the design: one Wikipedia table with a caption per statement, under 50 rows and 10 columns, about 14 rows on average; refuted statements were written by crowd workers by rewriting entailed statements, with naive negation disallowed, so they behave as near-miss claims; Fleiss kappa 0.75 on 1,000 pairs; about 18% of entailed and 27% of refuted instances were dropped in the authors' post-filtering. The complex channel targets multi-row reasoning, so the solver coverage on set H is unknown until the pilot.
+- Procedure: draw a stratified sample (simple and complex channels in the proportions of the test split) after the claim count in B6 is known; convert each table to the SMT definitions of B9 and to the markdown table of S0 with the same parser as set T (B5); run the human check of 100 claims (B5) on a sample that includes set H; drop and count claims whose table the parser cannot read.
+- Arms are scored on set T and set H separately and pooled only if the per-set results agree within their intervals.
+- Not read in full: the PDF of the paper (the arXiv HTML was used) and the repository data files.
 
 **B14. Held-out split (Section 4, Items).** The 99 questions used during prompt and harness development are listed in `claims/development_ids.txt` with the runs that used them (feasibility seeds 1 to 3, the smoke test, and the Opus translation test). They are excluded from the pilot and the main run. The v2 classification of all 386 true claims used prompt v2 on every question; because prompts v3 and v4 were tuned after it, the exposure of the other 287 questions is limited to that classification run, and it is stated in the report. The pilot (G4) takes 50 questions from the 287; the main run uses the rest and set H.
 
@@ -108,7 +113,7 @@ For S0 to S2, a verdict of `supported` is the system certifying the claim. Cover
 
 ## Open before filing
 - Pierre confirms E1 to E4 as written, and the wording of B6 and B7.
-- B13: dataset, license, and label fit of set H are not yet checked.
+- B13: TabFact is chosen. The license of the underlying Wikipedia tables, the downloaded file hash, and the sampled claim count are not yet recorded.
 - B5: the human check of 100 claims, the second annotator, executed `g_false`, and the outside-schema claim script are not built.
 - B16: the flip mode of C1 and S0 under C1 are not built.
 - B9: still blank are the checksums, the solver version string, the hashes of `feasibility_translate.py` and the claim set, and the Apple silicon check for MiniCheck.
