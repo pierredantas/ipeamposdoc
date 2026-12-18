@@ -71,7 +71,8 @@ def run_arm(arm, claim, columns, rows):
         schema, defs = ft.table_smt(columns, rows)
         out = ft.decide(claim, schema, defs, ARGS.rounds)
         return {"verdict": out["verdict"], "kind": out["kind"], "formula": out["formula"],
-                "repaired": out["repaired"], "seconds": round(time.time() - start, 1)}
+                "repaired": out["repaired"], "model_calls": out["model_calls"],
+                "tokens": out["tokens"].get("total_tokens", 0), "seconds": round(time.time() - start, 1)}
     shown = retrieve(rows, claim) if arm == "S1" else rows
     table = bc.markdown(columns, shown)
     if len(table) > MAX_CHARS:

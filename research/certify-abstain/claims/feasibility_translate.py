@@ -128,14 +128,16 @@ def z3_error(defs, formula):
 
 
 def ask_chat(messages):
-    """Send a multi-turn conversation to the local model and return its reply."""
+    """Send a multi-turn conversation to the local model; return its reply and the call's token usage."""
     body = json.dumps({"model": bc.MODEL, "temperature": 0, "reasoning_effort": "none", "max_tokens": 1500,
                        "messages": messages}).encode()
     request = urllib.request.Request(bc.BASE, body, {"Content-Type": "application/json"})
     with urllib.request.urlopen(request, timeout=300) as response:
-        return json.load(response)["choices"][0]["message"]["content"]
+        data = json.load(response)
+    return data["choices"][0]["message"]["content"], data.get("usage", {})
 
 
+TOKEN_KEYS = ("prompt_tokens", "completion_tokens", "total_tokens")
 REPAIR = ("Z3 rejected that formula with this error: {error}\n"
           "Output a corrected formula in the same one-line format, or UNSUPPORTED.")
 
@@ -159,25 +161,31 @@ def verdict(pos, neg):
 def decide(claim, schema, defs, rounds=0):
     """Translate one claim, optionally repair once on a Z3 error, and return a result record."""
     messages = [{"role": "user", "content": PROMPT.replace("{schema}", schema).replace("{claim}", claim)}]
-    reply = ask_chat(messages).strip()
-    line, record = first_formula(reply), {"repaired": False}
+    reply, usage = ask_chat(messages)
+    reply = reply.strip()
+    line, record = first_formula(reply), {"repaired": False, "model_calls": 1}
+    tokens = {k: usage.get(k, 0) for k in TOKEN_KEYS}
     for attempt in range(rounds + 1):
         if line == "UNSUPPORTED":
-            record.update(formula=line, kind="unsupported", verdict="undetermined")
+            record.update(formula=line, kind="unsupported", verdict="undetermined", tokens=tokens)
             return record
         if line is None:
-            record.update(formula=reply[:300], kind="no_formula", verdict="undetermined")
+            record.update(formula=reply[:300], kind="no_formula", verdict="undetermined", tokens=tokens)
             return record
         pos, neg = z3_sat(defs, line, False), z3_sat(defs, line, True)
         record.update(formula=line, z3=[pos, neg], verdict=verdict(pos, neg),
                       kind="decided" if verdict(pos, neg) != "undetermined" else f"z3_{pos}_{neg}")
+        record["tokens"] = tokens
         if "error" not in (pos, neg) or attempt == rounds:
             return record
         record.update(first_formula=line, repaired=True)
         messages += [{"role": "assistant", "content": reply},
                      {"role": "user", "content": REPAIR.format(error=z3_error(defs, line))}]
-        reply = ask_chat(messages).strip()
+        reply, usage = ask_chat(messages)
+        reply = reply.strip()
         line = first_formula(reply)
+        record["model_calls"] += 1
+        tokens = {k: tokens[k] + usage.get(k, 0) for k in TOKEN_KEYS}
     return record
 
 
