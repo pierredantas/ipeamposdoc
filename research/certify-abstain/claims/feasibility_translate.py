@@ -156,12 +156,12 @@ def verdict(pos, neg):
     return "undetermined"
 
 
-def decide(claim, schema, defs, repair=False):
+def decide(claim, schema, defs, rounds=0):
     """Translate one claim, optionally repair once on a Z3 error, and return a result record."""
     messages = [{"role": "user", "content": PROMPT.replace("{schema}", schema).replace("{claim}", claim)}]
     reply = ask_chat(messages).strip()
     line, record = first_formula(reply), {"repaired": False}
-    for attempt in range(2 if repair else 1):
+    for attempt in range(rounds + 1):
         if line == "UNSUPPORTED":
             record.update(formula=line, kind="unsupported", verdict="undetermined")
             return record
@@ -171,7 +171,7 @@ def decide(claim, schema, defs, repair=False):
         pos, neg = z3_sat(defs, line, False), z3_sat(defs, line, True)
         record.update(formula=line, z3=[pos, neg], verdict=verdict(pos, neg),
                       kind="decided" if verdict(pos, neg) != "undetermined" else f"z3_{pos}_{neg}")
-        if "error" not in (pos, neg) or attempt == 1 or not repair:
+        if "error" not in (pos, neg) or attempt == rounds:
             return record
         record.update(first_formula=line, repaired=True)
         messages += [{"role": "assistant", "content": reply},
@@ -219,7 +219,7 @@ def main():
             schema, defs = table_smt(columns, rows)
             kinds = (("true", "claim_true"),) if args.true_only else (("true", "claim_true"), ("false", "claim_false"))
             for label, key in kinds:
-                result = decide(row[key], schema, defs, args.repair)
+                result = decide(row[key], schema, defs, 1 if args.repair else 0)
                 result.update(id=row["id"], label=label, claim=row[key], stratum=row.get("false_stratum"))
                 out.write(json.dumps(result, ensure_ascii=False) + "\n")
                 out.flush()
