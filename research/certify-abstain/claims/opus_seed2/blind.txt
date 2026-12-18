@@ -1,0 +1,240 @@
+k01
+Schema: year String; indians_admitted Int; pakistanis_admitted Int; sri_lankans_admitted Int; bangladeshis_admitted Int; nepalis_admitted Int
+Claim: The average number of Indians admitted per year from 2000 to 2010 is 26625.45.
+
+k02
+Schema: series String; presenters String; start_date String; end_date String; days_in_camp Int; camp_mates Int; winner String; highest_viewers_millions Real; lowest_viewers_millions Real; average_viewers_millions Real
+Claim: The show achieved its highest average viewership in series one.
+
+k03
+Schema: year Int; indians_admitted Int; pakistanis_admitted Int; sri_lankans_admitted Int; bangladeshis_admitted Int; nepalis_admitted Int
+Claim: The total number of Indians and Pakistanis admitted in the year 2005 is 35716.
+
+k04
+Schema: unnamed_0 Int; average_population_x_1000 Int; live_births Int; deaths Int; natural_change String; crude_birth_rate_per_1000 Real; crude_death_rate_per_1000 Real; natural_change_per_1000 Real
+Claim: The year in which the crude birth rate (per 1000) exceeded the crude death rate (per 1000) by the largest margin was 1985.
+
+k05
+Schema: year Int; theme String; artist String; composition String; mintage Int; issue_price Real
+Claim: The average issue price increased the most by 445 compared to the previous year.
+
+k06
+Schema: no Int; episode String; air_date String; timeslot String; rating Real; share Int; 1849_rating_share String; viewers_m Real; rank String
+Claim: The average rating of the episodes that aired on Tuesdays is 1.76.
+
+k07
+Schema: rank String; country_or_dependent_territory String; july_1_2013_projection Real; of_pop Real; average_relative_annual_growth String; average_absolute_annual_growth String
+Claim: There are 4 countries with a population of over 50 million according to the 2013 projection.
+
+k08
+Schema: year Int; design String; issue String; artist String; mintage Int; issue_price Real
+Claim: The total mintage of coins issued in 2004 is 75932.
+
+k09
+Schema: draw Int; language String; artist String; song String; place Int; points Int
+Claim: The Eurovision Song Contest Points Average for countries whose language is not English is 52.79.
+
+k10
+Schema: player String; rec Int; yards String; avg String; td_s Int; long String
+Claim: The player who had an average of 11.4 yards per reception is Anthony Hines.
+
+k11
+Schema: rank_2012 Int; rank_2010 Int; employer String; industry String; 2012_employees_total Int; 2010_employees_total Int; 2007_employees_total String; head_office String
+Claim: The total number of employees in 2012 for employers in the 'healthcare' and 'education' industries is 113900.
+
+k12
+Schema: year Int; indians_admitted Int; pakistanis_admitted Int; sri_lankans_admitted Int; bangladeshis_admitted Int; nepalis_admitted Int
+Claim: The total number of Indians and Pakistanis admitted in the year 2005 is 35715.
+
+k13
+Schema: polling_firm String; date_of_polling String; link String; progressive_conservative Int; liberal Int; new_democratic Int
+Claim: The average percentage of votes for the Progressive Conservative party across all polling firms and dates is 69.75%.
+
+k14
+Schema: frequency_hz String; r_km Real; l_mh_km Real; g_s_km Real; c_nf_km Real
+Claim: There are 1 frequency measurements that have a resistance value greater than 180.
+
+k15
+Schema: inegi_code Int; municipality String; municipal_seat String; area_km_2 Real; population_2005 Int; population_density_km_2 Real; human_development_index_2000 Real
+Claim: The average population density of municipalities with an area greater than 700 km 2 and a human development index above 0.7 is 206.97.
+
+k16
+Schema: year Int; theme String; artist String; composition String; mintage Int; issue_price Real
+Claim: The average issue price increased the most by 444 compared to the previous year.
+
+k17
+Schema: unnamed_0 Int; district String; province String; region String; ubigeo Int; elevation_m Int
+Claim: The average elevation of districts in the Cusco region with an elevation above 4700 meters is 9538.
+
+k18
+Schema: rank Int; death_toll Int; magnitude Real; location String; depth_km Real; date String
+Claim: There are 2 earthquakes with a magnitude of 6.5 or higher.
+
+k19
+Schema: country String; preliminary Real; interview Real; swimsuit Real; evening_gown Real; average Real
+Claim: The average score of the contestant from Texas was 9.266.
+
+k20
+Schema: brno Int; name String; builder String; whenbuilt String; withdrawn String
+Claim: There were 8 squadrons built by 'brighton' in 1948.
+
+k21
+Schema: player String; rec Int; yards String; avg String; td_s Int; long String
+Claim: The player who had an average of 11.4 yards per reception is Jerel Myers.
+
+k22
+Schema: rank String; country_or_dependent_territory String; july_1_2013_projection Real; of_pop Real; average_relative_annual_growth String; average_absolute_annual_growth String
+Claim: There are 2 countries with a population of over 50 million according to the 2013 projection.
+
+k23
+Schema: frequency_hz String; r_km Real; l_mh_km Real; g_s_km Real; c_nf_km Real
+Claim: There are 3 frequency measurements that have a resistance value greater than 180.
+
+k24
+Schema: rank Int; rank_fortune_500 Int; name String; headquarters String; revenue_millions Real; profit_millions Real; employees Int; industry String
+Claim: There are 4 companies in the banking industry listed in the table.
+
+k25
+Schema: brno Int; name String; builder String; whenbuilt String; withdrawn String
+Claim: There were 16 squadrons built by 'brighton' in 1948.
+
+k26
+Schema: inegi_code Int; municipality String; municipal_seat String; area_km_2 Real; population_2005 Int; population_density_km_2 Real; human_development_index_2000 Real
+Claim: The average population density of municipalities with an area greater than 700 km 2 and a human development index above 0.7 is 211.19.
+
+k27
+Schema: draw Int; artist String; song String; points Int; place Int
+Claim: The difference in points between the artist with the highest points and the average points of the top 3 artists is 27.33.
+
+k28
+Schema: language String; quillacollo_municipality Int; sipe_sipe_municipality Int; tiquipaya_municipality Int; vinto_municipality Int; colcapirhua_municipality Int
+Claim: There is 2 municipality that has a population of 40,000 or more people speaking Spanish.
+
+k29
+Schema: year Int; design String; issue String; artist String; mintage Int; issue_price Real
+Claim: The total mintage of coins issued in 2004 is 75934.
+
+k30
+Schema: draw Int; language String; artist String; song String; place Int; points Int
+Claim: The Eurovision Song Contest Points Average for countries whose language is not English is 51.73.
+
+k31
+Schema: rank Int; death_toll Int; magnitude Real; location String; depth_km Real; date String
+Claim: There are 4 earthquakes with a magnitude of 6.5 or higher.
+
+k32
+Schema: rank Int; magnitude Real; death_toll Int; location String; depth_km Real; date String
+Claim: The difference in Depth (km) between the earthquake with the highest Magnitude and the earthquake with the lowest Magnitude is 570.6.
+
+k33
+Schema: draw Int; artist String; song String; points Int; place Int
+Claim: The difference in points between the artist with the highest points and the average points of the top 3 artists is 13.12.
+
+k34
+Schema: rank Int; nation String; gold Int; silver Int; bronze Int; total Int
+Claim: The nation that won 30 silver medals is Great Britain.
+
+k35
+Schema: year Int; class String; team String; points Int; rank String; wins Int
+Claim: The average annual increase in points from 1994 to 1998 for the 'honda' team in the '125cc' class is 48.25.
+
+k36
+Schema: member_countries String; population Int; area_km_square Int; gdp_billion_us Real; gdp_per_capita_us Int
+Claim: The minimum increase in GDP per capita required for West Germany to surpass the GDP per capita of France is 2.
+
+k37
+Schema: language String; quillacollo_municipality Int; sipe_sipe_municipality Int; tiquipaya_municipality Int; vinto_municipality Int; colcapirhua_municipality Int
+Claim: There is 1 municipality that has a population of 40,000 or more people speaking Spanish.
+
+k38
+Schema: rank Int; rank_fortune_500 Int; name String; headquarters String; revenue_millions Real; profit_millions Real; employees Int; industry String
+Claim: There are 8 companies in the banking industry listed in the table.
+
+k39
+Schema: rank String; nation String; gold Int; silver Int; bronze Int; total Int
+Claim: The nation that has 4 gold medals and is ranked 4th is Bolivia.
+
+k40
+Schema: series String; presenters String; start_date String; end_date String; days_in_camp Int; camp_mates Int; winner String; highest_viewers_millions Real; lowest_viewers_millions Real; average_viewers_millions Real
+Claim: The show achieved its highest average viewership in series three.
+
+k41
+Schema: year Int; class String; team String; points Int; rank String; wins Int
+Claim: The average annual increase in points from 1994 to 1998 for the 'honda' team in the '125cc' class is 23.16.
+
+k42
+Schema: length_feet String; year String; make_and_model String; floor_type String; number_of_seats Int; bicycle_capacity Int; fuel_propulsion String; quantity Int
+Claim: The make and model of buses with the highest quantity is orion bus industries v.
+
+k43
+Schema: month String; m36 Int; m36b1 Int; m36b2 Int
+Claim: The total number of medals earned from May 1944 to August 1944 is 475.
+
+k44
+Schema: month String; m36 Int; m36b1 Int; m36b2 Int
+Claim: The total number of medals earned from May 1944 to August 1944 is 477.
+
+k45
+Schema: club String; played Int; drawn Int; lost Int; points_for Int; points_against Int; tries_for Int; tries_against Int; try_bonus Int; losing_bonus Int; points Int
+Claim: Llandeilo RFC scored 272 tries during the season.
+
+k46
+Schema: builder String; year Int; works_no Int; csar_no String; sar_no Int; class String
+Claim: The year in which the builder with 10BR class had the most works is 1910.
+
+k47
+Schema: year String; indians_admitted Int; pakistanis_admitted Int; sri_lankans_admitted Int; bangladeshis_admitted Int; nepalis_admitted Int
+Claim: The average number of Indians admitted per year from 2000 to 2010 is 12780.22.
+
+k48
+Schema: rank Int; magnitude Real; death_toll Int; location String; depth_km Real; date String
+Claim: The difference in Depth (km) between the earthquake with the highest Magnitude and the earthquake with the lowest Magnitude is 582.2.
+
+k49
+Schema: length_feet String; year String; make_and_model String; floor_type String; number_of_seats Int; bicycle_capacity Int; fuel_propulsion String; quantity Int
+Claim: The make and model of buses with the highest quantity is mci 102dl3.
+
+k50
+Schema: rank Int; nation String; gold Int; silver Int; bronze Int; total Int
+Claim: The nation that won 30 silver medals is China.
+
+k51
+Schema: country String; preliminary Real; interview Real; swimsuit Real; evening_gown Real; average Real
+Claim: The average score of the contestant from Texas was 14.084.
+
+k52
+Schema: member_countries String; population Int; area_km_square Int; gdp_billion_us Real; gdp_per_capita_us Int
+Claim: The minimum increase in GDP per capita required for West Germany to surpass the GDP per capita of France is 0.
+
+k53
+Schema: rank String; nation String; gold Int; silver Int; bronze Int; total Int
+Claim: The nation that has 4 gold medals and is ranked 4th is Chile.
+
+k54
+Schema: no Int; episode String; air_date String; timeslot String; rating Real; share Int; 1849_rating_share String; viewers_m Real; rank String
+Claim: The average rating of the episodes that aired on Tuesdays is 1.73.
+
+k55
+Schema: club String; played Int; drawn Int; lost Int; points_for Int; points_against Int; tries_for Int; tries_against Int; try_bonus Int; losing_bonus Int; points Int
+Claim: Llandeilo RFC scored 136 tries during the season.
+
+k56
+Schema: builder String; year Int; works_no Int; csar_no String; sar_no Int; class String
+Claim: The year in which the builder with 10BR class had the most works is 2865.
+
+k57
+Schema: unnamed_0 Int; average_population_x_1000 Int; live_births Int; deaths Int; natural_change String; crude_birth_rate_per_1000 Real; crude_death_rate_per_1000 Real; natural_change_per_1000 Real
+Claim: The year in which the crude birth rate (per 1000) exceeded the crude death rate (per 1000) by the largest margin was 1984.
+
+k58
+Schema: rank_2012 Int; rank_2010 Int; employer String; industry String; 2012_employees_total Int; 2010_employees_total Int; 2007_employees_total String; head_office String
+Claim: The total number of employees in 2012 for employers in the 'healthcare' and 'education' industries is 113898.
+
+k59
+Schema: polling_firm String; date_of_polling String; link String; progressive_conservative Int; liberal Int; new_democratic Int
+Claim: The average percentage of votes for the Progressive Conservative party across all polling firms and dates is 33.48%.
+
+k60
+Schema: unnamed_0 Int; district String; province String; region String; ubigeo Int; elevation_m Int
+Claim: The average elevation of districts in the Cusco region with an elevation above 4700 meters is 4769.
+
