@@ -22,6 +22,13 @@ import build_claims as bc  # pylint: disable=wrong-import-position
 PROMPTS = Path(__file__).resolve().parents[1] / "prompts"
 PROMPT = ""
 Z3 = "/opt/homebrew/bin/z3"
+HELPERS = """(define-fun approx ((x Real) (v Real) (h Real)) Bool (and (>= x (- v h)) (< x (+ v h))))
+(define-fun-rec sumif_rec ((p (Array Int Bool)) (f (Array Int Real)) (i Int)) Real
+  (ite (> i n_rows) 0.0 (+ (ite (select p i) (select f i) 0.0) (sumif_rec p f (+ i 1)))))
+(define-fun sumif ((p (Array Int Bool)) (f (Array Int Real))) Real (sumif_rec p f 1))
+(define-fun-rec countif_rec ((p (Array Int Bool)) (i Int)) Int
+  (ite (> i n_rows) 0 (+ (ite (select p i) 1 0) (countif_rec p (+ i 1)))))
+(define-fun countif ((p (Array Int Bool))) Int (countif_rec p 1))"""
 
 
 def clean(name):
@@ -83,7 +90,7 @@ def table_smt(columns, rows):
             lines.append(f"(define-fun min_{name} () {sort} {conv(min(nums))})")
             lines.append(f"(define-fun max_{name} () {sort} {conv(max(nums))})")
             lines.append(f"(define-fun avg_{name} () Real {real_lit(float(total / len(nums)))})")
-    return "; ".join(schema), "\n".join(lines)
+    return "; ".join(schema), "\n".join(lines + [HELPERS])
 
 
 def z3_sat(defs, formula, negate):
@@ -141,8 +148,9 @@ def main():
     bc.keep_awake()
     skip = set()
     if args.exclude:
-        with open(args.exclude, encoding="utf-8") as src:
-            skip = {json.loads(line)["id"] for line in src}
+        for path in args.exclude.split(","):
+            with open(path, encoding="utf-8") as src:
+                skip |= {json.loads(line)["id"] for line in src}
     with open(args.claims, encoding="utf-8") as src:
         pairs = [r for r in map(json.loads, src) if ("claim_false" in r or args.true_only) and r["id"] not in skip]
     if not args.true_only:
