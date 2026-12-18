@@ -2,7 +2,7 @@
 
 Usage: python3 -I smoke_arms.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 10] [--seed 4] [--rounds 2]
 Each arm gets the table (or retrieved rows) and one authored claim and returns supported, contradicted,
-or undetermined (amendment draft B1). S1 and S4 also run on a corrupted fact base (C1).
+or undetermined (amendment draft B1). S1 and S4 also run on a corrupted fact base (C1, see corruption.py).
 """
 import argparse
 import collections
@@ -16,6 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_claims as bc  # pylint: disable=wrong-import-position
+import corruption  # pylint: disable=wrong-import-position
 import feasibility_translate as ft  # pylint: disable=wrong-import-position
 
 PROMPT_V = """You check one claim against a table.
@@ -61,20 +62,6 @@ def retrieve(rows, claim, k=RETRIEVED):
     score = [sum(1 / freq[w] for w in claim_words & rw) for rw in row_words]
     best = sorted(range(len(rows)), key=lambda i: -score[i])[:k]
     return [rows[i] for i in sorted(best)]
-
-
-def corrupt(columns, rows, rng):
-    """C1: replace one cell in 10% of the rows (at least one) with a wrong value of the same type."""
-    rows = [list(r) for r in rows]
-    for i in rng.sample(range(len(rows)), max(1, round(0.1 * len(rows)))):
-        j = rng.randrange(len(columns))
-        value = rows[i][j]
-        pool = [r[j] for r in rows if r[j] != value]
-        if isinstance(value, (int, float)):
-            rows[i][j] = type(value)(value * 2 + 1)
-        elif pool:
-            rows[i][j] = rng.choice(pool)
-    return rows
 
 
 def run_arm(arm, claim, columns, rows):
@@ -127,12 +114,14 @@ def main():
             if raw and [str(c) for c in raw[0]] == [str(c) for c in columns]:
                 raw = raw[1:]
             clean = [[bc.typed(c) for c in r] for r in raw]
-            dirty = corrupt(columns, clean, random.Random(row["id"]))
+            dirty, changes, effective = corruption.build_c1(row["code"], columns, clean, random.Random(row["id"]))
             for g, key in (("true", "claim_true"), ("false", "claim_false")):
                 for arm, cond, rows in (("S0", "C0", clean), ("S1", "C0", clean), ("S1", "C1", dirty),
                                         ("S4", "C0", clean), ("S4", "C1", dirty)):
                     result = run_arm(arm, row[key], columns, rows)
                     result.update(id=row["id"], g=g, arm=arm, condition=cond, claim=row[key])
+                    if cond == "C1":
+                        result.update(corrupted_cells=changes, corruption_effective=effective)
                     out.write(json.dumps(result, ensure_ascii=False) + "\n")
                     out.flush()
                     tally[(arm, cond, g, result["verdict"])] += 1
