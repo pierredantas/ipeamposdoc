@@ -18,4 +18,6 @@ Rules:
 4. Use `note` for anything you want the author to see, such as a claim that reads oddly or a table that looks broken.
 5. Work alone and in one pass. A second look at an item is fine; ask no one.
 
+The second sheet (`tabfact_sheet.md`, items T001 to T060) also shows a table caption; the caption is part of the evidence. Its answer files are `tabfact_annotator_1.csv` and `tabfact_annotator_2.csv`, and the labels mean the same.
+
 Return the filled CSV. The key that links items to the study's labels is held by the author and is not part of what you receive.

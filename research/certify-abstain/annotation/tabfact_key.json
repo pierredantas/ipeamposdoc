@@ -1,0 +1,422 @@
+[
+ {
+  "item": "T001",
+  "table_id": "2-11233501-3.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T002",
+  "table_id": "1-2468961-4.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T003",
+  "table_id": "1-24138601-2.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T004",
+  "table_id": "2-18148933-5.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T005",
+  "table_id": "2-12828723-4.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T006",
+  "table_id": "1-26748314-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T007",
+  "table_id": "2-16779943-2.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T008",
+  "table_id": "2-18884668-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T009",
+  "table_id": "2-1570558-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T010",
+  "table_id": "2-16682451-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T011",
+  "table_id": "2-17383465-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T012",
+  "table_id": "1-2850912-7.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T013",
+  "table_id": "2-18169845-3.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T014",
+  "table_id": "2-13171682-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T015",
+  "table_id": "1-1341453-32.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T016",
+  "table_id": "1-2624098-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T017",
+  "table_id": "1-28461589-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T018",
+  "table_id": "2-11545282-15.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T019",
+  "table_id": "1-2159571-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T020",
+  "table_id": "2-183362-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T021",
+  "table_id": "2-11867642-3.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T022",
+  "table_id": "2-17206737-6.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T023",
+  "table_id": "2-18732289-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T024",
+  "table_id": "1-20948329-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T025",
+  "table_id": "2-15957062-7.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T026",
+  "table_id": "1-11111116-7.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T027",
+  "table_id": "2-15089329-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T028",
+  "table_id": "2-1421422-10.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T029",
+  "table_id": "2-13649804-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T030",
+  "table_id": "2-1615980-8.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T031",
+  "table_id": "2-16778063-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T032",
+  "table_id": "2-12758642-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T033",
+  "table_id": "1-16090262-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T034",
+  "table_id": "2-17245540-5.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T035",
+  "table_id": "2-12262008-2.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T036",
+  "table_id": "1-27610775-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T037",
+  "table_id": "2-16578883-3.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T038",
+  "table_id": "2-12076689-7.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T039",
+  "table_id": "2-12963707-2.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T040",
+  "table_id": "2-10724559-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T041",
+  "table_id": "2-12209065-5.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T042",
+  "table_id": "2-180719-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T043",
+  "table_id": "2-18569011-14.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T044",
+  "table_id": "2-13962594-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T045",
+  "table_id": "2-12626983-3.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T046",
+  "table_id": "2-10838094-2.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T047",
+  "table_id": "2-13596926-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T048",
+  "table_id": "1-27700375-11.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T049",
+  "table_id": "2-18130923-3.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T050",
+  "table_id": "2-12410929-70.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T051",
+  "table_id": "2-10870631-9.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T052",
+  "table_id": "1-18498743-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T053",
+  "table_id": "1-24901152-4.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T054",
+  "table_id": "2-15290654-2.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ },
+ {
+  "item": "T055",
+  "table_id": "2-10776330-18.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T056",
+  "table_id": "2-12423174-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T057",
+  "table_id": "2-11221360-2.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "complex",
+  "g": "false"
+ },
+ {
+  "item": "T058",
+  "table_id": "2-11545282-4.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "complex",
+  "g": "true"
+ },
+ {
+  "item": "T059",
+  "table_id": "2-1516353-1.html.csv",
+  "stratum": "tabfact_false",
+  "channel": "simple",
+  "g": "false"
+ },
+ {
+  "item": "T060",
+  "table_id": "2-11804744-1.html.csv",
+  "stratum": "tabfact_true",
+  "channel": "simple",
+  "g": "true"
+ }
+]

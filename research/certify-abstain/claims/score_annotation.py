@@ -1,6 +1,7 @@
 """Score the label check: agreement between annotators, and of each annotator with the study's labels.
 
 Usage: python3 -I score_annotation.py KEY_JSON ANNOTATOR_1_CSV ANNOTATOR_2_CSV
+Run once for the TableBench sheet and once for the TabFact sheet (the strata of each key select the gated groups).
 """
 import collections
 import csv
@@ -9,7 +10,7 @@ import sys
 
 KAPPA_MIN = 0.60
 AGREE_MIN = 0.90
-GATED = {"true": ("true",), "false": ("near_miss", "far")}
+GATED = {"true": ("true", "tabfact_true"), "false": ("near_miss", "far", "tabfact_false")}
 MAP = {"TRUE": "true", "FALSE": "false", "NOT_IN_TABLE": "outside_schema", "UNCLEAR": "unclear"}
 
 
@@ -40,6 +41,8 @@ def gate(key, study, one, two, k):
     for name, labels in (("annotator 1", one), ("annotator 2", two)):
         for group, strata in GATED.items():
             items = [i for i in key if key[i]["stratum"] in strata and i in labels]
+            if not items:
+                continue
             hit = sum(labels[i] == study[i] for i in items)
             rate = hit / len(items) if items else 0.0
             print(f"{name}, {group} claims, agreement with study label >= {AGREE_MIN}: "
