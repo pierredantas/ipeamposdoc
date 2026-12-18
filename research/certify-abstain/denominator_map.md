@@ -1,6 +1,6 @@
-# Denominator map: how four certify-or-abstain systems report certification error
+# Denominator map: how six certify-or-abstain systems report certification error
 
-Draft, 2026-12-17. Source: full-text reading of the four papers (`scan/fulltext/`, arXiv PDFs), not abstracts. This is Part 1 of the design in `protocol.md` and feeds gate G3. Figures are copied from the papers with the table or section named; the recomputed figures are marked as such.
+Draft, 2026-12-17, extended 2026-12-18. Source: full-text reading of the six papers (four from `scan/fulltext/`, FactTest and Conformal Linguistic Calibration as arXiv PDFs read on 2026-12-18), not abstracts. This is Part 1 of the design in `protocol.md` and feeds gate G3. Figures are copied from the papers with the table or section named; the recomputed figures are marked as such.
 
 ## Summary
 
@@ -10,8 +10,10 @@ Draft, 2026-12-17. Source: full-text reading of the four papers (`scan/fulltext/
 | Licensing Oracle (Emanuilov, Ackermann, arXiv:2511.06073) | FAR-NE 0.0; AP 1.0; LA 1.0, Table 5 | non-entailed questions (FAR-NE), abstentions (AP), licensed claims (LA); counts not given | not reported as a rate | none | no |
 | FOL-Proof (Clark, Katz, arXiv:2611.33078) | selective accuracy 100.0% under strict gating, Table 3 | answered questions | yes: coverage 25.5%, 70.2%, 56.7%, Table 11 | none | yes, at question level |
 | Clinical Z3 verifier (Singh et al., arXiv:2602.24111) | soundness and precision of impression diagnoses, Tables 2 and 3 | diagnoses in the generated impression | none (the verifier filters, it does not abstain) | completeness and recall deltas, Table 3 | no |
+| FactTest (Nie et al., ICML 2025; read as arXiv:2411.02603v3) | Type I error (false positive rate) bounded by alpha with probability 1 - delta; measured 0.0 to 0.0694 at alpha = 0.05, Table 2 | question-answer pairs where the model's answer is wrong | answer rate only for the fine-tuned variant, 16% to 33% at alpha = 0.05, Table 6 | none; Type II error (correct answers refused) is defined and plotted in Figure 6, not tabulated | yes for the fine-tuned variant (1 minus accuracy over answered, with the answer rate); not for the other variants |
+| Conformal Linguistic Calibration (Jiang, Liu, Van Durme, NeurIPS 2025; read as arXiv:2502.19110v4) | factuality of the rewritten claim at least 1 - alpha, with risk tolerance and error level via learn-then-test (Section 3.2); risk follows an admissibility loss | all test questions (the method answers every question with a claim of controlled specificity) | none: it does not abstain; an abstention baseline is compared at the same answer set coverage | yes: conditional pointwise mutual information (CPMI), Figure 4 | no: factuality is reported as a curve over the multiplicity threshold, not as counts |
 
-The three systems that certify or abstain use three different denominators for the same idea. This supports H1b as a reading of these papers; it does not test it, since the sample is four systems that I chose as nearest.
+Of the six systems, the four that certify or abstain in their final output (EG-VAR, Licensing Oracle, FOL-Proof, FactTest) use four different denominators for the same idea: all claims, non-entailed questions and licensed claims, answered questions, and wrong answers. This supports H1b as a reading of these papers; it does not test it, since the sample is six systems that I chose as nearest.
 
 ## EG-VAR
 
@@ -50,6 +52,24 @@ The three systems that certify or abstain use three different denominators for t
 - **Informativeness analog.** The completeness and recall deltas play the role of retained informativeness: what the filter removes from correct output.
 - **Stated assumption.** Guarantees hold conditional on correct perception and faithful text-to-SMT translation. A manual check of 100 translations found no errors.
 
+## FactTest
+
+- **Mechanism.** A certainty score on a question and the model's sampled answers (vanilla entropy, semantic entropy, or kernel language entropy over k samples) is thresholded; a calibration set of wrong answers fixes the threshold so that the Type I error stays below alpha with probability at least 1 - delta (Theorem 1, Section 2.2). Below the threshold the model says it is uncertain, which is the abstention.
+- **What the guarantee covers.** Type I error is the probability that a pair is classified certain given that it is uncertain, and a pair is uncertain when the model's answer does not align with the gold answer (Equations 1 to 3 and the definition of y). The denominator is wrong answers. This is a false positive rate; it is not the share of certified answers that are wrong.
+- **Reported figures.** Table 2 (alpha = 0.05, 12 dataset and model rows, seven score variants, 78 cells): 9 cells lie above 0.05 (0.0513 to 0.0694). The paper's guarantee is probabilistic in the calibration draw, and the text reads Table 2 as confirming control. Accuracy over the questions the model is willing to answer (Equation 7) is reported against a pretrained baseline over all questions, Tables 1 and 4; for example OpenLLaMA-3B on ParaRel rises from 36.66% to 67.28% (vanilla entropy, 15 samples).
+- **Coverage.** Appendix C.2, Table 6, gives answer rates for the fine-tuned variant (FactTest-t) in four dataset and model rows: at alpha = 0.05 the answer rate is 16% to 33% with accuracy 94.26% to 97.82%; at alpha = 0.15 it is 28% to 47%. These imply 1 minus accuracy of 2.2% to 5.7% among answered questions at alpha = 0.05, computed here from the table. For the other variants the answer rate is not reported in the tables read.
+- **Informativeness analog.** None. Type II error (a correct answer refused) is defined in Section 2.3 and plotted against alpha for HotpotQA (Figure 6); it is not tabulated.
+- **Sample and caveats.** One run per configuration; the base models are OpenLLaMA 3B, 7B, 13B and LLaMA 7B, 13B, plus GPT-4o mini through open-source scorers; four datasets (ParaRel, HotpotQA, WiCE, FEVER), none a table task. The preprint read is v3 (November 2024); the ICML 2025 version may differ.
+
+## Conformal Linguistic Calibration
+
+- **Mechanism.** The model samples 100 answers per question, an LLM clusters them, nested answer sets are built, and an LLM rewrites the claim to describe a larger set (a less specific claim). Learn-then-test picks the multiplicity threshold so that the rewritten claim stays factual with probability at least 1 - alpha (Section 3.2). It answers every question; specificity, not abstention, is traded for factuality.
+- **Denominator.** All test questions (SimpleQA and Natural Questions). Factuality uses a modified admissibility judge that does not penalize a less specific claim (Section 3.2, Appendix B), so a vaguer claim counts as correct when it is consistent with the gold answer.
+- **Abstention baseline.** Compared at equal marginal answer set coverage, using the multiplicity of the top answer as the confidence score (Section 4.1, Figure 3). This is the only place where coverage appears, and it is a coverage of the sampled answer set, not of answered items.
+- **Informativeness.** CPMI, which falls as the multiplicity threshold rises (Figure 4). This is the closest analog to retained informativeness among the six systems.
+- **Validation of the rewriting.** One author annotated 11 instances for each of five SimpleQA question types, with two Person questions excluded for subjective criteria: precision 0.81 and recall 0.91 (Section 3.1). FActScore evaluation of the amortized rewriter uses Core-filtered subclaims against BM25 retrieval over a Wikipedia dump (Section 4.3).
+- **Not reported.** False certification as a count, cost in tokens or latency (the paper notes that oversampling and multiple LLM rounds are expensive), and any table task. The preprint read is v4 (August 2025).
+
 ## Three further solver systems that check natural-language claims
 
 Read in the same way (method and evaluation sections of the PDFs). None of the three abstains in its final output, so none enters the certification-error comparison above.
@@ -68,13 +88,14 @@ Observations:
 
 ## What this means for the protocol
 
-1. H1b holds across the three certify-or-abstain systems read: all claims (EG-VAR), non-entailed questions and licensed claims (Licensing Oracle), answered questions (FOL-Proof). Only FOL-Proof lets a reader recompute coverage and FC from its tables.
+1. H1b holds across the four certify-or-abstain systems read: all claims (EG-VAR), non-entailed questions and licensed claims (Licensing Oracle), answered questions (FOL-Proof), wrong answers (FactTest). FOL-Proof lets a reader recompute coverage and FC from its tables; FactTest does so only for its fine-tuned variant.
 2. Two of the four define correctness against the same source the verifier uses. The protocol already requires `g` to come from a fact base and measures fact-base error separately; this reading makes that requirement a design constraint, not a precaution.
-3. None reports coverage, false certification, informativeness loss, and cost together. The Licensing Oracle and FOL-Proof report coverage-related figures; the clinical verifier reports the informativeness analog; no system reports tokens or latency.
+3. None reports coverage, false certification, informativeness loss, and cost together. The Licensing Oracle, FOL-Proof and FactTest (for one variant) report coverage-related figures; the clinical verifier and Conformal Linguistic Calibration report an informativeness analog; no system reports tokens or latency.
 4. The solver-backed systems differ in unit (claim, problem, diagnosis), so a shared item set needs a stated unit, which is the open decision "atomic claim or elementary claim".
 
 ## Limits of this map
 
-- Four systems certify or abstain and are compared above; three further solver systems are summarized in their own section. All seven were chosen from the scan flags, not sampled from the literature.
+- Six systems are compared above: four certify or abstain, Conformal Linguistic Calibration rewrites claims without abstaining, and the clinical verifier filters. Three further solver systems are summarized in their own section. All nine were chosen from the scan flags and the nearest-work list, not sampled from the literature.
 - Page numbers are not recorded; each figure is tied to a table or section name.
-- Appendices of the four papers were read only where they held coverage or comparison tables.
+- Appendices of the four earlier papers were read only where they held coverage or comparison tables. For FactTest, Appendices C.1 to C.3 were read for the tables; the proofs and the score-function details in Appendices A and B were not. For Conformal Linguistic Calibration the appendices (prompts, proofs, examples) were not read.
+- FactTest and Conformal Linguistic Calibration were read as arXiv preprints (v3 and v4). The proceedings versions were not compared.
