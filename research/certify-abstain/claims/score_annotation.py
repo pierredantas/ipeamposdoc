@@ -1,0 +1,53 @@
+"""Score the label check: agreement between annotators, and of each annotator with the study's labels.
+
+Usage: python3 -I score_annotation.py KEY_JSON ANNOTATOR_1_CSV ANNOTATOR_2_CSV
+"""
+import collections
+import csv
+import json
+import sys
+
+MAP = {"TRUE": "true", "FALSE": "false", "NOT_IN_TABLE": "outside_schema", "UNCLEAR": "unclear"}
+
+
+def read_labels(path):
+    """Item to study-label mapping from an answer CSV; blank labels are reported and skipped."""
+    labels = {}
+    with open(path, newline="", encoding="utf-8") as src:
+        for row in csv.DictReader(src):
+            label = row["label"].strip().upper()
+            if label:
+                labels[row["item"]] = MAP[label]
+    return labels
+
+
+def kappa(a, b, items):
+    """Cohen's kappa and observed agreement over items labeled by both."""
+    items = [i for i in items if i in a and i in b]
+    n = len(items)
+    observed = sum(a[i] == b[i] for i in items) / n
+    ca, cb = collections.Counter(a[i] for i in items), collections.Counter(b[i] for i in items)
+    expected = sum(ca[k] * cb[k] for k in ca) / (n * n)
+    return (observed - expected) / (1 - expected) if expected < 1 else 1.0, observed, n
+
+
+def main():
+    """Print agreement figures and the disagreements with the study labels, by stratum."""
+    key = {k["item"]: k for k in json.load(open(sys.argv[1], encoding="utf-8"))}  # pylint: disable=consider-using-with
+    one, two = read_labels(sys.argv[2]), read_labels(sys.argv[3])
+    study = {i: k["g"] for i, k in key.items()}
+    for name, labels in (("annotator 1", one), ("annotator 2", two)):
+        agree = collections.Counter()
+        for item, label in labels.items():
+            agree[(key[item]["stratum"], label == study[item])] += 1
+        print(name, "labeled", len(labels), "agree with study label by stratum:",
+              {s: f"{agree[(s, True)]}/{agree[(s, True)] + agree[(s, False)]}" for s in sorted({k['stratum'] for k in key.values()})})
+    k, observed, n = kappa(one, two, key)
+    print(f"annotators: Cohen kappa {k:.2f}, agreement {observed:.2f}, items {n}")
+    both = [i for i in key if i in one and i in two and one[i] == two[i]]
+    wrong = [i for i in both if one[i] != study[i]]
+    print(f"both annotators agree and differ from the study label: {len(wrong)} of {len(both)}:", wrong)
+
+
+if __name__ == "__main__":
+    main()
