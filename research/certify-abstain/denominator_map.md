@@ -6,12 +6,12 @@ Draft, 2026-12-17, extended 2026-12-18. Source: full-text reading of the six pap
 
 | System | Certification error as reported | Denominator | Coverage reported | Informativeness analog | FC recomputable |
 |---|---|---|---|---|---|
-| EG-VAR (Ren, arXiv:2607.12650) | semantic formalizer error 3.3% (Sonnet), 1.7% (Opus), Table 5 | all 120 claims of the Tier 2 run | indirect: Correct, Honest abstain, Solver gave up, Ambiguous as shares of 120 | none | partly, under an assumption (below) |
+| EG-VAR (Ren, arXiv:2607.12650) | semantic formalizer error 3.3% (Sonnet), 1.7% (Opus), Table 5 | all 120 claims of the Tier 2 run | indirect: six mutually exclusive classes as shares of 120 (Correct, Ambiguous claim, Benchmark gold error, Semantic formalizer error, Honest abstain, Solver gave up), Table 5 | none | partly, under an assumption (below) |
 | Licensing Oracle (Emanuilov, Ackermann, arXiv:2511.06073) | FAR-NE 0.0; AP 1.0; LA 1.0, Table 5 | non-entailed questions (FAR-NE), abstentions (AP), licensed claims (LA); counts not given | not reported as a rate | none | no |
 | FOL-Proof (Clark, Katz, arXiv:2611.33078) | selective accuracy 100.0% under strict gating, Table 3 | answered questions | yes: coverage 25.5%, 70.2%, 56.7%, Table 11 | none | yes, at question level |
 | Clinical Z3 verifier (Singh et al., arXiv:2602.24111) | soundness and precision of impression diagnoses, Tables 2 and 3 | diagnoses in the generated impression | none (the verifier filters, it does not abstain) | completeness and recall deltas, Table 3 | no |
 | FactTest (Nie et al., ICML 2025; read as arXiv:2411.02603v3) | Type I error (false positive rate) bounded by alpha with probability 1 - delta; measured 0.0 to 0.0694 at alpha = 0.05, Table 2 | question-answer pairs where the model's answer is wrong | answer rate only for the fine-tuned variant, 16% to 33% at alpha = 0.05, Table 6 | none; Type II error (correct answers refused) is defined and plotted in Figure 6, not tabulated | yes for the fine-tuned variant (1 minus accuracy over answered, with the answer rate); not for the other variants |
-| Conformal Linguistic Calibration (Jiang, Liu, Van Durme, NeurIPS 2025; read as arXiv:2502.19110v4) | factuality of the rewritten claim at least 1 - alpha, with risk tolerance and error level via learn-then-test (Section 3.2); risk follows an admissibility loss | all test questions (the method answers every question with a claim of controlled specificity) | none: it does not abstain; an abstention baseline is compared at the same answer set coverage | yes: conditional pointwise mutual information (CPMI), Figure 4 | no: factuality is reported as a curve over the multiplicity threshold, not as counts |
+| Conformal Linguistic Calibration: Trading-off between Factuality and Specificity (Jiang, Liu, Van Durme, NeurIPS 2025; read as arXiv:2502.19110v4) | factuality of the rewritten claim at least 1 - alpha, with risk tolerance and error level via learn-then-test (Section 3.2); risk follows an admissibility loss | all test questions (the method answers every question with a claim of controlled specificity) | none: it does not abstain; an abstention baseline is compared at the same answer set coverage | yes: conditional pointwise mutual information (CPMI), Figure 4 | no: factuality is reported as a curve over the multiplicity threshold, not as counts |
 
 Of the six systems, the four that certify or abstain in their final output (EG-VAR, Licensing Oracle, FOL-Proof, FactTest) use four different denominators for the same idea: all claims, non-entailed questions and licensed claims, answered questions, and wrong answers. This supports H1b as a reading of these papers; it does not test it, since the sample is six systems that I chose as nearest.
 
@@ -99,3 +99,18 @@ Observations:
 - Page numbers are not recorded; each figure is tied to a table or section name.
 - Appendices of the four earlier papers were read only where they held coverage or comparison tables. For FactTest, Appendices C.1 to C.3 were read for the tables; the proofs and the score-function details in Appendices A and B were not. For Conformal Linguistic Calibration the appendices (prompts, proofs, examples) were not read.
 - FactTest and Conformal Linguistic Calibration were read as arXiv preprints (v3 and v4). The proceedings versions were not compared.
+
+## Neighbors added after the novelty check (2026-12-18)
+
+Source: arXiv abstract pages and paper text checked by the citation-verifier agent; DBLP was unreachable, so no DBLP record was used. None of these four entered the six-system comparison above.
+
+- **VeriFin** (Hall, Shome, Eiers; arXiv:2608.10213). An LLM proposes verification plans over XBRL financial facts, Z3 checks them, and the verdict is accept, reject, or abstain. The paper defines false accepts, precision TA / (TA + FA), and coverage (n - Abs) / n. Across 12 settings (four answer models, three datasets) VeriFin records zero observed false accepts, with exact 95% intervals. A keyword search of the text found no condition that corrupts or perturbs the XBRL fact base; the full paper was not read for this. This is the nearest prior work on the verdict structure and the metrics.
+- **VERGE** (Singh, Cassel, Weir, Feng, Bayless; arXiv:2601.20055). Atomic claims are translated to first-order logic and checked with SMT solvers; logical claims go to solvers and commonsense claims to LLM ensembles; error localization uses Minimal Correction Subsets.
+- **NSF-CoT** (Pramanik et al.; Findings of ACL 2026, pp. 10645-10663). Z3 combined with an LLM entailment judge, so a hybrid checker. The knowledge base is built per instance from context facts with ConceptNet relation names, not from ConceptNet.
+- **Strong yet Controllable LLM Abstention without Learning to Abstain** (Zhang et al.; arXiv:2610.16318). Argues that overall accuracy, hallucination rate, and accuracy over answered questions alone misrepresent the abstention trade-off. Keeps coverage and risk separate and compares methods by risk at matched coverage (Risk@C) and AURC. This is prior art for reporting risk with coverage, so the contribution claimed for this study is limited to the effect of the denominator choice on solver verifiers.
+
+## Open checks from the novelty check
+
+- ConstraintKG: the abstract was not retrievable by the agent; the description rests on the full-text reading logged on 2026-12-18.
+- The clinical Z3 verifier and VERGE share a first author, Vikash Singh; whether they are the same person was not checked.
+- The arXiv-only entries have no venue DOI.
