@@ -1,0 +1,10 @@
+Label check: how to use the form
+
+1. Read INSTRUCTIONS.md first. It defines the four labels (TRUE, FALSE, NOT_IN_TABLE, UNCLEAR) and the complete_list answer.
+2. Open annotator_form.html in a web browser. It works offline and holds all 160 items: 100 on the first tab (A001 to A100) and 60 on the second tab (T001 to T060).
+3. For each item, read the claim and the table, then choose a label. Keys 1 to 4 pick the label; N or the right arrow goes to the next item; P or the left arrow goes back.
+4. Your answers save in the browser. Use the same browser and the same file location each time, and do not clear browser data before you export.
+5. When both tabs are finished, click both export buttons. They download answers_tablebench.csv and answers_tabfact.csv.
+6. Return the two CSV files. Work alone, in one pass, and do not discuss items with anyone until both files are returned.
+
+The instructions mention answer files named annotator_2.csv and tabfact_annotator_2.csv and two separate sheets. Ignore that: the form replaces them, and its two exports are the answer files.
