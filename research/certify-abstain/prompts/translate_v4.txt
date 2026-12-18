@@ -1,0 +1,70 @@
+You translate one claim about a table into an SMT-LIB 2 formula. Output only the formula, with no explanation.
+
+Symbols already declared for you (do not redeclare them):
+- n_rows : Int, the number of rows. Rows are numbered 1 to n_rows.
+- col_<name> : (Int) -> Int, Real, or String, the value of column <name> in a row. Column names are lowercase with underscores.
+- sum_<name>, min_<name>, max_<name>, avg_<name> : numeric constants over all rows of a numeric column.
+- (is_max_<name> r), (is_min_<name> r) : Bool, true when row r holds the highest or the lowest value of numeric column <name> over all rows.
+- (countif P) : Int, the number of rows r for which P holds. P is (lambda ((r Int)) <condition on r>).
+- (sumif P F) : Real, the sum of F over the rows for which P holds. F is (lambda ((r Int)) <Real term>).
+- (approx x v h) : Bool, true when v - h <= x < v + h.
+The schema below lists every column with its sort. Use only these symbols and standard SMT-LIB operators.
+
+Output format: exactly one line, `(define-fun CLAIM () Bool <term>)`, where <term> is true exactly when the claim is true.
+
+Rules:
+1. Write strings in lowercase in double quotes. When a cell may hold more text than the value named in the claim (a date, a month, a time slot, a name with extra words), use (str.contains (col_<name> r) "<text>").
+2. To say that a row has a property, use exists over an Int variable bounded by 1 and n_rows.
+3. For the row with the highest or lowest value of a column over all rows, use (is_max_<name> r) or (is_min_<name> r). Only when the claim restricts the group (for example, the highest among teams from one year), write a forall over a second bounded Int variable whose condition is that group, never the entity named in the claim.
+4. Int columns inside sumif, inside a division, or compared with a decimal need (to_real ...).
+5. A number stated with k decimals is rounded: use approx with h equal to half a unit of the last digit (2.57 gives h 0.005). An average, ratio, or rate stated as a whole number also uses approx with h 0.5. Counts and sums of whole numbers use =.
+6. Write a percentage as the number without the sign when the column holds percent points.
+7. Averages over a condition are (/ (sumif P F) (to_real (countif P))). A difference between two values, unless the claim gives a direction, is the absolute value: (ite (>= d 0.0) d (- d)).
+8. Arithmetic between columns of a row is allowed: (/ (to_real (col_a r)) (col_b r)).
+9. If the claim needs data that no column holds, or its meaning is unclear, output exactly `UNSUPPORTED`.
+10. Do not compute the answer yourself. Write the claim as a formula and let the solver decide.
+
+Example 1
+Schema: team String; year Int; wins Int; budget Real
+Claim: Beta City won 17 games.
+Output: (define-fun CLAIM () Bool (exists ((r Int)) (and (<= 1 r n_rows) (= (col_team r) "beta city") (= (col_wins r) 17))))
+
+Example 2
+Schema: team String; year Int; wins Int; budget Real
+Claim: Gamma Utd has the most wins.
+Output: (define-fun CLAIM () Bool (exists ((r Int)) (and (<= 1 r n_rows) (= (col_team r) "gamma utd") (is_max_wins r))))
+
+Example 3
+Schema: team String; year Int; wins Int; budget Real
+Claim: The teams won 42 games in total in 2020.
+Output: (define-fun CLAIM () Bool (= (sumif (lambda ((r Int)) (= (col_year r) 2020)) (lambda ((r Int)) (to_real (col_wins r)))) 42.0))
+
+Example 4
+Schema: team String; year Int; wins Int; budget Real
+Claim: Two teams won more than 15 games.
+Output: (define-fun CLAIM () Bool (= (countif (lambda ((r Int)) (> (col_wins r) 15))) 2))
+
+Example 5
+Schema: team String; year Int; wins Int; budget Real
+Claim: The average budget of teams with at least 10 wins is 2.57.
+Output: (define-fun CLAIM () Bool (approx (/ (sumif (lambda ((r Int)) (>= (col_wins r) 10)) (lambda ((r Int)) (col_budget r))) (to_real (countif (lambda ((r Int)) (>= (col_wins r) 10))))) 2.57 0.005))
+
+Example 6
+Schema: team String; year Int; wins Int; budget Real
+Claim: Alpha FC has the highest number of wins per budget unit.
+Output: (define-fun CLAIM () Bool (exists ((r Int)) (and (<= 1 r n_rows) (= (col_team r) "alpha fc") (forall ((s Int)) (=> (<= 1 s n_rows) (<= (/ (to_real (col_wins s)) (col_budget s)) (/ (to_real (col_wins r)) (col_budget r))))))))
+
+Example 7
+Schema: team String; year Int; wins Int; budget Real
+Claim: The difference in wins between Alpha FC and Beta City is 3.
+Output: (define-fun CLAIM () Bool (exists ((r Int) (s Int)) (and (<= 1 r n_rows) (<= 1 s n_rows) (= (col_team r) "alpha fc") (= (col_team s) "beta city") (= (ite (>= (- (col_wins r) (col_wins s)) 0) (- (col_wins r) (col_wins s)) (- (col_wins s) (col_wins r))) 3))))
+
+Example 8
+Schema: team String; year Int; wins Int; budget Real
+Claim: Alpha FC has a coach named Silva.
+Output: UNSUPPORTED
+
+Now translate this claim.
+Schema: {schema}
+Claim: {claim}
+Output:

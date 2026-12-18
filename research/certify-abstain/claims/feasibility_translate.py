@@ -13,6 +13,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import urllib.request
 from fractions import Fraction
 from pathlib import Path
 
@@ -90,6 +91,9 @@ def table_smt(columns, rows):
             lines.append(f"(define-fun min_{name} () {sort} {conv(min(nums))})")
             lines.append(f"(define-fun max_{name} () {sort} {conv(max(nums))})")
             lines.append(f"(define-fun avg_{name} () Real {real_lit(float(total / len(nums)))})")
+            for tag, op in (("max", "<="), ("min", ">=")):
+                lines.append(f"(define-fun is_{tag}_{name} ((r Int)) Bool (forall ((s Int)) "
+                             f"(=> (<= 1 s n_rows) ({op} (col_{name} s) (col_{name} r)))))")
     return "; ".join(schema), "\n".join(lines + [HELPERS])
 
 
@@ -110,6 +114,39 @@ def z3_sat(defs, formula, negate):
     return first[0] if first and first[0] in ("sat", "unsat", "unknown") else "error"
 
 
+def z3_error(defs, formula):
+    """Return Z3's first error message for the formula, or an empty string."""
+    with tempfile.NamedTemporaryFile("w", suffix=".smt2", delete=False) as handle:
+        handle.write(f"{defs}\n{formula}\n(assert CLAIM)\n(check-sat)\n")
+    try:
+        done = subprocess.run([Z3, "-T:10", "-smt2", handle.name], capture_output=True, text=True,
+                              timeout=20, check=False)
+    finally:
+        Path(handle.name).unlink()
+    found = re.search(r'\(error "line \d+ column \d+: (.*?)"\)', done.stdout, re.S)
+    return found.group(1)[:400] if found else done.stdout.strip()[:400]
+
+
+def ask_chat(messages):
+    """Send a multi-turn conversation to the local model and return its reply."""
+    body = json.dumps({"model": bc.MODEL, "temperature": 0, "reasoning_effort": "none", "max_tokens": 1500,
+                       "messages": messages}).encode()
+    request = urllib.request.Request(bc.BASE, body, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=300) as response:
+        return json.load(response)["choices"][0]["message"]["content"]
+
+
+REPAIR = ("Z3 rejected that formula with this error: {error}\n"
+          "Output a corrected formula in the same one-line format, or UNSUPPORTED.")
+
+
+def first_formula(reply):
+    """Return the CLAIM line of a reply, UNSUPPORTED, or None."""
+    if reply.strip() == "UNSUPPORTED":
+        return "UNSUPPORTED"
+    return next((x.strip() for x in reply.splitlines() if x.strip().startswith("(define-fun CLAIM")), None)
+
+
 def verdict(pos, neg):
     """Map the two Z3 answers to a verdict."""
     if pos == "sat" and neg == "unsat":
@@ -119,17 +156,29 @@ def verdict(pos, neg):
     return "undetermined"
 
 
-def decide(claim, schema, defs):
-    """Translate one claim and return a result record."""
-    reply = bc.ask(PROMPT.replace("{schema}", schema).replace("{claim}", claim)).strip()
-    line = next((x.strip() for x in reply.splitlines() if x.strip().startswith("(define-fun CLAIM")), None)
-    if reply.strip() == "UNSUPPORTED":
-        return {"formula": reply, "kind": "unsupported", "verdict": "undetermined"}
-    if line is None:
-        return {"formula": reply[:300], "kind": "no_formula", "verdict": "undetermined"}
-    pos, neg = z3_sat(defs, line, False), z3_sat(defs, line, True)
-    kind = "decided" if verdict(pos, neg) != "undetermined" else f"z3_{pos}_{neg}"
-    return {"formula": line, "kind": kind, "z3": [pos, neg], "verdict": verdict(pos, neg)}
+def decide(claim, schema, defs, repair=False):
+    """Translate one claim, optionally repair once on a Z3 error, and return a result record."""
+    messages = [{"role": "user", "content": PROMPT.replace("{schema}", schema).replace("{claim}", claim)}]
+    reply = ask_chat(messages).strip()
+    line, record = first_formula(reply), {"repaired": False}
+    for attempt in range(2 if repair else 1):
+        if line == "UNSUPPORTED":
+            record.update(formula=line, kind="unsupported", verdict="undetermined")
+            return record
+        if line is None:
+            record.update(formula=reply[:300], kind="no_formula", verdict="undetermined")
+            return record
+        pos, neg = z3_sat(defs, line, False), z3_sat(defs, line, True)
+        record.update(formula=line, z3=[pos, neg], verdict=verdict(pos, neg),
+                      kind="decided" if verdict(pos, neg) != "undetermined" else f"z3_{pos}_{neg}")
+        if "error" not in (pos, neg) or attempt == 1 or not repair:
+            return record
+        record.update(first_formula=line, repaired=True)
+        messages += [{"role": "assistant", "content": reply},
+                     {"role": "user", "content": REPAIR.format(error=z3_error(defs, line))}]
+        reply = ask_chat(messages).strip()
+        line = first_formula(reply)
+    return record
 
 
 def main():
@@ -142,6 +191,7 @@ def main():
     parser.add_argument("--prompt", default="translate_v1.txt")
     parser.add_argument("--exclude", default="")
     parser.add_argument("--true-only", action="store_true")
+    parser.add_argument("--repair", action="store_true")
     args = parser.parse_args()
     global PROMPT  # pylint: disable=global-statement
     PROMPT = (PROMPTS / args.prompt).read_text(encoding="utf-8")
@@ -169,7 +219,7 @@ def main():
             schema, defs = table_smt(columns, rows)
             kinds = (("true", "claim_true"),) if args.true_only else (("true", "claim_true"), ("false", "claim_false"))
             for label, key in kinds:
-                result = decide(row[key], schema, defs)
+                result = decide(row[key], schema, defs, args.repair)
                 result.update(id=row["id"], label=label, claim=row[key], stratum=row.get("false_stratum"))
                 out.write(json.dumps(result, ensure_ascii=False) + "\n")
                 out.flush()
