@@ -1,0 +1,100 @@
+# Questions seen during prompt and harness development (feasibility runs, smoke test, Opus test). One id per line, then the runs that used it.
+01cc27d3caf4e8c915554b92786ff40f	opus;v1 seed 2;v2 seed 2
+020c4e86f2a942c2b0dbebb4919584d2	v1 seed 1
+04b30155112a315590a58ffe5fcd4a0b	opus;v1 seed 2;v2 seed 2
+04cf2b8af2cc55d95cbf6e7103be20ae	v3 seed 3;v4 seed 3
+07ff0047fb0924e84ec62261007e0902	v3 seed 3;v4 seed 3
+0b5b037022d36184f582c1aaf15969ad	v1 seed 1
+0ecf1f8053cb29605b45444c598621f3	smoke seed 4
+0fb4f4180841f757ff71e13664a49e94	smoke seed 4
+10d49252c00b82016f0d0b8bfabae105	v1 seed 1
+132684d63673e37ed6c5beabaa2d5a43	v3 seed 3;v4 seed 3
+1aad7f91605843765c973d07d7f8c341	v3 seed 3;v4 seed 3
+1c2ac440f5591f15c8ff60fe1644335a	v3 seed 3;v4 seed 3
+1fec869ba7e574c14ff02cefcb4b3f83	v3 seed 3;v4 seed 3
+20f1697077ffa4073a621235d1da13c6	v1 seed 1
+251b26a4fad061d606ee5854eae48f42	opus;v1 seed 2;v2 seed 2
+2617d273bcf353520cf20eae1c1f4259	v1 seed 1
+285c59f7f980d49b638f546b5d11d7ef	smoke seed 4
+2883b5cdde8c423fe83ae9741807b51a	v3 seed 3;v4 seed 3
+2b669ab729a6f80978bb96a605eebf5c	v3 seed 3;v4 seed 3
+2e09024d7ebcee21c3bd33ae5f07e020	smoke seed 4
+394939e9fa1967642597a49620069b78	v1 seed 1
+3b25f146ef2692abc071056934ba47e7	opus;v1 seed 2;v2 seed 2
+3c12603df3f93729c1be1358706a887f	opus;v1 seed 2;v2 seed 2
+3e1a5d8854ccc78754eb3badc950a684	opus;v1 seed 2;v2 seed 2
+3f6993cc9f6540e04eaba1d69d6d69b6	v1 seed 1
+3fe39c5bce73bdbc9e6340b961bbefe7	v1 seed 1
+42761f0622ad3513894ab3472e8982bf	v1 seed 1
+446d154f4598fc77bc4835e5b9c1b831	v1 seed 1
+497d0cfbfd118d9d8bfe9c2b2c221aa9	v1 seed 1
+4f0c48014d19beeb80048111efe5b532	opus;v1 seed 2;v2 seed 2
+50ba63ef02d5f99c08b8a106602b0d30	v3 seed 3;v4 seed 3
+50e30b3aec81d556db90cb2055da773b	opus;v1 seed 2;v2 seed 2
+539b17209d5b8f10a98c96fe1029c2dc	v3 seed 3;v4 seed 3
+540d28c2cbf41498a2124f3d4f025339	opus;v1 seed 2;v2 seed 2
+56035c2708fa70250d3e771b00e74871	v3 seed 3;v4 seed 3
+5a02841251e9fe91955487687283aa3d	opus;v1 seed 2;v2 seed 2
+5c2f583f71d78d31ef4fca4f4f3e084f	smoke seed 4
+5fff0c0fb4be0e28ec40c3b1dcbcd84b	v1 seed 1
+6197fb264f5bffbbaadd753cde55c2e5	opus;v1 seed 2;v2 seed 2
+629103144efe26a2da56a953c77fa3f8	v1 seed 1
+63359e8db2964276d15c92a05ec20ffb	opus;v1 seed 2;v2 seed 2
+64b77c1e7f30ca236e405528bdeac502	v1 seed 1
+651dfed1dce61e46914adf0a239b0c9a	v3 seed 3;v4 seed 3
+666b1d906e698c14c9fabe3d2d383be9	v1 seed 1
+681a7859d2c55254bfe97804f56ba3ba	v1 seed 1
+6861b3d742e8183a3955590530e6c805	v1 seed 1
+68abb88ce95a7853db80f4df14284e88	v1 seed 1
+6c43b934f20ce71710bfb837d0fbc556	v3 seed 3;v4 seed 3
+6f416284e0b161716e479a0f4b3e6772	v1 seed 1
+7185f1c04eafa4e732031ebb4258d7bf	v3 seed 3;v4 seed 3
+74a141ffb44ab78e143b3824b352eee2	opus;v1 seed 2;v2 seed 2
+78701cee63f205291b864544107432ef	v3 seed 3;v4 seed 3
+78ccc4fb07ce60975392c8b42aa454ea	opus;v1 seed 2;v2 seed 2
+79c7100e623e490d4aabd5361cd50c5b	opus;v1 seed 2;v2 seed 2
+7a156d05e2c0428c864472f280530e0e	opus;v1 seed 2;v2 seed 2
+7b6040473988da74ffaf42edf90be4a9	v1 seed 1
+7bec36f08c73ba8d7e122f15b4736e19	opus;v1 seed 2;v2 seed 2
+7dcf69b8604e3dd7f98f12ad742452c4	smoke seed 4
+7dcfc5012f532ebc8d16d2622ebdb2e6	opus;v1 seed 2;v2 seed 2
+7fe4b8c7bbb482bd28dc3cf9a6f7e023	opus;v1 seed 2;v2 seed 2
+8065c33205330460aa2d2afbc1da62b2	v3 seed 3;v4 seed 3
+8342f8f88ce2399ca4bc693cecf7efb4	smoke seed 4;v3 seed 3;v4 seed 3
+85e54c4224379fa75e8bb916f8014b3c	v3 seed 3;v4 seed 3
+86e19cb374ce7c6940e9a9d467303067	v3 seed 3;v4 seed 3
+86f27f6eb9945a8e587457aca56b0309	v1 seed 1
+8869ae21589a1ab50a40faf5d85d8eaf	opus;v1 seed 2;v2 seed 2
+8963b2bbf83a74ac3f2e64e267e36a64	opus;v1 seed 2;v2 seed 2
+8b7282ee8b62b7081c34cb52912ccc40	v1 seed 1
+8d2fb18ef60aa6895563b87a717d89e6	smoke seed 4
+8d8faa04091d6652a0503ea81462de9f	opus;v1 seed 2;v2 seed 2
+8e90a54d425a61c7bb3cc66e5698edbf	opus;v1 seed 2;v2 seed 2
+8fe93b8586be52209d3d522455a43430	v3 seed 3;v4 seed 3
+9280930f516f9e7e740df6336b2c327a	v3 seed 3;v4 seed 3
+94a9383e2a483fdd061810759e892812	v3 seed 3;v4 seed 3
+977fbcfd2756614b2cdb69c9f742d8bb	v1 seed 1
+9b632c8dd2d708565ac1d9c18d8753f6	v3 seed 3;v4 seed 3
+9ecabd8f7a2216e40154f32530e59947	opus;v1 seed 2;v2 seed 2
+9ed3912eda93df5274890d914b69329e	opus;v1 seed 2;v2 seed 2
+ac040e9638b60682e8102d7bcfc4a8f7	v3 seed 3;v4 seed 3
+ac4ea376af826244678bb8ef6a0e024b	smoke seed 4
+b4f1cccbee7620602901988934f47abf	opus;v1 seed 2;v2 seed 2
+be503c55c3cf1fbec022f0311349e163	opus;v1 seed 2;v2 seed 2
+c1636b31680a83b5463cbc8c13e26500	v3 seed 3;v4 seed 3
+d36f751dac69318f27f101ed13b4710a	v1 seed 1
+d6a015f19dd67105047cf595f64e1e81	v1 seed 1
+d7b545735f844944b02b05fe0343cb44	opus;v1 seed 2;v2 seed 2
+decc298deb2a1a9e15c9b0ee355acc96	v3 seed 3;v4 seed 3
+e336ac7f52f83faceebebcb4dc2d1cc6	v1 seed 1
+e3569f6407cc27dec6d090871fb8eba9	v3 seed 3;v4 seed 3
+e367ed190aaf27d2df92a69e9b72a409	opus;v1 seed 2;v2 seed 2
+ea29c3703787096422647ea08ceb19f9	opus;v1 seed 2;v2 seed 2
+eb0fb4b94b11893ab0deabdb1ea670e5	v3 seed 3;v4 seed 3
+f23997671da61c46c93fdc184c8f06ef	v1 seed 1
+f2b0448d8f1a65a43b44bd17198bf0ea	v3 seed 3;v4 seed 3
+f3e8910d05ad5055c1c42a079952b8da	smoke seed 4
+f4292e392fff8cf611cbe76e12ffa8eb	v3 seed 3;v4 seed 3
+f4c1e5dc8a423e313f0c765c75cae345	v1 seed 1
+f54fdc8f3471782a34be35f0f3e38535	v1 seed 1
+f98c79fd3e60a413ecc94008e44c91b3	v1 seed 1
