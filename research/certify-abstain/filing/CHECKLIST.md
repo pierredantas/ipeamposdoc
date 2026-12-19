@@ -15,13 +15,18 @@ Filing is irreversible: `amendments.md` is append-only and the ledger hashes its
 - Set H supply drawn (`claims/set_h_v0.jsonl`, 300 statements, hash in `log.md`).
 - Metric code and tests (`claims/metrics.py`, `claims/test_metrics.py`).
 
-## Needs Pierre before filing
+## Decided by Pierre on 2026-12-19 (answers to four questions; nothing filed)
 
-1. Confirm E1 to E4 and the wording of B6 and B7.
-2. Approve the deviation in B5: the audit failed one fixed criterion (annotator 2, false claims, 29 of 35); the claim set is frozen anyway, with the reason stated.
-3. B13: the license of the Wikipedia tables under TabFact is not checked.
-4. B6: N is 650 against 632, with a refuted-label noise near 10% not subtracted; decide whether a label check of set H runs before the pilot or the result is reported as not powered if N falls short.
-5. Read the amendment as the independent human reader (both reviews so far were Claude agents), or name another reader.
+1. E1 to E4, with the wording of B6 and B7: confirmed as written.
+2. The B5 deviation (audit criterion failed, claim set frozen): accepted for filing.
+3. TabFact table license (B13): Pierre checks it himself and reports; open until then.
+4. Set H noise: a blind label check runs first (`annotation/seth/`, 60 items, 40 refuted and 20 entailed); two annotators label it; the measured refuted-label noise decides whether N of 650 is enough.
+
+## Still needs Pierre before filing
+
+- Result of the TabFact license check.
+- Labels for `annotation/seth/` from two annotators, then the noise estimate and a B6 update.
+- An independent human reader of the amendment, or the name of one.
 
 ## Needs a person or a check by someone else
 
