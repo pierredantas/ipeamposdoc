@@ -1,0 +1,1084 @@
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "stratum": "true", "claim": "The average number of tropical cyclones per season is 10.6.", "answer": "present"}
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "stratum": "false", "claim": "The average number of tropical cyclones per season is 16.1.", "answer": "present"}
+{"id": "1aba704991b72a8107475d7fea800b42", "stratum": "true", "claim": "The total average daily flights of all routes combined is 115.7.", "answer": "present"}
+{"id": "1aba704991b72a8107475d7fea800b42", "stratum": "false", "claim": "The total average daily flights of all routes combined is 175.9.", "answer": "present"}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "stratum": "true", "claim": "The total GDP (nominal) of all countries with a UN budget greater than 2% is 7700143.", "answer": "present"}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "stratum": "false", "claim": "The total GDP (nominal) of all countries with a UN budget greater than 2% is 11550214.", "answer": "present"}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "stratum": "true", "claim": "The average age of the executives listed in the table is 51.44.", "answer": "present"}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "stratum": "false", "claim": "The average age of the executives listed in the table is 50.41.", "answer": "present"}
+{"id": "f19e3c32d88171eb59e66dc31967bf2d", "stratum": "true", "claim": "The average value of the 2001 general election across all regions in Italy is 6.16.", "answer": "present"}
+{"id": "f19e3c32d88171eb59e66dc31967bf2d", "stratum": "false", "claim": "The average value of the 2001 general election across all regions in Italy is 6.28.", "answer": "present"}
+{"id": "06cf0ed5987ea6984c584de1d8eda280", "stratum": "true", "claim": "The total number of years served by all mayors listed in the table is 108.", "answer": "present"}
+{"id": "06cf0ed5987ea6984c584de1d8eda280", "stratum": "false", "claim": "The total number of years served by all mayors listed in the table is 110.", "answer": "present"}
+{"id": "9a6f45b58f3230e8a11f4f7cd5afa465", "stratum": "true", "claim": "The total length of all rivers that flow into the left side of the main river is 468.3 km.", "answer": "present"}
+{"id": "9a6f45b58f3230e8a11f4f7cd5afa465", "stratum": "false", "claim": "The total length of all rivers that flow into the left side of the main river is 477.7 km.", "answer": "present"}
+{"id": "463ca07b585e49a35a8e1e657c4b9cf2", "stratum": "true", "claim": "The average percentage of national votes won by all leaders in the table is 37.64%.", "answer": "present"}
+{"id": "463ca07b585e49a35a8e1e657c4b9cf2", "stratum": "false", "claim": "The average percentage of national votes won by all leaders in the table is 57.21%.", "answer": "present"}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "stratum": "true", "claim": "The average number of podiums achieved by a team in a single season is 1.57.", "answer": "present"}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "stratum": "false", "claim": "The average number of podiums achieved by a team in a single season is 0.75.", "answer": "present"}
+{"id": "d4089b01cb0b1550e4df597512eb8eea", "stratum": "true", "claim": "The total number of students who took SAT subject tests in mathematics (both Level 1 and Level 2) is 259299.", "answer": "missing"}
+{"id": "d4089b01cb0b1550e4df597512eb8eea", "stratum": "false", "claim": "The total number of students who took SAT subject tests in mathematics (both Level 1 and Level 2) is 388948.", "answer": "missing"}
+{"id": "b6ce5ae3244350599a7403a76a1f1c69", "stratum": "true", "claim": "The average height (in meters) of the top 5 tallest buildings in the table is 182.", "answer": "present"}
+{"id": "b6ce5ae3244350599a7403a76a1f1c69", "stratum": "false", "claim": "The average height (in meters) of the top 5 tallest buildings in the table is 183.", "answer": "present"}
+{"id": "8e11fccdc147a157e7d7e9471759e877", "stratum": "true", "claim": "The average number of viewers (in millions) for all episodes that had a rating of 6.0 or higher is 11.52.", "answer": "present"}
+{"id": "8e11fccdc147a157e7d7e9471759e877", "stratum": "false", "claim": "The average number of viewers (in millions) for all episodes that had a rating of 6.0 or higher is 5.53.", "answer": "present"}
+{"id": "767d183aa02457793092c2e983eeb612", "stratum": "true", "claim": "The average population density of all municipalities in the table is 150.55.", "answer": "present"}
+{"id": "767d183aa02457793092c2e983eeb612", "stratum": "false", "claim": "The average population density of all municipalities in the table is 72.26.", "answer": "present"}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "stratum": "true", "claim": "The total elevation of all mountains in the table is 34513.", "answer": "present"}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "stratum": "false", "claim": "The total elevation of all mountains in the table is 34515.", "answer": "present"}
+{"id": "1e0891ff9db2d97d00d2b1f5d12142cd", "stratum": "true", "claim": "The average value of the \"Pin (Tip)\" column is 38.", "answer": "present"}
+{"id": "1e0891ff9db2d97d00d2b1f5d12142cd", "stratum": "false", "claim": "The average value of the \"Pin (Tip)\" column is 57.", "answer": "present"}
+{"id": "60effd85ac81cca8bbca69134e0b73a5", "stratum": "true", "claim": "The average US chart position of all songs in the table is 11.71.", "answer": "present"}
+{"id": "60effd85ac81cca8bbca69134e0b73a5", "stratum": "false", "claim": "The average US chart position of all songs in the table is 5.62.", "answer": "present"}
+{"id": "3ba617b11797d522d5c51bdb6d6cd313", "stratum": "true", "claim": "The total population of all regions in China where the percentage of Manchu population is greater than 5% is 3123625869.", "answer": "present"}
+{"id": "3ba617b11797d522d5c51bdb6d6cd313", "stratum": "false", "claim": "The total population of all regions in China where the percentage of Manchu population is greater than 5% is 3123625868.", "answer": "present"}
+{"id": "521d1b7034109e2055b6a1c236319eb3", "stratum": "true", "claim": "The average total points of all couples who have performed more than 10 dances is 353.2.", "answer": "present"}
+{"id": "521d1b7034109e2055b6a1c236319eb3", "stratum": "false", "claim": "The average total points of all couples who have performed more than 10 dances is 169.5.", "answer": "present"}
+{"id": "1274eebbc02e9c74547f94c43fbd5cdb", "stratum": "true", "claim": "The total population of the top 5 cities in the table is 206713.", "answer": "present"}
+{"id": "1274eebbc02e9c74547f94c43fbd5cdb", "stratum": "false", "claim": "The total population of the top 5 cities in the table is 206711.", "answer": "present"}
+{"id": "9f6acb3e258123c6d0841b052d95505f", "stratum": "true", "claim": "The average rank of the indices published by Transparency International is 28.", "answer": "present"}
+{"id": "9f6acb3e258123c6d0841b052d95505f", "stratum": "false", "claim": "The average rank of the indices published by Transparency International is 56.", "answer": "present"}
+{"id": "b6219d257925aa2abc3e4511e5a2ac16", "stratum": "true", "claim": "The average percentage of males across all states in India is 12.82.", "answer": "present"}
+{"id": "b6219d257925aa2abc3e4511e5a2ac16", "stratum": "false", "claim": "The average percentage of males across all states in India is 19.49.", "answer": "present"}
+{"id": "b24100d2cb5ed9ab25a7fdadf8258089", "stratum": "true", "claim": "The total number of individuals in the age groups between 10 and 35 is 15153.", "answer": "missing"}
+{"id": "b24100d2cb5ed9ab25a7fdadf8258089", "stratum": "false", "claim": "The total number of individuals in the age groups between 10 and 35 is 30306.", "answer": "missing"}
+{"id": "c5e88a53c5cf14366e0d42de7eb6ab13", "stratum": "true", "claim": "The average number of days served by the top 5 ranked governors is 3618.4.", "answer": "present"}
+{"id": "c5e88a53c5cf14366e0d42de7eb6ab13", "stratum": "false", "claim": "The average number of days served by the top 5 ranked governors is 3690.8.", "answer": "present"}
+{"id": "4ee382645d542fe6e3f05e71925c5cb8", "stratum": "true", "claim": "The total number of films that participated in the festival across all years from 2012 to 2014 is 1062.", "answer": "present"}
+{"id": "4ee382645d542fe6e3f05e71925c5cb8", "stratum": "false", "claim": "The total number of films that participated in the festival across all years from 2012 to 2014 is 1060.", "answer": "present"}
+{"id": "f05eecdcb6b316d67cfcdee33a48b838", "stratum": "true", "claim": "The total mintage of all coins from 2002 to 2012 is 418918.", "answer": "present"}
+{"id": "f05eecdcb6b316d67cfcdee33a48b838", "stratum": "false", "claim": "The total mintage of all coins from 2002 to 2012 is 628377.", "answer": "present"}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "stratum": "true", "claim": "The total number of seats won by the party across all elections listed in the table is 1702.", "answer": "present"}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "stratum": "false", "claim": "The total number of seats won by the party across all elections listed in the table is 2553.", "answer": "present"}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "stratum": "true", "claim": "The total GDP of all South American countries listed in the table according to the 2011 IMF estimates is 124339.", "answer": "present"}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "stratum": "false", "claim": "The total GDP of all South American countries listed in the table according to the 2011 IMF estimates is 186508.", "answer": "present"}
+{"id": "fd3ba4c9889705553735f6144bc72739", "stratum": "true", "claim": "The total area of all countries/regions listed in the table is 11803923 km square.", "answer": "present"}
+{"id": "fd3ba4c9889705553735f6144bc72739", "stratum": "false", "claim": "The total area of all countries/regions listed in the table is 11803922 km square.", "answer": "present"}
+{"id": "c195eb7689321829b33cdc40c5931ad3", "stratum": "true", "claim": "The average time of all athletes in the table is 48.98.", "answer": "present"}
+{"id": "c195eb7689321829b33cdc40c5931ad3", "stratum": "false", "claim": "The average time of all athletes in the table is 48.00.", "answer": "present"}
+{"id": "accf35669852e1aaaf42099aaeb188bb", "stratum": "true", "claim": "The average score in the tumbling category across all teams is 52.08.", "answer": "present"}
+{"id": "accf35669852e1aaaf42099aaeb188bb", "stratum": "false", "claim": "The average score in the tumbling category across all teams is 25.00.", "answer": "present"}
+{"id": "552dcdcf1bd1de6d19d74f2ecab53af8", "stratum": "true", "claim": "The total average rating of all TV dramas in the table is 321.", "answer": "present"}
+{"id": "552dcdcf1bd1de6d19d74f2ecab53af8", "stratum": "false", "claim": "The total average rating of all TV dramas in the table is 482.", "answer": "present"}
+{"id": "a4f6d7cb86e12d536c41b2a9a6bab3d2", "stratum": "true", "claim": "The average number of US viewers for the episodes in Season 1 is 8.45.", "answer": "present"}
+{"id": "a4f6d7cb86e12d536c41b2a9a6bab3d2", "stratum": "false", "claim": "The average number of US viewers for the episodes in Season 1 is 12.84.", "answer": "present"}
+{"id": "c83997f5fbd697a85059649fdfb3293d", "stratum": "true", "claim": "The total number of camp mates across all series is 137.", "answer": "present"}
+{"id": "c83997f5fbd697a85059649fdfb3293d", "stratum": "false", "claim": "The total number of camp mates across all series is 138.", "answer": "present"}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "stratum": "true", "claim": "The total population of all districts in the city is 1652171.", "answer": "missing"}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "stratum": "false", "claim": "The total population of all districts in the city is 3304342.", "answer": "missing"}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "stratum": "true", "claim": "The total number of Outright Titles won by all schools in Belfast is 91.", "answer": "present"}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "stratum": "false", "claim": "The total number of Outright Titles won by all schools in Belfast is 89.", "answer": "present"}
+{"id": "0150c6f2c5f3a2b3ea7326b41446cbf3", "stratum": "true", "claim": "The average value of `c_x ( metre )` across all regions is 444.73.", "answer": "present"}
+{"id": "0150c6f2c5f3a2b3ea7326b41446cbf3", "stratum": "false", "claim": "The average value of `c_x ( metre )` across all regions is 453.62.", "answer": "present"}
+{"id": "70d9755a3802ad91ea099532f8465915", "stratum": "true", "claim": "The total number of years that all ambassadors served is 80.", "answer": "present"}
+{"id": "70d9755a3802ad91ea099532f8465915", "stratum": "false", "claim": "The total number of years that all ambassadors served is 160.", "answer": "present"}
+{"id": "e7b71d1c7427df2a8dd74f7b599ff66e", "stratum": "true", "claim": "The total number of PR seats won by all parties combined is 48.", "answer": "present"}
+{"id": "e7b71d1c7427df2a8dd74f7b599ff66e", "stratum": "false", "claim": "The total number of PR seats won by all parties combined is 24.", "answer": "present"}
+{"id": "7341c70da411447ef71639df09d1b994", "stratum": "true", "claim": "The average weight (kg/m) of all the ismb beams in the table is 70.63.", "answer": "present"}
+{"id": "7341c70da411447ef71639df09d1b994", "stratum": "false", "claim": "The average weight (kg/m) of all the ismb beams in the table is 69.22.", "answer": "present"}
+{"id": "3ca51f974a30120a84a22b6e72b818ba", "stratum": "true", "claim": "The average number of points received by the singers in this competition is 23.47.", "answer": "present"}
+{"id": "3ca51f974a30120a84a22b6e72b818ba", "stratum": "false", "claim": "The average number of points received by the singers in this competition is 23.94.", "answer": "present"}
+{"id": "2d94c83349915e453b125fdda0e30f95", "stratum": "true", "claim": "Wattstown RFC scored 69 points in the season.", "answer": "present"}
+{"id": "2d94c83349915e453b125fdda0e30f95", "stratum": "false", "claim": "Wattstown RFC scored 104 points in the season.", "answer": "missing"}
+{"id": "c2f777e603e02e71156416f9065b55f5", "stratum": "true", "claim": "Bulgaria is the nation that has won 5 gold medals and 2 silver medals.", "answer": "present"}
+{"id": "c2f777e603e02e71156416f9065b55f5", "stratum": "false", "claim": "Tunisia is the nation that has won 5 gold medals and 2 silver medals.", "answer": "present"}
+{"id": "78f1a1ec29ac20f339fbc3fb396b02d1", "stratum": "true", "claim": "The nation that has a total of 13 medals is south korea.", "answer": "present"}
+{"id": "78f1a1ec29ac20f339fbc3fb396b02d1", "stratum": "false", "claim": "The nation that has a total of 13 medals is denmark.", "answer": "present"}
+{"id": "56af57cfe3097874ce49535911e9f039", "stratum": "true", "claim": "The nation that ranked 4th in the medal count is united states.", "answer": "missing"}
+{"id": "56af57cfe3097874ce49535911e9f039", "stratum": "false", "claim": "The nation that ranked 4th in the medal count is west germany.", "answer": "missing"}
+{"id": "0024501faeb895ca098242a0af2f822a", "stratum": "true", "claim": "The nation that won 1 gold and 4 silver medals is algeria.", "answer": "present"}
+{"id": "0024501faeb895ca098242a0af2f822a", "stratum": "false", "claim": "The nation that won 1 gold and 4 silver medals is tunisia.", "answer": "missing"}
+{"id": "3e8c9ae6880c285746e8344707583b81", "stratum": "true", "claim": "The nation that won 18 gold medals is great britain.", "answer": "present"}
+{"id": "3e8c9ae6880c285746e8344707583b81", "stratum": "false", "claim": "The nation that won 18 gold medals is italy.", "answer": "present"}
+{"id": "c73a6bab38248ecb331733bcd07ebde8", "stratum": "true", "claim": "The driver won 13 races in the 2011 season.", "answer": "missing"}
+{"id": "c73a6bab38248ecb331733bcd07ebde8", "stratum": "false", "claim": "The driver won 13 races in the 2013 season.", "answer": "missing"}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "stratum": "true", "claim": "The nation that has a total of 57 medals is Puerto Rico.", "answer": "present"}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "stratum": "false", "claim": "The nation that has a total of 57 medals is U.S. Virgin Islands.", "answer": "missing"}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "stratum": "true", "claim": "The nation that ranked 3rd in the competition is jamaica.", "answer": "present"}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "stratum": "false", "claim": "The nation that ranked 3rd in the competition is mexico.", "answer": "present"}
+{"id": "daa1e132c435be7e111cbe2363bb2c23", "stratum": "true", "claim": "The nations that won 1 gold medal and no silver or bronze medals are benin, quebec, cape verde, ivory coast.", "answer": "missing"}
+{"id": "1b9e6880bae6250d652f23b7ae3c9102", "stratum": "true", "claim": "The percentage of Black voters in 1960 was 68.", "answer": "present"}
+{"id": "1b9e6880bae6250d652f23b7ae3c9102", "stratum": "false", "claim": "The percentage of Black voters in 1960 was 102.", "answer": "present"}
+{"id": "d2db16edd343270475522cf1f70b86c6", "stratum": "true", "claim": "Alpha Ambrose Kargbo made 15 3-pointers.", "answer": "missing"}
+{"id": "d2db16edd343270475522cf1f70b86c6", "stratum": "false", "claim": "Alpha Ambrose Kargbo made 13 3-pointers.", "answer": "missing"}
+{"id": "8784e31776b33c2a8c9988602a50dabc", "stratum": "true", "claim": "Maesteg RFC played 22 games in the season.", "answer": "present"}
+{"id": "8784e31776b33c2a8c9988602a50dabc", "stratum": "false", "claim": "Maesteg RFC played 33 games in the season.", "answer": "missing"}
+{"id": "3cebc683797d8ddec38b47f86d1c2eb0", "stratum": "true", "claim": "The driver earned $411,728 in winnings in 1994.", "answer": "present"}
+{"id": "3cebc683797d8ddec38b47f86d1c2eb0", "stratum": "false", "claim": "The driver earned $411,728 in winnings in 1995.", "answer": "present"}
+{"id": "993a7fd34ef053762ab118cd5ae0a3c0", "stratum": "true", "claim": "The number of Indians admitted in 2005 was 22141.", "answer": "missing"}
+{"id": "993a7fd34ef053762ab118cd5ae0a3c0", "stratum": "false", "claim": "The number of Indians admitted in 2005 was 44282.", "answer": "missing"}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "stratum": "true", "claim": "France is the nation that ranked with a total of 8 medals, including 3 gold medals.", "answer": "present"}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "stratum": "false", "claim": "Ethiopia is the nation that ranked with a total of 8 medals, including 3 gold medals.", "answer": "present"}
+{"id": "615fe8039d2c84220b9f383b5e287a50", "stratum": "true", "claim": "The crude birth rate (per 1000) in 1995 was 12.6.", "answer": "missing"}
+{"id": "615fe8039d2c84220b9f383b5e287a50", "stratum": "false", "claim": "The crude birth rate (per 1000) in 1995 was 12.9.", "answer": "missing"}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "stratum": "true", "claim": "Jamaica (JAM) is the nation that won 4 gold medals and 3 silver medals.", "answer": "present"}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "stratum": "false", "claim": "Mexico (MEX) is the nation that won 4 gold medals and 3 silver medals.", "answer": "present"}
+{"id": "991bb7236167d5557333f1dc881d2110", "stratum": "true", "claim": "The driver participated with the sg drivers project in the 2007 Eurocup Formula Renault 2.0 series.", "answer": "present"}
+{"id": "991bb7236167d5557333f1dc881d2110", "stratum": "false", "claim": "The driver participated with the sg formula in the 2007 Eurocup Formula Renault 2.0 series.", "answer": "missing"}
+{"id": "29915db5c65f536063c9f0a89349a75b", "stratum": "true", "claim": "The average relative annual growth rate of the population in Saudi Arabia is 3.41.", "answer": "missing"}
+{"id": "29915db5c65f536063c9f0a89349a75b", "stratum": "false", "claim": "The average relative annual growth rate of the population in Saudi Arabia is 3.48.", "answer": "missing"}
+{"id": "b706776a23c7b8fc4d8036047a48890e", "stratum": "true", "claim": "The team currently in 3rd position in the league is 12 de octubre.", "answer": "present"}
+{"id": "b706776a23c7b8fc4d8036047a48890e", "stratum": "false", "claim": "The team currently in 3rd position in the league is cerro cor\u00e1.", "answer": "missing"}
+{"id": "410a163d2c0672ff88d17cab3cecc0c6", "stratum": "true", "claim": "In 2001, the number of Jamaicans granted British citizenship through naturalization by marriage was 710.", "answer": "missing"}
+{"id": "410a163d2c0672ff88d17cab3cecc0c6", "stratum": "false", "claim": "In 2001, the number of Jamaicans granted British citizenship through naturalization by marriage was 708.", "answer": "missing"}
+{"id": "c77daa5488bbd256403af096bfea88b2", "stratum": "true", "claim": "The ward that has a value of 66 in the \"bello\" column is rideau - vanier.", "answer": "present"}
+{"id": "c77daa5488bbd256403af096bfea88b2", "stratum": "false", "claim": "The ward that has a value of 66 in the \"bello\" column is osgoode.", "answer": "present"}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "stratum": "true", "claim": "The team with 13 points and a goal difference of 17 is corinthians.", "answer": "present"}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "stratum": "false", "claim": "The team with 13 points and a goal difference of 17 is auto.", "answer": "present"}
+{"id": "73cc123cf088d1762671001ecd08190f", "stratum": "true", "claim": "The nation that ranked with a total of 6 medals is russia.", "answer": "present"}
+{"id": "73cc123cf088d1762671001ecd08190f", "stratum": "false", "claim": "The nation that ranked with a total of 6 medals is uzbekistan.", "answer": "present"}
+{"id": "0bf3ab8f74244dfca72c5290d44e6f3e", "stratum": "true", "claim": "The payout for a \"four of a kind, 2-4\" hand when betting 3 credits is 300.", "answer": "missing"}
+{"id": "0bf3ab8f74244dfca72c5290d44e6f3e", "stratum": "false", "claim": "The payout for a \"four of a kind, 2-4\" hand when betting 3 credits is 450.", "answer": "missing"}
+{"id": "6d38c7ec1308824230451156f31f1f00", "stratum": "true", "claim": "The total number of medals won by switzerland is 6.", "answer": "missing"}
+{"id": "6d38c7ec1308824230451156f31f1f00", "stratum": "false", "claim": "The total number of medals won by switzerland is 5.", "answer": "missing"}
+{"id": "a91f81d1472de78a9c78cef99cf9e92c", "stratum": "true", "claim": "The total points scored by the song \"qyteti i dashuris\u00eb\" is 5.", "answer": "missing"}
+{"id": "a91f81d1472de78a9c78cef99cf9e92c", "stratum": "false", "claim": "The total points scored by the song \"qyteti i dashuris\u00eb\" is 10.", "answer": "missing"}
+{"id": "8b3679190263b8ff21f47df999a55756", "stratum": "true", "claim": "The season in which the skier achieved a giant slalom of 7 was 1993.", "answer": "present"}
+{"id": "8b3679190263b8ff21f47df999a55756", "stratum": "false", "claim": "The season in which the skier achieved a giant slalom of 7 was 3986.", "answer": "present"}
+{"id": "5e944dc7f377ad045ac3d686bda63f5a", "stratum": "true", "claim": "The school in Belfast that has won the most outright titles is Methodist College Belfast.", "answer": "present"}
+{"id": "5e944dc7f377ad045ac3d686bda63f5a", "stratum": "false", "claim": "The school in Belfast that has won the most outright titles is Omagh Academy.", "answer": "missing"}
+{"id": "f10d21dbe9cca173c388760beaa75c80", "stratum": "true", "claim": "George mclean scored 43 league goals during his career from 1930 - 1934.", "answer": "missing"}
+{"id": "f10d21dbe9cca173c388760beaa75c80", "stratum": "false", "claim": "George mclean scored 42 league goals during his career from 1930 - 1934.", "answer": "missing"}
+{"id": "fb233753896ca878c04484eeb4f019b9", "stratum": "true", "claim": "Llanhilleth rfc scored 37 points in the league season.", "answer": "missing"}
+{"id": "fb233753896ca878c04484eeb4f019b9", "stratum": "false", "claim": "Llanhilleth rfc scored 18 points in the league season.", "answer": "missing"}
+{"id": "2ac96562739ccc785f8b1db7407a7a33", "stratum": "true", "claim": "The average number of viewers (in millions) for the TV show during the seasons that had more than 20 episodes is 4.576.", "answer": "present"}
+{"id": "2ac96562739ccc785f8b1db7407a7a33", "stratum": "false", "claim": "The average number of viewers (in millions) for the TV show during the seasons that had more than 20 episodes is 4.484.", "answer": "present"}
+{"id": "8bbcb834cd1f78b5fdea62a28c9746d5", "stratum": "true", "claim": "The difference in total goals scored by the top-scoring forward (fw) and the top-scoring midfielder (mf) in the league is 7.", "answer": "missing"}
+{"id": "8bbcb834cd1f78b5fdea62a28c9746d5", "stratum": "false", "claim": "The difference in total goals scored by the top-scoring forward (fw) and the top-scoring midfielder (mf) in the league is 8.", "answer": "missing"}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "stratum": "true", "claim": "The total population of regions in Italy with an area greater than 20000 square kilometers is 29270492.", "answer": "present"}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "stratum": "false", "claim": "The total population of regions in Italy with an area greater than 20000 square kilometers is 58540984.", "answer": "present"}
+{"id": "7ee09fe1d48c37e52e56c6ac5615fb80", "stratum": "true", "claim": "The average number of storeys of the top 3 buildings by rank that were completed before 1980 is 20.3.", "answer": "present"}
+{"id": "7ee09fe1d48c37e52e56c6ac5615fb80", "stratum": "false", "claim": "The average number of storeys of the top 3 buildings by rank that were completed before 1980 is 19.9.", "answer": "present"}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "stratum": "true", "claim": "The average market value of companies in the oil and gas industry with sales of at least 300 billion is 269.28.", "answer": "present"}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "stratum": "false", "claim": "The average market value of companies in the oil and gas industry with sales of at least 300 billion is 409.31.", "answer": "present"}
+{"id": "e15204a55dd9aa141e95354c91a62bd0", "stratum": "true", "claim": "The total error of the intervals with the smallest size in steps is 36.2.", "answer": "present"}
+{"id": "e15204a55dd9aa141e95354c91a62bd0", "stratum": "false", "claim": "The total error of the intervals with the smallest size in steps is 36.9.", "answer": "present"}
+{"id": "3df36d0c0c2a1cb5306ad1457893f64a", "stratum": "true", "claim": "The total number of goals scored by Lincoln City in the Third Division North is 49.", "answer": "missing"}
+{"id": "3df36d0c0c2a1cb5306ad1457893f64a", "stratum": "false", "claim": "The total number of goals scored by Lincoln City in the Third Division North is 24.", "answer": "missing"}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "stratum": "true", "claim": "The difference in PSI values between the province with the highest PSI value and the province with the lowest PSI value is 6.4.", "answer": "present"}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "stratum": "false", "claim": "The difference in PSI values between the province with the highest PSI value and the province with the lowest PSI value is 6.5.", "answer": "present"}
+{"id": "7905cb93ae282659886179a302c00327", "stratum": "true", "claim": "The difference in months between the earliest and latest 'Date Built' for the locomotives with consecutive 'SR No.' is 6.", "answer": "present"}
+{"id": "7905cb93ae282659886179a302c00327", "stratum": "false", "claim": "The difference in months between the earliest and latest 'Date Built' for the locomotives with consecutive 'SR No.' is 12.", "answer": "present"}
+{"id": "3d4ce757ccae9604c0351525427960e7", "stratum": "true", "claim": "The countries with the highest percentage of total freshwater withdrawal used for agricultural purposes are turkmenistan, guyana.", "answer": "missing"}
+{"id": "1c199a20dd01cf16dfb6eaaa838339ba", "stratum": "true", "claim": "The minimum percentage increase in the Manchu population required in the \"north\" region to surpass the total Manchu population in the \"liaoning\" region is 77.73%.", "answer": "missing"}
+{"id": "1c199a20dd01cf16dfb6eaaa838339ba", "stratum": "false", "claim": "The minimum percentage increase in the Manchu population required in the \"north\" region to surpass the total Manchu population in the \"liaoning\" region is 76.18%.", "answer": "missing"}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "stratum": "true", "claim": "The maximum number of years that a locomotive built in 1938 could have been in service, assuming it was withdrawn in the latest possible year, is 27.", "answer": "present"}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "stratum": "false", "claim": "The maximum number of years that a locomotive built in 1938 could have been in service, assuming it was withdrawn in the latest possible year, is 40.", "answer": "present"}
+{"id": "a8f73d171ce1a708942eea5752a1eb05", "stratum": "true", "claim": "The total number of enrolled men and women in the regions where the 'e / vap ratio total' is greater than 105% is 6303623.", "answer": "present"}
+{"id": "a8f73d171ce1a708942eea5752a1eb05", "stratum": "false", "claim": "The total number of enrolled men and women in the regions where the 'e / vap ratio total' is greater than 105% is 6303625.", "answer": "present"}
+{"id": "566c9200cea18c995a6c5cfb3ef59f71", "stratum": "true", "claim": "The total intake of all 'primary' schools with a 'dcsf number' less than 2200 is 60.", "answer": "present"}
+{"id": "566c9200cea18c995a6c5cfb3ef59f71", "stratum": "false", "claim": "The total intake of all 'primary' schools with a 'dcsf number' less than 2200 is 30.", "answer": "present"}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "stratum": "true", "claim": "The total population of all places where Afrikaans is the most spoken language is 5954.", "answer": "present"}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "stratum": "false", "claim": "The total population of all places where Afrikaans is the most spoken language is 5955.", "answer": "present"}
+{"id": "0595618d0746974966d38bb82fc99faf", "stratum": "true", "claim": "The average rating of episodes with a viewership of at least 10 million and a timeslot rank within the top 3 is 7.2.", "answer": "present"}
+{"id": "0595618d0746974966d38bb82fc99faf", "stratum": "false", "claim": "The average rating of episodes with a viewership of at least 10 million and a timeslot rank within the top 3 is 7.1.", "answer": "present"}
+{"id": "17e82bd1b98d9b57f10c9dfa4b93ead8", "stratum": "true", "claim": "The percentage change in the value of 'l (mh / km)' when the 'frequency (hz)' increases from 1 to 100k is 5.25.", "answer": "missing"}
+{"id": "17e82bd1b98d9b57f10c9dfa4b93ead8", "stratum": "false", "claim": "The percentage change in the value of 'l (mh / km)' when the 'frequency (hz)' increases from 1 to 100k is 5.14.", "answer": "missing"}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "stratum": "true", "claim": "The average prominence of mountain peaks in the Democratic Republic of the Congo with an elevation of at least 3000 meters is 2606.25.", "answer": "present"}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "stratum": "false", "claim": "The average prominence of mountain peaks in the Democratic Republic of the Congo with an elevation of at least 3000 meters is 2658.38.", "answer": "present"}
+{"id": "1882bbbc5b4f7879c02b463929d39f67", "stratum": "true", "claim": "The average points scored by songs with non-English language titles that have a points value greater than the median points value of all songs is 88.57.", "answer": "present"}
+{"id": "1882bbbc5b4f7879c02b463929d39f67", "stratum": "false", "claim": "The average points scored by songs with non-English language titles that have a points value greater than the median points value of all songs is 42.51.", "answer": "present"}
+{"id": "dd778956ba0b5266e7a32a45bf8ab123", "stratum": "true", "claim": "The average magnitude of earthquakes with a death toll of at least 1,000 and a depth of less than 30 km is 7.25.", "answer": "present"}
+{"id": "dd778956ba0b5266e7a32a45bf8ab123", "stratum": "false", "claim": "The average magnitude of earthquakes with a death toll of at least 1,000 and a depth of less than 30 km is 7.11.", "answer": "present"}
+{"id": "bcce72975b979209353351c9d034d32c", "stratum": "true", "claim": "The estimated total exposure (mrem) / hr for the combined specimens is 0.03.", "answer": "present"}
+{"id": "bcce72975b979209353351c9d034d32c", "stratum": "false", "claim": "The estimated total exposure (mrem) / hr for the combined specimens is 0.06.", "answer": "present"}
+{"id": "4b4ff8f17963fa7ba3edd5cae2c32abb", "stratum": "true", "claim": "The total number of wins by teams that have a win percentage greater than 0.7 is 65.", "answer": "present"}
+{"id": "4b4ff8f17963fa7ba3edd5cae2c32abb", "stratum": "false", "claim": "The total number of wins by teams that have a win percentage greater than 0.7 is 63.", "answer": "present"}
+{"id": "65e3fbcba3509cbc4e19cdf82a8c15da", "stratum": "true", "claim": "The average revenue of the top 5 companies in the 'banking' industry is 30147.88.", "answer": "present"}
+{"id": "65e3fbcba3509cbc4e19cdf82a8c15da", "stratum": "false", "claim": "The average revenue of the top 5 companies in the 'banking' industry is 45824.78.", "answer": "present"}
+{"id": "43859ed558c9b8dec9c579e0c53bae1e", "stratum": "true", "claim": "The total number of viewers (in millions) for episodes that have a rating/share of 3.0 or higher and a rank (timeslot) of 1 is 67.68.", "answer": "present"}
+{"id": "43859ed558c9b8dec9c579e0c53bae1e", "stratum": "false", "claim": "The total number of viewers (in millions) for episodes that have a rating/share of 3.0 or higher and a rank (timeslot) of 1 is 32.49.", "answer": "present"}
+{"id": "ca00171fdb93e37efc302c26a7d0ec28", "stratum": "true", "claim": "The total number of sterilizations performed on individuals aged 20-29 and 30-39 during the time periods 'jul 1940 - jun 1950' and 'jul 1950 - jun 1960' is 2788.", "answer": "missing"}
+{"id": "ca00171fdb93e37efc302c26a7d0ec28", "stratum": "false", "claim": "The total number of sterilizations performed on individuals aged 20-29 and 30-39 during the time periods 'jul 1940 - jun 1950' and 'jul 1950 - jun 1960' is 2789.", "answer": "missing"}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "stratum": "true", "claim": "The minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - c\u00f4te - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region is 880.38.", "answer": "present"}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "stratum": "false", "claim": "The minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - c\u00f4te - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region is 897.99.", "answer": "present"}
+{"id": "684c9fa318ef837c0a57761f539136a0", "stratum": "true", "claim": "The difference in maximum pressure between the ammunition type with the largest external area and the ammunition type with the smallest external area is 600.", "answer": "present"}
+{"id": "684c9fa318ef837c0a57761f539136a0", "stratum": "false", "claim": "The difference in maximum pressure between the ammunition type with the largest external area and the ammunition type with the smallest external area is 300.", "answer": "present"}
+{"id": "3e5bae52d54ea5a02750c0f0bb794736", "stratum": "true", "claim": "The total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia is 860.", "answer": "present"}
+{"id": "3e5bae52d54ea5a02750c0f0bb794736", "stratum": "false", "claim": "The total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia is 858.", "answer": "present"}
+{"id": "ddd1519eb6a5c5ff75883d73e61f6704", "stratum": "true", "claim": "The athlete achieved a position of 37th in the 20 km walk event at the World Race Walking Cup.", "answer": "missing"}
+{"id": "ddd1519eb6a5c5ff75883d73e61f6704", "stratum": "false", "claim": "The athlete achieved a position of 37th in the 20 km walk event at the Olympic Games.", "answer": "missing"}
+{"id": "2188238068289d7a4408ca02a059bc48", "stratum": "true", "claim": "The athlete won a gold medal in the 100 m event in 2007.", "answer": "present"}
+{"id": "2188238068289d7a4408ca02a059bc48", "stratum": "false", "claim": "The athlete won a gold medal in the 100 m event in 2008.", "answer": "present"}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "stratum": "true", "claim": "The athlete won the gold medal in the 200m event at the European Junior Championships in 2011.", "answer": "missing"}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "stratum": "false", "claim": "The athlete won the gold medal in the 200m event at the European Junior Championships in 2010.", "answer": "missing"}
+{"id": "01b8f8e3ea00672844eb858c29324c9e", "stratum": "true", "claim": "The athlete achieved their best position in the 800m event at the World Championships in 2013.", "answer": "missing"}
+{"id": "01b8f8e3ea00672844eb858c29324c9e", "stratum": "false", "claim": "The athlete achieved their best position in the 800m event at the World Championships in 3020.", "answer": "missing"}
+{"id": "691ee4d04b744fd879670b1a0075aaf7", "stratum": "true", "claim": "The competition where the athlete won 1st place in the 3000 m steeplechase event held in Nassau, Bahamas is the Central American and Caribbean Junior Championships (U-20).", "answer": "present"}
+{"id": "691ee4d04b744fd879670b1a0075aaf7", "stratum": "false", "claim": "The competition where the athlete won 1st place in the 3000 m steeplechase event held in Nassau, Bahamas is the Central American and Caribbean Junior Championships (U-17).", "answer": "present"}
+{"id": "71857abad22fe712e19123f175c8fa76", "stratum": "true", "claim": "The team with the highest score margin in a year with a crowd size above 40,000 at Waverley Park is essendon.", "answer": "present"}
+{"id": "71857abad22fe712e19123f175c8fa76", "stratum": "false", "claim": "The team with the highest score margin in a year with a crowd size above 40,000 at Waverley Park is carlton.", "answer": "present"}
+{"id": "4d999e44a25d4d802cbb0ea178c847fe", "stratum": "true", "claim": "The athlete achieved their personal best time in the 400m event in 2012.", "answer": "missing"}
+{"id": "4d999e44a25d4d802cbb0ea178c847fe", "stratum": "false", "claim": "The athlete achieved their personal best time in the 400m event in 2011.", "answer": "missing"}
+{"id": "9c67f976517e940f4c621cc43685f9f1", "stratum": "true", "claim": "The athlete achieved a higher position in the Triple jump event at the Asian Championships compared to the World Championships in 2013.", "answer": "missing"}
+{"id": "9c67f976517e940f4c621cc43685f9f1", "stratum": "false", "claim": "The athlete achieved a higher position in the Triple jump event at the Asian Championships compared to the World Championships in 1006.", "answer": "missing"}
+{"id": "28bf1ccc00e7ac7016bde04933ece3e4", "stratum": "true", "claim": "Barbara Stanwyck won an Emmy Award for a TV series in 1961.", "answer": "missing"}
+{"id": "28bf1ccc00e7ac7016bde04933ece3e4", "stratum": "false", "claim": "Barbara Stanwyck won an Emmy Award for a TV series in 3922.", "answer": "missing"}
+{"id": "afe452325ae2a67d28cd447dd37686d6", "stratum": "true", "claim": "The trainer who has trained the most winners with a winning time of less than 2:02 minutes is william i mott.", "answer": "present"}
+{"id": "afe452325ae2a67d28cd447dd37686d6", "stratum": "false", "claim": "The trainer who has trained the most winners with a winning time of less than 2:02 minutes is todd a pletcher.", "answer": "present"}
+{"id": "f7ca4efbf662c36e751424be8b2f4d1f", "stratum": "true", "claim": "The film with the most award wins among those nominated for Best Actor and released in 2017 or earlier is Cock and Bull.", "answer": "present"}
+{"id": "f7ca4efbf662c36e751424be8b2f4d1f", "stratum": "false", "claim": "The film with the most award wins among those nominated for Best Actor and released in 2017 or earlier is Operation Red Sea.", "answer": "present"}
+{"id": "21f6f7538ed226cc54b563131618e08f", "stratum": "true", "claim": "The year in which the work won an award for a song that was nominated for Song of the Year at the Grammy Awards is 2009.", "answer": "present"}
+{"id": "21f6f7538ed226cc54b563131618e08f", "stratum": "false", "claim": "The year in which the work won an award for a song that was nominated for Song of the Year at the Grammy Awards is 3014.", "answer": "present"}
+{"id": "683bd6790af412784782f32319148ce8", "stratum": "true", "claim": "The fastest 800m time among those who participated in the World Championships and achieved a position of 5th or higher is 1:45.61.", "answer": "present"}
+{"id": "683bd6790af412784782f32319148ce8", "stratum": "false", "claim": "The fastest 800m time among those who participated in the World Championships and achieved a position of 5th or higher is 3:41.03.", "answer": "present"}
+{"id": "04ee0f17194c6801d956b34508e32420", "stratum": "true", "claim": "The captain who led the United States to the most victories captained the team 3 times.", "answer": "present"}
+{"id": "04ee0f17194c6801d956b34508e32420", "stratum": "false", "claim": "The captain who led the United States to the most victories captained the team 4 times.", "answer": "missing"}
+{"id": "44c97ca5774b136c1cc34aa547a5c2d3", "stratum": "true", "claim": "The athlete won the Stockholm Marathon with a time of less than 2:35:00 in 1982.", "answer": "present"}
+{"id": "44c97ca5774b136c1cc34aa547a5c2d3", "stratum": "false", "claim": "The athlete won the Stockholm Marathon with a time of less than 2:35:00 in 1983.", "answer": "present"}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "stratum": "true", "claim": "The athlete won a gold medal in a 20 km event in 2010.", "answer": "missing"}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "stratum": "false", "claim": "The athlete won a gold medal in a 20 km event in 2008.", "answer": "missing"}
+{"id": "b9c6c463d0a104019f3bd66c71816c25", "stratum": "true", "claim": "The team that participated in the gt1 class and had a co-driver named Peter Kox is aston martin racing.", "answer": "missing"}
+{"id": "b9c6c463d0a104019f3bd66c71816c25", "stratum": "false", "claim": "The team that participated in the gt1 class and had a co-driver named Peter Kox is prodrive racing.", "answer": "present"}
+{"id": "292273783eb28ae67577c7ae703155c7", "stratum": "true", "claim": "The athlete achieved their best position in the 1500 m event at the Olympic Games in 2012.", "answer": "missing"}
+{"id": "292273783eb28ae67577c7ae703155c7", "stratum": "false", "claim": "The athlete achieved their best position in the 1500 m event at the Olympic Games in 2011.", "answer": "missing"}
+{"id": "028ff73df51114e5b016e37593d548ad", "stratum": "true", "claim": "The university with the most winners of the award in the sport of Basketball is the University of Connecticut Huskies.", "answer": "present"}
+{"id": "028ff73df51114e5b016e37593d548ad", "stratum": "false", "claim": "The university with the most winners of the award in the sport of Basketball is the University of Texas Longhorns.", "answer": "present"}
+{"id": "0de7c3849d42dbb530462d3c2d393334", "stratum": "true", "claim": "There are 2 films directed by Mostofa Sarwar Farooki that were submitted to the Academy Awards.", "answer": "present"}
+{"id": "0de7c3849d42dbb530462d3c2d393334", "stratum": "false", "claim": "There are 0 films directed by Mostofa Sarwar Farooki that were submitted to the Academy Awards.", "answer": "present"}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "stratum": "true", "claim": "The individual won the Young Artist Award in 2003 for their performance in the movie \"Road to Perdition\".", "answer": "missing"}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "stratum": "false", "claim": "The individual won the Teen Choice Awards in 2003 for their performance in the movie \"Road to Perdition\".", "answer": "missing"}
+{"id": "51dbc10938c42844de86defc6426167b", "stratum": "true", "claim": "The athlete won a gold medal in the 100 m event at the African Junior Championships in 1997.", "answer": "missing"}
+{"id": "51dbc10938c42844de86defc6426167b", "stratum": "false", "claim": "The athlete won a gold medal in the 100 m event at the African Junior Championships in 2996.", "answer": "missing"}
+{"id": "75161f5694422778f9358fe477854946", "stratum": "true", "claim": "The athlete won the most gold medals in the years 1969, 1971, 1975.", "answer": "missing"}
+{"id": "0c5e7d0d8e33e31f3e80aab314ef8c61", "stratum": "true", "claim": "The player who won the most championships in the 1990s is Steve Davis.", "answer": "missing"}
+{"id": "0c5e7d0d8e33e31f3e80aab314ef8c61", "stratum": "false", "claim": "The player who won the most championships in the 1990s is Mark Williams.", "answer": "missing"}
+{"id": "49910cb2c99744cb8fa61b9aa25b36ff", "stratum": "true", "claim": "The composer who has worked with the most number of different playback singers in the songs listed in the table is Deva.", "answer": "present"}
+{"id": "49910cb2c99744cb8fa61b9aa25b36ff", "stratum": "false", "claim": "The composer who has worked with the most number of different playback singers in the songs listed in the table is Bairavaa.", "answer": "missing"}
+{"id": "8b247fcb51d1c607ea0ba29eecad1bd2", "stratum": "true", "claim": "The athlete won a gold medal in the 400m event at the CARIFTA Games (U-20) with a personal best time in 2009,2010.", "answer": "missing"}
+{"id": "577472b9c44b101799d923f48cd30454", "stratum": "true", "claim": "There are 6 states that have a value greater than 0.3 in the 2001-05 time period.", "answer": "missing"}
+{"id": "577472b9c44b101799d923f48cd30454", "stratum": "false", "claim": "There are 12 states that have a value greater than 0.3 in the 2001-05 time period.", "answer": "missing"}
+{"id": "b60f42005fcd5f0e80b5e791178df802", "stratum": "true", "claim": "There are 4 engines that have a specific impulse greater than 1000 seconds.", "answer": "present"}
+{"id": "b60f42005fcd5f0e80b5e791178df802", "stratum": "false", "claim": "There are 8 engines that have a specific impulse greater than 1000 seconds.", "answer": "missing"}
+{"id": "e98478f17f738dd3bdd2ff3352d71381", "stratum": "true", "claim": "There are 5 cities/municipalities that have a population density of over 3000 per km square.", "answer": "present"}
+{"id": "e98478f17f738dd3bdd2ff3352d71381", "stratum": "false", "claim": "There are 6 cities/municipalities that have a population density of over 3000 per km square.", "answer": "present"}
+{"id": "4f1d765413de5719e856a8856cbea802", "stratum": "true", "claim": "The number of players who have scored more than 3 goals in total is 5.", "answer": "present"}
+{"id": "4f1d765413de5719e856a8856cbea802", "stratum": "false", "claim": "The number of players who have scored more than 3 goals in total is 6.", "answer": "present"}
+{"id": "6b91092d9b595b1b22ac8c1791a0f2b7", "stratum": "true", "claim": "There are 3 parties that have more than 10% of the total votes.", "answer": "present"}
+{"id": "6b91092d9b595b1b22ac8c1791a0f2b7", "stratum": "false", "claim": "There are 2 parties that have more than 10% of the total votes.", "answer": "present"}
+{"id": "c053c02d128201b79cbbd11c395f542a", "stratum": "true", "claim": "There are 4 universities located in London.", "answer": "present"}
+{"id": "c053c02d128201b79cbbd11c395f542a", "stratum": "false", "claim": "There are 3 universities located in London.", "answer": "present"}
+{"id": "fc54ee44f3ad6ef357adb7681ae26e35", "stratum": "true", "claim": "There are 22 counties that have a per capita income between $18,000 and $27,000.", "answer": "present"}
+{"id": "fc54ee44f3ad6ef357adb7681ae26e35", "stratum": "false", "claim": "There are 11 counties that have a per capita income between $18,000 and $27,000.", "answer": "present"}
+{"id": "53b60df40c509bb2ad5b686fa130486c", "stratum": "true", "claim": "The number of banks with total assets of more than 10,000 million TL is 15.", "answer": "present"}
+{"id": "53b60df40c509bb2ad5b686fa130486c", "stratum": "false", "claim": "The number of banks with total assets of more than 10,000 million TL is 16.", "answer": "present"}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "stratum": "true", "claim": "There are 111 diesel cars listed in the table.", "answer": "present"}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "stratum": "false", "claim": "There are 113 diesel cars listed in the table.", "answer": "present"}
+{"id": "07f3911a00b6469405023dc34740b916", "stratum": "true", "claim": "The number of years with more than 25000 Indians admitted is 9.", "answer": "present"}
+{"id": "07f3911a00b6469405023dc34740b916", "stratum": "false", "claim": "The number of years with more than 25000 Indians admitted is 18.", "answer": "present"}
+{"id": "f72902b09ecc9fc2500e114d8c7519c2", "stratum": "true", "claim": "The number of years that had 3 or fewer hurricanes is 4.", "answer": "present"}
+{"id": "f72902b09ecc9fc2500e114d8c7519c2", "stratum": "false", "claim": "The number of years that had 3 or fewer hurricanes is 6.", "answer": "present"}
+{"id": "9fd3d8839e4a861d3caeef557dc78e70", "stratum": "true", "claim": "There are 10 districts that have a 2008 GDP per capita (USD) above 6700.", "answer": "present"}
+{"id": "9fd3d8839e4a861d3caeef557dc78e70", "stratum": "false", "claim": "There are 8 districts that have a 2008 GDP per capita (USD) above 6700.", "answer": "present"}
+{"id": "d0a81a29b19bb9b01e0e01329ad80112", "stratum": "true", "claim": "There were 4 jurisdictions that had more than 70% of votes in favor of prohibition.", "answer": "present"}
+{"id": "d0a81a29b19bb9b01e0e01329ad80112", "stratum": "false", "claim": "There were 3 jurisdictions that had more than 70% of votes in favor of prohibition.", "answer": "present"}
+{"id": "cbcc7b1e8b1ce02508f3c40557e13e0c", "stratum": "true", "claim": "There are 7 regions in Italy with a population of more than 4 million.", "answer": "present"}
+{"id": "cbcc7b1e8b1ce02508f3c40557e13e0c", "stratum": "false", "claim": "There are 8 regions in Italy with a population of more than 4 million.", "answer": "present"}
+{"id": "ebcf933b385594298b3d52a00d7d9682", "stratum": "true", "claim": "The number of countries that have at least one semifinalist is 12.", "answer": "present"}
+{"id": "ebcf933b385594298b3d52a00d7d9682", "stratum": "false", "claim": "The number of countries that have at least one semifinalist is 13.", "answer": "present"}
+{"id": "5a6a21f05be43637076dc55fd0420587", "stratum": "true", "claim": "There are 2 mountains in Tanzania that have an elevation above 3000 meters and a prominence less than 3000.", "answer": "present"}
+{"id": "5a6a21f05be43637076dc55fd0420587", "stratum": "false", "claim": "There are 1 mountains in Tanzania that have an elevation above 3000 meters and a prominence less than 3000.", "answer": "present"}
+{"id": "101130aa9241715f197257e7a2821303", "stratum": "true", "claim": "Liverpool played in the Premier League for 7 seasons.", "answer": "missing"}
+{"id": "101130aa9241715f197257e7a2821303", "stratum": "false", "claim": "Liverpool played in the Premier League for 9 seasons.", "answer": "missing"}
+{"id": "014370ad3782b15438323d1134044f19", "stratum": "true", "claim": "There are 10 mountains in Papua New Guinea with an elevation of 3000 meters or more.", "answer": "present"}
+{"id": "014370ad3782b15438323d1134044f19", "stratum": "false", "claim": "There are 15 mountains in Papua New Guinea with an elevation of 3000 meters or more.", "answer": "present"}
+{"id": "66ea61b936831554ebaa4423d2600550", "stratum": "true", "claim": "The number of elections where the party won 75 or more seats is 13.", "answer": "present"}
+{"id": "66ea61b936831554ebaa4423d2600550", "stratum": "false", "claim": "The number of elections where the party won 75 or more seats is 6.", "answer": "present"}
+{"id": "1b9948ab23157ac39233152f4b88fba6", "stratum": "true", "claim": "The number of years that had a natural change of more than 150 and a death of less than 350 is 6.", "answer": "present"}
+{"id": "1b9948ab23157ac39233152f4b88fba6", "stratum": "false", "claim": "The number of years that had a natural change of more than 150 and a death of less than 350 is 8.", "answer": "present"}
+{"id": "b08634d7cd884455337211051bbfc115", "stratum": "true", "claim": "There are 4 types of violent crimes reported in the table.", "answer": "present"}
+{"id": "b08634d7cd884455337211051bbfc115", "stratum": "false", "claim": "There are 6 types of violent crimes reported in the table.", "answer": "missing"}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "stratum": "true", "claim": "The number of hurricanes that occurred in the month of September is 19.", "answer": "present"}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "stratum": "false", "claim": "The number of hurricanes that occurred in the month of September is 20.", "answer": "present"}
+{"id": "03ef349b3920a798e7c9e3b44589d702", "stratum": "true", "claim": "There are 14 teams that have a win percentage of 0.7 or higher.", "answer": "present"}
+{"id": "03ef349b3920a798e7c9e3b44589d702", "stratum": "false", "claim": "There are 15 teams that have a win percentage of 0.7 or higher.", "answer": "present"}
+{"id": "d35caf05d6485bf3aee4d01cd36bdc7b", "stratum": "true", "claim": "The number of dates in the table that fall in the year 1990 or later is 8.", "answer": "present"}
+{"id": "d35caf05d6485bf3aee4d01cd36bdc7b", "stratum": "false", "claim": "The number of dates in the table that fall in the year 1990 or later is 7.", "answer": "present"}
+{"id": "cf9dd52a762be9733bb8d507360547ed", "stratum": "true", "claim": "The number of parties that have won 10 or fewer seats in the election is 13.", "answer": "missing"}
+{"id": "cf9dd52a762be9733bb8d507360547ed", "stratum": "false", "claim": "The number of parties that have won 10 or fewer seats in the election is 15.", "answer": "missing"}
+{"id": "a6bf1a5c7ab44c8674bb88b508865392", "stratum": "true", "claim": "There are 7 cities that have a residential monthly usage of 1000 kwh above 12.", "answer": "present"}
+{"id": "a6bf1a5c7ab44c8674bb88b508865392", "stratum": "false", "claim": "There are 4 cities that have a residential monthly usage of 1000 kwh above 12.", "answer": "present"}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "stratum": "true", "claim": "There are 10 songs or hymns in the table that have a source from the book of Psalms.", "answer": "present"}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "stratum": "false", "claim": "There are 20 songs or hymns in the table that have a source from the book of Psalms.", "answer": "present"}
+{"id": "bdfcc7e1bb6dc5eef09456c8ba56f46d", "stratum": "true", "claim": "The number of cantons that have 'yes' in the 'separate secondary schools' column is 18.", "answer": "present"}
+{"id": "bdfcc7e1bb6dc5eef09456c8ba56f46d", "stratum": "false", "claim": "The number of cantons that have 'yes' in the 'separate secondary schools' column is 27.", "answer": "present"}
+{"id": "0e1001d55ac9d8f38aa594007e13070e", "stratum": "true", "claim": "There are 3 rows that have a value in the 'p\u014dl\u00f4' column that starts with the letter '\u0259'.", "answer": "present"}
+{"id": "0e1001d55ac9d8f38aa594007e13070e", "stratum": "false", "claim": "There are 6 rows that have a value in the 'p\u014dl\u00f4' column that starts with the letter '\u0259'.", "answer": "present"}
+{"id": "663af775c49891f680893517237e7158", "stratum": "true", "claim": "The number of transcription factors with an occurrence count greater than 1 is 3.", "answer": "present"}
+{"id": "663af775c49891f680893517237e7158", "stratum": "false", "claim": "The number of transcription factors with an occurrence count greater than 1 is 5.", "answer": "present"}
+{"id": "381b3da7c2758e821a32852d99d1ef92", "stratum": "true", "claim": "The Ionization Energy of an element first exceeded 700000 in the 23rd period.", "answer": "present"}
+{"id": "dcee3efa18d9eb2b672f632300e2df53", "stratum": "true", "claim": "The state with the highest HIV awareness rate for females among states with a males' rank higher than 10 is manipur.", "answer": "present"}
+{"id": "dcee3efa18d9eb2b672f632300e2df53", "stratum": "false", "claim": "The state with the highest HIV awareness rate for females among states with a males' rank higher than 10 is kerala.", "answer": "present"}
+{"id": "6237bbbb18e2f1614656f1730f37f02a", "stratum": "true", "claim": "The aircraft type with the highest average seat density is 777-300ER.", "answer": "missing"}
+{"id": "6237bbbb18e2f1614656f1730f37f02a", "stratum": "false", "claim": "The aircraft type with the highest average seat density is 777-200ER.", "answer": "missing"}
+{"id": "56fb46be47a462ccb8af7c501404ce76", "stratum": "true", "claim": "The building in Winnipeg with the highest Floor-to-Height Ratio is the electric railway chambers.", "answer": "present"}
+{"id": "56fb46be47a462ccb8af7c501404ce76", "stratum": "false", "claim": "The building in Winnipeg with the highest Floor-to-Height Ratio is the national bank building.", "answer": "present"}
+{"id": "ce2930301220686e3acbc890a52ba84d", "stratum": "true", "claim": "The metropolitan ring with the highest Arab demographic proportion is the northern section.", "answer": "present"}
+{"id": "ce2930301220686e3acbc890a52ba84d", "stratum": "false", "claim": "The metropolitan ring with the highest Arab demographic proportion is the inner ring 3.", "answer": "present"}
+{"id": "106f3d501745fe92f5e6b513acff4a61", "stratum": "true", "claim": "The revenue growth rate from 2001 to 2002 was 14.18%.", "answer": "missing"}
+{"id": "106f3d501745fe92f5e6b513acff4a61", "stratum": "false", "claim": "The revenue growth rate from 2001 to 2002 was 6.81%.", "answer": "missing"}
+{"id": "ef1ef44158bf1967bb2671216a01b4a9", "stratum": "true", "claim": "The years with the highest Hurricane Severity Index were 1860, 1866.", "answer": "missing"}
+{"id": "bfd01fc5df36aeb446fb12aca8470a6b", "stratum": "true", "claim": "The schools with the highest Title Winning Percentage are Belfast Boys' Model School, Grosvenor High School.", "answer": "missing"}
+{"id": "6bc66e615a997f940cbf90d8fd3c4936", "stratum": "true", "claim": "The event with the highest Event Score Average in the 2008 Olympic Trials is all around.", "answer": "present"}
+{"id": "6bc66e615a997f940cbf90d8fd3c4936", "stratum": "false", "claim": "The event with the highest Event Score Average in the 2008 Olympic Trials is balance beam.", "answer": "missing"}
+{"id": "8cf0ed38375271dc4e7e1b2c750a206f", "stratum": "true", "claim": "The couple with the highest Dance Efficiency is brooke & derek.", "answer": "present"}
+{"id": "8cf0ed38375271dc4e7e1b2c750a206f", "stratum": "false", "claim": "The couple with the highest Dance Efficiency is warren & kym.", "answer": "missing"}
+{"id": "3b8eafab24cc0cc641819cebe50d9764", "stratum": "true", "claim": "The canal with the highest lock density is the Crinan Canal.", "answer": "missing"}
+{"id": "3b8eafab24cc0cc641819cebe50d9764", "stratum": "false", "claim": "The canal with the highest lock density is the Caledonian Canal.", "answer": "present"}
+{"id": "f8d592d15f1611f0aa015d7ee3d75a23", "stratum": "true", "claim": "The country with the highest wind power share in 2011 is united states.", "answer": "present"}
+{"id": "f8d592d15f1611f0aa015d7ee3d75a23", "stratum": "false", "claim": "The country with the highest wind power share in 2011 is china.", "answer": "present"}
+{"id": "22ca06f97417eaae94a58549e8bfd1d4", "stratum": "true", "claim": "The driver who has achieved the most podium finishes in their career is dani\u00ebl willemsen.", "answer": "missing"}
+{"id": "22ca06f97417eaae94a58549e8bfd1d4", "stratum": "false", "claim": "The driver who has achieved the most podium finishes in their career is gert devoldere.", "answer": "missing"}
+{"id": "13268aef491b17ad2d89c67d8bfa336d", "stratum": "true", "claim": "The longest Locomotive Service Life was 121.", "answer": "present"}
+{"id": "13268aef491b17ad2d89c67d8bfa336d", "stratum": "false", "claim": "The longest Locomotive Service Life was 122.", "answer": "present"}
+{"id": "5876f5eaa7677055acaf8f89e1215cd8", "stratum": "true", "claim": "The year with the highest number of AIDS-related orphans among all orphans is 2001.", "answer": "present"}
+{"id": "5876f5eaa7677055acaf8f89e1215cd8", "stratum": "false", "claim": "The year with the highest number of AIDS-related orphans among all orphans is 1000.", "answer": "present"}
+{"id": "0fcf648a69eb1c7ae276d17e9f65e1e3", "stratum": "true", "claim": "The country with the highest GDP per capita is san marino.", "answer": "missing"}
+{"id": "0fcf648a69eb1c7ae276d17e9f65e1e3", "stratum": "false", "claim": "The country with the highest GDP per capita is argentina.", "answer": "missing"}
+{"id": "6b1d72a62b98d5e4cc0ab30df170fe0d", "stratum": "true", "claim": "The airline with the highest fleet utilization rate is adria airways.", "answer": "missing"}
+{"id": "6b1d72a62b98d5e4cc0ab30df170fe0d", "stratum": "false", "claim": "The airline with the highest fleet utilization rate is bulgaria air.", "answer": "missing"}
+{"id": "223b47a687dda4049cbd996cc8e111be", "stratum": "true", "claim": "The airport with the largest Airport Traffic Growth Rate from 2008 to 2009 is george enescu international airport.", "answer": "present"}
+{"id": "223b47a687dda4049cbd996cc8e111be", "stratum": "false", "claim": "The airport with the largest Airport Traffic Growth Rate from 2008 to 2009 is traian vuia international airport.", "answer": "present"}
+{"id": "195f4751f33beb034c12cad860c293c0", "stratum": "true", "claim": "The driver with the highest Points Per Lap in this dataset is brian vickers.", "answer": "present"}
+{"id": "195f4751f33beb034c12cad860c293c0", "stratum": "false", "claim": "The driver with the highest Points Per Lap in this dataset is kyle petty.", "answer": "missing"}
+{"id": "e5309753c35c2748bbaaab0ab2655983", "stratum": "true", "claim": "The place with the lowest population density is remainder of the municipality.", "answer": "missing"}
+{"id": "e5309753c35c2748bbaaab0ab2655983", "stratum": "false", "claim": "The place with the lowest population density is paterson.", "answer": "missing"}
+{"id": "955db57fe1895a7e2d1e08c2105c8dc3", "stratum": "true", "claim": "The township with the highest population density is osborn.", "answer": "present"}
+{"id": "955db57fe1895a7e2d1e08c2105c8dc3", "stratum": "false", "claim": "The township with the highest population density is otis.", "answer": "present"}
+{"id": "07ff6fa731c9061bf28789d3352ccd5c", "stratum": "true", "claim": "The dairy producer with the lowest Failure Rate is inner mongolia yili industrial group.", "answer": "missing"}
+{"id": "07ff6fa731c9061bf28789d3352ccd5c", "stratum": "false", "claim": "The dairy producer with the lowest Failure Rate is guangzhou jinding dairy products factory.", "answer": "missing"}
+{"id": "8c3668697e8601047edef065555855fc", "stratum": "true", "claim": "The Duma Seat Share Change of the Constitutional Democratic Party (Kadets) from the First Duma to the Second Duma is -87.", "answer": "missing"}
+{"id": "8c3668697e8601047edef065555855fc", "stratum": "false", "claim": "The Duma Seat Share Change of the Constitutional Democratic Party (Kadets) from the First Duma to the Second Duma is -130.", "answer": "missing"}
+{"id": "d277ebc4a7a4c1aec7fd73a98ae56d13", "stratum": "true", "claim": "The episode with the highest audience share was the live final.", "answer": "missing"}
+{"id": "d277ebc4a7a4c1aec7fd73a98ae56d13", "stratum": "false", "claim": "The episode with the highest audience share was the auditions 4.", "answer": "missing"}
+{"id": "39987999e1badc7cd1a6f52f52b106cc", "stratum": "true", "claim": "The centre with the highest rating growth is tallinn.", "answer": "missing"}
+{"id": "39987999e1badc7cd1a6f52f52b106cc", "stratum": "false", "claim": "The centre with the highest rating growth is taipei.", "answer": "present"}
+{"id": "3c1bac47a547c64ecfe68424b779173c", "stratum": "true", "claim": "The average length of the rivers that converge with the Lahn river at a confluence point below 100 km is 20.73.", "answer": "present"}
+{"id": "3c1bac47a547c64ecfe68424b779173c", "stratum": "false", "claim": "The average length of the rivers that converge with the Lahn river at a confluence point below 100 km is 9.95.", "answer": "present"}
+{"id": "50a1c817a7b50bcd7d9972f1f2ddeff9", "stratum": "true", "claim": "The approximate population dependency ratio in 2002 is 52.66%.", "answer": "missing"}
+{"id": "50a1c817a7b50bcd7d9972f1f2ddeff9", "stratum": "false", "claim": "The approximate population dependency ratio in 2002 is 25.28%.", "answer": "present"}
+{"id": "f07268ae170e01fb4f8bb1bd2e7ed14b", "stratum": "true", "claim": "The country with the highest GDP per Square Kilometer is united kingdom.", "answer": "present"}
+{"id": "f07268ae170e01fb4f8bb1bd2e7ed14b", "stratum": "false", "claim": "The country with the highest GDP per Square Kilometer is ireland.", "answer": "present"}
+{"id": "a44c1a6d08cd0dac4f0d91df912f222c", "stratum": "true", "claim": "The subregion with the highest average population density is s\u00e3o jo\u00e3o da madeira.", "answer": "missing"}
+{"id": "a44c1a6d08cd0dac4f0d91df912f222c", "stratum": "false", "claim": "The subregion with the highest average population density is estarreja.", "answer": "missing"}
+{"id": "6ba14be153d5a11f0caeebe3e441125d", "stratum": "true", "claim": "The percentage increase in the total number of trailers from 1923 to 1927 is 146.25%.", "answer": "missing"}
+{"id": "6ba14be153d5a11f0caeebe3e441125d", "stratum": "false", "claim": "The percentage increase in the total number of trailers from 1923 to 1927 is 149.18%.", "answer": "missing"}
+{"id": "d8ac38ac5b42068555d9ce6ab619d048", "stratum": "true", "claim": "The average number of episodes per season for 'The Wire' between 2002 and 2004 is 18.33.", "answer": "missing"}
+{"id": "d8ac38ac5b42068555d9ce6ab619d048", "stratum": "false", "claim": "The average number of episodes per season for 'The Wire' between 2002 and 2004 is 8.80.", "answer": "missing"}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "stratum": "true", "claim": "The total s ton that has the highest increase from the previous year between 2000 and 2006 is 3527469.", "answer": "present"}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "stratum": "false", "claim": "The total s ton that has the highest increase from the previous year between 2000 and 2006 is 5291204.", "answer": "present"}
+{"id": "412f39ec15ed20c84370029b2ff39ce5", "stratum": "true", "claim": "Transparency International published its highest-ranked index in 2011.", "answer": "present"}
+{"id": "412f39ec15ed20c84370029b2ff39ce5", "stratum": "false", "claim": "Transparency International published its highest-ranked index in 2009.", "answer": "missing"}
+{"id": "f523566ee3da17b344ecfb521835f84e", "stratum": "true", "claim": "The year in which the total number of examinees in Moscow experienced the largest percentage increase compared to the previous year was 2003.", "answer": "missing"}
+{"id": "f523566ee3da17b344ecfb521835f84e", "stratum": "false", "claim": "The year in which the total number of examinees in Moscow experienced the largest percentage increase compared to the previous year was 4006.", "answer": "missing"}
+{"id": "8c08ad04ed79ae9165b5ae54d1c489bd", "stratum": "true", "claim": "The average number of locomotives withdrawn per year from 1935 to 1943 is 1160.5.", "answer": "missing"}
+{"id": "8c08ad04ed79ae9165b5ae54d1c489bd", "stratum": "false", "claim": "The average number of locomotives withdrawn per year from 1935 to 1943 is 557.0.", "answer": "missing"}
+{"id": "0c698f73ee431f8e473ef3bda75f5427", "stratum": "true", "claim": "The average number of appearances (apps) per year by Castleford Tigers from 2005 to 2009 is 25.6.", "answer": "missing"}
+{"id": "0c698f73ee431f8e473ef3bda75f5427", "stratum": "false", "claim": "The average number of appearances (apps) per year by Castleford Tigers from 2005 to 2009 is 25.1.", "answer": "present"}
+{"id": "439db62b2f229dcaeb0119cc11f4ab08", "stratum": "true", "claim": "The average US Chart position of songs released from 1942 to 1946 is 10.18.", "answer": "missing"}
+{"id": "439db62b2f229dcaeb0119cc11f4ab08", "stratum": "false", "claim": "The average US Chart position of songs released from 1942 to 1946 is 4.89.", "answer": "missing"}
+{"id": "afa6ff00100fcbf8556766a96d5e12f7", "stratum": "true", "claim": "The total mintage of coins issued in the first 4 years (2002-2006) is 193918.", "answer": "present"}
+{"id": "afa6ff00100fcbf8556766a96d5e12f7", "stratum": "false", "claim": "The total mintage of coins issued in the first 4 years (2002-2006) is 193920.", "answer": "present"}
+{"id": "9eb17e466a9ae8c241c276e69e368046", "stratum": "true", "claim": "The average number of performances per year between 2004 and 2013 is 864.6.", "answer": "missing"}
+{"id": "9eb17e466a9ae8c241c276e69e368046", "stratum": "false", "claim": "The average number of performances per year between 2004 and 2013 is 881.9.", "answer": "missing"}
+{"id": "c3ce5811d8041e247d700aa708d16934", "stratum": "true", "claim": "The value in the year with the highest increase in value between 1850 and 1870 is 387203.", "answer": "present"}
+{"id": "c3ce5811d8041e247d700aa708d16934", "stratum": "false", "claim": "The value in the year with the highest increase in value between 1850 and 1870 is 387201.", "answer": "present"}
+{"id": "e22a374e087942766de36d3bd733f72a", "stratum": "true", "claim": "The total quantity of orders placed in the earliest two years represented in the table is 31.", "answer": "present"}
+{"id": "e22a374e087942766de36d3bd733f72a", "stratum": "false", "claim": "The total quantity of orders placed in the earliest two years represented in the table is 32.", "answer": "present"}
+{"id": "dd1027470afe8fe9ce4ed5c40e9bc93f", "stratum": "true", "claim": "The total energy production of the European Union exceeded that of the United States in 2010.", "answer": "present"}
+{"id": "dd1027470afe8fe9ce4ed5c40e9bc93f", "stratum": "false", "claim": "The total energy production of the European Union exceeded that of the United States in 2008.", "answer": "missing"}
+{"id": "a5a2c7fb09f32d5546caa62d152930f8", "stratum": "true", "claim": "The total number of injuries in the three-year period with the highest average CPSC toy safety funding is 598.", "answer": "present"}
+{"id": "a5a2c7fb09f32d5546caa62d152930f8", "stratum": "false", "claim": "The total number of injuries in the three-year period with the highest average CPSC toy safety funding is 599.", "answer": "present"}
+{"id": "ffc1869f9aac5f709590340ef8a8e4cb", "stratum": "true", "claim": "The average change in the qualifying score for the 'all around' event from the 'olympic trials' to the 'us championships' in 2008 is 0.65.", "answer": "missing"}
+{"id": "ffc1869f9aac5f709590340ef8a8e4cb", "stratum": "false", "claim": "The average change in the qualifying score for the 'all around' event from the 'olympic trials' to the 'us championships' in 2008 is 0.66.", "answer": "missing"}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "stratum": "true", "claim": "The year in which the number of typhus cases decreased the most compared to the previous year was 1929.", "answer": "present"}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "stratum": "false", "claim": "The year in which the number of typhus cases decreased the most compared to the previous year was 1931.", "answer": "missing"}
+{"id": "2cc3663accdc89ab60ba15c630072e4b", "stratum": "true", "claim": "The average number of floors in buildings constructed between 1960 and 1980 is 22.", "answer": "present"}
+{"id": "2cc3663accdc89ab60ba15c630072e4b", "stratum": "false", "claim": "The average number of floors in buildings constructed between 1960 and 1980 is 21.", "answer": "present"}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "stratum": "true", "claim": "The highest-rated indicator in 2005 achieved a rank of 7.", "answer": "present"}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "stratum": "false", "claim": "The highest-rated indicator in 2005 achieved a rank of 14.", "answer": "present"}
+{"id": "85f02843832ba639726c2aed89720e35", "stratum": "true", "claim": "The total increase in net assets over the 3-year period from 2005/2006 to 2007/2008 is 4910084.", "answer": "missing"}
+{"id": "85f02843832ba639726c2aed89720e35", "stratum": "false", "claim": "The total increase in net assets over the 3-year period from 2005/2006 to 2007/2008 is 4910082.", "answer": "missing"}
+{"id": "0cb2dc3734b6343b4e1c97761f1fbb03", "stratum": "true", "claim": "The average quantity of buses in the 2000-2007 period is 22.8.", "answer": "present"}
+{"id": "0cb2dc3734b6343b4e1c97761f1fbb03", "stratum": "false", "claim": "The average quantity of buses in the 2000-2007 period is 23.3.", "answer": "present"}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "stratum": "true", "claim": "The year in which the percentage of Catholics decreased the most compared to the previous year was 2005.", "answer": "missing"}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "stratum": "false", "claim": "The year in which the percentage of Catholics decreased the most compared to the previous year was 4010.", "answer": "missing"}
+{"id": "73a54b17717bad013f15c02d5d9b870e", "stratum": "true", "claim": "The percentage increase in the number of passed students from 2005 to 2010 is 34.73%.", "answer": "missing"}
+{"id": "73a54b17717bad013f15c02d5d9b870e", "stratum": "false", "claim": "The percentage increase in the number of passed students from 2005 to 2010 is 34.04%.", "answer": "missing"}
+{"id": "fbd83f8dbf53095ebbddef8abd5e4497", "stratum": "true", "claim": "The average issue price of coins released between 2002 and 2005 is 32.45.", "answer": "present"}
+{"id": "fbd83f8dbf53095ebbddef8abd5e4497", "stratum": "false", "claim": "The average issue price of coins released between 2002 and 2005 is 31.80.", "answer": "present"}
+{"id": "ea5ef854f4eee8168e738c24f77b6a19", "stratum": "true", "claim": "The year in which the number of tropical storms increased the most compared to the previous year was 1865.", "answer": "missing"}
+{"id": "ea5ef854f4eee8168e738c24f77b6a19", "stratum": "false", "claim": "The year in which the number of tropical storms increased the most compared to the previous year was 1864.", "answer": "missing"}
+{"id": "bdfc75083d56bd5610e9b315a8439e1b", "stratum": "true", "claim": "The total number of races won by Dani\u00ebl Willemsen is 68.", "answer": "missing"}
+{"id": "bdfc75083d56bd5610e9b315a8439e1b", "stratum": "false", "claim": "The total number of races won by Dani\u00ebl Willemsen is 66.", "answer": "missing"}
+{"id": "9ab870fb9dbf99e35b45ed0809178a22", "stratum": "true", "claim": "The total number of field goals scored by all players who played 15 games or more is 169.", "answer": "present"}
+{"id": "9ab870fb9dbf99e35b45ed0809178a22", "stratum": "false", "claim": "The total number of field goals scored by all players who played 15 games or more is 254.", "answer": "present"}
+{"id": "6f0c7a01a5ffb8e87c006f7416fbd895", "stratum": "true", "claim": "The total number of children among all the marriages that took place in 1846 is 20.", "answer": "present"}
+{"id": "6f0c7a01a5ffb8e87c006f7416fbd895", "stratum": "false", "claim": "The total number of children among all the marriages that took place in 1846 is 10.", "answer": "present"}
+{"id": "aec52e6703eb3d70fd4ff9a2e54cbd0b", "stratum": "true", "claim": "The difference in population between the 6th ranked city and the city 'acqui terme' is 144.", "answer": "missing"}
+{"id": "aec52e6703eb3d70fd4ff9a2e54cbd0b", "stratum": "false", "claim": "The difference in population between the 6th ranked city and the city 'acqui terme' is 72.", "answer": "missing"}
+{"id": "799372a4970b007e79a60197855c5cc7", "stratum": "true", "claim": "The total number of points earned by the top 5 singers is 251.", "answer": "present"}
+{"id": "799372a4970b007e79a60197855c5cc7", "stratum": "false", "claim": "The total number of points earned by the top 5 singers is 376.", "answer": "present"}
+{"id": "eae1a64ad02ae9914eb8a1342a67b276", "stratum": "true", "claim": "The total number of votes cast in the counties where Obama received more than 60% of the votes is 443589.", "answer": "present"}
+{"id": "eae1a64ad02ae9914eb8a1342a67b276", "stratum": "false", "claim": "The total number of votes cast in the counties where Obama received more than 60% of the votes is 887178.", "answer": "present"}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "stratum": "true", "claim": "The average number of viewers for the first 5 episodes of the series is 15.61.", "answer": "missing"}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "stratum": "false", "claim": "The average number of viewers for the first 5 episodes of the series is 15.30.", "answer": "present"}
+{"id": "11350d07a1d5ec9d9456ad95693e2072", "stratum": "true", "claim": "The average US Chart position of the songs released in 1944 is 8.", "answer": "missing"}
+{"id": "11350d07a1d5ec9d9456ad95693e2072", "stratum": "false", "claim": "The average US Chart position of the songs released in 1944 is 12.", "answer": "missing"}
+{"id": "ac1fbe1cc94212fe0b0a9a61a13b402b", "stratum": "true", "claim": "The average number of floors among the top 5 tallest buildings is 23.4.", "answer": "present"}
+{"id": "ac1fbe1cc94212fe0b0a9a61a13b402b", "stratum": "false", "claim": "The average number of floors among the top 5 tallest buildings is 22.9.", "answer": "present"}
+{"id": "aa9a653502bd85c8923c87279499a902", "stratum": "true", "claim": "The total number of passengers at glasgow international Airport in 2008 would be approximately 10115086.", "answer": "missing"}
+{"id": "aa9a653502bd85c8923c87279499a902", "stratum": "false", "claim": "The total number of passengers at glasgow international Airport in 2008 would be approximately 15172629.", "answer": "missing"}
+{"id": "63778f1c58e40f5f1d126bdcb4c30665", "stratum": "true", "claim": "The average score of Francisco Bravo Medical Magnet High School from 2007 to 2011 is 818.4.", "answer": "present"}
+{"id": "63778f1c58e40f5f1d126bdcb4c30665", "stratum": "false", "claim": "The average score of Francisco Bravo Medical Magnet High School from 2007 to 2011 is 802.0.", "answer": "present"}
+{"id": "7b2b22eab80f669caa57a1b8887c6684", "stratum": "true", "claim": "The new combined student population of Karolinska Institutet and Swedish University of Agricultural Sciences after an 18% increase would be 10738.", "answer": "missing"}
+{"id": "7b2b22eab80f669caa57a1b8887c6684", "stratum": "false", "claim": "The new combined student population of Karolinska Institutet and Swedish University of Agricultural Sciences after an 18% increase would be 21476.", "answer": "missing"}
+{"id": "d494af84224f2aff206fa504b08926be", "stratum": "true", "claim": "The difference in DC values between the province of Verona and the province of Venice is 12.6.", "answer": "missing"}
+{"id": "d494af84224f2aff206fa504b08926be", "stratum": "false", "claim": "The difference in DC values between the province of Verona and the province of Venice is 6.0.", "answer": "missing"}
+{"id": "269d45d8e00d4b4d76981406ea14ce69", "stratum": "true", "claim": "The difference in performance between the High-efficiency air source heat pump (ASHP) at 35 \u00b0C and the Ground source heat pump (GSHP) at 35 \u00b0C is 2.8.", "answer": "missing"}
+{"id": "269d45d8e00d4b4d76981406ea14ce69", "stratum": "false", "claim": "The difference in performance between the High-efficiency air source heat pump (ASHP) at 35 \u00b0C and the Ground source heat pump (GSHP) at 35 \u00b0C is 1.3.", "answer": "missing"}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "stratum": "true", "claim": "The difference in elevation between the highest peak and the lowest peak in the table is 2851.", "answer": "present"}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "stratum": "false", "claim": "The difference in elevation between the highest peak and the lowest peak in the table is 2852.", "answer": "present"}
+{"id": "426ece7cddb74096a231a636656e3cd3", "stratum": "true", "claim": "The total number of students at the universities located in London is 38375.", "answer": "present"}
+{"id": "426ece7cddb74096a231a636656e3cd3", "stratum": "false", "claim": "The total number of students at the universities located in London is 57562.", "answer": "present"}
+{"id": "9c3b3255f540891cedc76da5e251d40f", "stratum": "true", "claim": "The total average viewership of the top 5 TV shows is 160.", "answer": "present"}
+{"id": "9c3b3255f540891cedc76da5e251d40f", "stratum": "false", "claim": "The total average viewership of the top 5 TV shows is 159.", "answer": "missing"}
+{"id": "d30106ae342799d7eb4975e6b88790d0", "stratum": "true", "claim": "The total number of episodes across Seasons 1, 2, and 3 is 116.", "answer": "present"}
+{"id": "d30106ae342799d7eb4975e6b88790d0", "stratum": "false", "claim": "The total number of episodes across Seasons 1, 2, and 3 is 174.", "answer": "present"}
+{"id": "8bdc298597130f0f71bea7bde0c671d2", "stratum": "true", "claim": "Each person would receive 30796 coins.", "answer": "missing"}
+{"id": "8bdc298597130f0f71bea7bde0c671d2", "stratum": "false", "claim": "Each person would receive 30797 coins.", "answer": "missing"}
+{"id": "2be360d4087f26926263793d52df3dbd", "stratum": "true", "claim": "The total research funding (in thousands) of all the universities in London is 33496.", "answer": "present"}
+{"id": "2be360d4087f26926263793d52df3dbd", "stratum": "false", "claim": "The total research funding (in thousands) of all the universities in London is 33495.", "answer": "present"}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "stratum": "true", "claim": "The total number of locomotives built in the year 1909 is 5.", "answer": "present"}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "stratum": "false", "claim": "The total number of locomotives built in the year 1909 is 10.", "answer": "present"}
+{"id": "199a04fdbb34f602ab199c202f64f5be", "stratum": "true", "claim": "The total amount of energy produced from wind power and biomass and waste in China and the United States in 2011 is 283.6.", "answer": "present"}
+{"id": "199a04fdbb34f602ab199c202f64f5be", "stratum": "false", "claim": "The total amount of energy produced from wind power and biomass and waste in China and the United States in 2011 is 289.3.", "answer": "present"}
+{"id": "042e0ea557cc503992dd7e6fd9630480", "stratum": "true", "claim": "The total 2010 population (in thousands) of the top 5 districts with the highest GDP per capita is 4351.", "answer": "present"}
+{"id": "042e0ea557cc503992dd7e6fd9630480", "stratum": "false", "claim": "The total 2010 population (in thousands) of the top 5 districts with the highest GDP per capita is 2176.", "answer": "present"}
+{"id": "447813cef258e268820b0788458283ad", "stratum": "true", "claim": "The difference in enrollment between the institution with the highest enrollment and the institution with the lowest enrollment is 5702.", "answer": "present"}
+{"id": "447813cef258e268820b0788458283ad", "stratum": "false", "claim": "The difference in enrollment between the institution with the highest enrollment and the institution with the lowest enrollment is 5704.", "answer": "present"}
+{"id": "234c6edbcd38217533fb4463d944bf90", "stratum": "true", "claim": "The new average height of the top 5 buildings would be 92.2.", "answer": "present"}
+{"id": "234c6edbcd38217533fb4463d944bf90", "stratum": "false", "claim": "The new average height of the top 5 buildings would be 140.1.", "answer": "present"}
+{"id": "5c61003ff264d8ec6019f2440dce475e", "stratum": "true", "claim": "The total diameter of all craters with a diameter greater than 40 km is 601.3.", "answer": "present"}
+{"id": "5c61003ff264d8ec6019f2440dce475e", "stratum": "false", "claim": "The total diameter of all craters with a diameter greater than 40 km is 288.6.", "answer": "present"}
+{"id": "5d0f2b303e9271a48109c4d6b80206d8", "stratum": "true", "claim": "The year with the highest crude birth rate (per 1000) was 1980.", "answer": "present"}
+{"id": "5d0f2b303e9271a48109c4d6b80206d8", "stratum": "false", "claim": "The year with the highest crude birth rate (per 1000) was 2970.", "answer": "present"}
+{"id": "f51a77d4ffba1aedfe3cc6743ed3e054", "stratum": "true", "claim": "Animal 6 has the highest metabolic rate among all the females.", "answer": "present"}
+{"id": "f51a77d4ffba1aedfe3cc6743ed3e054", "stratum": "false", "claim": "Animal 5 has the highest metabolic rate among all the females.", "answer": "present"}
+{"id": "e8e5c45d05e0e2447b058f67b3f038b5", "stratum": "true", "claim": "The driver achieved the highest number of wins in the 2004 season.", "answer": "present"}
+{"id": "e8e5c45d05e0e2447b058f67b3f038b5", "stratum": "false", "claim": "The driver achieved the highest number of wins in the 2006 season.", "answer": "missing"}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "stratum": "true", "claim": "The region with the highest rainfall by volume (km\u00b3/year) is huetar atl\u00e1ntico.", "answer": "present"}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "stratum": "false", "claim": "The region with the highest rainfall by volume (km\u00b3/year) is brunca.", "answer": "missing"}
+{"id": "f99e2389f5d1f9e1ea48c27d37ec0ec2", "stratum": "true", "claim": "The election year in which the party achieved the highest percentage of popular vote was 1958.", "answer": "missing"}
+{"id": "f99e2389f5d1f9e1ea48c27d37ec0ec2", "stratum": "false", "claim": "The election year in which the party achieved the highest percentage of popular vote was 3916.", "answer": "present"}
+{"id": "5329a545b17787e7625cddaa07da9250", "stratum": "true", "claim": "The TV show had its highest rank in season 2.", "answer": "present"}
+{"id": "5329a545b17787e7625cddaa07da9250", "stratum": "false", "claim": "The TV show had its highest rank in season 1.", "answer": "present"}
+{"id": "682533d22442892ff958f52e5523cead", "stratum": "true", "claim": "The team achieved the highest success rate in 2011.", "answer": "missing"}
+{"id": "682533d22442892ff958f52e5523cead", "stratum": "false", "claim": "The team achieved the highest success rate in 1006.", "answer": "missing"}
+{"id": "f26088bc16a0ad142dc69de97dfd6227", "stratum": "true", "claim": "The solutions with the highest concentration in the (mmol / l) column are normal saline, d5ns.", "answer": "missing"}
+{"id": "b878f1ad3f7646fcd7ede1bc02533f33", "stratum": "true", "claim": "The election year with the highest percentage of party list votes was 1969.", "answer": "present"}
+{"id": "b878f1ad3f7646fcd7ede1bc02533f33", "stratum": "false", "claim": "The election year with the highest percentage of party list votes was 3938.", "answer": "present"}
+{"id": "8d2c0f071a634bd6233252d4a2f97d91", "stratum": "true", "claim": "The chambering with the highest maximum pressure is .454 casull.", "answer": "missing"}
+{"id": "8d2c0f071a634bd6233252d4a2f97d91", "stratum": "false", "claim": "The chambering with the highest maximum pressure is .45 acp.", "answer": "missing"}
+{"id": "cfc333f2e1854df6737ffb8535ee51e5", "stratum": "true", "claim": "The country with the highest percentage of orphans as a percentage of all children in 2001 was malawi (2001).", "answer": "missing"}
+{"id": "cfc333f2e1854df6737ffb8535ee51e5", "stratum": "false", "claim": "The country with the highest percentage of orphans as a percentage of all children in 2001 was lesotho (2001).", "answer": "missing"}
+{"id": "cb0e9191e00b1c14c4245fa8c0a04efd", "stratum": "true", "claim": "The party with the highest total number of seats across all panels is independent.", "answer": "missing"}
+{"id": "cb0e9191e00b1c14c4245fa8c0a04efd", "stratum": "false", "claim": "The party with the highest total number of seats across all panels is clann na poblachta.", "answer": "missing"}
+{"id": "260a34f57017a544911195cfb1908186", "stratum": "true", "claim": "The institution with the highest enrollment is southern oregon university.", "answer": "present"}
+{"id": "260a34f57017a544911195cfb1908186", "stratum": "false", "claim": "The institution with the highest enrollment is northwest christian university.", "answer": "missing"}
+{"id": "0c7c0eec637d1301f824d1e5069328d8", "stratum": "true", "claim": "The painters with the highest Composition score are Guercino, Rubens.", "answer": "missing"}
+{"id": "7648f00905c0673b773a2bf6ad1d8223", "stratum": "true", "claim": "The episode with the highest number of viewers is live and let doyle.", "answer": "present"}
+{"id": "7648f00905c0673b773a2bf6ad1d8223", "stratum": "false", "claim": "The episode with the highest number of viewers is popeye doyle.", "answer": "present"}
+{"id": "fa409ae64ba45abe8542615ebf93a304", "stratum": "true", "claim": "The economy with the highest GDP per capita as of 2012 (PPP) was singapore.", "answer": "missing"}
+{"id": "fa409ae64ba45abe8542615ebf93a304", "stratum": "false", "claim": "The economy with the highest GDP per capita as of 2012 (PPP) was taiwan.", "answer": "missing"}
+{"id": "5e11f9ff05e83e303176745b3b36274b", "stratum": "true", "claim": "The top 3 countries that have shown the most improvement in their values from 2009 to 2011 are china, argentina, chile.", "answer": "missing"}
+{"id": "da3b06794c40fc042b0b94985865f012", "stratum": "true", "claim": "The state with the highest HIV awareness percentage among females is manipur.", "answer": "present"}
+{"id": "da3b06794c40fc042b0b94985865f012", "stratum": "false", "claim": "The state with the highest HIV awareness percentage among females is madhya pradesh.", "answer": "missing"}
+{"id": "38f99d0e172d93c9772406669a71d12e", "stratum": "true", "claim": "The place with the highest number of Prisoners of War (PoW) is Bardia.", "answer": "present"}
+{"id": "38f99d0e172d93c9772406669a71d12e", "stratum": "false", "claim": "The place with the highest number of Prisoners of War (PoW) is Sidi Omar.", "answer": "present"}
+{"id": "87d27673443cdd977986ee4fe7ece98b", "stratum": "true", "claim": "The beam type with the highest moment of inertia in torsion (j) is ismb 750 173.", "answer": "present"}
+{"id": "87d27673443cdd977986ee4fe7ece98b", "stratum": "false", "claim": "The beam type with the highest moment of inertia in torsion (j) is ismb 120.", "answer": "present"}
+{"id": "0a593de4b82e18d255d786e3fee0d85f", "stratum": "true", "claim": "The episode with the lowest number of US viewers (in millions) is long live the queen.", "answer": "missing"}
+{"id": "0a593de4b82e18d255d786e3fee0d85f", "stratum": "false", "claim": "The episode with the lowest number of US viewers (in millions) is we 're off to see the wizard.", "answer": "missing"}
+{"id": "1ff37e4c567cfe5f66c6db366400f737", "stratum": "true", "claim": "The time with the lowest local magnitude is 27 november 1954.", "answer": "present"}
+{"id": "1ff37e4c567cfe5f66c6db366400f737", "stratum": "false", "claim": "The time with the lowest local magnitude is 17 september 1946.", "answer": "present"}
+{"id": "73195d923251e56c5bfb25f8d9f98cfd", "stratum": "true", "claim": "The mountain with the highest elevation in greece is mount ida.", "answer": "present"}
+{"id": "73195d923251e56c5bfb25f8d9f98cfd", "stratum": "false", "claim": "The mountain with the highest elevation in greece is taygetus.", "answer": "present"}
+{"id": "910bce6a7c6d7346fb3efa20a9469d9f", "stratum": "true", "claim": "The demographic category with the highest percentage value of male is Total Workers.", "answer": "missing"}
+{"id": "910bce6a7c6d7346fb3efa20a9469d9f", "stratum": "false", "claim": "The demographic category with the highest percentage value of male is Main Worker.", "answer": "missing"}
+{"id": "f6ecd642029c0d49a2548e984de32a34", "stratum": "true", "claim": "The borough or census area with the highest number of lakes and reservoirs combined is yukon - koyukuk (ca).", "answer": "missing"}
+{"id": "f6ecd642029c0d49a2548e984de32a34", "stratum": "false", "claim": "The borough or census area with the highest number of lakes and reservoirs combined is kodiak island.", "answer": "present"}
+{"id": "9bd2405b2c4d9af26013351147098518", "stratum": "true", "claim": "The city with the lowest GDP per capita in thousands of ID is istanbul.", "answer": "present"}
+{"id": "9bd2405b2c4d9af26013351147098518", "stratum": "false", "claim": "The city with the lowest GDP per capita in thousands of ID is barcelona.", "answer": "present"}
+{"id": "9ea49f48f21f83149313285053b6621c", "stratum": "true", "claim": "The municipality with the highest population of Spanish speakers is puerto villarroel municipality.", "answer": "missing"}
+{"id": "a391095376b9b00a461c12b58b5cf94b", "stratum": "true", "claim": "The model with the highest CPU clock speed is e2 - 2000.", "answer": "missing"}
+{"id": "a391095376b9b00a461c12b58b5cf94b", "stratum": "false", "claim": "The model with the highest CPU clock speed is t - 24l.", "answer": "present"}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "stratum": "true", "claim": "ayala high school has a higher total number of medals.", "answer": "present"}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "stratum": "false", "claim": "franklin central hs has a higher total number of medals.", "answer": "missing"}
+{"id": "432da69c8bf6e4c02ea05c70a4369a81", "stratum": "true", "claim": "The difference between the upper index kcal/nm\u00b3 of propane and the lower index kcal/nm\u00b3 of propane is 1559.", "answer": "missing"}
+{"id": "432da69c8bf6e4c02ea05c70a4369a81", "stratum": "false", "claim": "The difference between the upper index kcal/nm\u00b3 of propane and the lower index kcal/nm\u00b3 of propane is 1560.", "answer": "missing"}
+{"id": "63c61fb7e52dd5e27aa6907fa4ea0842", "stratum": "true", "claim": "Fianna F\u00e1il holds 1 more seat in the agricultural panel than Fine Gael.", "answer": "present"}
+{"id": "63c61fb7e52dd5e27aa6907fa4ea0842", "stratum": "false", "claim": "Fianna F\u00e1il holds 0 more seat in the agricultural panel than Fine Gael.", "answer": "present"}
+{"id": "876647763592d2d08384449540eb212d", "stratum": "true", "claim": "There were 1166 more reported offenses of 'larceny - theft' compared to 'burglary'.", "answer": "missing"}
+{"id": "876647763592d2d08384449540eb212d", "stratum": "false", "claim": "There were 2332 more reported offenses of 'larceny - theft' compared to 'burglary'.", "answer": "missing"}
+{"id": "ef758cb602e41211846652763d99176e", "stratum": "true", "claim": "Australia has a higher total medal count than Russia.", "answer": "present"}
+{"id": "ef758cb602e41211846652763d99176e", "stratum": "false", "claim": "russia has a higher total medal count than Russia.", "answer": "present"}
+{"id": "72b56e932806834c1fa4b6e1287b7997", "stratum": "true", "claim": "The difference in boiling points between the component with the highest 'bp comp 1 (\u02dac)' value and the component with the lowest 'bp comp 1 (\u02dac)' value is 308.6.", "answer": "present"}
+{"id": "72b56e932806834c1fa4b6e1287b7997", "stratum": "false", "claim": "The difference in boiling points between the component with the highest 'bp comp 1 (\u02dac)' value and the component with the lowest 'bp comp 1 (\u02dac)' value is 302.4.", "answer": "present"}
+{"id": "7921fdcc5a90b76659f95d2166580fcf", "stratum": "true", "claim": "The difference in elevation between the highest and lowest mountain is 2728.", "answer": "present"}
+{"id": "7921fdcc5a90b76659f95d2166580fcf", "stratum": "false", "claim": "The difference in elevation between the highest and lowest mountain is 5456.", "answer": "present"}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "stratum": "true", "claim": "The difference in enrollment between the school with the highest enrollment and the school with the lowest enrollment is 1279.", "answer": "present"}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "stratum": "false", "claim": "The difference in enrollment between the school with the highest enrollment and the school with the lowest enrollment is 1918.", "answer": "present"}
+{"id": "641049a7c6d1991bcab451db8e49ac54", "stratum": "true", "claim": "The average relative annual growth rate of Egypt is 1.21 greater than that of Morocco.", "answer": "missing"}
+{"id": "641049a7c6d1991bcab451db8e49ac54", "stratum": "false", "claim": "The average relative annual growth rate of Egypt is 1.19 greater than that of Morocco.", "answer": "missing"}
+{"id": "0e1c11b51f0f810b21d0e25a20b82fc1", "stratum": "true", "claim": "The difference between the average score of the top-ranked couple and the bottom-ranked couple is 9.8.", "answer": "present"}
+{"id": "0e1c11b51f0f810b21d0e25a20b82fc1", "stratum": "false", "claim": "The difference between the average score of the top-ranked couple and the bottom-ranked couple is 9.6.", "answer": "present"}
+{"id": "bed1537e5c13daddd4f6e6802f8c835a", "stratum": "true", "claim": "The songs with the highest and lowest US chart positions were released in 1952, 1953.", "answer": "present"}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "stratum": "true", "claim": "The value of 'dp / da' in the 2004 election is 7 greater than the value in the 1999 election.", "answer": "missing"}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "stratum": "false", "claim": "The value of 'dp / da' in the 2004 election is 6 greater than the value in the 1999 election.", "answer": "missing"}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "stratum": "true", "claim": "The total number of executions in C\u00f3rdoba compared to Valencia is 34 greater.", "answer": "missing"}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "stratum": "false", "claim": "The total number of executions in C\u00f3rdoba compared to Valencia is 32 greater.", "answer": "missing"}
+{"id": "15fc361cf762e783b8cb8befaff00759", "stratum": "true", "claim": "The year in which the number of typhus cases had the least difference compared to the number of smallpox cases was 1929.", "answer": "present"}
+{"id": "15fc361cf762e783b8cb8befaff00759", "stratum": "false", "claim": "The year in which the number of typhus cases had the least difference compared to the number of smallpox cases was 1928.", "answer": "present"}
+{"id": "c1657743b6eeb5b20e41af290a3dad55", "stratum": "true", "claim": "The difference between the highest and lowest total medals won is 6.", "answer": "present"}
+{"id": "c1657743b6eeb5b20e41af290a3dad55", "stratum": "false", "claim": "The difference between the highest and lowest total medals won is 3.", "answer": "present"}
+{"id": "6f016ae8920e8b6c0534d39de0ddbdc9", "stratum": "true", "claim": "Calvin L. Rampton served for a longer period than Mike Leavitt.", "answer": "present"}
+{"id": "6f016ae8920e8b6c0534d39de0ddbdc9", "stratum": "false", "claim": "Mike Leavitt served for a longer period than Mike Leavitt.", "answer": "present"}
+{"id": "29c36dbc873ed833d3fdc8c19375453b", "stratum": "true", "claim": "The area of the \"remainder of the municipality\" is 2258.75 km 2 larger than the area of \"ladysmith\".", "answer": "missing"}
+{"id": "29c36dbc873ed833d3fdc8c19375453b", "stratum": "false", "claim": "The area of the \"remainder of the municipality\" is 2213.57 km 2 larger than the area of \"ladysmith\".", "answer": "missing"}
+{"id": "371bc736c7ec115f86c9e1a7ddd9c568", "stratum": "true", "claim": "The difference between the highest and second-highest points scores is 39.", "answer": "present"}
+{"id": "371bc736c7ec115f86c9e1a7ddd9c568", "stratum": "false", "claim": "The difference between the highest and second-highest points scores is 20.", "answer": "present"}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "stratum": "true", "claim": "The average high temperature in July is 51.93 degrees higher than the average high temperature in January across all cities.", "answer": "present"}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "stratum": "false", "claim": "The average high temperature in July is 52.97 degrees higher than the average high temperature in January across all cities.", "answer": "present"}
+{"id": "5269641b7bf357e871bba95905bcca7b", "stratum": "true", "claim": "The difference between the highest points score and the 5th highest points score is 31.", "answer": "present"}
+{"id": "5269641b7bf357e871bba95905bcca7b", "stratum": "false", "claim": "The difference between the highest points score and the 5th highest points score is 29.", "answer": "present"}
+{"id": "ad438599cf57eaaf24c1206bbeffe88d", "stratum": "true", "claim": "The autonomous community with the highest percentage of solid waste power in its total electricity demand is asturias.", "answer": "missing"}
+{"id": "ad438599cf57eaaf24c1206bbeffe88d", "stratum": "false", "claim": "The autonomous community with the highest percentage of solid waste power in its total electricity demand is castile - la mancha.", "answer": "present"}
+{"id": "ee32b677b3e51d25608fcdbef787f33b", "stratum": "true", "claim": "The number of literates is higher for Male.", "answer": "missing"}
+{"id": "2b3b7a5385423b924d7fda58d40a95e6", "stratum": "true", "claim": "The years in which the US experienced a higher percentage increase in domestic steel tonnage compared to foreign total steel tonnage were 2002, 2003.", "answer": "present"}
+{"id": "1d88ca6fdff3b3e0089571e8c933e316", "stratum": "true", "claim": "Red/Blue has a higher 'Pin (Tip)' value than White/Blue.", "answer": "present"}
+{"id": "1d88ca6fdff3b3e0089571e8c933e316", "stratum": "false", "claim": "White/Blue has a higher 'Pin (Tip)' value than White/Blue.", "answer": "present"}
+{"id": "2188238068289d7a4408ca02a059bc48", "stratum": "missing_column", "claim": "The population of year 2009 is 613280.", "answer": "missing"}
+{"id": "2188238068289d7a4408ca02a059bc48", "stratum": "absent_entity", "claim": "The venue of year 2017 is daegu , south korea.", "answer": "present"}
+{"id": "2188238068289d7a4408ca02a059bc48", "stratum": "absent_comparison", "claim": "year 2012 has a higher notes than year 2017.", "answer": "missing"}
+{"id": "3d4ce757ccae9604c0351525427960e7", "stratum": "missing_column", "claim": "The number of visitors of iraq is 501484.", "answer": "missing"}
+{"id": "3d4ce757ccae9604c0351525427960e7", "stratum": "absent_entity", "claim": "The agricultural use of Manual worker is 93.", "answer": "missing"}
+{"id": "3d4ce757ccae9604c0351525427960e7", "stratum": "absent_comparison", "claim": "hungary has a higher industrial use than Manual worker.", "answer": "missing"}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "stratum": "missing_column", "claim": "The elevation in meters of 29.62% is 1086.", "answer": "missing"}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "stratum": "absent_entity", "claim": "The of seats won of 6.80% is 50.", "answer": "missing"}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "stratum": "absent_comparison", "claim": "32.49% has a higher election than 6.80%.", "answer": "present"}
+{"id": "a6bf1a5c7ab44c8674bb88b508865392", "stratum": "missing_column", "claim": "The total revenue in millions of regina ( saskpower ) is 48.3.", "answer": "missing"}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "stratum": "missing_column", "claim": "The year of establishment of 2004 election is 1927.", "answer": "missing"}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "stratum": "absent_entity", "claim": "The np / nnp of High jump is 10.", "answer": "missing"}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "stratum": "absent_comparison", "claim": "1994 election has a higher acdp than High jump.", "answer": "missing"}
+{"id": "9c67f976517e940f4c621cc43685f9f1", "stratum": "missing_column", "claim": "The average rating of 13.30 m is 5.1.", "answer": "missing"}
+{"id": "9c67f976517e940f4c621cc43685f9f1", "stratum": "absent_entity", "claim": "The Year of 1:26:21 is 2014.", "answer": "missing"}
+{"id": "9c67f976517e940f4c621cc43685f9f1", "stratum": "absent_comparison", "claim": "13.52 m has a higher Year than 1:26:21.", "answer": "missing"}
+{"id": "2d94c83349915e453b125fdda0e30f95", "stratum": "missing_column", "claim": "The land area in square kilometers of wattstown rfc is 1855.", "answer": "missing"}
+{"id": "2d94c83349915e453b125fdda0e30f95", "stratum": "absent_entity", "claim": "The points of loughor rfc is 31.", "answer": "missing"}
+{"id": "2d94c83349915e453b125fdda0e30f95", "stratum": "absent_comparison", "claim": "llanrumney rfc has a higher tries against than loughor rfc.", "answer": "missing"}
+{"id": "f523566ee3da17b344ecfb521835f84e", "stratum": "missing_column", "claim": "The budget in millions of Year 2004 is 298.2.", "answer": "missing"}
+{"id": "f523566ee3da17b344ecfb521835f84e", "stratum": "absent_entity", "claim": "The City of 2001 - 2002 is Novosibirsk.", "answer": "present"}
+{"id": "f523566ee3da17b344ecfb521835f84e", "stratum": "absent_comparison", "claim": "Year 2004 has a higher Number of Examinees by Level than 2001 - 2002.", "answer": "missing"}
+{"id": "b60f42005fcd5f0e80b5e791178df802", "stratum": "missing_column", "claim": "The number of visitors of nk - 33 rocket engine is 731823.", "answer": "missing"}
+{"id": "a391095376b9b00a461c12b58b5cf94b", "stratum": "missing_column", "claim": "The land area in square kilometers of t - 52r is 625.", "answer": "missing"}
+{"id": "a391095376b9b00a461c12b58b5cf94b", "stratum": "absent_entity", "claim": "The series of Fiat Multipla DYNAMIC 1.9 JTD 5D is e - series.", "answer": "missing"}
+{"id": "a391095376b9b00a461c12b58b5cf94b", "stratum": "absent_comparison", "claim": "t - 48l has a higher cpu clock ( mhz ) than Fiat Multipla DYNAMIC 1.9 JTD 5D.", "answer": "missing"}
+{"id": "3ca51f974a30120a84a22b6e72b818ba", "stratum": "missing_column", "claim": "The number of visitors of kozma dushi is 892969.", "answer": "missing"}
+{"id": "66ea61b936831554ebaa4423d2600550", "stratum": "missing_column", "claim": "The budget in millions of 25th is 71.8.", "answer": "missing"}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "stratum": "missing_column", "claim": "The average rating of Daegu, Korea is 9.3.", "answer": "missing"}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "stratum": "absent_entity", "claim": "The Year of London, United Kingdom is 2004.", "answer": "missing"}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "stratum": "absent_comparison", "claim": "Cartagena, Colombia has a higher Year than London, United Kingdom.", "answer": "missing"}
+{"id": "ef758cb602e41211846652763d99176e", "stratum": "missing_column", "claim": "The year of establishment of belgium is 1951.", "answer": "missing"}
+{"id": "ef758cb602e41211846652763d99176e", "stratum": "absent_entity", "claim": "The silver of Tunisia is 0.", "answer": "present"}
+{"id": "ef758cb602e41211846652763d99176e", "stratum": "absent_comparison", "claim": "norway has a higher rank than Tunisia.", "answer": "missing"}
+{"id": "991bb7236167d5557333f1dc881d2110", "stratum": "missing_column", "claim": "The average rating of season 2006 is 7.1.", "answer": "missing"}
+{"id": "991bb7236167d5557333f1dc881d2110", "stratum": "absent_entity", "claim": "The wins of season 2016 is 0.", "answer": "present"}
+{"id": "991bb7236167d5557333f1dc881d2110", "stratum": "absent_comparison", "claim": "season 2007 has a higher poles than season 2016.", "answer": "missing"}
+{"id": "cf9dd52a762be9733bb8d507360547ed", "stratum": "missing_column", "claim": "The number of employees of communist party of india is 145754.", "answer": "missing"}
+{"id": "cf9dd52a762be9733bb8d507360547ed", "stratum": "absent_entity", "claim": "The % in seats contested of Centre Party is 0.92%.", "answer": "missing"}
+{"id": "cf9dd52a762be9733bb8d507360547ed", "stratum": "absent_comparison", "claim": "independents has a higher seats won than Centre Party.", "answer": "missing"}
+{"id": "4d999e44a25d4d802cbb0ea178c847fe", "stratum": "missing_column", "claim": "The number of visitors of Year 2018 is 330184.", "answer": "missing"}
+{"id": "4d999e44a25d4d802cbb0ea178c847fe", "stratum": "absent_entity", "claim": "The Event of sichuan is 200 m.", "answer": "missing"}
+{"id": "4d999e44a25d4d802cbb0ea178c847fe", "stratum": "absent_comparison", "claim": "Year 2011 has a higher Notes than sichuan.", "answer": "missing"}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "stratum": "missing_column", "claim": "The number of visitors of sardinia is 632045.", "answer": "missing"}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "stratum": "absent_entity", "claim": "The population of guizhou is 2011537.", "answer": "missing"}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "stratum": "absent_comparison", "claim": "tuscany has a higher area (km square) than guizhou.", "answer": "missing"}
+{"id": "7341c70da411447ef71639df09d1b994", "stratum": "missing_column", "claim": "The capacity of ismb 750 147 is 140861.", "answer": "missing"}
+{"id": "7341c70da411447ef71639df09d1b994", "stratum": "absent_entity", "claim": "The flange width (mm) of rhn is 265.", "answer": "missing"}
+{"id": "7341c70da411447ef71639df09d1b994", "stratum": "absent_comparison", "claim": "ismb 100 has a higher weight (kg / m) than rhn.", "answer": "missing"}
+{"id": "f7ca4efbf662c36e751424be8b2f4d1f", "stratum": "missing_column", "claim": "The elevation in meters of 23rd Shanghai Television Festival is 2699.", "answer": "missing"}
+{"id": "fc54ee44f3ad6ef357adb7681ae26e35", "stratum": "missing_column", "claim": "The budget in millions of torrance is 29.2.", "answer": "missing"}
+{"id": "fc54ee44f3ad6ef357adb7681ae26e35", "stratum": "absent_entity", "claim": "The median household income of covasna is 47481.", "answer": "missing"}
+{"id": "fc54ee44f3ad6ef357adb7681ae26e35", "stratum": "absent_comparison", "claim": "taos has a higher per capita income than covasna.", "answer": "missing"}
+{"id": "4ee382645d542fe6e3f05e71925c5cb8", "stratum": "missing_column", "claim": "The population of Professional Category - A story of Change Amateur Category - Experience Change Mobile Category - Precaution is better than Cure is 362493.", "answer": "missing"}
+{"id": "4ee382645d542fe6e3f05e71925c5cb8", "stratum": "absent_entity", "claim": "The Countries of golden tulip is 1.", "answer": "present"}
+{"id": "4ee382645d542fe6e3f05e71925c5cb8", "stratum": "absent_comparison", "claim": "Progress has many meanings has a higher Cities than golden tulip.", "answer": "missing"}
+{"id": "8b3679190263b8ff21f47df999a55756", "stratum": "missing_column", "claim": "The capacity of season 1993 is 847072.", "answer": "missing"}
+{"id": "8b3679190263b8ff21f47df999a55756", "stratum": "absent_entity", "claim": "The slalom of season 2001 is 49.", "answer": "missing"}
+{"id": "8b3679190263b8ff21f47df999a55756", "stratum": "absent_comparison", "claim": "season 1996 has a higher slalom than season 2001.", "answer": "missing"}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "stratum": "missing_column", "claim": "The length in meters of Buccinate in neomenia tuba is 2985.", "answer": "missing"}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "stratum": "absent_entity", "claim": "The SWV of my rabbit (part 1) is 274.", "answer": "present"}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "stratum": "absent_comparison", "claim": "Invenerunt me costudes civitatis has a higher SWV than my rabbit (part 1).", "answer": "missing"}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "stratum": "missing_column", "claim": "The total revenue in millions of Foyle College is 249.9.", "answer": "missing"}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "stratum": "absent_entity", "claim": "The Runners-Up of Theodore Roosevelt High School is 1.", "answer": "missing"}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "stratum": "absent_comparison", "claim": "Methodist College Belfast has a higher Outright Titles than Theodore Roosevelt High School.", "answer": "missing"}
+{"id": "1882bbbc5b4f7879c02b463929d39f67", "stratum": "missing_column", "claim": "The average rating of f\u00fcr alle is 9.4.", "answer": "missing"}
+{"id": "1882bbbc5b4f7879c02b463929d39f67", "stratum": "absent_entity", "claim": "The points of in my life is 100.", "answer": "missing"}
+{"id": "1882bbbc5b4f7879c02b463929d39f67", "stratum": "absent_comparison", "claim": "penso em ti , eu sei has a higher place than in my life.", "answer": "missing"}
+{"id": "f07268ae170e01fb4f8bb1bd2e7ed14b", "stratum": "missing_column", "claim": "The average rating of ec9 (1973) is 1.4.", "answer": "missing"}
+{"id": "f07268ae170e01fb4f8bb1bd2e7ed14b", "stratum": "absent_entity", "claim": "The gdp per capita (us) of existing members (2004) is 12262 (0.91%).", "answer": "missing"}
+{"id": "f07268ae170e01fb4f8bb1bd2e7ed14b", "stratum": "absent_comparison", "claim": "ec9 (1973) has a higher gdp per capita (us) than existing members (2004).", "answer": "missing"}
+{"id": "9eb17e466a9ae8c241c276e69e368046", "stratum": "missing_column", "claim": "The total revenue in millions of Year 2006 is 311.1.", "answer": "missing"}
+{"id": "9eb17e466a9ae8c241c276e69e368046", "stratum": "absent_entity", "claim": "The No. of shows of Year 2021 is 148.", "answer": "missing"}
+{"id": "9eb17e466a9ae8c241c276e69e368046", "stratum": "absent_comparison", "claim": "Year 2004 has a higher Venues than Year 2021.", "answer": "missing"}
+{"id": "028ff73df51114e5b016e37593d548ad", "stratum": "missing_column", "claim": "The average rating of Tina Charles \u2013 Connecticut Huskies (Basketball) Megan Hodge \u2013 Penn State Nittany Lions (Volleyball) Megan Langenfeld \u2013 UCLA Bruins (Softball) is 1.9.", "answer": "missing"}
+{"id": "2ac96562739ccc785f8b1db7407a7a33", "stratum": "missing_column", "claim": "The capacity of december 13 , 2008 is 372313.", "answer": "missing"}
+{"id": "2ac96562739ccc785f8b1db7407a7a33", "stratum": "absent_entity", "claim": "The rank of October 12, 2009 is 180.", "answer": "missing"}
+{"id": "2ac96562739ccc785f8b1db7407a7a33", "stratum": "absent_comparison", "claim": "december 11 , 2010 has a higher episodes than October 12, 2009.", "answer": "missing"}
+{"id": "fbd83f8dbf53095ebbddef8abd5e4497", "stratum": "missing_column", "claim": "The land area in square kilometers of golden daffodil is 1331.", "answer": "missing"}
+{"id": "fbd83f8dbf53095ebbddef8abd5e4497", "stratum": "absent_entity", "claim": "The total mintage of year of the tiger is 36293.", "answer": "missing"}
+{"id": "fbd83f8dbf53095ebbddef8abd5e4497", "stratum": "absent_comparison", "claim": "golden tulip has a higher issue price than year of the tiger.", "answer": "missing"}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "stratum": "missing_column", "claim": "The founding year of Hyundai i30 1.6 5D M5 is 1974.", "answer": "missing"}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "stratum": "absent_entity", "claim": "The mpg (US gallons) of z - 01 is 39.8.", "answer": "missing"}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "stratum": "absent_comparison", "claim": "Volkswagen Passat TDI BLUEMOTION VAR has a higher mpg (US gallons) than z - 01.", "answer": "missing"}
+{"id": "f10d21dbe9cca173c388760beaa75c80", "stratum": "missing_column", "claim": "The year of establishment of george mclean is 2019.", "answer": "missing"}
+{"id": "f10d21dbe9cca173c388760beaa75c80", "stratum": "absent_entity", "claim": "The fl cup goals of Sigurbj\u00f6rn Einarsson is 2.", "answer": "missing"}
+{"id": "f10d21dbe9cca173c388760beaa75c80", "stratum": "absent_comparison", "claim": "peter fletcher has a higher other goals than Sigurbj\u00f6rn Einarsson.", "answer": "missing"}
+{"id": "44c97ca5774b136c1cc34aa547a5c2d3", "stratum": "missing_column", "claim": "The number of employees of Year 1984 is 182224.", "answer": "missing"}
+{"id": "44c97ca5774b136c1cc34aa547a5c2d3", "stratum": "absent_entity", "claim": "The Notes of ningxia is 2:25:41.", "answer": "missing"}
+{"id": "49910cb2c99744cb8fa61b9aa25b36ff", "stratum": "missing_column", "claim": "The average rating of \"Kaalathuketha Oru Gana\" is 4.0.", "answer": "missing"}
+{"id": "49910cb2c99744cb8fa61b9aa25b36ff", "stratum": "absent_entity", "claim": "The Composer of my scrubs is Deva.", "answer": "missing"}
+{"id": "49910cb2c99744cb8fa61b9aa25b36ff", "stratum": "absent_comparison", "claim": "\"Coca-Cola (Podango)\" has a higher Year than my scrubs.", "answer": "missing"}
+{"id": "ddd1519eb6a5c5ff75883d73e61f6704", "stratum": "missing_column", "claim": "The elevation in meters of Year 1988 is 3831.", "answer": "missing"}
+{"id": "ddd1519eb6a5c5ff75883d73e61f6704", "stratum": "absent_entity", "claim": "The Venue of Year 1995 is New York City, United States.", "answer": "missing"}
+{"id": "c5e88a53c5cf14366e0d42de7eb6ab13", "stratum": "missing_column", "claim": "The total revenue in millions of Calvin L. Rampton is 232.4.", "answer": "missing"}
+{"id": "daa1e132c435be7e111cbe2363bb2c23", "stratum": "missing_column", "claim": "The land area in square kilometers of lebanon is 1014.", "answer": "missing"}
+{"id": "daa1e132c435be7e111cbe2363bb2c23", "stratum": "absent_entity", "claim": "The silver of Philippines is 1.", "answer": "missing"}
+{"id": "daa1e132c435be7e111cbe2363bb2c23", "stratum": "absent_comparison", "claim": "vietnam has a higher rank than Philippines.", "answer": "missing"}
+{"id": "71857abad22fe712e19123f175c8fa76", "stratum": "missing_column", "claim": "The number of visitors of 14.11 (95) - 11.5 (71) is 324078.", "answer": "missing"}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "stratum": "missing_column", "claim": "The number of employees of Brandon S. Pedersen is 904167.", "answer": "missing"}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "stratum": "absent_entity", "claim": "The Age of 777-200 is 40.", "answer": "missing"}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "stratum": "absent_comparison", "claim": "Andrew R. Harrison has a higher Air Group or Subsidiary Officer Since than 777-200.", "answer": "missing"}
+{"id": "577472b9c44b101799d923f48cd30454", "stratum": "missing_column", "claim": "The founding year of orissa is 2018.", "answer": "missing"}
+{"id": "577472b9c44b101799d923f48cd30454", "stratum": "absent_entity", "claim": "The 1990 - 95 of Kansas is 0.48.", "answer": "missing"}
+{"id": "577472b9c44b101799d923f48cd30454", "stratum": "absent_comparison", "claim": "andhra pradesh has a higher 2006 - 10 than Kansas.", "answer": "missing"}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "stratum": "missing_column", "claim": "The capacity of Colombia is 517116.", "answer": "missing"}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "stratum": "absent_entity", "claim": "The Total of Japan (JPN) is 51.", "answer": "missing"}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "stratum": "absent_comparison", "claim": "Bermuda has a higher Total than Japan (JPN).", "answer": "missing"}
+{"id": "ce2930301220686e3acbc890a52ba84d", "stratum": "missing_column", "claim": "The elevation in meters of eastern section is 901.", "answer": "missing"}
+{"id": "ce2930301220686e3acbc890a52ba84d", "stratum": "absent_entity", "claim": "The jews and others 1 of outer ring 5 is 49300.", "answer": "missing"}
+{"id": "ce2930301220686e3acbc890a52ba84d", "stratum": "absent_comparison", "claim": "southern section has a higher localities than outer ring 5.", "answer": "missing"}
+{"id": "0150c6f2c5f3a2b3ea7326b41446cbf3", "stratum": "missing_column", "claim": "The number of employees of krassovski 1940 is 611801.", "answer": "missing"}
+{"id": "bcce72975b979209353351c9d034d32c", "stratum": "missing_column", "claim": "The number of visitors of 10 g / 1.89 cm is 695399.", "answer": "missing"}
+{"id": "0e1001d55ac9d8f38aa594007e13070e", "stratum": "missing_column", "claim": "The length in meters of siyam is 1662.", "answer": "missing"}
+{"id": "0c698f73ee431f8e473ef3bda75f5427", "stratum": "missing_column", "claim": "The length in meters of year 2006 is 131.", "answer": "missing"}
+{"id": "0c698f73ee431f8e473ef3bda75f5427", "stratum": "absent_entity", "claim": "The points of 2005\u201306 is 76.", "answer": "present"}
+{"id": "0c698f73ee431f8e473ef3bda75f5427", "stratum": "absent_comparison", "claim": "year 2007 has a higher apps than 2005\u201306.", "answer": "present"}
+{"id": "38f99d0e172d93c9772406669a71d12e", "stratum": "missing_column", "claim": "The average rating of Sidi Barrani is 8.0.", "answer": "missing"}
+{"id": "38f99d0e172d93c9772406669a71d12e", "stratum": "absent_entity", "claim": "The PoW of seshego is 100.", "answer": "missing"}
+{"id": "38f99d0e172d93c9772406669a71d12e", "stratum": "absent_comparison", "claim": "Sidi Omar has a higher Guns than seshego.", "answer": "missing"}
+{"id": "56fb46be47a462ccb8af7c501404ce76", "stratum": "missing_column", "claim": "The average rating of electric railway chambers is 8.6.", "answer": "missing"}
+{"id": "56fb46be47a462ccb8af7c501404ce76", "stratum": "absent_entity", "claim": "The built of radisson hotel is 1920.", "answer": "missing"}
+{"id": "56fb46be47a462ccb8af7c501404ce76", "stratum": "absent_comparison", "claim": "paris building has a higher height than radisson hotel.", "answer": "present"}
+{"id": "01b8f8e3ea00672844eb858c29324c9e", "stratum": "missing_column", "claim": "The total revenue in millions of Year 2008 is 46.7.", "answer": "missing"}
+{"id": "01b8f8e3ea00672844eb858c29324c9e", "stratum": "absent_entity", "claim": "The Notes of jiangsu is 3:42.48.", "answer": "missing"}
+{"id": "eae1a64ad02ae9914eb8a1342a67b276", "stratum": "missing_column", "claim": "The year of establishment of sierra is 1921.", "answer": "missing"}
+{"id": "eae1a64ad02ae9914eb8a1342a67b276", "stratum": "absent_entity", "claim": "The mccain of la paz is 13630.", "answer": "missing"}
+{"id": "eae1a64ad02ae9914eb8a1342a67b276", "stratum": "absent_comparison", "claim": "torrance has a higher mccain than la paz.", "answer": "missing"}
+{"id": "5876f5eaa7677055acaf8f89e1215cd8", "stratum": "missing_column", "claim": "The founding year of lesotho (1990) is 1984.", "answer": "missing"}
+{"id": "5876f5eaa7677055acaf8f89e1215cd8", "stratum": "absent_entity", "claim": "The orphans as % of all children of venezuela is 17.5.", "answer": "missing"}
+{"id": "5876f5eaa7677055acaf8f89e1215cd8", "stratum": "absent_comparison", "claim": "lesotho (1995) has a higher aids orphans as % of orphans than venezuela.", "answer": "missing"}
+{"id": "bdfcc7e1bb6dc5eef09456c8ba56f46d", "stratum": "missing_column", "claim": "The number of employees of solothurn is 251909.", "answer": "missing"}
+{"id": "e15204a55dd9aa141e95354c91a62bd0", "stratum": "missing_column", "claim": "The total revenue in millions of perfect fifth is 257.9.", "answer": "missing"}
+{"id": "e15204a55dd9aa141e95354c91a62bd0", "stratum": "absent_entity", "claim": "The size (steps) of pythagorean minor third is 5.", "answer": "missing"}
+{"id": "e15204a55dd9aa141e95354c91a62bd0", "stratum": "absent_comparison", "claim": "major tone has a higher just (cents) than pythagorean minor third.", "answer": "missing"}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "stratum": "missing_column", "claim": "The number of employees of jamaica is 466341.", "answer": "missing"}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "stratum": "absent_entity", "claim": "The gold of Iraq is 0.", "answer": "missing"}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "stratum": "absent_comparison", "claim": "guyana has a higher gold than Iraq.", "answer": "missing"}
+{"id": "73195d923251e56c5bfb25f8d9f98cfd", "stratum": "missing_column", "claim": "The number of visitors of mount olympus is 864150.", "answer": "missing"}
+{"id": "73195d923251e56c5bfb25f8d9f98cfd", "stratum": "absent_entity", "claim": "The elevation (m) of jbel igdet is 2404.", "answer": "missing"}
+{"id": "73195d923251e56c5bfb25f8d9f98cfd", "stratum": "absent_comparison", "claim": "mount olympus has a higher col (m) than jbel igdet.", "answer": "missing"}
+{"id": "29c36dbc873ed833d3fdc8c19375453b", "stratum": "missing_column", "claim": "The elevation in meters of ezakheni is 2458.", "answer": "missing"}
+{"id": "29c36dbc873ed833d3fdc8c19375453b", "stratum": "absent_entity", "claim": "The most spoken language of evaton is zulu.", "answer": "missing"}
+{"id": "29c36dbc873ed833d3fdc8c19375453b", "stratum": "absent_comparison", "claim": "kliprivier has a higher area (km 2 ) than evaton.", "answer": "missing"}
+{"id": "f6ecd642029c0d49a2548e984de32a34", "stratum": "missing_column", "claim": "The population of p of wales - o ketchikan (ca) is 776582.", "answer": "missing"}
+{"id": "85f02843832ba639726c2aed89720e35", "stratum": "missing_column", "claim": "The length in meters of 2005 / 2006 is 1750.", "answer": "missing"}
+{"id": "85f02843832ba639726c2aed89720e35", "stratum": "absent_entity", "claim": "The increase in net assets of inner mongolia is 3053599.", "answer": "missing"}
+{"id": "85f02843832ba639726c2aed89720e35", "stratum": "absent_comparison", "claim": "2009 / 2010 has a higher net assets at end of year than inner mongolia.", "answer": "missing"}
+{"id": "566c9200cea18c995a6c5cfb3ef59f71", "stratum": "missing_column", "claim": "The number of employees of heath lane is 477698.", "answer": "missing"}
+{"id": "566c9200cea18c995a6c5cfb3ef59f71", "stratum": "absent_entity", "claim": "The dcsf number of complexe jules - dallaire i is 3386.", "answer": "missing"}
+{"id": "566c9200cea18c995a6c5cfb3ef59f71", "stratum": "absent_comparison", "claim": "chaulden has a higher intake than complexe jules - dallaire i.", "answer": "missing"}
+{"id": "c73a6bab38248ecb331733bcd07ebde8", "stratum": "missing_column", "claim": "The land area in square kilometers of 2007 - 08 is 3802.", "answer": "missing"}
+{"id": "c73a6bab38248ecb331733bcd07ebde8", "stratum": "absent_entity", "claim": "The races of 1991\u201392 is 6.", "answer": "missing"}
+{"id": "c73a6bab38248ecb331733bcd07ebde8", "stratum": "absent_comparison", "claim": "season 2009 has a higher races than 1991\u201392.", "answer": "missing"}
+{"id": "6ba14be153d5a11f0caeebe3e441125d", "stratum": "missing_column", "claim": "The elevation in meters of year 1923 is 1094.", "answer": "missing"}
+{"id": "6ba14be153d5a11f0caeebe3e441125d", "stratum": "absent_entity", "claim": "The trailers of sichuan is 50.", "answer": "missing"}
+{"id": "6ba14be153d5a11f0caeebe3e441125d", "stratum": "absent_comparison", "claim": "year 1923 has a higher motors than sichuan.", "answer": "missing"}
+{"id": "8d2c0f071a634bd6233252d4a2f97d91", "stratum": "missing_column", "claim": "The total revenue in millions of .45 acp is 81.5.", "answer": "missing"}
+{"id": "8d2c0f071a634bd6233252d4a2f97d91", "stratum": "absent_entity", "claim": "The p max ( bar ) of .300 wsm is 1300.", "answer": "missing"}
+{"id": "8d2c0f071a634bd6233252d4a2f97d91", "stratum": "absent_comparison", "claim": ".357 sig has a higher a external (cm 2 ) than .300 wsm.", "answer": "missing"}
+{"id": "21f6f7538ed226cc54b563131618e08f", "stratum": "missing_column", "claim": "The length in meters of Year 2018 is 3990.", "answer": "missing"}
+{"id": "21f6f7538ed226cc54b563131618e08f", "stratum": "absent_entity", "claim": "The Result of Year 2023 is Nominated.", "answer": "present"}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "stratum": "missing_column", "claim": "The length in meters of mount muhabura is 2878.", "answer": "missing"}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "stratum": "absent_entity", "claim": "The elevation (m) of chepunyal hills is 5109.", "answer": "missing"}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "stratum": "absent_comparison", "claim": "kinyeti has a higher col (m) than chepunyal hills.", "answer": "missing"}
+{"id": "6b91092d9b595b1b22ac8c1791a0f2b7", "stratum": "missing_column", "claim": "The land area in square kilometers of Komeit\u014d is 3978.", "answer": "missing"}
+{"id": "6b91092d9b595b1b22ac8c1791a0f2b7", "stratum": "absent_entity", "claim": "The Seats of Progressist Party is 19.", "answer": "missing"}
+{"id": "6b91092d9b595b1b22ac8c1791a0f2b7", "stratum": "absent_comparison", "claim": "Japan Socialist Party has a higher Votes than Progressist Party.", "answer": "missing"}
+{"id": "683bd6790af412784782f32319148ce8", "stratum": "missing_column", "claim": "The population of 1:47.71 is 110488.", "answer": "missing"}
+{"id": "683bd6790af412784782f32319148ce8", "stratum": "absent_entity", "claim": "The Year of 2:38.8 A is Representing Spain.", "answer": "missing"}
+{"id": "683bd6790af412784782f32319148ce8", "stratum": "absent_comparison", "claim": "1:49.77 has a higher Year than 2:38.8 A.", "answer": "missing"}
+{"id": "c195eb7689321829b33cdc40c5931ad3", "stratum": "missing_column", "claim": "The budget in millions of ryk neethling is 21.7.", "answer": "missing"}
+{"id": "c195eb7689321829b33cdc40c5931ad3", "stratum": "absent_entity", "claim": "The time of Jupiter is 49.22.", "answer": "missing"}
+{"id": "c195eb7689321829b33cdc40c5931ad3", "stratum": "absent_comparison", "claim": "brent hayden has a higher rank than Jupiter.", "answer": "missing"}
+{"id": "910bce6a7c6d7346fb3efa20a9469d9f", "stratum": "missing_column", "claim": "The land area in square kilometers of Literacy is 2724.", "answer": "missing"}
+{"id": "a91f81d1472de78a9c78cef99cf9e92c", "stratum": "missing_column", "claim": "The elevation in meters of kozma dushi is 1566.", "answer": "missing"}
+{"id": "a91f81d1472de78a9c78cef99cf9e92c", "stratum": "absent_entity", "claim": "The b haxhia of claudio villa is 0.", "answer": "missing"}
+{"id": "a91f81d1472de78a9c78cef99cf9e92c", "stratum": "absent_comparison", "claim": "greta ko\u00e7i has a higher a sk\u00ebnderaj than claudio villa.", "answer": "missing"}
+{"id": "50a1c817a7b50bcd7d9972f1f2ddeff9", "stratum": "missing_column", "claim": "The average rating of SPECIFICATION is 9.1.", "answer": "missing"}
+{"id": "b08634d7cd884455337211051bbfc115", "stratum": "missing_column", "claim": "The number of employees of robbery is 176197.", "answer": "missing"}
+{"id": "a8f73d171ce1a708942eea5752a1eb05", "stratum": "missing_column", "claim": "The number of employees of antofagasta is 313417.", "answer": "missing"}
+{"id": "a8f73d171ce1a708942eea5752a1eb05", "stratum": "absent_entity", "claim": "The e / vap ratio total of liguria is 98.0%.", "answer": "missing"}
+{"id": "a8f73d171ce1a708942eea5752a1eb05", "stratum": "absent_comparison", "claim": "valpara\u00edso has a higher men of voting age than liguria.", "answer": "missing"}
+{"id": "6d38c7ec1308824230451156f31f1f00", "stratum": "missing_column", "claim": "The average rating of hungary is 9.4.", "answer": "missing"}
+{"id": "6d38c7ec1308824230451156f31f1f00", "stratum": "absent_entity", "claim": "The silver of France (FRA) is 1.", "answer": "missing"}
+{"id": "6d38c7ec1308824230451156f31f1f00", "stratum": "absent_comparison", "claim": "france has a higher rank than France (FRA).", "answer": "missing"}
+{"id": "fd3ba4c9889705553735f6144bc72739", "stratum": "missing_column", "claim": "The capacity of south korea is 75218.", "answer": "missing"}
+{"id": "fd3ba4c9889705553735f6144bc72739", "stratum": "absent_entity", "claim": "The hdi (2011) of Nicaragua is no data.", "answer": "missing"}
+{"id": "fd3ba4c9889705553735f6144bc72739", "stratum": "absent_comparison", "claim": "mongolia has a higher area km square than Nicaragua.", "answer": "missing"}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "stratum": "missing_column", "claim": "The year of establishment of m\u00fccke motorsport is 2007.", "answer": "missing"}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "stratum": "absent_entity", "claim": "The series of Mackenzie is gp3 series.", "answer": "missing"}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "stratum": "absent_comparison", "claim": "mw arden has a higher season than Mackenzie.", "answer": "missing"}
+{"id": "8b247fcb51d1c607ea0ba29eecad1bd2", "stratum": "missing_column", "claim": "The number of employees of Year 2009 is 768886.", "answer": "missing"}
+{"id": "8b247fcb51d1c607ea0ba29eecad1bd2", "stratum": "absent_entity", "claim": "The Event of fujian is 400 m.", "answer": "missing"}
+{"id": "8b247fcb51d1c607ea0ba29eecad1bd2", "stratum": "absent_comparison", "claim": "Year 2007 has a higher Notes than fujian.", "answer": "missing"}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "stratum": "missing_column", "claim": "The capacity of year 1913 is 391656.", "answer": "missing"}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "stratum": "absent_entity", "claim": "The smallpox of year 191824 is 10.", "answer": "missing"}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "stratum": "absent_comparison", "claim": "year 1929 has a higher relapsing fever than year 191824.", "answer": "present"}
+{"id": "d494af84224f2aff206fa504b08926be", "stratum": "missing_column", "claim": "The land area in square kilometers of Veneto is 1574.", "answer": "missing"}
+{"id": "d494af84224f2aff206fa504b08926be", "stratum": "absent_entity", "claim": "The PSI of independencia is 15.5.", "answer": "missing"}
+{"id": "d494af84224f2aff206fa504b08926be", "stratum": "absent_comparison", "claim": "Verona has a higher DC than independencia.", "answer": "missing"}
+{"id": "ad438599cf57eaaf24c1206bbeffe88d", "stratum": "missing_column", "claim": "The total revenue in millions of valencia is 83.7.", "answer": "missing"}
+{"id": "7b2b22eab80f669caa57a1b8887c6684", "stratum": "missing_column", "claim": "The total revenue in millions of lule\u00e5 university of technology is 129.0.", "answer": "missing"}
+{"id": "3df36d0c0c2a1cb5306ad1457893f64a", "stratum": "missing_column", "claim": "The year of establishment of Career Total is 1900.", "answer": "missing"}
+{"id": "3df36d0c0c2a1cb5306ad1457893f64a", "stratum": "absent_entity", "claim": "The Division of Racing de Santander is Third Division North.", "answer": "missing"}
+{"id": "3df36d0c0c2a1cb5306ad1457893f64a", "stratum": "absent_comparison", "claim": "Sheffield United has a higher League than Racing de Santander.", "answer": "missing"}
+{"id": "663af775c49891f680893517237e7158", "stratum": "missing_column", "claim": "The average rating of gata binding factors is 2.0.", "answer": "missing"}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "stratum": "missing_column", "claim": "The number of employees of iqaluit , nu is 567272.", "answer": "missing"}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "stratum": "absent_entity", "claim": "The january (avg high degree) of barcelona is 6.9.", "answer": "missing"}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "stratum": "absent_comparison", "claim": "ottawa , on has a higher july (avg high degree) than barcelona.", "answer": "missing"}
+{"id": "73cc123cf088d1762671001ecd08190f", "stratum": "missing_column", "claim": "The elevation in meters of spain is 3609.", "answer": "missing"}
+{"id": "73cc123cf088d1762671001ecd08190f", "stratum": "absent_entity", "claim": "The total of Guatemala is 4.", "answer": "missing"}
+{"id": "73cc123cf088d1762671001ecd08190f", "stratum": "absent_comparison", "claim": "poland has a higher total than Guatemala.", "answer": "missing"}
+{"id": "426ece7cddb74096a231a636656e3cd3", "stratum": "missing_column", "claim": "The population of university of lancaster is 337689.", "answer": "missing"}
+{"id": "426ece7cddb74096a231a636656e3cd3", "stratum": "absent_entity", "claim": "The established of eastern oregon university is 1961.", "answer": "missing"}
+{"id": "426ece7cddb74096a231a636656e3cd3", "stratum": "absent_comparison", "claim": "university of leicester has a higher research funding (000) than eastern oregon university.", "answer": "missing"}
+{"id": "07ff6fa731c9061bf28789d3352ccd5c", "stratum": "missing_column", "claim": "The population of shanghai baoanli dairy is 627172.", "answer": "missing"}
+{"id": "410a163d2c0672ff88d17cab3cecc0c6", "stratum": "missing_column", "claim": "The capacity of Year 2006 is 465318.", "answer": "missing"}
+{"id": "410a163d2c0672ff88d17cab3cecc0c6", "stratum": "absent_entity", "claim": "The Naturalisation\nby marriage of Year 2009 is 526.", "answer": "missing"}
+{"id": "410a163d2c0672ff88d17cab3cecc0c6", "stratum": "absent_comparison", "claim": "Year 2003 has a higher Registration\nby other means than Year 2009.", "answer": "missing"}
+{"id": "1ff37e4c567cfe5f66c6db366400f737", "stratum": "missing_column", "claim": "The length in meters of 7 may 1949 is 1751.", "answer": "missing"}
+{"id": "1ff37e4c567cfe5f66c6db366400f737", "stratum": "absent_entity", "claim": "The origin time of March 1947 is 06:27.", "answer": "present"}
+{"id": "1ff37e4c567cfe5f66c6db366400f737", "stratum": "absent_comparison", "claim": "8 february 1920 has a higher epicentre (lat , s) than March 1947.", "answer": "missing"}
+{"id": "22ca06f97417eaae94a58549e8bfd1d4", "stratum": "missing_column", "claim": "The total revenue in millions of martin g\u00f6lz is 84.6.", "answer": "missing"}
+{"id": "22ca06f97417eaae94a58549e8bfd1d4", "stratum": "absent_entity", "claim": "The third of sterling marlin is -.", "answer": "missing"}
+{"id": "22ca06f97417eaae94a58549e8bfd1d4", "stratum": "absent_comparison", "claim": "kristers ser\u0123is has a higher wins than sterling marlin.", "answer": "missing"}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "stratum": "missing_column", "claim": "The length in meters of intramuros is 27.", "answer": "missing"}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "stratum": "absent_entity", "claim": "The s barangay of city of buenos aires is 16.", "answer": "missing"}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "stratum": "absent_comparison", "claim": "quiapo has a higher population (2010 census) than city of buenos aires.", "answer": "missing"}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "stratum": "missing_column", "claim": "The year of establishment of aa s\u00e3o bento is 2015.", "answer": "missing"}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "stratum": "absent_entity", "claim": "The lost of atlanta falcons is 5.", "answer": "missing"}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "stratum": "absent_comparison", "claim": "s\u00edrio has a higher drawn than atlanta falcons.", "answer": "missing"}
+{"id": "28bf1ccc00e7ac7016bde04933ece3e4", "stratum": "missing_column", "claim": "The total revenue in millions of Year 1984 is 360.5.", "answer": "missing"}
+{"id": "28bf1ccc00e7ac7016bde04933ece3e4", "stratum": "absent_entity", "claim": "The Category of Year 1990 is Outstanding Continued Performance by an Actress in a Leading Role.", "answer": "present"}
+{"id": "d35caf05d6485bf3aee4d01cd36bdc7b", "stratum": "missing_column", "claim": "The capacity of june 10 - 11 137 is 520239.", "answer": "missing"}
+{"id": "b6219d257925aa2abc3e4511e5a2ac16", "stratum": "missing_column", "claim": "The budget in millions of uttar pradesh is 83.2.", "answer": "missing"}
+{"id": "3b8eafab24cc0cc641819cebe50d9764", "stratum": "missing_column", "claim": "The total revenue in millions of Aberdeenshire Canal is 424.0.", "answer": "missing"}
+{"id": "2cc3663accdc89ab60ba15c630072e4b", "stratum": "missing_column", "claim": "The elevation in meters of hyatt regency hotel is 1414.", "answer": "missing"}
+{"id": "2cc3663accdc89ab60ba15c630072e4b", "stratum": "absent_entity", "claim": "The height ft / m of lynmouth is 251 / 77.", "answer": "missing"}
+{"id": "2cc3663accdc89ab60ba15c630072e4b", "stratum": "absent_comparison", "claim": "chase tower has a higher rank than lynmouth.", "answer": "missing"}
+{"id": "39987999e1badc7cd1a6f52f52b106cc", "stratum": "missing_column", "claim": "The budget in millions of johannesburg is 204.2.", "answer": "missing"}
+{"id": "ee32b677b3e51d25608fcdbef787f33b", "stratum": "missing_column", "claim": "The capacity of Literates is 243907.", "answer": "missing"}
+{"id": "ee32b677b3e51d25608fcdbef787f33b", "stratum": "absent_entity", "claim": "The Male of 2008\u201309 is 443.", "answer": "missing"}
+{"id": "ee32b677b3e51d25608fcdbef787f33b", "stratum": "absent_comparison", "claim": "Scheduled tribe has a higher Male than 2008\u201309.", "answer": "missing"}
+{"id": "d277ebc4a7a4c1aec7fd73a98ae56d13", "stratum": "missing_column", "claim": "The elevation in meters of auditions 6 is 3821.", "answer": "missing"}
+{"id": "d277ebc4a7a4c1aec7fd73a98ae56d13", "stratum": "absent_entity", "claim": "The weekly rank of sturgis is 3.", "answer": "missing"}
+{"id": "d277ebc4a7a4c1aec7fd73a98ae56d13", "stratum": "absent_comparison", "claim": "semi - final 1 has a higher weekly rank than sturgis.", "answer": "missing"}
+{"id": "e22a374e087942766de36d3bd733f72a", "stratum": "missing_column", "claim": "The elevation in meters of G42 is 2940.", "answer": "missing"}
+{"id": "c3ce5811d8041e247d700aa708d16934", "stratum": "missing_column", "claim": "The budget in millions of Year 1860 is 258.9.", "answer": "missing"}
+{"id": "c3ce5811d8041e247d700aa708d16934", "stratum": "absent_entity", "claim": "The - of Year 1882 is 1122257.", "answer": "missing"}
+{"id": "c3ce5811d8041e247d700aa708d16934", "stratum": "absent_comparison", "claim": "Year 1860 has a higher - than Year 1882.", "answer": "missing"}
+{"id": "0c7c0eec637d1301f824d1e5069328d8", "stratum": "missing_column", "claim": "The capacity of Titian is 624068.", "answer": "missing"}
+{"id": "b878f1ad3f7646fcd7ede1bc02533f33", "stratum": "missing_column", "claim": "The length in meters of Election year 1987 is 446.", "answer": "missing"}
+{"id": "b878f1ad3f7646fcd7ede1bc02533f33", "stratum": "absent_entity", "claim": "The % of\nparty list votes of Election year 2016 is 0.3.", "answer": "missing"}
+{"id": "b878f1ad3f7646fcd7ede1bc02533f33", "stratum": "absent_comparison", "claim": "Election year 1998 has a higher % of\nparty list votes than Election year 2016.", "answer": "missing"}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "stratum": "missing_column", "claim": "The population of Year 2010 is 766803.", "answer": "missing"}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "stratum": "absent_entity", "claim": "The Competition of 2011 / 2012 is European Championships.", "answer": "present"}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "stratum": "absent_comparison", "claim": "Year 2015 has a higher Notes than 2011 / 2012.", "answer": "missing"}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "stratum": "missing_column", "claim": "The founding year of roland hayes school is 1995.", "answer": "missing"}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "stratum": "absent_entity", "claim": "The gold medals of woodbridge hs is 0.", "answer": "missing"}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "stratum": "absent_comparison", "claim": "warsaw community hs has a higher total medals than woodbridge hs.", "answer": "missing"}
+{"id": "292273783eb28ae67577c7ae703155c7", "stratum": "missing_column", "claim": "The capacity of Valencia, Spain is 182633.", "answer": "missing"}
+{"id": "292273783eb28ae67577c7ae703155c7", "stratum": "absent_entity", "claim": "The Notes of Osaka, Japan is 3:38.23.", "answer": "present"}
+{"id": "292273783eb28ae67577c7ae703155c7", "stratum": "absent_comparison", "claim": "London, United Kingdom has a higher Year than Osaka, Japan.", "answer": "missing"}
+{"id": "1274eebbc02e9c74547f94c43fbd5cdb", "stratum": "missing_column", "claim": "The year of establishment of 8th is 1913.", "answer": "missing"}
+{"id": "8784e31776b33c2a8c9988602a50dabc", "stratum": "missing_column", "claim": "The number of employees of pencoed rfc is 326611.", "answer": "missing"}
+{"id": "8784e31776b33c2a8c9988602a50dabc", "stratum": "absent_entity", "claim": "The played of villarreal cf is 22.", "answer": "missing"}
+{"id": "8784e31776b33c2a8c9988602a50dabc", "stratum": "absent_comparison", "claim": "ammanford rfc has a higher losing bonus than villarreal cf.", "answer": "missing"}
+{"id": "78f1a1ec29ac20f339fbc3fb396b02d1", "stratum": "missing_column", "claim": "The budget in millions of spain is 393.0.", "answer": "missing"}
+{"id": "78f1a1ec29ac20f339fbc3fb396b02d1", "stratum": "absent_entity", "claim": "The rank of Mozambique is 16.", "answer": "present"}
+{"id": "78f1a1ec29ac20f339fbc3fb396b02d1", "stratum": "absent_comparison", "claim": "finland has a higher silver than Mozambique.", "answer": "missing"}
+{"id": "f19e3c32d88171eb59e66dc31967bf2d", "stratum": "missing_column", "claim": "The average rating of campania is 9.3.", "answer": "missing"}
+{"id": "f19e3c32d88171eb59e66dc31967bf2d", "stratum": "absent_entity", "claim": "The 2013 general of Farmer is 1.1.", "answer": "present"}
+{"id": "f19e3c32d88171eb59e66dc31967bf2d", "stratum": "absent_comparison", "claim": "tuscany has a higher 2008 general than Farmer.", "answer": "missing"}
+{"id": "b706776a23c7b8fc4d8036047a48890e", "stratum": "missing_column", "claim": "The year of establishment of cerro cor\u00e1 is 1939.", "answer": "missing"}
+{"id": "b706776a23c7b8fc4d8036047a48890e", "stratum": "absent_entity", "claim": "The played of oakland raiders is 9.", "answer": "missing"}
+{"id": "b706776a23c7b8fc4d8036047a48890e", "stratum": "absent_comparison", "claim": "san lorenzo has a higher points than oakland raiders.", "answer": "missing"}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "stratum": "missing_column", "claim": "The number of visitors of college heights secondary school is 675684.", "answer": "missing"}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "stratum": "absent_entity", "claim": "The location of Carnation is orangeville.", "answer": "present"}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "stratum": "absent_comparison", "claim": "centre dufferin district high school has a higher 5 - year ranking of 693 than Carnation.", "answer": "missing"}
+{"id": "6f0c7a01a5ffb8e87c006f7416fbd895", "stratum": "missing_column", "claim": "The total revenue in millions of priscilla turley is 485.2.", "answer": "missing"}
+{"id": "6f0c7a01a5ffb8e87c006f7416fbd895", "stratum": "absent_entity", "claim": "The her age of murtosa is 17.", "answer": "missing"}
+{"id": "6f0c7a01a5ffb8e87c006f7416fbd895", "stratum": "absent_comparison", "claim": "cornelia leavitt has a higher of children than murtosa.", "answer": "missing"}
+{"id": "269d45d8e00d4b4d76981406ea14ce69", "stratum": "missing_column", "claim": "The average rating of Theoretical Carnot cycle limit, source 10 \u00b0C is 1.0.", "answer": "missing"}
+{"id": "ca00171fdb93e37efc302c26a7d0ec28", "stratum": "missing_column", "claim": "The capacity of jul 1960 - dec 1968 is 802584.", "answer": "missing"}
+{"id": "fa409ae64ba45abe8542615ebf93a304", "stratum": "missing_column", "claim": "The number of visitors of japan is 942124.", "answer": "missing"}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "stratum": "missing_column", "claim": "The elevation in meters of Works no. 18832 is 3550.", "answer": "missing"}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "stratum": "absent_entity", "claim": "The SAR Class of Works no. 19242 is 3R.", "answer": "missing"}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "stratum": "absent_comparison", "claim": "Works no. 19226 has a higher Year built than Works no. 19242.", "answer": "present"}
+{"id": "0024501faeb895ca098242a0af2f822a", "stratum": "missing_column", "claim": "The population of algeria is 283374.", "answer": "missing"}
+{"id": "0024501faeb895ca098242a0af2f822a", "stratum": "absent_entity", "claim": "The rank of russia is 8.", "answer": "missing"}
+{"id": "0024501faeb895ca098242a0af2f822a", "stratum": "absent_comparison", "claim": "tunisia has a higher rank than russia.", "answer": "missing"}
+{"id": "7648f00905c0673b773a2bf6ad1d8223", "stratum": "missing_column", "claim": "The elevation in meters of will the real des courtney please stand up is 947.", "answer": "missing"}
+{"id": "7648f00905c0673b773a2bf6ad1d8223", "stratum": "absent_entity", "claim": "The prod code of Beta is 206.", "answer": "missing"}
+{"id": "7648f00905c0673b773a2bf6ad1d8223", "stratum": "absent_comparison", "claim": "will the real des courtney please stand up has a higher viewers than Beta.", "answer": "missing"}
+{"id": "f51a77d4ffba1aedfe3cc6743ed3e054", "stratum": "missing_column", "claim": "The founding year of Mean of metabolic rates is 2020.", "answer": "missing"}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "stratum": "missing_column", "claim": "The elevation in meters of SR No. 545 is 2492.", "answer": "missing"}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "stratum": "absent_entity", "claim": "The Date Withdrawn of SR No. 553 is December 1964.", "answer": "missing"}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "stratum": "absent_comparison", "claim": "SR No. 542 has a higher BR No. than SR No. 553.", "answer": "present"}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "stratum": "missing_column", "claim": "The number of employees of Hurricane Ella is 682827.", "answer": "missing"}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "stratum": "absent_entity", "claim": "The Month of Bothell is August, September.", "answer": "missing"}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "stratum": "absent_comparison", "claim": "Hurricane Debby has a higher Max. sustained winds than Bothell.", "answer": "missing"}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "stratum": "missing_column", "claim": "The founding year of pakistan is 1901.", "answer": "missing"}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "stratum": "absent_entity", "claim": "The population of lebanon is 32404.", "answer": "missing"}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "stratum": "absent_comparison", "claim": "turkey has a higher gdp (ppp) (millions of usd) 2011 than lebanon.", "answer": "missing"}
+{"id": "60effd85ac81cca8bbca69134e0b73a5", "stratum": "missing_column", "claim": "The capacity of \"Shoo Shoo Baby\" is 486239.", "answer": "missing"}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "stratum": "missing_column", "claim": "The elevation in meters of China is 325.", "answer": "missing"}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "stratum": "absent_entity", "claim": "The Total of Cyprus is 1.", "answer": "missing"}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "stratum": "absent_comparison", "claim": "Germany has a higher Gold than Cyprus.", "answer": "missing"}
+{"id": "d8ac38ac5b42068555d9ce6ab619d048", "stratum": "missing_column", "claim": "The elevation in meters of part 3 is 397.", "answer": "missing"}
+{"id": "7ee09fe1d48c37e52e56c6ac5615fb80", "stratum": "missing_column", "claim": "The number of visitors of radisson hotel is 735965.", "answer": "missing"}
+{"id": "7ee09fe1d48c37e52e56c6ac5615fb80", "stratum": "absent_entity", "claim": "The completed of marlbourgh hotel is 1984.", "answer": "missing"}
+{"id": "7ee09fe1d48c37e52e56c6ac5615fb80", "stratum": "absent_comparison", "claim": "the view on fifth (formerly milroy apartments) has a higher completed than marlbourgh hotel.", "answer": "missing"}
+{"id": "3ba617b11797d522d5c51bdb6d6cd313", "stratum": "missing_column", "claim": "The average rating of henan is 5.2.", "answer": "missing"}
+{"id": "3ba617b11797d522d5c51bdb6d6cd313", "stratum": "absent_entity", "claim": "The percentage in manchu population of piedmont is 0.24.", "answer": "missing"}
+{"id": "3ba617b11797d522d5c51bdb6d6cd313", "stratum": "absent_comparison", "claim": "inner mongolia has a higher total population than piedmont.", "answer": "missing"}
+{"id": "7905cb93ae282659886179a302c00327", "stratum": "missing_column", "claim": "The number of visitors of SR No. 951 is 574979.", "answer": "missing"}
+{"id": "7905cb93ae282659886179a302c00327", "stratum": "absent_entity", "claim": "The Date Built of SR No. 959 is March 1929.", "answer": "present"}
+{"id": "7905cb93ae282659886179a302c00327", "stratum": "absent_comparison", "claim": "SR No. 952 has a higher BR No. than SR No. 959.", "answer": "missing"}
+{"id": "3e8c9ae6880c285746e8344707583b81", "stratum": "missing_column", "claim": "The number of employees of west germany is 909527.", "answer": "missing"}
+{"id": "3e8c9ae6880c285746e8344707583b81", "stratum": "absent_entity", "claim": "The silver of Algeria is 2.", "answer": "missing"}
+{"id": "3e8c9ae6880c285746e8344707583b81", "stratum": "absent_comparison", "claim": "south africa has a higher total than Algeria.", "answer": "missing"}
+{"id": "d4089b01cb0b1550e4df597512eb8eea", "stratum": "missing_column", "claim": "The founding year of sat subject test in chinese with listening is 1994.", "answer": "missing"}
+{"id": "9ab870fb9dbf99e35b45ed0809178a22", "stratum": "missing_column", "claim": "The average rating of Ernest McKay is 3.8.", "answer": "missing"}
+{"id": "9ab870fb9dbf99e35b45ed0809178a22", "stratum": "absent_entity", "claim": "The Games Played of nicol\u00e1s almagro is 11.", "answer": "missing"}
+{"id": "9ab870fb9dbf99e35b45ed0809178a22", "stratum": "absent_comparison", "claim": "Ralf Woods has a higher Points than nicol\u00e1s almagro.", "answer": "missing"}
+{"id": "aa9a653502bd85c8923c87279499a902", "stratum": "missing_column", "claim": "The average rating of london gatwick is 8.0.", "answer": "missing"}
+{"id": "aa9a653502bd85c8923c87279499a902", "stratum": "absent_entity", "claim": "The freight (metric tonnes) of tulcea danube delta airport is 20.", "answer": "missing"}
+{"id": "aa9a653502bd85c8923c87279499a902", "stratum": "absent_comparison", "claim": "cardiff has a higher transit passengers than tulcea danube delta airport.", "answer": "missing"}
+{"id": "afe452325ae2a67d28cd447dd37686d6", "stratum": "missing_column", "claim": "The average rating of red giant is 4.2.", "answer": "missing"}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "stratum": "missing_column", "claim": "The number of employees of bon irau is 847189.", "answer": "missing"}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "stratum": "absent_entity", "claim": "The elevation (m) of nakanai mountains high point is 2230.", "answer": "missing"}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "stratum": "absent_comparison", "claim": "angemuk has a higher elevation (m) than nakanai mountains high point.", "answer": "missing"}
+{"id": "f05eecdcb6b316d67cfcdee33a48b838", "stratum": "missing_column", "claim": "The length in meters of trumpeter swan is 225.", "answer": "missing"}
+{"id": "f05eecdcb6b316d67cfcdee33a48b838", "stratum": "absent_entity", "claim": "The mintage of Professional Category - A story of Change Amateur Category - Experience Change Mobile Category - Precaution is better than Cure is 40000.", "answer": "missing"}
+{"id": "f05eecdcb6b316d67cfcdee33a48b838", "stratum": "absent_comparison", "claim": "snowy owl has a higher mintage than Professional Category - A story of Change Amateur Category - Experience Change Mobile Category - Precaution is better than Cure.", "answer": "missing"}
+{"id": "c1657743b6eeb5b20e41af290a3dad55", "stratum": "missing_column", "claim": "The number of visitors of downers grove hs is 244015.", "answer": "missing"}
+{"id": "04ee0f17194c6801d956b34508e32420", "stratum": "missing_column", "claim": "The capacity of year 1994 is 992191.", "answer": "missing"}
+{"id": "04ee0f17194c6801d956b34508e32420", "stratum": "absent_entity", "claim": "The international captain of year 2016 is gary player.", "answer": "missing"}
+{"id": "223b47a687dda4049cbd996cc8e111be", "stratum": "missing_column", "claim": "The length in meters of aurel vlaicu international airport is 264.", "answer": "missing"}
+{"id": "223b47a687dda4049cbd996cc8e111be", "stratum": "absent_entity", "claim": "The city of osaka , japan is cluj - napoca.", "answer": "present"}
+{"id": "223b47a687dda4049cbd996cc8e111be", "stratum": "absent_comparison", "claim": "trgu mure\u0219 transilvania airport has a higher 2008 than osaka , japan.", "answer": "missing"}
+{"id": "684c9fa318ef837c0a57761f539136a0", "stratum": "missing_column", "claim": "The capacity of .50 bmg is 738558.", "answer": "missing"}
+{"id": "684c9fa318ef837c0a57761f539136a0", "stratum": "absent_entity", "claim": "The p1 diameter (mm) of .40 s&w is 14.12.", "answer": "missing"}
+{"id": "684c9fa318ef837c0a57761f539136a0", "stratum": "absent_comparison", "claim": ".308 winchester has a higher a external (cm 2 ) than .40 s&w.", "answer": "missing"}
+{"id": "6b1d72a62b98d5e4cc0ab30df170fe0d", "stratum": "missing_column", "claim": "The number of employees of tarom is 673942.", "answer": "missing"}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "stratum": "missing_column", "claim": "The length in meters of year 2017 is 1017.", "answer": "missing"}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "stratum": "absent_entity", "claim": "The Percentage (based on registration by the church itself) of year 2022 is 31.6.", "answer": "missing"}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "stratum": "absent_comparison", "claim": "year 2017 has a higher population than year 2022.", "answer": "missing"}
+{"id": "cb0e9191e00b1c14c4245fa8c0a04efd", "stratum": "missing_column", "claim": "The budget in millions of labour party is 456.9.", "answer": "missing"}
+{"id": "cb0e9191e00b1c14c4245fa8c0a04efd", "stratum": "absent_entity", "claim": "The industrial and commercial panel of Russian Social Democratic Party is 3.", "answer": "missing"}
+{"id": "cb0e9191e00b1c14c4245fa8c0a04efd", "stratum": "absent_comparison", "claim": "independent has a higher labour panel than Russian Social Democratic Party.", "answer": "missing"}
+{"id": "ebcf933b385594298b3d52a00d7d9682", "stratum": "missing_column", "claim": "The budget in millions of sweden is 72.9.", "answer": "missing"}
+{"id": "ebcf933b385594298b3d52a00d7d9682", "stratum": "absent_entity", "claim": "The 1st runner - up of japan is 1.", "answer": "missing"}
+{"id": "ebcf933b385594298b3d52a00d7d9682", "stratum": "absent_comparison", "claim": "china has a higher semifinalists than japan.", "answer": "missing"}
+{"id": "521d1b7034109e2055b6a1c236319eb3", "stratum": "missing_column", "claim": "The budget in millions of brooke & derek is 99.6.", "answer": "missing"}
+{"id": "521d1b7034109e2055b6a1c236319eb3", "stratum": "absent_entity", "claim": "The rank by average of aggie & sergey is 11.", "answer": "missing"}
+{"id": "521d1b7034109e2055b6a1c236319eb3", "stratum": "absent_comparison", "claim": "rocco & karina has a higher place than aggie & sergey.", "answer": "missing"}
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "stratum": "missing_column", "claim": "The average rating of 1995 - 96 is 6.5.", "answer": "missing"}
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "stratum": "absent_entity", "claim": "The tropical lows of 2003\u201304 is 10.", "answer": "missing"}
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "stratum": "absent_comparison", "claim": "1994 - 95 has a higher tropical cyclones than 2003\u201304.", "answer": "missing"}
+{"id": "9bd2405b2c4d9af26013351147098518", "stratum": "missing_column", "claim": "The capacity of lisbon is 593735.", "answer": "missing"}
+{"id": "9bd2405b2c4d9af26013351147098518", "stratum": "absent_entity", "claim": "The gdp in id b of Quintana Roo, Canc\u00fan is 136.", "answer": "missing"}
+{"id": "9bd2405b2c4d9af26013351147098518", "stratum": "absent_comparison", "claim": "madrid has a higher population m (luz) than Quintana Roo, Canc\u00fan.", "answer": "missing"}
+{"id": "dcee3efa18d9eb2b672f632300e2df53", "stratum": "missing_column", "claim": "The founding year of uttarakhand is 1954.", "answer": "missing"}
+{"id": "dcee3efa18d9eb2b672f632300e2df53", "stratum": "absent_entity", "claim": "The males rank of California is 24.", "answer": "missing"}
+{"id": "dcee3efa18d9eb2b672f632300e2df53", "stratum": "absent_comparison", "claim": "uttarakhand has a higher hiv awareness (males%) than California.", "answer": "missing"}
+{"id": "0c5e7d0d8e33e31f3e80aab314ef8c61", "stratum": "missing_column", "claim": "The capacity of Winner is 868182.", "answer": "missing"}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "stratum": "missing_column", "claim": "The founding year of paraguay is 1908.", "answer": "missing"}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "stratum": "absent_entity", "claim": "The world rank of cape verde is 51.", "answer": "missing"}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "stratum": "absent_comparison", "claim": "chile has a higher 2008 (cia factbook) than cape verde.", "answer": "missing"}
+{"id": "0a593de4b82e18d255d786e3fee0d85f", "stratum": "missing_column", "claim": "The number of visitors of lost and bound is 708760.", "answer": "missing"}
+{"id": "0a593de4b82e18d255d786e3fee0d85f", "stratum": "absent_entity", "claim": "The us viewers (millions) of being alive) is 4.2.", "answer": "missing"}
+{"id": "0a593de4b82e18d255d786e3fee0d85f", "stratum": "absent_comparison", "claim": "a knight to remember has a higher us viewers (millions) than being alive).", "answer": "missing"}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "stratum": "missing_column", "claim": "The budget in millions of Best Performance in a TV Series (Comedy or Drama) \u2013 Leading Young Actor is 293.0.", "answer": "missing"}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "stratum": "absent_entity", "claim": "The Result of Obese Class VI (Hyper Obese) is Nominated.", "answer": "missing"}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "stratum": "absent_comparison", "claim": "Best Performance by a Younger Actor has a higher Year than Obese Class VI (Hyper Obese).", "answer": "missing"}
+{"id": "615fe8039d2c84220b9f383b5e287a50", "stratum": "missing_column", "claim": "The number of visitors of Unnamed: 0 1993 is 151931.", "answer": "missing"}
+{"id": "615fe8039d2c84220b9f383b5e287a50", "stratum": "absent_entity", "claim": "The Natural change (per 1000) of Unnamed: 0 2009 is 1.9.", "answer": "missing"}
+{"id": "615fe8039d2c84220b9f383b5e287a50", "stratum": "absent_comparison", "claim": "Unnamed: 0 1995 has a higher Natural change than Unnamed: 0 2009.", "answer": "missing"}
+{"id": "a4f6d7cb86e12d536c41b2a9a6bab3d2", "stratum": "missing_column", "claim": "The number of visitors of my turf war is 111030.", "answer": "missing"}
+{"id": "a4f6d7cb86e12d536c41b2a9a6bab3d2", "stratum": "absent_entity", "claim": "The season of beauty is only spanx deep is 8.", "answer": "missing"}
+{"id": "a4f6d7cb86e12d536c41b2a9a6bab3d2", "stratum": "absent_comparison", "claim": "my long goodbye (part 2) has a higher series than beauty is only spanx deep.", "answer": "missing"}
+{"id": "552dcdcf1bd1de6d19d74f2ecab53af8", "stratum": "missing_column", "claim": "The population of bar bender is 904353.", "answer": "missing"}
+{"id": "552dcdcf1bd1de6d19d74f2ecab53af8", "stratum": "absent_entity", "claim": "The hk viewers of heart of greed is 2.05 million.", "answer": "missing"}
+{"id": "552dcdcf1bd1de6d19d74f2ecab53af8", "stratum": "absent_comparison", "claim": "men in pain has a higher finale than heart of greed.", "answer": "missing"}
+{"id": "d2db16edd343270475522cf1f70b86c6", "stratum": "missing_column", "claim": "The elevation in meters of samuel juah is 2015.", "answer": "missing"}
+{"id": "6bc66e615a997f940cbf90d8fd3c4936", "stratum": "missing_column", "claim": "The land area in square kilometers of year 2008 is 3985.", "answer": "missing"}
+{"id": "6bc66e615a997f940cbf90d8fd3c4936", "stratum": "absent_entity", "claim": "The event of year 2009 is floor exercise.", "answer": "present"}
+{"id": "6bc66e615a997f940cbf90d8fd3c4936", "stratum": "absent_comparison", "claim": "year 2008 has a higher qualifying score than year 2009.", "answer": "missing"}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "stratum": "missing_column", "claim": "The population of Cuenca is 302263.", "answer": "missing"}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "stratum": "absent_entity", "claim": "The Executions in persona of \u00e9vora is 9.", "answer": "missing"}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "stratum": "absent_comparison", "claim": "C\u00f3rdoba has a higher Executions in persona than \u00e9vora.", "answer": "missing"}
+{"id": "463ca07b585e49a35a8e1e657c4b9cf2", "stratum": "missing_column", "claim": "The elevation in meters of 35.3% is 453.", "answer": "missing"}
+{"id": "75161f5694422778f9358fe477854946", "stratum": "missing_column", "claim": "The budget in millions of Year 1983 is 283.5.", "answer": "missing"}
+{"id": "75161f5694422778f9358fe477854946", "stratum": "absent_entity", "claim": "The Notes of Representing France is 16.97 m.", "answer": "missing"}
+{"id": "432da69c8bf6e4c02ea05c70a4369a81", "stratum": "missing_column", "claim": "The number of employees of natural gas is 170042.", "answer": "missing"}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "stratum": "missing_column", "claim": "The number of visitors of colombier is 794694.", "answer": "missing"}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "stratum": "absent_entity", "claim": "The region of Kent is 9.", "answer": "missing"}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "stratum": "absent_comparison", "claim": "les escoumins has a higher population than Kent.", "answer": "missing"}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "stratum": "missing_column", "claim": "The average rating of permanent cropland area as % of total land area is 9.3.", "answer": "missing"}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "stratum": "absent_entity", "claim": "The rank of Kenmore is 14.", "answer": "missing"}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "stratum": "absent_comparison", "claim": "permanent cropland area as % of total land area has a higher year than Kenmore.", "answer": "missing"}
+{"id": "195f4751f33beb034c12cad860c293c0", "stratum": "missing_column", "claim": "The number of employees of derrike cope is 464594.", "answer": "missing"}
+{"id": "195f4751f33beb034c12cad860c293c0", "stratum": "absent_entity", "claim": "The winnings of Bill Holland is 101175.", "answer": "missing"}
+{"id": "195f4751f33beb034c12cad860c293c0", "stratum": "absent_comparison", "claim": "greg biffle has a higher points than Bill Holland.", "answer": "missing"}
+{"id": "e7b71d1c7427df2a8dd74f7b599ff66e", "stratum": "missing_column", "claim": "The founding year of liberal democratic party is 1956.", "answer": "missing"}
+{"id": "e7b71d1c7427df2a8dd74f7b599ff66e", "stratum": "absent_entity", "claim": "The total elected 2001 of clann na poblachta is 121.", "answer": "missing"}
+{"id": "e7b71d1c7427df2a8dd74f7b599ff66e", "stratum": "absent_comparison", "claim": "democratic party has a higher pr seats than clann na poblachta.", "answer": "missing"}
+{"id": "13268aef491b17ad2d89c67d8bfa336d", "stratum": "missing_column", "claim": "The land area in square kilometers of 62xx is 755.", "answer": "missing"}
+{"id": "9a6f45b58f3230e8a11f4f7cd5afa465", "stratum": "missing_column", "claim": "The founding year of Emsbach is 1907.", "answer": "missing"}
+{"id": "9a6f45b58f3230e8a11f4f7cd5afa465", "stratum": "absent_entity", "claim": "The Drainage basin area\n[km2] of china ocean shipping is 21.2.", "answer": "missing"}
+{"id": "9a6f45b58f3230e8a11f4f7cd5afa465", "stratum": "absent_comparison", "claim": "Zwester Ohm has a higher Drainage basin area\n[km2] than china ocean shipping.", "answer": "missing"}
+{"id": "381b3da7c2758e821a32852d99d1ef92", "stratum": "missing_column", "claim": "The land area in square kilometers of Mo is 150.", "answer": "missing"}
+{"id": "b6ce5ae3244350599a7403a76a1f1c69", "stratum": "missing_column", "claim": "The length in meters of 1 blackfriars is 2336.", "answer": "missing"}
+{"id": "b6ce5ae3244350599a7403a76a1f1c69", "stratum": "absent_entity", "claim": "The floors of bere alston is 44.", "answer": "missing"}
+{"id": "b6ce5ae3244350599a7403a76a1f1c69", "stratum": "absent_comparison", "claim": "52 - 54 lime street has a higher rank than bere alston.", "answer": "missing"}
+{"id": "51dbc10938c42844de86defc6426167b", "stratum": "missing_column", "claim": "The population of Year 1996 is 497233.", "answer": "missing"}
+{"id": "51dbc10938c42844de86defc6426167b", "stratum": "absent_entity", "claim": "The Position of 2000\u201301 is 1st.", "answer": "missing"}
+{"id": "51dbc10938c42844de86defc6426167b", "stratum": "absent_comparison", "claim": "Year 2000 has a higher Notes than 2000\u201301.", "answer": "missing"}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "stratum": "missing_column", "claim": "The average rating of addo is 9.4.", "answer": "missing"}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "stratum": "absent_entity", "claim": "The most spoken language of ezakheni is xhosa.", "answer": "missing"}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "stratum": "absent_comparison", "claim": "bontrug has a higher population than ezakheni.", "answer": "missing"}
+{"id": "06cf0ed5987ea6984c584de1d8eda280", "stratum": "missing_column", "claim": "The land area in square kilometers of # 19 is 1993.", "answer": "missing"}
+{"id": "06cf0ed5987ea6984c584de1d8eda280", "stratum": "absent_entity", "claim": "The Mayor of # 21 is Gaston Hardy.", "answer": "missing"}
+{"id": "06cf0ed5987ea6984c584de1d8eda280", "stratum": "absent_comparison", "claim": "# 3 has a higher Taking Office than # 21.", "answer": "missing"}
+{"id": "72b56e932806834c1fa4b6e1287b7997", "stratum": "missing_column", "claim": "The land area in square kilometers of carbon disulfide is 3237.", "answer": "missing"}
+{"id": "0bf3ab8f74244dfca72c5290d44e6f3e", "stratum": "missing_column", "claim": "The length in meters of four of a kind , 5 - k is 3126.", "answer": "missing"}
+{"id": "0bf3ab8f74244dfca72c5290d44e6f3e", "stratum": "absent_entity", "claim": "The 2 credits of four 2 , 3 , or 4 is 10.", "answer": "missing"}
+{"id": "0bf3ab8f74244dfca72c5290d44e6f3e", "stratum": "absent_comparison", "claim": "theoretical return has a higher 3 credits than four 2 , 3 , or 4.", "answer": "present"}
+{"id": "691ee4d04b744fd879670b1a0075aaf7", "stratum": "missing_column", "claim": "The length in meters of 14:27.4 is 124.", "answer": "missing"}
+{"id": "691ee4d04b744fd879670b1a0075aaf7", "stratum": "absent_entity", "claim": "The Event of 2:24:41 is 10,000m.", "answer": "missing"}
+{"id": "691ee4d04b744fd879670b1a0075aaf7", "stratum": "absent_comparison", "claim": "9:27.8 has a higher Year than 2:24:41.", "answer": "present"}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "stratum": "missing_column", "claim": "The capacity of the job is 737387.", "answer": "missing"}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "stratum": "absent_entity", "claim": "The prod no of dooby dooby moo is 223.", "answer": "missing"}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "stratum": "absent_comparison", "claim": "borderline has a higher no in series than dooby dooby moo.", "answer": "missing"}
+{"id": "b24100d2cb5ed9ab25a7fdadf8258089", "stratum": "missing_column", "claim": "The year of establishment of 7 - 9 is 1965.", "answer": "missing"}
+{"id": "9fd3d8839e4a861d3caeef557dc78e70", "stratum": "missing_column", "claim": "The land area in square kilometers of santa fe is 1222.", "answer": "missing"}
+{"id": "9fd3d8839e4a861d3caeef557dc78e70", "stratum": "absent_entity", "claim": "The 2008 gdp (usd bn) a of pandacan is 2.331.", "answer": "missing"}
+{"id": "9fd3d8839e4a861d3caeef557dc78e70", "stratum": "absent_comparison", "claim": "la rioja has a higher exports (usd mn) 2011 than pandacan.", "answer": "missing"}
+{"id": "9ea49f48f21f83149313285053b6621c", "stratum": "missing_column", "claim": "The founding year of quechua is 1939.", "answer": "missing"}
+{"id": "9f6acb3e258123c6d0841b052d95505f", "stratum": "missing_column", "claim": "The number of employees of global competitiveness report is 672150.", "answer": "missing"}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "stratum": "missing_column", "claim": "The population of Belluno is 803891.", "answer": "missing"}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "stratum": "absent_entity", "claim": "The DC of san pedro de macor\u00eds is 34.3.", "answer": "missing"}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "stratum": "absent_comparison", "claim": "Venice has a higher PSI than san pedro de macor\u00eds.", "answer": "missing"}
+{"id": "b9c6c463d0a104019f3bd66c71816c25", "stratum": "missing_column", "claim": "The average rating of year 2004 is 2.2.", "answer": "missing"}
+{"id": "b9c6c463d0a104019f3bd66c71816c25", "stratum": "absent_entity", "claim": "The pos of year 2012 is dnf.", "answer": "missing"}
+{"id": "b9c6c463d0a104019f3bd66c71816c25", "stratum": "absent_comparison", "claim": "year 2007 has a higher laps than year 2012.", "answer": "missing"}
+{"id": "53b60df40c509bb2ad5b686fa130486c", "stratum": "missing_column", "claim": "The year of establishment of Vak\u0131fBank is 1964.", "answer": "missing"}
+{"id": "7921fdcc5a90b76659f95d2166580fcf", "stratum": "missing_column", "claim": "The length in meters of pointe perc\u00e9e is 3577.", "answer": "missing"}
+{"id": "7921fdcc5a90b76659f95d2166580fcf", "stratum": "absent_entity", "claim": "The location of dikti is italy.", "answer": "missing"}
+{"id": "7921fdcc5a90b76659f95d2166580fcf", "stratum": "absent_comparison", "claim": "grand combin has a higher col height (m) than dikti.", "answer": "missing"}
+{"id": "9c3b3255f540891cedc76da5e251d40f", "stratum": "missing_column", "claim": "The number of employees of the drive of life is 117445.", "answer": "missing"}
+{"id": "9c3b3255f540891cedc76da5e251d40f", "stratum": "absent_entity", "claim": "The rank of forensic heroes is 7.", "answer": "missing"}
+{"id": "9c3b3255f540891cedc76da5e251d40f", "stratum": "absent_comparison", "claim": "the drive of life has a higher average than forensic heroes.", "answer": "missing"}
+{"id": "014370ad3782b15438323d1134044f19", "stratum": "missing_column", "claim": "The number of visitors of mount kabangama is 730959.", "answer": "missing"}
+{"id": "014370ad3782b15438323d1134044f19", "stratum": "absent_entity", "claim": "The island of djebel ch\u00e3lia is new guinea.", "answer": "present"}
+{"id": "014370ad3782b15438323d1134044f19", "stratum": "absent_comparison", "claim": "mount michael has a higher rank than djebel ch\u00e3lia.", "answer": "missing"}
+{"id": "5a6a21f05be43637076dc55fd0420587", "stratum": "missing_column", "claim": "The budget in millions of mount kulal is 233.3.", "answer": "missing"}
+{"id": "5a6a21f05be43637076dc55fd0420587", "stratum": "absent_entity", "claim": "The country of jiehkkev\u00e1rri is tanzania.", "answer": "present"}
+{"id": "5a6a21f05be43637076dc55fd0420587", "stratum": "absent_comparison", "claim": "chepunyal hills has a higher prominence (m) than jiehkkev\u00e1rri.", "answer": "missing"}
+{"id": "3cebc683797d8ddec38b47f86d1c2eb0", "stratum": "missing_column", "claim": "The average rating of 30th is 5.4.", "answer": "missing"}
+{"id": "3cebc683797d8ddec38b47f86d1c2eb0", "stratum": "absent_entity", "claim": "The avg finish of 16th is 35.3.", "answer": "present"}
+{"id": "3cebc683797d8ddec38b47f86d1c2eb0", "stratum": "absent_comparison", "claim": "30th has a higher poles than 16th.", "answer": "missing"}
+{"id": "fb233753896ca878c04484eeb4f019b9", "stratum": "missing_column", "claim": "The land area in square kilometers of oakdale rfc is 3915.", "answer": "missing"}
+{"id": "fb233753896ca878c04484eeb4f019b9", "stratum": "absent_entity", "claim": "The tries for of cwmgors rfc is 29.", "answer": "missing"}
+{"id": "fb233753896ca878c04484eeb4f019b9", "stratum": "absent_comparison", "claim": "ynysddu rfc has a higher points against than cwmgors rfc.", "answer": "missing"}
+{"id": "4b4ff8f17963fa7ba3edd5cae2c32abb", "stratum": "missing_column", "claim": "The land area in square kilometers of arizona cardinals is 3014.", "answer": "missing"}
+{"id": "4b4ff8f17963fa7ba3edd5cae2c32abb", "stratum": "absent_entity", "claim": "The wins of olimpia is 13.", "answer": "missing"}
+{"id": "4b4ff8f17963fa7ba3edd5cae2c32abb", "stratum": "absent_comparison", "claim": "baltimore ravens has a higher losses than olimpia.", "answer": "missing"}
+{"id": "f26088bc16a0ad142dc69de97dfd6227", "stratum": "missing_column", "claim": "The number of employees of d5ns is 930232.", "answer": "missing"}
+{"id": "6237bbbb18e2f1614656f1730f37f02a", "stratum": "missing_column", "claim": "The average rating of 787-8 is 2.5.", "answer": "missing"}
+{"id": "6237bbbb18e2f1614656f1730f37f02a", "stratum": "absent_entity", "claim": "The Leased of Andrea L. Schneider is 64.", "answer": "missing"}
+{"id": "6237bbbb18e2f1614656f1730f37f02a", "stratum": "absent_comparison", "claim": "757-300 has a higher Owned than Andrea L. Schneider.", "answer": "missing"}
+{"id": "f8d592d15f1611f0aa015d7ee3d75a23", "stratum": "missing_column", "claim": "The budget in millions of brazil is 230.4.", "answer": "missing"}
+{"id": "f8d592d15f1611f0aa015d7ee3d75a23", "stratum": "absent_entity", "claim": "The biomass and waste of Australia is 40.9.", "answer": "missing"}
+{"id": "f8d592d15f1611f0aa015d7ee3d75a23", "stratum": "absent_comparison", "claim": "european union has a higher hydroelectricity than Australia.", "answer": "missing"}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "stratum": "missing_column", "claim": "The budget in millions of citigroup is 142.3.", "answer": "missing"}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "stratum": "absent_entity", "claim": "The rank of coca cola hbc is 10.", "answer": "missing"}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "stratum": "absent_comparison", "claim": "jpmorgan chase has a higher market value (billion ) than coca cola hbc.", "answer": "missing"}
+{"id": "447813cef258e268820b0788458283ad", "stratum": "missing_column", "claim": "The number of employees of northwest christian university is 199618.", "answer": "missing"}
+{"id": "447813cef258e268820b0788458283ad", "stratum": "absent_entity", "claim": "The varsity sports of University of Lancaster is 13.", "answer": "missing"}
+{"id": "447813cef258e268820b0788458283ad", "stratum": "absent_comparison", "claim": "warner pacific college has a higher founded than University of Lancaster.", "answer": "missing"}
+{"id": "234c6edbcd38217533fb4463d944bf90", "stratum": "missing_column", "claim": "The capacity of duke tower (office) is 852588.", "answer": "missing"}
+{"id": "234c6edbcd38217533fb4463d944bf90", "stratum": "absent_entity", "claim": "The rank of national bank building is 18.", "answer": "missing"}
+{"id": "234c6edbcd38217533fb4463d944bf90", "stratum": "absent_comparison", "claim": "td tower (office) has a higher rank than national bank building.", "answer": "missing"}
+{"id": "c053c02d128201b79cbbd11c395f542a", "stratum": "missing_column", "claim": "The number of visitors of institute of education , university of london is 621080.", "answer": "missing"}
+{"id": "c053c02d128201b79cbbd11c395f542a", "stratum": "absent_entity", "claim": "The total number of students of northwest christian university is 17825.", "answer": "missing"}
+{"id": "c053c02d128201b79cbbd11c395f542a", "stratum": "absent_comparison", "claim": "royal holloway , university of london has a higher total number of students than northwest christian university.", "answer": "missing"}
+{"id": "1b9e6880bae6250d652f23b7ae3c9102", "stratum": "missing_column", "claim": "The elevation in meters of Professional & Business is 778.", "answer": "missing"}
+{"id": "1b9e6880bae6250d652f23b7ae3c9102", "stratum": "absent_entity", "claim": "The 1964 of guyana is 55.", "answer": "missing"}
+{"id": "1b9e6880bae6250d652f23b7ae3c9102", "stratum": "absent_comparison", "claim": "White Collar has a higher 1952 than guyana.", "answer": "missing"}
+{"id": "955db57fe1895a7e2d1e08c2105c8dc3", "stratum": "missing_column", "claim": "The number of visitors of - 97.752733 is 693609.", "answer": "missing"}
+{"id": "c2f777e603e02e71156416f9065b55f5", "stratum": "missing_column", "claim": "The elevation in meters of India is 1833.", "answer": "missing"}
+{"id": "c2f777e603e02e71156416f9065b55f5", "stratum": "absent_entity", "claim": "The Total of philippines is 0.", "answer": "missing"}
+{"id": "c2f777e603e02e71156416f9065b55f5", "stratum": "absent_comparison", "claim": "Kyrgyzstan has a higher Rank than philippines.", "answer": "missing"}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "stratum": "missing_column", "claim": "The number of employees of brunca is 776323.", "answer": "missing"}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "stratum": "absent_entity", "claim": "The surface run off (km 3 / year) of guangxi is 18.6.", "answer": "missing"}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "stratum": "absent_comparison", "claim": "central has a higher surface run off (km 3 / year) than guangxi.", "answer": "missing"}
+{"id": "f72902b09ecc9fc2500e114d8c7519c2", "stratum": "missing_column", "claim": "The length in meters of one is 1866.", "answer": "missing"}
+{"id": "0595618d0746974966d38bb82fc99faf", "stratum": "missing_column", "claim": "The founding year of golden boy is 1990.", "answer": "missing"}
+{"id": "0595618d0746974966d38bb82fc99faf", "stratum": "absent_entity", "claim": "The rating of coast to coast is 3.8.", "answer": "missing"}
+{"id": "0595618d0746974966d38bb82fc99faf", "stratum": "absent_comparison", "claim": "soldier 's heart has a higher timeslot rank than coast to coast.", "answer": "missing"}
+{"id": "0de7c3849d42dbb530462d3c2d393334", "stratum": "missing_column", "claim": "The population of Television is 306448.", "answer": "missing"}
+{"id": "1e0891ff9db2d97d00d2b1f5d12142cd", "stratum": "missing_column", "claim": "The number of employees of Black/Brown is 427280.", "answer": "missing"}
+{"id": "a44c1a6d08cd0dac4f0d91df912f222c", "stratum": "missing_column", "claim": "The year of establishment of aveiro is 1918.", "answer": "missing"}
+{"id": "a44c1a6d08cd0dac4f0d91df912f222c", "stratum": "absent_entity", "claim": "The area (km square) of Jupiter is 108.4.", "answer": "missing"}
+{"id": "a44c1a6d08cd0dac4f0d91df912f222c", "stratum": "absent_comparison", "claim": "murtosa has a higher area (km square) than Jupiter.", "answer": "missing"}
+{"id": "8c3668697e8601047edef065555855fc", "stratum": "missing_column", "claim": "The number of employees of Progressist Party is 698340.", "answer": "missing"}
+{"id": "8c3668697e8601047edef065555855fc", "stratum": "absent_entity", "claim": "The Fourth Duma of Revolutionary Socialist Party is 22.", "answer": "missing"}
+{"id": "8c3668697e8601047edef065555855fc", "stratum": "absent_comparison", "claim": "Nationalists has a higher Third Duma than Revolutionary Socialist Party.", "answer": "missing"}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "stratum": "missing_column", "claim": "The number of employees of Brazil (BRA) is 184329.", "answer": "missing"}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "stratum": "absent_entity", "claim": "The Gold of great britain is 25.", "answer": "missing"}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "stratum": "absent_comparison", "claim": "Cuba (CUB) has a higher Silver than great britain.", "answer": "missing"}
+{"id": "29915db5c65f536063c9f0a89349a75b", "stratum": "missing_column", "claim": "The population of rank 19 is 815425.", "answer": "missing"}
+{"id": "29915db5c65f536063c9f0a89349a75b", "stratum": "absent_entity", "claim": "The average absolute annual growth of 2nd is 110000.", "answer": "present"}
+{"id": "29915db5c65f536063c9f0a89349a75b", "stratum": "absent_comparison", "claim": "rank 3 has a higher average relative annual growth (%) than 2nd.", "answer": "present"}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "stratum": "missing_column", "claim": "The year of establishment of mount victoria is 1988.", "answer": "missing"}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "stratum": "absent_entity", "claim": "The elevation (m) of mount wondiwoi is 1980.", "answer": "missing"}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "stratum": "absent_comparison", "claim": "unnamed summit has a higher elevation (m) than mount wondiwoi.", "answer": "missing"}
+{"id": "73a54b17717bad013f15c02d5d9b870e", "stratum": "missing_column", "claim": "The population of 78.35% is 801883.", "answer": "missing"}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "stratum": "missing_column", "claim": "The population of year 2005 is 678193.", "answer": "missing"}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "stratum": "absent_entity", "claim": "The foreign exports s ton of year 2010 is 155570.", "answer": "missing"}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "stratum": "absent_comparison", "claim": "year 2000 has a higher foreign imports s ton than year 2010.", "answer": "missing"}
