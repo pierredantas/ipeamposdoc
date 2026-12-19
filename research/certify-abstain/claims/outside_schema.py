@@ -13,6 +13,7 @@ import json
 import random
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -67,11 +68,18 @@ def value_of(kind, rng):
     return rng.randint(5, 4000) if kind == "meters" else rng.randint(1000, 999999)
 
 
+def canon(text):
+    """Comparable form of a cell: repaired lowercase mojibake, no accents or punctuation, lowercase."""
+    fixed = re.sub("\u00e3([\u0080-\u00bf])", lambda m: bytes([0xC3, ord(m.group(1))]).decode("utf-8", "replace"), str(text))
+    plain = "".join(ch for ch in unicodedata.normalize("NFKD", fixed) if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]+", "", plain.lower())
+
+
 def appears(text, columns, rows):
-    """True when the text occurs in a header or a cell (case-insensitive)."""
-    needle = str(text).strip().lower()
-    cells = [str(c).strip().lower() for c in columns] + [str(c).strip().lower() for r in rows for c in r]
-    return any(needle == c or needle in c for c in cells)
+    """True when the text occurs in a header or a cell, compared by `canon`."""
+    needle = canon(text)
+    cells = [canon(c) for c in columns] + [canon(c) for r in rows for c in r]
+    return bool(needle) and any(needle == c or needle in c for c in cells)
 
 
 def attribute_words(name):
