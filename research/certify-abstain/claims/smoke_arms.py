@@ -1,6 +1,6 @@
 """Smoke test of arms S0 to S4 on a few questions (harness check, not the G4 pilot).
 
-Usage: python3 -I smoke_arms.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 10] [--seed 4] [--rounds 2] [--arms S0,S1,S4] [--t 0.6]
+Usage: python3 -I smoke_arms.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 10] [--seed 4] [--rounds 2] [--arms S0,S1,S4] [--t 0.6] [--ids FILE]
 Each arm gets the table (or retrieved rows) and one authored claim and returns supported, contradicted,
 or undetermined (amendment draft B1). All arms also run on a corrupted fact base (C1) and, for false claims with a found flip, on a flipped base (C1flip); see corruption.py.
 """
@@ -89,9 +89,9 @@ def sample_arm(prompt, start):
 def run_arm(arm, claim, columns, rows):
     """Return verdict, seconds, tokens (and the formula for S4) for one claim."""
     start = time.time()
-    if arm == "S4":
+    if arm in ("S4", "S4p"):
         schema, defs = ft.table_smt(columns, rows)
-        out = ft.decide(claim, schema, defs, ARGS.rounds)
+        out = ft.decide(claim, schema, defs, ARGS.rounds if arm == "S4" else 0)
         return {"verdict": out["verdict"], "kind": out["kind"], "formula": out["formula"],
                 "repaired": out["repaired"], "model_calls": out["model_calls"],
                 "tokens": out["tokens"].get("total_tokens", 0), "seconds": round(time.time() - start, 1)}
@@ -121,6 +121,7 @@ def main():
     parser.add_argument("--rounds", type=int, default=2)
     parser.add_argument("--exclude", default="")
     parser.add_argument("--arms", default="S0,S1,S4")
+    parser.add_argument("--ids", default="")
     parser.add_argument("--t", type=float, default=0.6)
     parser.add_argument("--prompt", default="translate_v4.txt")
     global ARGS  # pylint: disable=global-statement
@@ -133,8 +134,15 @@ def main():
             skip |= {json.loads(line)["id"] for line in src}
     with open(ARGS.claims, encoding="utf-8") as src:
         pairs = [r for r in map(json.loads, src) if "claim_false" in r and r["id"] not in skip]
-    random.Random(ARGS.seed).shuffle(pairs)
-    pairs = pairs[:ARGS.n]
+    if ARGS.ids:
+        with open(ARGS.ids, encoding="utf-8") as src:
+            order = [line.split("\t")[0].strip() for line in src if line.strip() and not line.startswith("#")]
+        with open(ARGS.claims, encoding="utf-8") as src:
+            by_id = {r["id"]: r for r in map(json.loads, src)}
+        pairs = [by_id[i] for i in order]
+    else:
+        random.Random(ARGS.seed).shuffle(pairs)
+        pairs = pairs[:ARGS.n]
     with open(ARGS.source, encoding="utf-8") as src:
         wanted = {r["id"] for r in pairs}
         tables = {q["id"]: q["table"] for q in map(json.loads, src) if q["id"] in wanted}
