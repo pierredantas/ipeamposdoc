@@ -124,6 +124,77 @@ def risk_coverage(records):
     return {"points": points, "aurc": area}
 
 
+def clopper_pearson(k, n, alpha=0.05):
+    """Exact interval of a proportion by bisection on the binomial tail; (None, None) when n is 0."""
+    if n == 0:
+        return None, None
+
+    def upper_tail(p):
+        return sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k, n + 1))
+
+    def lower_tail(p):
+        return sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(0, k + 1))
+
+    def solve(fn, target, increasing):
+        low, high = 0.0, 1.0
+        for _ in range(60):
+            mid = (low + high) / 2
+            if (fn(mid) < target) == increasing:
+                low = mid
+            else:
+                high = mid
+        return (low + high) / 2
+
+    lower = 0.0 if k == 0 else solve(upper_tail, alpha / 2, True)
+    upper = 1.0 if k == n else solve(lower_tail, alpha / 2, False)
+    return lower, upper
+
+
+def benjamini_hochberg(pvalues, level=0.10):
+    """Indices of the hypotheses rejected at false discovery rate `level`."""
+    order = sorted(range(len(pvalues)), key=lambda i: pvalues[i])
+    cutoff = 0
+    for rank, i in enumerate(order, 1):
+        if pvalues[i] <= level * rank / len(pvalues):
+            cutoff = rank
+    return sorted(order[:cutoff])
+
+
+def holm(pvalues, level=0.05):
+    """Indices of the hypotheses rejected by the Holm step-down procedure at family-wise level `level`."""
+    order = sorted(range(len(pvalues)), key=lambda i: pvalues[i])
+    rejected = []
+    for step, i in enumerate(order):
+        if pvalues[i] > level / (len(pvalues) - step):
+            break
+        rejected.append(i)
+    return sorted(rejected)
+
+
+def response_level(records):
+    """Response-level false certification (B3).
+
+    A record carries `response` (id), `verdict`, `g`, and `flag` (True when a detector marks the claim outside the
+    schema). A claim that is not flagged is in-schema; a response is certified when it has at least one in-schema
+    claim and all of them are supported. The rate is the share of certified responses with a claim whose g is not
+    true, whether that claim is supported or flagged. Returns (k, n): responses with such a claim, certified responses.
+    """
+    responses = defaultdict(list)
+    for r in records:
+        responses[r["response"]].append(r)
+    certified = [rows for rows in responses.values()
+                 if any(not r["flag"] for r in rows) and all(r["verdict"] == "supported" for r in rows if not r["flag"])]
+    return sum(1 for rows in certified if any(r["g"] != "true" for r in rows)), len(certified)
+
+
+def detector_precision_recall(records):
+    """Precision and recall of the `flag` field against g = outside_schema; each as (k, n)."""
+    flagged = [r for r in records if r["flag"]]
+    outside = [r for r in records if r["g"] == "outside_schema"]
+    return ((sum(1 for r in flagged if r["g"] == "outside_schema"), len(flagged)),
+            (sum(1 for r in outside if r["flag"]), len(outside)))
+
+
 def main():
     """Print the metrics of every arm and condition."""
     with open(sys.argv[1], encoding="utf-8") as src:

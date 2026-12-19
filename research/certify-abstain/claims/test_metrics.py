@@ -69,5 +69,41 @@ class MetricsTest(unittest.TestCase):
         self.assertIsNone(metrics.risk_coverage([rec("A", "c1", "supported", "true")]))
 
 
+class DetectorAndMultiplicityTest(unittest.TestCase):
+    """Checks of the B3 and B8 helpers with hand-computed values."""
+
+    def test_clopper_pearson(self):
+        low, high = metrics.clopper_pearson(0, 10)
+        self.assertEqual(low, 0.0)
+        self.assertAlmostEqual(high, 0.3085, places=3)
+        low, high = metrics.clopper_pearson(5, 10)
+        self.assertAlmostEqual(low, 0.1871, places=3)
+        self.assertAlmostEqual(high, 0.8129, places=3)
+        self.assertEqual(metrics.clopper_pearson(0, 0), (None, None))
+
+    def test_benjamini_hochberg(self):
+        self.assertEqual(metrics.benjamini_hochberg([0.001, 0.04, 0.03, 0.5], level=0.10), [0, 1, 2])
+        self.assertEqual(metrics.benjamini_hochberg([0.5, 0.6], level=0.10), [])
+
+    def test_holm(self):
+        self.assertEqual(metrics.holm([0.01, 0.04, 0.03], level=0.05), [0])
+        self.assertEqual(metrics.holm([0.001, 0.01, 0.02], level=0.05), [0, 1, 2])
+
+    def test_response_level(self):
+        def claim(response, verdict, g, flag):
+            return {"response": response, "verdict": verdict, "g": g, "flag": flag}
+        rows = [claim("r1", "supported", "true", False), claim("r1", "undetermined", "outside_schema", True),
+                claim("r2", "supported", "false", False), claim("r2", "supported", "true", False),
+                claim("r3", "contradicted", "false", False), claim("r3", "supported", "true", False),
+                claim("r4", "undetermined", "outside_schema", True), claim("r5", "supported", "true", False),
+                claim("r5", "undetermined", "true", True)]
+        self.assertEqual(metrics.response_level(rows), (2, 3))
+
+    def test_detector_precision_recall(self):
+        rows = [{"flag": True, "g": "outside_schema"}, {"flag": True, "g": "false"},
+                {"flag": False, "g": "outside_schema"}, {"flag": False, "g": "true"}]
+        self.assertEqual(metrics.detector_precision_recall(rows), ((1, 2), (1, 2)))
+
+
 if __name__ == "__main__":
     unittest.main()
