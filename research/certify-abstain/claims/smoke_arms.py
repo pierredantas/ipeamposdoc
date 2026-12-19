@@ -44,9 +44,9 @@ VERDICTS = ("supported", "contradicted", "undetermined")
 ARGS = None
 
 
-def chat(prompt, temperature=0):
+def chat(prompt, temperature=0, max_tokens=20):
     """One local model call; return reply text and total tokens."""
-    body = json.dumps({"model": bc.MODEL, "temperature": temperature, "reasoning_effort": "none", "max_tokens": 20,
+    body = json.dumps({"model": bc.MODEL, "temperature": temperature, "reasoning_effort": "none", "max_tokens": max_tokens,
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     request = urllib.request.Request(bc.BASE, body, {"Content-Type": "application/json"})
     with urllib.request.urlopen(request, timeout=300) as response:
