@@ -42,5 +42,5 @@ Arms S2 and S3, the schema lookup, MiniCheck inside S1, the response-level rate 
 
 1. Copy `filing/rows_for_amendments.md` rows (not the heading) into the table of `amendments.md`.
 2. Copy `filing/protocol_v1.1.draft.md` to `protocol_v1.1.md`.
-3. `python3 -I ledger.py gate G3c --files protocol_v1.1.md --note "amendment v1.1 filed, approved by Pierre <date>"`.
+3. `python3 -I ledger.py gate G3d --files protocol_v1.1.md --note "amendment v1.1 filed, approved by Pierre <date>"`.
 4. Update `README.md` (state of the study) and commit.
