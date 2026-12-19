@@ -1,0 +1,146 @@
+Item,Decision,Reason / Note
+S001,KEEP,1893 (1+10) + 1894 (10+10) = 31. False claim: 32.
+S002,KEEP,Transparency International rows: 2011 rank 19 (out of 28) vs. 2012 rank 37 (out of 176). Rank 19 is better (highest-ranked) in 2011. False claim: 2009.
+S003,KEEP,2004 wins = 5+4+1 = 10; 2005 = 3; all others 0. False claim: 2006.
+S004,KEEP,Change/rating: Tallinn = 94/495 = 18.99% (highest). Reykjavik = 67/479 = 13.99%; St. Petersburg = 63/522 = 12.07%. False claim: Taipei.
+S005,KEEP,Rank 3 is Jamaica. False claim: Mexico.
+S006,KEEP,(66.5+63.0+49.0+53.0+36.5+44.5)/6 = 312.5/6 = 52.0833 ≈ 52.08. False claim: 25.00.
+S007,KEEP,"Values > 0.3 in 2001-05: Bihar (0.43), Gujarat (0.64), Andhra Pradesh (0.55), Punjab (0.46), Haryana (0.31), Madhya Pradesh (0.31) = 6. False claim: 12."
+S008,KEEP,Sum of 16 districts: 12985+7143+4925+77513+70978+73895+57405+24886+241528+115942+15992+44241+60952+115747+99933+628106 = 1652171. False claim: 3304342.
+S009,KEEP,London rows: Birkbeck (9985) + Goldsmiths (8539) + IoE (7734) + SOAS (7238) = 33496. (Royal Holloway is in Egham.) False claim: 33495.
+S010,KEEP,"High-efficiency ASHP at 35°C = 2.2 (air at −20°C) vs. GSHP at 35°C = 5.0 (water at 0°C); 5.0−2.2 = 2.8. Note: table also has 'High efficiency ASHP, air at 0°C' (3.8) and 'GSHP, ground at 10°C' (7.2), though exact phrasing matches 2.2 and 5.0. False claim: 1.3."
+S011,KEEP,"Glasgow International: 8,795,727 × 1.15 = 10,115,086.05 ≈ 10,115,086. False claim: 15,172,629."
+S012,KEEP,2002–2005: (24.95+34.95+34.95+34.95)/4 = 129.80/4 = 32.45. False claim: 31.80.
+S013,KEEP,Verona DC (44.3) − Venice DC (31.7) = 12.6. False claim: 6.0.
+S014,KEEP,"Gold wrong / ambiguous: For 'The Wire' in 2002–2004, the rows list episode numbers 12, 11, 8, 11, 9, 4 (sum 55). 55 / 3 seasons = 18.33, which is actually the sum of episode numbers divided by 3, not a count of episodes per season (6 rows / 3 = 2.0)."
+S015,KEEP,Count of 'diesel' rows in the table is 111. False claim: 113.
+S016,KEEP,Highest % of popular vote is 53.56% in 1958. False claim: 3916.
+S017,KEEP,">70% for prohibition: Manitoba (80.6), New Brunswick (72.2), Nova Scotia (87.2), PEI (89.2) = 4. False claim: 3."
+S018,KEEP,Pin (Tip) runs consecutively from 26 to 50 (25 rows); average = (26+50)/2 = 38. False claim: 57.
+S019,KEEP,"Waverley Park with crowd > 40,000: 1980 (50478, margin 3, North Melbourne) and 1981 (42269, margin 24, Essendon). Highest margin is Essendon. False claim: Carlton."
+S020,KEEP,Sum of (End − Start) across all 23 rows: 0+2+3+1+2+4+3+3+2+1+2+4+3+3+2+3+1+3+2+5+4+1+3 = 57; if only 'Ambassador' title (excluding Chargé d'Affaires): 55. Gold is wrong (80).
+S021,KEEP,">12 in residential 1000 kwh: Charlottetown (14.51), Halifax (15.01), Ottawa (13.14), Toronto (13.57), Regina (12.54), Edmonton (12.9), Calgary (13.89) = 7. False claim: 4."
+S022,KEEP,"Basketball winners: UConn Huskies (8), Baylor Lady Bears (2), Tennessee Lady Vols (1). False claim: University of Texas Longhorns."
+S023,KEEP,"Win pct ≥ 0.7: Falcons (0.7), Bills (0.714), Panthers (0.75), Bears (0.75), Bengals (0.7), Browns (0.792), Lions (0.8), Colts (0.8), Dolphins (0.714), Jets (0.8), Raiders (0.714), Chargers (0.778), Buccaneers (0.75), Redskins (1.0) = 14. False claim: 15."
+S024,KEEP,"Highest total medals = 7 (Ayala, Tunstall); lowest = 1; 7 − 1 = 6. False claim: 3."
+S025,KEEP,"Oil & gas with sales ≥ 300B: ExxonMobil (407.4), Shell (227.6), PetroChina (294.7), BP (147.4). Sum = 1077.1; avg = 269.275 ≈ 269.28. False claim: 409.31."
+S026,KEEP,"Bulgaria: 5 gold, 2 silver. False claim: Tunisia."
+S027,KEEP,"Win pct > 0.7 (strictly, excluding 0.7): Bills (5)+Panthers (3)+Bears (3)+Browns (19)+Lions (4)+Colts (4)+Dolphins (5)+Jets (4)+Raiders (5)+Chargers (7)+Buccaneers (3)+Redskins (3) = 65. False claim: 63."
+S028,KEEP,"2005 indicators ranks: 15, 57, 109, 110, 7, 18. Highest-rated (best rank) = 7. False claim: 14."
+S029,KEEP,"Median of 19 songs (sorted, 10th value) = 58. Non-English songs with points > 58: German (105), Hebrew (93), Italian (78), Norwegian (123), Swedish (103), German (60) → 6 songs (sum 562, avg 93.67). If English songs included (>58): Wait until (91), Love is (100), avg = 753/8 = 94.125. Gold is wrong (88.57)."
+S030,KEEP,2002–2006 (4 rows present; 2003 missing): 67672+46493+39818+39935 = 193918. False claim: 193920.
+S031,KEEP,Highest success rate: 68.75% in 2011. False claim: 1006.
+S032,KEEP,"July avg high − Jan avg high across 19 cities: sum(July)=1417.6, sum(Jan)=430.9, diff=986.7, avg=986.7/19 = 51.9315 ≈ 51.93. False claim: 52.97."
+S033,KEEP,Top-ranked avg (27.1) − bottom-ranked avg (17.3) = 9.8. False claim: 9.6.
+S034,KEEP,"Area > 20,000 km²: Emilia-Romagna (4429766) + Lombardy (9909348) + Piedmont (4456532) + Sardinia (1675286) + Sicily (5050486) + Tuscany (3749074) = 29270492. False claim: 58540984."
+S035,KEEP,Craters > 40 km: 51.0+57.0+40.2+105.0+100.0+49.3+56.1+46.0+48.1+48.6 = 601.3. False claim: 288.6.
+S036,KEEP,"Occurrence > 1: 4, 3, 2 → 3 rows. False claim: 5."
+S037,DROP,"Gold wrong / ambiguous: The table lists one player's finals (Stephen Hendry) and the Opponent in the final column. Steve Davis is listed as an opponent who beat him 3 times in the 1990s (1992 Classic, 1993 European Open, 1993 Dubai Classic? No, 1993 European Open only — Hendry won Dubai Classic 1993). Mark Williams beat him in 1997 British Open and 1999 Welsh Open (2 times). The question asks 'Which player has won the most championships in the 1990s?' which is ambiguous/wrong relative to the table."
+S038,KEEP,Brian Vickers: 34/24 = 1.417 pts/lap (highest). Next is Greg Biffle: 42/81 = 0.519. False claim: Kyle Petty.
+S039,DROP,False claim broken: Reads 'White/Blue has a higher Pin (Tip) value than White/Blue' (typo/self-comparison instead of Red/Blue). Gold (Red/Blue=31 vs White/Blue=26) is correct.
+S040,KEEP,Alpha Ambrose Kargbo 3-pointers = 15. False claim: 13.
+S041,KEEP,"Count of 'yes' in separate secondary schools: 18 (Zurich, Bern, Lucerne, Glarus, Fribourg, Solothurn, Basel-Stadt, Basel-Landschaft, Appenzell Ausserrhoden, Appenzell Innerrhoden, Graubünden, Aargau, Thurgau, Ticino, Vaud, Valais, Neuchâtel, Geneva). False claim: 27."
+S042,KEEP,"Time < 2:02: Shug McGaughey (2011, 2:00.80), Todd A Pletcher (2007, 1:59.62), William I Mott (2006, 1:59.74), Dale L Romans (2004, 2:01.22), William I Mott (2003, 2:01.11), Robert W Leonard (1999, 1:59.97), Jonathan Sheppard (1998, 2:00.28). Most = William I Mott (2). False claim: Todd A Pletcher."
+S043,KEEP,Highest PSI = Belluno (14.3); lowest = Vicenza (7.9); 14.3 − 7.9 = 6.4. False claim: 6.5.
+S044,KEEP,Sum of 17 songs = 27+3+11+20+35+57+37+9+1+0+3+23+54+8+36+67+8 = 399. 399/17 = 23.47. False claim: 23.94.
+S045,KEEP,Belfast school with most outright titles: Methodist College Belfast (35). False claim: Omagh Academy.
+S046,KEEP,Highest crude birth rate: 21.7 in 1980. False claim: 2970.
+S047,KEEP,'qyteti i dashurisë' points = 5. False claim: 10.
+S048,KEEP,Córdoba (17+19=36) − Valencia (2+0=2) = 34. False claim: 32.
+S049,KEEP,"Seasons with >20 episodes: 3 (25, 5.74), 4 (25, 5.12), 5 (23, 4.69), 6 (21, 3.8), 8 (22, 3.53). Sum = 22.88; avg = 22.88/5 = 4.576. False claim: 4.484."
+S050,KEEP,Season 1 has 1 row (8.45). False claim: 12.84.
+S051,KEEP,2003 Won for 'Road to Perdition': Young Artist Award. False claim: Teen Choice Awards.
+S052,KEEP,Saudi Arabia avg relative annual growth (%) = 3.41. False claim: 3.48.
+S053,KEEP,"Nominal GDP / pop: San Marino = 2048M/32404 ≈ $63,202/capita (highest); Canada = 1736869M/34953100 ≈ $49,691. False claim: Argentina."
+S054,KEEP,Switzerland total medals = 6. False claim: 5.
+S055,KEEP,1st in 100 m at African Junior Championships = 1997. False claim: 2996.
+S056,KEEP,Highest elevation = Mont Blanc (4810); lowest = Chamechaude (2082); 4810−2082 = 2728. False claim: 5456.
+S057,KEEP,3rd position = 12 de octubre. False claim: cerro corá.
+S058,KEEP,Total PR seats = 48. False claim: 24.
+S059,KEEP,18 gold medals = Great Britain. False claim: Italy.
+S060,KEEP,Highest = Southern Oregon (6744); lowest = College of Idaho (1042); 6744−1042 = 5702. False claim: 5704.
+S061,KEEP,"Years with ≤3 hurricanes: 1862 (3), 1864 (3), 1865 (3), 1868 (3) = 4. False claim: 6."
+S062,DROP,"Ambiguous: There are two rows named 'northern section' (one under inner ring 3 with 100/112400 = 0.09%, and one under outer ring 4 with 215600/362800 = 59.43%). Question asks 'which metropolitan ring' without distinguishing outer vs. inner."
+S063,KEEP,Ayala (7) > Franklin Central (6). False claim says Franklin Central.
+S064,KEEP,2011 IMF sum: 17376+16171+15469+12407+11845+10155+10000+9492+8335+7541+5548 = 124339. False claim: 186508.
+S065,KEEP,First 5 episodes: (15.76+13.6+16.51+16.15+16.05)/5 = 78.07/5 = 15.614 ≈ 15.61. False claim: 15.30.
+S066,KEEP,2004 (12) − 1999 (5) = 7. False claim: 6.
+S067,KEEP,"4 gold, 3 silver = Jamaica (JAM). False claim: Mexico (MEX)."
+S068,KEEP,Highest metabolic rate = Animal 6 (1956.1). False claim: Animal 5.
+S069,KEEP,Locomotive 2020: 1955 − 1834 = 121 (matches table typo '1834' literally). False claim: 122.
+S070,KEEP,Highest HIV awareness among females = Manipur (99%). False claim: Madhya Pradesh.
+S071,KEEP,"Four of a kind, 2–4, 3 credits = 300. False claim: 450."
+S072,KEEP,Belfast outright titles: 35+29+23+1+1+1+1 = 91. False claim: 89.
+S073,KEEP,"DRC peaks ≥3000m: Mount Stanley (3951), Mount Karisimbi (3312), Mont Mohi (1592), Wuhevi (1570). Sum = 10425; avg = 10425/4 = 2606.25. False claim: 2658.38."
+S074,KEEP,Highest audience share = live final (48.9%). False claim: auditions 4.
+S075,KEEP,"Tropical storms diffs: 1861 (+1), 1862 (+1), 1863 (+1), 1864 (−2), 1865 (+2), 1866 (−3), 1867 (+1), 1868 (−1). Largest increase = 1865 (+2). False claim: 1864."
+S076,KEEP,Giant slalom = 7 in 1993. False claim: 3986.
+S077,KEEP,Built in 1909: 5 rows (18829–18833). False claim: 10.
+S078,KEEP,10–35 = 4428+2396+2656+5673 = 15153. False claim: 30306.
+S079,KEEP,Total 57 medals = Puerto Rico. False claim: U.S. Virgin Islands.
+S080,KEEP,Gold (1st) in 100 m = 2007. False claim: 2008.
+S081,KEEP,Transparency International ranks: (19+37)/2 = 28. False claim: 56.
+S082,KEEP,2012–2014 films: 121+322+619 = 1062. False claim: 1060.
+S083,KEEP,"PNG mountains ≥3000m: 4175, 3676, 4509, 4038, 4367, 4104, 3557, 3623, 3647, 4121 = 10. False claim: 15."
+S084,KEEP,Podiums across 7 rows: (1+1+1+6+0+2+0)/7 = 11/7 = 1.5714 ≈ 1.57. False claim: 0.75.
+S085,KEEP,Remainder (2350.72) − Ladysmith (91.97) = 2258.75. False claim: 2213.57.
+S086,KEEP,Elevation sum: 4884+2940+4760+3750+2230+2180+2500+2000+3640+1680+3949 = 34513. False claim: 34515.
+S087,KEEP,Mintage sum (2002–2012): 67672+46493+39818+39935+40000+40000+40000+35000+35000+35000 = 418918. False claim: 628377.
+S088,KEEP,2004–2013 performances: (900+855+890+872+808+843+876+865+840+897)/10 = 8646/10 = 864.6. False claim: 881.9.
+S089,KEEP,"Specific impulse >1000s: 1900, 3012, 5950, 11700 = 4. False claim: 8."
+S090,KEEP,Weight sum: (6.0+8.1+10.4+12.9+137.0+147.0+173.0)/7 = 494.4/7 = 70.6285 ≈ 70.63. False claim: 69.22.
+S091,KEEP,UN budget >2%: Italy (2198730)+Canada (1736869)+Spain (1493513)+Mexico (1154784)+South Korea (1116247) = 7700143. False claim: 11550214.
+S092,KEEP,"US victories by captain: Fred Couples (3), Jack Nicklaus (2), Ken Venturi (1), Arnold Palmer (1), Hale Irwin (1). Fred Couples captained 3 times. False claim: 4."
+S093,KEEP,Built 1938: latest withdrawal is April 1965. 1965 − 1938 = 27. False claim: 40.
+S094,KEEP,Floor-to-Height ratio: Electric Railway Chambers = 12/45 = 0.2667 (highest). Paris Building = 11/42 = 0.2619; Confederation = 12/46 = 0.2609; National Bank = 13/50 = 0.2600. False claim: national bank building.
+S095,KEEP,"Population >4M: Apulia (4.09M), Campania (5.83M), Emilia-Romagna (4.43M), Lazio (5.72M), Lombardy (9.91M), Piedmont (4.46M), Sicily (5.05M) = 7. False claim: 8."
+S096,KEEP,"Density >3000: Angono (3905.68), Binangonan (3766.54), Cainta (7253.9), San Mateo (3725.81), Taytay (7447.32) = 5. False claim: 6."
+S097,KEEP,Propane upper (19376) − lower (17817) = 1559. False claim: 1560.
+S098,KEEP,Egypt (2.29) − Morocco (1.08) = 1.21. False claim: 1.19.
+S099,KEEP,"Highest (4509, Mount Wilhelm) − lowest (1658, Mount Bel) = 2851. False claim: 2852."
+S100,KEEP,"Deva worked with K.S. Chithra, S.P.B., Swarnalatha, Manorama, Shoba Chandrasekhar, Anuradha Sriram (6 distinct singers — most). False claim: Bairavaa (an album name, not a composer)."
+S101,KEEP,"Hurricanes occurring in September (including ranges containing September): Ella, Greta, Frederic, Harvey, Debby, Diana, Gloria, Helene, Gabrielle, Claudette, Luis, Opal, Edouard, Hortense, Georges, Floyd, Gert, Isaac, Keith = 19. False claim: 20."
+S102,KEEP,"13 pts, diff 17 = corinthians. False claim: auto."
+S103,KEEP,"Typhus change: 1913→1918-22 (+1180), 1918-22→1929 (−1260), 1929→1930 (+20), 1930→1931 (+20), 1931→1932 (+140), 1932→1933 (+580), 1933→1934 (−390), 1934→1935 (−290). Largest decrease = 1929. False claim: 1931."
+S104,KEEP,"2001 orphans %: Botswana 15.1, Lesotho 17.0, Malawi 17.5, Uganda 14.6. Highest = malawi (2001). False claim: lesotho (2001)."
+S105,KEEP,Seats won sum: 65+41+50+109+208+114+93+95+72+107+95+136+103+211+169+2+20+12 = 1702. False claim: 2553.
+S106,KEEP,"London institutions: Birkbeck, Goldsmiths, IoE, SOAS = 4. False claim: 3."
+S107,KEEP,Highest (1895) − lowest (616) = 1279. False claim: 1918.
+S108,KEEP,"Emmy for a TV series: 1961 (Outstanding Performance by an Actress in a Series). (Note: 1966 was Leading Role, 1983 was Limited Series.) False claim: 3922."
+S109,KEEP,La Haute-Côte-Nord (8 rows): 832+2093+660+2031+1317+885+3637+868 = 12323. Avg = 12323/8 = 1540.375. Smallest = 660. Diff = 1540.375 − 660 = 880.375 ≈ 880.38. False claim: 897.99.
+S110,KEEP,13 wins = 2011 season. False claim: 2013.
+S111,KEEP,Sum of 16 times = 783.75; avg = 783.75/16 = 48.984 ≈ 48.98. False claim: 48.00.
+S112,KEEP,"2002–2005 (3 rows: 2002, 2004, 2005): 67672+46493+39818 = 153983. 153983/5 = 30796.6 (floor = 30796). False claim: 30797."
+S113,KEEP,"Counties between $18,000 and $27,000 (excluding the 'new mexico' state row): 22 counties. False claim: 11."
+S114,KEEP,Gold in 200m at European Junior Championships = 2011. False claim: 2010.
+S115,KEEP,Tropical cyclones avg: (10+10+3+11+9+14+14+9+14+12)/10 = 106/10 = 10.6. False claim: 16.1.
+S116,KEEP,"Catholics % decrease: 1980 (−1.0), 1990 (−2.5), 1995 (−2.2), 2000 (−3.2), 2005 (−4.6), 2010 (−2.0), 2015 (−2.1), 2016 (−0.5), 2017 (−0.5). Largest decrease = 2005. False claim: 4010."
+S117,KEEP,1846 children: 5+7+6+2 = 20. False claim: 10.
+S118,KEEP,Ages sum: (58+52+47+52+71+49+40+53+41)/9 = 463/9 = 51.444 ≈ 51.44. False claim: 50.41.
+S119,KEEP,Dance efficiency = total points / dances = average column. Highest = brooke & derek (27.1). False claim: warren & kym.
+S120,KEEP,Area sum: 9640011+1104+377930+30+1564100+120538+100210 = 11803923. False claim: 11803922.
+S121,KEEP,"gt1 + Peter Kox: aston martin racing (2005, 2007). (Note: 2010 also has young driver amr.) False claim: prodrive racing."
+S122,KEEP,(5500+3600) × 1.18 = 9100 × 1.18 = 10738. False claim: 21476.
+S123,KEEP,Osborn: 285/30.296 = 9.41/sqmi (highest). Next is Oakwood: 228/33.526 = 6.80. False claim: otis.
+S124,KEEP,Lakes + reservoirs: Yukon-Koyukuk = 513+0 = 513 (highest). Next is Matanuska-Susitna = 451+1 = 452. False claim: kodiak island.
+S125,KEEP,Fianna Fáil (3) − Fine Gael (2) = 1. False claim: 0.
+S126,KEEP,Films directed by Mostofa Sarwar Farooki submitted to Academy Awards: Television (2012) and Doob: No Bed of Roses (2017) = 2. False claim: 0.
+S127,KEEP,Indians admitted in 2005 = 22141. False claim: 44282.
+S128,KEEP,"8 total, 3 gold = France. False claim: Ethiopia."
+S129,KEEP,Growth rate 2008→2009: George Enescu = (195772−116492)/116492 = +68.06% (highest). Satu Mare = (11101−7298)/7298 = +52.11%. False claim: traian vuia.
+S130,KEEP,"≥75 seats: 1933 (76), 1938 (76), 1944 (75), 1957 (78), 1977 (84), 1981 (77), 1982 feb (81), 1982 nov (75), 1987 (81), 1989 (77), 1997 (77), 2002 (81), 2007 (77) = 13. False claim: 6."
+S131,KEEP,Seasons 1+2+3 = 20+52+44 = 116. False claim: 174.
+S132,KEEP,Gold in 20 km = 2010. False claim: 2008.
+S133,KEEP,"Total goals >3: Michael Collins (4), Phil Jevons (9), Malvin Kamara (5), Luke Beckett (12), Andy Booth (9) = 5. False claim: 6."
+S134,KEEP,Highest increase from previous year (2000→2006): 2005 went from 3085753 to 3527469 (+441716). False claim: 5291204.
+S135,KEEP,Afrikaans pop: Addo (1752)+Enon (782)+Kirkwood (2749)+Paterson (671) = 5954. False claim: 5955.
+S136,KEEP,Highest (118) − second highest (79) = 39. False claim: 20.
+S137,KEEP,"Psalms rows: #1, 3, 4, 6, 11, 12, 14, 15, 19, 20 = 10. False claim: 20."
+S138,KEEP,Maesteg RFC played = 22. False claim: 33.
+S139,KEEP,Highest rainfall by volume = huetar atlántico (38.1). False claim: brunca.
+S140,KEEP,London universities students: 19020+7615+7215+4525 = 38375. False claim: 57562.
+S141,KEEP,"|Typhus − smallpox|: 1913 (53), 1918-22 (1194), 1929 (32), 1930 (50), 1931 (50), 1932 (140), 1933 (762), 1934 (394), 1935 (116). Least diff = 1929. False claim: 1928."
+S142,KEEP,China (73.2+34) + US (119.7+56.7) = 107.2 + 176.4 = 283.6. False claim: 289.3.
+S143,KEEP,Lowest failure rate: Inner Mongolia Yili = 1/35 = 2.86%. False claim: Guangzhou Jinding (1/3).
+S144,KEEP,Magnitude ≥7.7 in Asia: Iran (35) + Pakistan (825) = 860 (Russia is 0). False claim: 858.
+S145,KEEP*,"Truncated table: North Manchu = 3002873, Liaoning Manchu = 5336895. (5336895−3002873)/3002873 = 77.726% ≈ 77.73%. Gold matches the visible rows."
