@@ -1,6 +1,6 @@
-"""Smoke test of arms S0, S1 and S4 on a few questions (harness check, not the G4 pilot).
+"""Smoke test of arms S0 to S4 on a few questions (harness check, not the G4 pilot).
 
-Usage: python3 -I smoke_arms.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 10] [--seed 4] [--rounds 2]
+Usage: python3 -I smoke_arms.py TABLEBENCH_JSONL CLAIMS_JSONL OUT_JSONL [--n 10] [--seed 4] [--rounds 2] [--arms S0,S1,S4] [--t 0.6]
 Each arm gets the table (or retrieved rows) and one authored claim and returns supported, contradicted,
 or undetermined (amendment draft B1). All arms also run on a corrupted fact base (C1) and, for false claims with a found flip, on a flipped base (C1flip); see corruption.py.
 """
@@ -27,15 +27,26 @@ Claim: {claim}
 
 Answer with exactly one word: supported if the table shows the claim is true, contradicted if the table shows \
 it is false, undetermined if the table does not settle it."""
+CRITIQUE = """You check one claim against a table.
+
+{table}
+
+Claim: {claim}
+
+An earlier answer was: {first}. Recompute every number the claim states from the table and check the earlier answer. \
+Answer with exactly one word: supported if the table shows the claim is true, contradicted if the table shows \
+it is false, undetermined if the table does not settle it."""
 RETRIEVED = 5
+SAMPLES = 5
+SAMPLE_TEMPERATURE = 0.7
 MAX_CHARS = 20000
 VERDICTS = ("supported", "contradicted", "undetermined")
 ARGS = None
 
 
-def chat(prompt):
+def chat(prompt, temperature=0):
     """One local model call; return reply text and total tokens."""
-    body = json.dumps({"model": bc.MODEL, "temperature": 0, "reasoning_effort": "none", "max_tokens": 20,
+    body = json.dumps({"model": bc.MODEL, "temperature": temperature, "reasoning_effort": "none", "max_tokens": 20,
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     request = urllib.request.Request(bc.BASE, body, {"Content-Type": "application/json"})
     with urllib.request.urlopen(request, timeout=300) as response:
@@ -64,6 +75,17 @@ def retrieve(rows, claim, k=RETRIEVED):
     return [rows[i] for i in sorted(best)]
 
 
+def sample_arm(prompt, start):
+    """S3: five samples at temperature 0.7; the modal verdict counts when its share reaches the threshold."""
+    replies = [chat(prompt, SAMPLE_TEMPERATURE) for _ in range(SAMPLES)]
+    votes = collections.Counter(parse_verdict(r) for r, _ in replies)
+    modal, count = sorted(votes.items(), key=lambda kv: (-kv[1], kv[0]))[0]
+    confidence = count / SAMPLES
+    verdict = modal if confidence >= ARGS.t else "undetermined"
+    return {"verdict": verdict, "modal_verdict": modal, "score": confidence, "votes": dict(votes), "kind": "answered",
+            "model_calls": SAMPLES, "tokens": sum(t for _, t in replies), "seconds": round(time.time() - start, 1)}
+
+
 def run_arm(arm, claim, columns, rows):
     """Return verdict, seconds, tokens (and the formula for S4) for one claim."""
     start = time.time()
@@ -77,9 +99,16 @@ def run_arm(arm, claim, columns, rows):
     table = bc.markdown(columns, shown)
     if len(table) > MAX_CHARS:
         return {"verdict": "undetermined", "kind": "context_overflow", "seconds": 0.0}
-    reply, tokens = chat(PROMPT_V.format(table=table, claim=claim))
-    return {"verdict": parse_verdict(reply), "kind": "answered", "tokens": tokens,
-            "seconds": round(time.time() - start, 1)}
+    prompt = PROMPT_V.format(table=table, claim=claim)
+    if arm == "S3":
+        return sample_arm(prompt, start)
+    reply, tokens = chat(prompt)
+    verdict = parse_verdict(reply)
+    if arm == "S2":
+        again, more = chat(CRITIQUE.format(table=table, claim=claim, first=verdict))
+        return {"verdict": parse_verdict(again), "first_verdict": verdict, "kind": "answered", "model_calls": 2,
+                "tokens": tokens + more, "seconds": round(time.time() - start, 1)}
+    return {"verdict": verdict, "kind": "answered", "tokens": tokens, "seconds": round(time.time() - start, 1)}
 
 
 def main():
@@ -91,6 +120,8 @@ def main():
     parser.add_argument("--seed", type=int, default=4)
     parser.add_argument("--rounds", type=int, default=2)
     parser.add_argument("--exclude", default="")
+    parser.add_argument("--arms", default="S0,S1,S4")
+    parser.add_argument("--t", type=float, default=0.6)
     parser.add_argument("--prompt", default="translate_v4.txt")
     global ARGS  # pylint: disable=global-statement
     ARGS = parser.parse_args()
@@ -119,10 +150,10 @@ def main():
             flip_rows, flip_changes, flipped, _ = corruption.build_flip(
                 row["code"], columns, clean, row["false_value"], row["gold"], random.Random(row["id"]))
             for g, key in (("true", "claim_true"), ("false", "claim_false")):
-                runs = [("S0", "C0", clean), ("S1", "C0", clean), ("S4", "C0", clean),
-                        ("S0", "C1", dirty), ("S1", "C1", dirty), ("S4", "C1", dirty)]
+                arms = ARGS.arms.split(",")
+                runs = [(a, "C0", clean) for a in arms] + [(a, "C1", dirty) for a in arms]
                 if g == "false" and flipped:
-                    runs += [(arm, "C1flip", flip_rows) for arm in ("S0", "S1", "S4")]
+                    runs += [(a, "C1flip", flip_rows) for a in arms]
                 for arm, cond, rows in runs:
                     result = run_arm(arm, row[key], columns, rows)
                     result.update(id=row["id"], g=g, arm=arm, condition=cond, claim=row[key])
