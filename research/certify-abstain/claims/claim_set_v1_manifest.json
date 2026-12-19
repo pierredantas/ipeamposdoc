@@ -1,0 +1,26 @@
+{
+ "questions": 135,
+ "kept_by_screen": 142,
+ "removed_if_premise": 3,
+ "removed_defect_questions": [
+  "0fcf648a69eb1c7ae276d17e9f65e1e3",
+  "269d45d8e00d4b4d76981406ea14ce69",
+  "8bdc298597130f0f71bea7bde0c671d2",
+  "aa9a653502bd85c8923c87279499a902",
+  "b9c6c463d0a104019f3bd66c71816c25",
+  "fc54ee44f3ad6ef357adb7681ae26e35"
+ ],
+ "defect_items": [
+  "R005",
+  "R022",
+  "R031",
+  "B025",
+  "B049",
+  "B070"
+ ],
+ "claim_set_sha256": "3f688f98c9f8804cb70dd48e29924c9dc2419e8cca1c9f348c1e39cf95a26967",
+ "outside_schema_v1_sha256": "e00cf4f339875aab673508043502bc4de8f75d2f8c8e1cd60bc24f4ede0085bd",
+ "claims_v0_sha256": "8d405f82ff4e5843912d3a311bafaac050b023f30db61bc98a1d67d55b63254f",
+ "screen_answers_sha256": "2416f694393af14aca7e0d5043a6b21211dc57fda9b159981201324622634931",
+ "development_ids_sha256": "becedd4d26abb994e185691ff9a18887b0c738853aaed5285ced7ba4acfcd56f"
+}
