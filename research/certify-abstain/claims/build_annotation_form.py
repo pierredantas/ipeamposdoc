@@ -1,6 +1,6 @@
 """Build a self-contained HTML form from the two annotation sheets (no key, no study labels).
 
-Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck|audit|outside|seth]
+Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck|audit|outside|seth] [STORAGE_SUFFIX]
 The form keeps answers in the browser (localStorage) and exports one answer CSV per sheet. With "recheck" it
 holds only the 40 fresh true claims (R001 to R040) and its own storage key.
 """
@@ -151,6 +151,7 @@ def main():
     body = "".join(f"<p>{line}</p>" if not line.startswith("|") else "" for line in
                    (re.sub(r"[`*]", "", ln) for ln in instructions.splitlines()[1:]) if line.strip())
     page = PAGE.replace("__SETS__", json.dumps(sets, ensure_ascii=False).replace("</", "<\\/"))
+    key += f"_{sys.argv[4]}" if len(sys.argv) > 4 else ""
     page = page.replace("__KEY__", key).replace("__INSTR__", json.dumps(body, ensure_ascii=False))
     out.write_text(page, encoding="utf-8")
     print(json.dumps({"sets": {s["name"]: len(s["items"]) for s in sets}, "bytes": len(page)}))

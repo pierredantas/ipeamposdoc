@@ -1,8 +1,0 @@
-Label check, set H round: how to use the form
-
-1. Read INSTRUCTIONS.md first. It defines the labels (TRUE, FALSE, NOT_IN_TABLE, UNCLEAR). It was written for an earlier round, so ignore its mentions of the sheets, the answer file names and the TabFact caption. Only the rules for the labels apply. Leave the complete_list answer empty in this round.
-2. Open seth_form.html in a web browser. It works offline and holds 60 items, H001 to H060, each a statement and a table. The statements are lowercase and tokenized, as in the source data; read them as ordinary sentences.
-3. For each item, read the statement and the table, then choose a label. Keys 1 to 4 pick the label; N or the right arrow goes to the next item; P or the left arrow goes back.
-4. Your answers save in the browser. Use the same browser and the same file location each time, and do not clear browser data before you export.
-5. When all 60 items are done, click the export button. It downloads answers_seth.csv.
-6. Return answers_seth.csv. Work alone, in one pass, and do not discuss items with anyone until the file is returned.
