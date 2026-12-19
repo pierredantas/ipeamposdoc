@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SUMMARY_KEY = re.compile(r"^(total|totals|overall|all|sum|average|mean|grand total|world|national)\b|\btotal$", re.I)
-KNOWN = {"A018": "ties in top N", "A083": "total vs average", "A094": "sign of change", "A061": "gold error",
+KNOWN = {"A018": "ties in top N", "A083": "total vs average", "A094": "sign of change", "B049": "premise dropped", "B070": "premise dropped", "A061": "gold error",
          "A076": "gold error", "A093": "gold error", "R005": "summary row", "R018": "rounding, summary row",
          "R022": "measure not in a column", "R031": "non-unique team"}
 
@@ -50,6 +50,11 @@ def top_n(claim):
     return re.search(r"\btop \d+\b", claim["question"].lower()) is not None
 
 
+def if_premise(claim):
+    """The question opens with "If" and states a premise that the claim sentence may drop."""
+    return claim["question"].strip().lower().startswith("if ")
+
+
 def derived_measure(claim, columns):
     """The question uses a per-unit measure that no header names and the question does not define."""
     text = claim["question"].lower()
@@ -68,10 +73,10 @@ def main():
     """Count flags over the claim set and show which known defects each filter catches."""
     questions = {q["id"]: q for q in read(sys.argv[1])}
     claims = read(HERE / "claims_v0.jsonl")
-    key = {k["item"]: k["question_id"] for name in ("annotation/key.json", "annotation/recheck_true/recheck_key.json")
+    key = {k["item"]: k["question_id"] for name in ("annotation/key.json", "annotation/recheck_true/recheck_key.json", "annotation/audit/audit_key.json")
            for k in json.load(open(HERE.parent / name, encoding="utf-8"))}  # pylint: disable=consider-using-with
     filters = {"rounding": lambda c, q: rounding(c), "total_and_average": lambda c, q: total_and_average(c),
-               "top_n": lambda c, q: top_n(c),
+               "top_n": lambda c, q: top_n(c), "if_premise": lambda c, q: if_premise(c),
                "derived_measure": lambda c, q: derived_measure(c, q["table"]["columns"]),
                "summary_row": lambda c, q: summary_row(q["table"])}
     flags = {c["id"]: [n for n, f in filters.items() if f(c, questions[c["id"]])] for c in claims}
