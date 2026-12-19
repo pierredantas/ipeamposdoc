@@ -1,0 +1,10 @@
+You check whether a claim can be tied to a table's columns.
+
+Columns: {columns}
+
+First rows:
+{rows}
+
+Claim: {claim}
+
+Does the claim state a property that none of the columns holds (for example a population when no column holds population)? Reworded names of a column, totals, averages, counts, comparisons and differences computed from the columns are not missing. Answer with exactly one word: missing if the claim needs a column the table lacks, present otherwise.
