@@ -12,7 +12,7 @@ D1 to D5 were decided on 2026-12-17 and stay unless a row below changes them. E1
 |---|---|---|---|
 | D1 | Input of the arms | Task V: each arm receives a table and one authored claim and returns a verdict. | Task G as primary. |
 | D2 | Primary confirmatory test | Replaced by E3 and B6. S4 against S1 on FC is exploratory. | Keep S4 against S1 as primary. |
-| D3 | Detector for outside-schema claims | Schema lookup first, then SelfCheckGPT and MiniCheck; report all three. (2026-12-19: the lookup failed its bar twice; SelfCheckGPT and MiniCheck are scored without it, see B4; Pierre has not re-decided D3.) | Lookup alone. |
+| D3 | Detector for outside-schema claims | Schema lookup first, then SelfCheckGPT and MiniCheck; report all three. (Revised by Pierre 2026-12-19: the lookup failed its bar twice, so SelfCheckGPT and MiniCheck are scored on all claims without it; see B4.) | Lookup alone. |
 | D4 | Claims below the target | ProofWriter becomes the fallback item source if the need in B6 is not met after B5 and B13. | Report estimates only. |
 | D5 | Role of H1b, H2, H2b | H1b descriptive; H2 and H2b accounting checks. | Delete H2b. |
 | E1 | Main claim | Metrics first: RQ-A is the contribution. S4 is characterized (coverage, error, cost, C1 effect) and not tested for superiority. | Solver beats baselines; both with equal weight. |
