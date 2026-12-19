@@ -33,6 +33,14 @@ def prefix_hash(name, lines):
     return sha("\n".join(head).encode())
 
 
+def prefix_matches(name, info):
+    """A recorded prefix that ended in a newline stays valid when rows are appended directly after it."""
+    if prefix_hash(name, info["lines"]) == info["prefix_sha256"]:
+        return True
+    head = (HERE / name).read_text(encoding="utf-8").split("\n")[:info["lines"] - 1]
+    return sha(("\n".join(head) + "\n").encode()) == info["prefix_sha256"]
+
+
 def entries():
     """Return the ledger entries in order."""
     if not LEDGER.exists():
@@ -76,7 +84,7 @@ def verify():
             errors.append(f"entry {e['n']} ({e['gate']}): chain broken")
         prev = e["hash"]
         for name, info in e["append_only"].items():
-            if prefix_hash(name, info["lines"]) != info["prefix_sha256"]:
+            if not prefix_matches(name, info):
                 errors.append(f"entry {e['n']} ({e['gate']}): {name} was rewritten, not appended")
         for name, digest in e["files"].items():
             if sha((HERE / name).read_bytes()) != digest:
