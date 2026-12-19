@@ -25,7 +25,7 @@ Filing is irreversible: `amendments.md` is append-only and the ledger hashes its
 
 ## Needs a person or a check by someone else
 
-- B11 related work named from memory and not verified (Logic-LM, SatLM, LINC, FActScore, SAFE, conformal factuality by claim removal, Kamath, Jia and Liang, knowledge-conflict work for C1): run the citation verifier before any of them enters the text.
+- B11 related work: the nine works named from memory are VERIFIED against the ACL Anthology and arXiv (DBLP blocked, so that step is not met; see `log.md` for the unconfirmed DOIs and page ranges). None is cited in the text yet.
 - Second annotator's labels for the outside-schema sample O001 to O028 and the record of which annotator wrote which answer file.
 - ConstraintKG abstract unread (recorded in the ledger note of G1); the open check on whether the two Singh authors are the same person.
 
