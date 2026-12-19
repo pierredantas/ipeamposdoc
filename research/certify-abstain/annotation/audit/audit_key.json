@@ -1,0 +1,562 @@
+[
+ {
+  "item": "B001",
+  "question_id": "f72902b09ecc9fc2500e114d8c7519c2",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B002",
+  "question_id": "ffe5d38c4973ddc4bd3ca6d9c2d34406",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B003",
+  "question_id": "028ff73df51114e5b016e37593d548ad",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B004",
+  "question_id": "2cc20a5dd6173fffd764c084e131854e",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B005",
+  "question_id": "9f6acb3e258123c6d0841b052d95505f",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B006",
+  "question_id": "c1657743b6eeb5b20e41af290a3dad55",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B007",
+  "question_id": "3ca51f974a30120a84a22b6e72b818ba",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B008",
+  "question_id": "9a37bff1bac90eb54cc51e99d4abef15",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B009",
+  "question_id": "cfc333f2e1854df6737ffb8535ee51e5",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B010",
+  "question_id": "5d0f2b303e9271a48109c4d6b80206d8",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B011",
+  "question_id": "1c199a20dd01cf16dfb6eaaa838339ba",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B012",
+  "question_id": "d8ac38ac5b42068555d9ce6ab619d048",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B013",
+  "question_id": "371bc736c7ec115f86c9e1a7ddd9c568",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B014",
+  "question_id": "13268aef491b17ad2d89c67d8bfa336d",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B015",
+  "question_id": "accf35669852e1aaaf42099aaeb188bb",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B016",
+  "question_id": "6bf0106b75631feb6f504e4d48bb895c",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B017",
+  "question_id": "3e8c9ae6880c285746e8344707583b81",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B018",
+  "question_id": "afe452325ae2a67d28cd447dd37686d6",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B019",
+  "question_id": "b24100d2cb5ed9ab25a7fdadf8258089",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B020",
+  "question_id": "29ba53ce7ca43a979263ed36798f62a3",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B021",
+  "question_id": "4f1d765413de5719e856a8856cbea802",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B022",
+  "question_id": "15fc361cf762e783b8cb8befaff00759",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B023",
+  "question_id": "c053c02d128201b79cbbd11c395f542a",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B024",
+  "question_id": "39c3b24be6bcb3e279ecccea6b641efc",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B025",
+  "question_id": "269d45d8e00d4b4d76981406ea14ce69",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B026",
+  "question_id": "c195eb7689321829b33cdc40c5931ad3",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B027",
+  "question_id": "5e944dc7f377ad045ac3d686bda63f5a",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B028",
+  "question_id": "07ff6fa731c9061bf28789d3352ccd5c",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B029",
+  "question_id": "2ac96562739ccc785f8b1db7407a7a33",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B030",
+  "question_id": "641049a7c6d1991bcab451db8e49ac54",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B031",
+  "question_id": "0de7c3849d42dbb530462d3c2d393334",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B032",
+  "question_id": "7341c70da411447ef71639df09d1b994",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B033",
+  "question_id": "676e45fc03dc0b9f312ff42d35bda0d1",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B034",
+  "question_id": "cbcc7b1e8b1ce02508f3c40557e13e0c",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B035",
+  "question_id": "b68a92a9b123ed32ddae96e5ab1e3428",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B036",
+  "question_id": "03ef349b3920a798e7c9e3b44589d702",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B037",
+  "question_id": "7921fdcc5a90b76659f95d2166580fcf",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B038",
+  "question_id": "29c36dbc873ed833d3fdc8c19375453b",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B039",
+  "question_id": "993a7fd34ef053762ab118cd5ae0a3c0",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B040",
+  "question_id": "2438086f1b3d0cb3f63d46f4c9eb8dbf",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B041",
+  "question_id": "cc21a2e2ee8475bf4f2f7e6bc0021832",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B042",
+  "question_id": "a6bf1a5c7ab44c8674bb88b508865392",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B043",
+  "question_id": "f51a77d4ffba1aedfe3cc6743ed3e054",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B044",
+  "question_id": "71857abad22fe712e19123f175c8fa76",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B045",
+  "question_id": "e8e5c45d05e0e2447b058f67b3f038b5",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B046",
+  "question_id": "12419b5c2150c7e8e68d32f85ffc9faf",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B047",
+  "question_id": "7b2b22eab80f669caa57a1b8887c6684",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B048",
+  "question_id": "e3cdc02ff933ead57a5ddd0f4dc189c2",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B049",
+  "question_id": "8bdc298597130f0f71bea7bde0c671d2",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B050",
+  "question_id": "fd3ba4c9889705553735f6144bc72739",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B051",
+  "question_id": "1e0891ff9db2d97d00d2b1f5d12142cd",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B052",
+  "question_id": "f6ecd642029c0d49a2548e984de32a34",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B053",
+  "question_id": "092c7277b67f6da76a00a049f8ede3b9",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B054",
+  "question_id": "b706776a23c7b8fc4d8036047a48890e",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B055",
+  "question_id": "c8a0829ce6f11dd2af255ba6d1e54552",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B056",
+  "question_id": "afa6ff00100fcbf8556766a96d5e12f7",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B057",
+  "question_id": "0a53ffc65168d29f6a0784ec6741ffb0",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B058",
+  "question_id": "c2f777e603e02e71156416f9065b55f5",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B059",
+  "question_id": "682533d22442892ff958f52e5523cead",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B060",
+  "question_id": "f99e2389f5d1f9e1ea48c27d37ec0ec2",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B061",
+  "question_id": "d277ebc4a7a4c1aec7fd73a98ae56d13",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B062",
+  "question_id": "e98478f17f738dd3bdd2ff3352d71381",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B063",
+  "question_id": "955db57fe1895a7e2d1e08c2105c8dc3",
+  "stratum": "far",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B064",
+  "question_id": "d494af84224f2aff206fa504b08926be",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B065",
+  "question_id": "0e1c11b51f0f810b21d0e25a20b82fc1",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B066",
+  "question_id": "a1e8eb2edd205ca85ff3310d4a0ad0eb",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B067",
+  "question_id": "2d9cd413bf7d15b7e92be8a8a9a12efb",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B068",
+  "question_id": "e067a40ab6736ac5a004d9dc69f2d5c0",
+  "stratum": "near_miss",
+  "g": "false",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B069",
+  "question_id": "c3b5ccefd2f494f20227e5932ecc5f4a",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ },
+ {
+  "item": "B070",
+  "question_id": "aa9a653502bd85c8923c87279499a902",
+  "stratum": "true",
+  "g": "true",
+  "cross_check_disagreed": false,
+  "outside_claim_id": null
+ }
+]

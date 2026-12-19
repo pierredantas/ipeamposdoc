@@ -1,6 +1,6 @@
 """Build a self-contained HTML form from the two annotation sheets (no key, no study labels).
 
-Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck]
+Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck|audit]
 The form keeps answers in the browser (localStorage) and exports one answer CSV per sheet. With "recheck" it
 holds only the 40 fresh true claims (R001 to R040) and its own storage key.
 """
@@ -125,7 +125,11 @@ def parse(text, prefix):
 def main():
     """Write the form."""
     folder, out = Path(sys.argv[1]), Path(sys.argv[2])
-    if len(sys.argv) > 3 and sys.argv[3] == "recheck":
+    if len(sys.argv) > 3 and sys.argv[3] == "audit":
+        sets = [{"name": "Audit sample", "csv": "answers_audit.csv",
+                 "items": parse((folder / "audit" / "audit_sheet.md").read_text(encoding="utf-8"), "B")}]
+        key = "labelcheck_audit_v1"
+    elif len(sys.argv) > 3 and sys.argv[3] == "recheck":
         sets = [{"name": "Fresh true claims", "csv": "answers_recheck.csv",
                  "items": parse((folder / "recheck_true" / "recheck_sheet.md").read_text(encoding="utf-8"), "R")}]
         key = "labelcheck_recheck_v1"
