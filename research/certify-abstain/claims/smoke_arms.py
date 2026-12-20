@@ -40,6 +40,8 @@ RETRIEVED = 5
 SAMPLES = 5
 SAMPLE_TEMPERATURE = 0.7
 MAX_CHARS = 20000
+S0R_EFFORT = "high"
+S0R_CAP = 8192
 VERDICTS = ("supported", "contradicted", "undetermined")
 ARGS = None
 
@@ -52,6 +54,29 @@ def chat(prompt, temperature=0, max_tokens=20):
     with urllib.request.urlopen(request, timeout=300) as response:
         data = json.load(response)
     return data["choices"][0]["message"]["content"], data.get("usage", {}).get("total_tokens", 0)
+
+
+def chat_reasoning(prompt, max_tokens):
+    """One call with reasoning on (arm S0r); the verdict is read from the final answer only."""
+    body = json.dumps({"model": bc.MODEL, "temperature": 0, "reasoning_effort": S0R_EFFORT, "max_tokens": max_tokens,
+                       "messages": [{"role": "user", "content": prompt}]}).encode()
+    request = urllib.request.Request(bc.BASE, body, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=1800) as response:
+        data = json.load(response)
+    choice, usage = data["choices"][0], data.get("usage", {})
+    return {"content": choice["message"].get("content") or "", "reasoning": choice["message"].get("reasoning_content") or "",
+            "finish": choice.get("finish_reason"), "tokens": usage.get("total_tokens", 0),
+            "completion_tokens": usage.get("completion_tokens", 0)}
+
+
+def s0r_arm(prompt, start):
+    """S0r: the S0 prompt with reasoning on; an empty final answer at the cap is a truncated abstention (B15)."""
+    out = chat_reasoning(prompt, S0R_CAP)
+    truncated = not out["content"].strip() and out["finish"] == "length"
+    return {"verdict": "undetermined" if truncated else parse_verdict(out["content"]),
+            "kind": "truncated" if truncated else "answered", "finish": out["finish"], "answer": out["content"],
+            "reasoning": out["reasoning"], "completion_tokens": out["completion_tokens"], "tokens": out["tokens"],
+            "seconds": round(time.time() - start, 1)}
 
 
 def parse_verdict(reply):
@@ -102,6 +127,8 @@ def run_arm(arm, claim, columns, rows):
     prompt = PROMPT_V.format(table=table, claim=claim)
     if arm == "S3":
         return sample_arm(prompt, start)
+    if arm == "S0r":
+        return s0r_arm(prompt, start)
     reply, tokens = chat(prompt)
     verdict = parse_verdict(reply)
     if arm == "S2":
@@ -123,6 +150,7 @@ def main():
     parser.add_argument("--arms", default="S0,S1,S4")
     parser.add_argument("--ids", default="")
     parser.add_argument("--t", type=float, default=0.6)
+    parser.add_argument("--conditions", default="C0,C1,C1flip")
     parser.add_argument("--prompt", default="translate_v4.txt")
     global ARGS  # pylint: disable=global-statement
     ARGS = parser.parse_args()
@@ -162,7 +190,7 @@ def main():
                 runs = [(a, "C0", clean) for a in arms] + [(a, "C1", dirty) for a in arms]
                 if g == "false" and flipped:
                     runs += [(a, "C1flip", flip_rows) for a in arms]
-                for arm, cond, rows in runs:
+                for arm, cond, rows in [x for x in runs if x[1] in ARGS.conditions.split(",")]:
                     result = run_arm(arm, row[key], columns, rows)
                     result.update(id=row["id"], g=g, arm=arm, condition=cond, claim=row[key])
                     if cond == "C1":
