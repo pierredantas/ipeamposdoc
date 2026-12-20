@@ -7,6 +7,7 @@ Local record of the study, updated as the research runs. It follows the conventi
 | `protocol.md` | Current protocol (v0.1, draft) | Free edits before gate G0, then only through an amendment |
 | `protocol_vN.md` | Snapshot of the protocol at each amendment | Created at G0 and at each amendment, never edited |
 | `protocol_v1.1.md` | Text in force after amendment v1.1 (filed 2026-12-19, ledger entry 8, gate A1): `protocol.md` followed by the amendment text | Never edited |
+| `protocol_v1.2.md` | Text in force after amendment v1.2 (filed 2026-12-20, ledger gate A2): `protocol_v1.1.md` followed by the v1.2 text | Never edited |
 | `amendments.md` | One row per change after G0: item, change, reason, state of the study | Append only |
 | `log.md` | One entry per action or decision, with date and actor | Append only |
 | `ledger.jsonl` | One entry per gate, with file hashes and the previous entry's hash | Written by `ledger.py` only |
