@@ -69,7 +69,7 @@ def main():
             for arm in args.arms.split(","):
                 result = smoke_arms.run_arm(arm, item["claim"], item["columns"], item["rows"])
                 meta = {k: v for k, v in item.items() if k not in ("columns", "rows")}
-                out.write(json.dumps({**result, **meta, "arm": arm, "condition": "C0"}, ensure_ascii=False) + "\n")
+                out.write(json.dumps({**result, **meta, "arm": arm, "condition": "C0", "arm_kind": result["kind"]}, ensure_ascii=False) + "\n")
                 out.flush()
     print(json.dumps({"items": len(items), "arms": args.arms}))
 
