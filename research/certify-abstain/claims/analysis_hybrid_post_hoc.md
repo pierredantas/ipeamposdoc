@@ -1,0 +1,6 @@
+truncated 96 Counter({'false': 46, 'outside_schema': 34, 'true': 16})
+S4 verdict on S0r-truncated by g: Counter({('false', 'undetermined'): 28, ('outside_schema', 'undetermined'): 23, ('false', 'contradicted'): 15, ('true', 'undetermined'): 12, ('outside_schema', 'contradicted'): 10, ('false', 'supported'): 3, ('true', 'supported'): 2, ('true', 'contradicted'): 2, ('outside_schema', 'supported'): 1})
+S0r (CW k, n, R k, n) (6, 650, 203, 235)
+S0r, S4 when truncated (10, 650, 205, 235)
+S0r certified and S4 not contradicted (6, 650, 162, 235)
+S4 (20, 650, 75, 235)
