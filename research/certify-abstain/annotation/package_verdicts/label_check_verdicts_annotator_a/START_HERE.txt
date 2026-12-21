@@ -1,0 +1,8 @@
+Verdict audit: how to use the form
+
+1. Read INSTRUCTIONS.md first. It defines the four labels (TRUE, FALSE, NOT_IN_TABLE, UNCLEAR) and the complete_list answer.
+2. Open verdict_form.html in a web browser. It works offline and holds 167 items, V001 to V167, each a claim and a table. Some claims are lowercase and tokenized, as in their source data; read them as ordinary sentences.
+3. For each item, read the claim and the table, then choose a label and answer the complete_list question. Keys 1 to 4 pick the label; N or the right arrow goes to the next item; P or the left arrow goes back.
+4. Your answers save in the browser. Use the same browser and the same file location each time, and do not clear browser data before you export.
+5. When all 167 items are done, click the export button. It downloads answers_verdicts_annotator_a.csv.
+6. Return that CSV. Work alone, in one pass, and do not discuss items with anyone until the file is returned.

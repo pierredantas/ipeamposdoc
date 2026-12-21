@@ -1,6 +1,6 @@
 """Build a self-contained HTML form from the two annotation sheets (no key, no study labels).
 
-Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck|audit|outside|seth] [STORAGE_SUFFIX]
+Usage: python3 -I build_annotation_form.py ANNOTATION_DIR OUT_HTML [recheck|audit|outside|seth|verdicts] [STORAGE_SUFFIX]
 The form keeps answers in the browser (localStorage) and exports one answer CSV per sheet. With "recheck" it
 holds only the 40 fresh true claims (R001 to R040) and its own storage key.
 """
@@ -133,6 +133,12 @@ def main():
         sets = [{"name": "Outside-schema sample", "csv": "answers_outside.csv",
                  "items": parse((folder / "outside" / "outside_sheet.md").read_text(encoding="utf-8"), "O")}]
         key = "labelcheck_outside_v1"
+    elif len(sys.argv) > 3 and sys.argv[3] == "verdicts":
+        suffix = f"_{sys.argv[4]}" if len(sys.argv) > 4 else ""
+        sets = [{"name": "Verdict audit", "csv": f"answers_verdicts{suffix}.csv",
+                 "items": parse((folder / "verdicts" / "verdict_sheet.md").read_text(encoding="utf-8"), "V")}]
+        key = "labelcheck_verdicts_v1"
+        instructions_path = folder / "verdicts" / "INSTRUCTIONS.md"
     elif len(sys.argv) > 3 and sys.argv[3] == "seth":
         sets = [{"name": "Set H sample", "csv": "answers_seth.csv",
                  "items": parse((folder / "seth" / "seth_sheet.md").read_text(encoding="utf-8"), "H")}]
@@ -147,7 +153,7 @@ def main():
                 {"name": "TabFact sheet", "csv": "answers_tabfact.csv",
                  "items": parse((folder / "tabfact_sheet.md").read_text(encoding="utf-8"), "T")}]
         key = "labelcheck_v1"
-    instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
+    instructions = (locals().get("instructions_path") or folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
     body = "".join(f"<p>{line}</p>" if not line.startswith("|") else "" for line in
                    (re.sub(r"[`*]", "", ln) for ln in instructions.splitlines()[1:]) if line.strip())
     page = PAGE.replace("__SETS__", json.dumps(sets, ensure_ascii=False).replace("</", "<\\/"))

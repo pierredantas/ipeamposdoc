@@ -1,0 +1,200 @@
+{"arm": "S0", "claim_key": "b68a92a9b123ed32ddae96e5ab1e3428|The maximum number of years that a locomotive built in 1938 could have been in service, assuming it was withdrawn in the latest possible year, is 40.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0", "claim_key": "3ca51f974a30120a84a22b6e72b818ba|The average number of points received by the singers in this competition is 23.94.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0", "claim_key": "1c199a20dd01cf16dfb6eaaa838339ba|The minimum percentage increase in the Manchu population required in the \"north\" region to surpass the total Manchu population in the \"liaoning\" region is 76.18%.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0", "claim_key": "h-a3072e9a737e", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0", "claim_key": "h-3423ece86383", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0", "claim_key": "os-fbad551e74de7bb7-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S0", "claim_key": "h-817e8c454829", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0", "claim_key": "h-71d7a787bfd1", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0", "claim_key": "h-c7420a0df952", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0", "claim_key": "h-107a32f14a7a", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0", "claim_key": "h-ef250d3e37cc", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0", "claim_key": "2438086f1b3d0cb3f63d46f4c9eb8dbf|The total elevation of all mountains in the table is 34513.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0", "claim_key": "h-a6ea655795a8", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0", "claim_key": "0de7c3849d42dbb530462d3c2d393334|There are 2 films directed by Mostofa Sarwar Farooki that were submitted to the Academy Awards.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0", "claim_key": "h-4d1c1e45b4a9", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0", "claim_key": "h-7fa8809c91bd", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0", "claim_key": "h-0e977e6c205d", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0", "claim_key": "h-95ee8fbde4e2", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0", "claim_key": "h-b7de7a20f8ce", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0", "claim_key": "os-190e67d595eecd43-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S0", "claim_key": "os-6fe01c510ca84d5a-missing_column", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S0", "claim_key": "h-1e328686e240", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S0", "claim_key": "d8ac38ac5b42068555d9ce6ab619d048|The average number of episodes per season for 'The Wire' between 2002 and 2004 is 18.33.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S0", "claim_key": "223b47a687dda4049cbd996cc8e111be|The airport with the largest Airport Traffic Growth Rate from 2008 to 2009 is traian vuia international airport.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S0", "claim_key": "h-34e92a449b06", "source": "H", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S0", "claim_key": "os-e7cd84fb8b6bd739-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S0", "claim_key": "a1e8eb2edd205ca85ff3310d4a0ad0eb|The nation that has a total of 57 medals is U.S. Virgin Islands.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0", "claim_key": "db5d51a82497e56cdd5c4b55ba02f07b|Mexico (MEX) is the nation that won 4 gold medals and 3 silver medals.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0", "claim_key": "h-faf2e013f1cd", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4", "claim_key": "h-61bee2b9b9b5", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4", "claim_key": "h-107a3b0259e8", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4", "claim_key": "h-5581fae6e760", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4", "claim_key": "07ff6fa731c9061bf28789d3352ccd5c|The dairy producer with the lowest Failure Rate is guangzhou jinding dairy products factory.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4", "claim_key": "7982e29a97a23d0882ec57e3f0ef5106|franklin central hs has a higher total number of medals.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4", "claim_key": "os-10fe589f4c5d296c-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S4", "claim_key": "os-3f69b35926577b0d-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S4", "claim_key": "os-3006fdda8d612c31-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S4", "claim_key": "e3cdc02ff933ead57a5ddd0f4dc189c2|The total GDP of all South American countries listed in the table according to the 2011 IMF estimates is 124339.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4", "claim_key": "h-7bfdef1a8bae", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4", "claim_key": "03ef349b3920a798e7c9e3b44589d702|There are 14 teams that have a win percentage of 0.7 or higher.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4", "claim_key": "223b47a687dda4049cbd996cc8e111be|The airport with the largest Airport Traffic Growth Rate from 2008 to 2009 is george enescu international airport.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4", "claim_key": "h-b34463af9663", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4", "claim_key": "h-7ac4bc79cd3e", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4", "claim_key": "h-a8e452cbb4f9", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4", "claim_key": "h-45dbc64e391a", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4", "claim_key": "h-2fe06cf87978", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4", "claim_key": "3e5bae52d54ea5a02750c0f0bb794736|The total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia is 858.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4", "claim_key": "b991baa4ea3f9da3acf4bea043fd5b4d|The nation that ranked 3rd in the competition is mexico.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4", "claim_key": "df326b71a2a4177210d685c8bbd6cbf2|Ethiopia is the nation that ranked with a total of 8 medals, including 3 gold medals.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4", "claim_key": "d2db16edd343270475522cf1f70b86c6|Alpha Ambrose Kargbo made 13 3-pointers.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4", "claim_key": "os-f9081bb728fa3322-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S4", "claim_key": "os-4b7c759d8fe2d560-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S4", "claim_key": "h-c511bc1afb63", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S4", "claim_key": "80ec47226c5b0cbb341420c031fe2f81|The average number of viewers for the first 5 episodes of the series is 15.61.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S4", "claim_key": "h-3771afd504f6", "source": "H", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S4", "claim_key": "h-5d435325d829", "source": "H", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S4", "claim_key": "os-69d07b1e54b47743-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S4", "claim_key": "h-6b32b6629d14", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4p", "claim_key": "h-ed0e41186206", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4p", "claim_key": "h-61bee2b9b9b5", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4p", "claim_key": "h-d4cb4e603d48", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4p", "claim_key": "8cf0ed38375271dc4e7e1b2c750a206f|The couple with the highest Dance Efficiency is warren & kym.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4p", "claim_key": "h-e980b81b8e48", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S4p", "claim_key": "os-10fe589f4c5d296c-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S4p", "claim_key": "os-dd0b99820aa799a9-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S4p", "claim_key": "os-3006fdda8d612c31-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S4p", "claim_key": "955db57fe1895a7e2d1e08c2105c8dc3|The township with the highest population density is osborn.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4p", "claim_key": "641049a7c6d1991bcab451db8e49ac54|The average relative annual growth rate of Egypt is 1.21 greater than that of Morocco.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4p", "claim_key": "df326b71a2a4177210d685c8bbd6cbf2|France is the nation that ranked with a total of 8 medals, including 3 gold medals.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4p", "claim_key": "cfc333f2e1854df6737ffb8535ee51e5|The country with the highest percentage of orphans as a percentage of all children in 2001 was malawi (2001).", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4p", "claim_key": "6d38c7ec1308824230451156f31f1f00|The total number of medals won by switzerland is 6.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S4p", "claim_key": "h-117747c086a7", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4p", "claim_key": "h-f11b02c54feb", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4p", "claim_key": "h-33bca2851ae4", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4p", "claim_key": "412f39ec15ed20c84370029b2ff39ce5|Transparency International published its highest-ranked index in 2011.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S4p", "claim_key": "be0223bd4b1d4dcfcb9bf7d3351329b3|The total population of all districts in the city is 3304342.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4p", "claim_key": "h-63e7463ce8a9", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4p", "claim_key": "h-2b4d0bc9dd75", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4p", "claim_key": "h-3cbadaab174f", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S4p", "claim_key": "os-ff0edc350e7237a7-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S4p", "claim_key": "os-e0b39f0bc2f7f966-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S4p", "claim_key": "h-dacb820ed8c2", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S4p", "claim_key": "e3cdc02ff933ead57a5ddd0f4dc189c2|The total GDP of all South American countries listed in the table according to the 2011 IMF estimates is 124339.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S4p", "claim_key": "cfc333f2e1854df6737ffb8535ee51e5|The country with the highest percentage of orphans as a percentage of all children in 2001 was lesotho (2001).", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S4p", "claim_key": "80ec47226c5b0cbb341420c031fe2f81|The average number of viewers for the first 5 episodes of the series is 15.30.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S4p", "claim_key": "os-14616da749012c17-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S4p", "claim_key": "h-fddd924112f7", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "h-8fbe058a56fe", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0r", "claim_key": "h-63e7463ce8a9", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0r", "claim_key": "h-e69884ac4a1c", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0r", "claim_key": "h-ef78a839e0cb", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S0r", "claim_key": "os-fbad551e74de7bb7-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S0r", "claim_key": "os-f7d01ca6641d0b1b-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S0r", "claim_key": "426ece7cddb74096a231a636656e3cd3|The total number of students at the universities located in London is 38375.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0r", "claim_key": "h-53a4b47e2653", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0r", "claim_key": "c8a0829ce6f11dd2af255ba6d1e54552|The average prominence of mountain peaks in the Democratic Republic of the Congo with an elevation of at least 3000 meters is 2606.25.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0r", "claim_key": "ffe5d38c4973ddc4bd3ca6d9c2d34406|The total number of Outright Titles won by all schools in Belfast is 91.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0r", "claim_key": "h-5e822b866ff7", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S0r", "claim_key": "h-ea3162c1d9ce", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0r", "claim_key": "h-a6ea655795a8", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0r", "claim_key": "12419b5c2150c7e8e68d32f85ffc9faf|The total s ton that has the highest increase from the previous year between 2000 and 2006 is 3527469.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0r", "claim_key": "h-cde2102c0892", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S0r", "claim_key": "h-ec173e07b284", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "8cf0ed38375271dc4e7e1b2c750a206f|The couple with the highest Dance Efficiency is warren & kym.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "h-87abe9aefe22", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "h-2b4d0bc9dd75", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "os-063e1d90f62b6c4c-missing_column", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S0r", "claim_key": "os-7a7c8aebd2dbd180-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S0r", "claim_key": "1feeafc0b774633c4b7070d7295d0b2a|The average number of podiums achieved by a team in a single season is 1.57.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S0r", "claim_key": "d8ac38ac5b42068555d9ce6ab619d048|The average number of episodes per season for 'The Wire' between 2002 and 2004 is 18.33.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S0r", "claim_key": "51dbc10938c42844de86defc6426167b|The athlete won a gold medal in the 100 m event at the African Junior Championships in 2996.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S0r", "claim_key": "12419b5c2150c7e8e68d32f85ffc9faf|The total s ton that has the highest increase from the previous year between 2000 and 2006 is 5291204.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S0r", "claim_key": "os-3905f0f11cb27d0a-missing_column", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S0r", "claim_key": "h-40b136a6baed", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "h-96ef94c46b48", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S0r", "claim_key": "h-5d48e6424699", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S1", "claim_key": "h-3423ece86383", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S1", "claim_key": "d0a1f61b05fa1d4c1cada744578f10e0|The average market value of companies in the oil and gas industry with sales of at least 300 billion is 409.31.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S1", "claim_key": "0e1c11b51f0f810b21d0e25a20b82fc1|The difference between the average score of the top-ranked couple and the bottom-ranked couple is 9.6.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S1", "claim_key": "e22a374e087942766de36d3bd733f72a|The total quantity of orders placed in the earliest two years represented in the table is 32.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S1", "claim_key": "h-e69884ac4a1c", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S1", "claim_key": "os-0946b398758459d5-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S1", "claim_key": "os-25a2136c9fb01dd6-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S1", "claim_key": "os-fbad551e74de7bb7-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S1", "claim_key": "h-8b5c6e3cddf6", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S1", "claim_key": "h-f445d93b141c", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S1", "claim_key": "h-5ce38aad8fda", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S1", "claim_key": "h-24fcef3c2982", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S1", "claim_key": "h-4df6b33ee36f", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S1", "claim_key": "e067a40ab6736ac5a004d9dc69f2d5c0|The average age of the executives listed in the table is 51.44.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S1", "claim_key": "3642133c0b09a25ffa48bd6356c3a58d|The total population of regions in Italy with an area greater than 20000 square kilometers is 29270492.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S1", "claim_key": "641049a7c6d1991bcab451db8e49ac54|The average relative annual growth rate of Egypt is 1.21 greater than that of Morocco.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S1", "claim_key": "h-85adb13946c9", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S1", "claim_key": "h-6985a655a6bc", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S1", "claim_key": "h-e546998c8eca", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S1", "claim_key": "641049a7c6d1991bcab451db8e49ac54|The average relative annual growth rate of Egypt is 1.19 greater than that of Morocco.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S1", "claim_key": "f99e2389f5d1f9e1ea48c27d37ec0ec2|The election year in which the party achieved the highest percentage of popular vote was 3916.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S1", "claim_key": "os-3006fdda8d612c31-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S1", "claim_key": "os-2ea160de449b866a-missing_column", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S1", "claim_key": "h-7ead92a84b6b", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S1", "claim_key": "h-fe92dc7de4ef", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S1", "claim_key": "h-4165e7f21bda", "source": "H", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S1", "claim_key": "h-6b0974b93523", "source": "H", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S1", "claim_key": "os-6fe01c510ca84d5a-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S2", "claim_key": "h-8fbe058a56fe", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S2", "claim_key": "h-1b4b0a52fb6b", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S2", "claim_key": "d8ac38ac5b42068555d9ce6ab619d048|The average number of episodes per season for 'The Wire' between 2002 and 2004 is 8.80.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S2", "claim_key": "h-42b870fcc109", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S2", "claim_key": "h-31d8cdbc2319", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S2", "claim_key": "os-fbad551e74de7bb7-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S2", "claim_key": "8b3679190263b8ff21f47df999a55756|The season in which the skier achieved a giant slalom of 7 was 1993.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S2", "claim_key": "h-7345fa7aa546", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S2", "claim_key": "h-2f5fc6275582", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S2", "claim_key": "1d89eced1aa8f63f0c2c2cce640a2209|The highest-rated indicator in 2005 achieved a rank of 7.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S2", "claim_key": "h-953fb97d54d0", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S2", "claim_key": "6bf0106b75631feb6f504e4d48bb895c|There are 10 songs or hymns in the table that have a source from the book of Psalms.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S2", "claim_key": "h-b34463af9663", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S2", "claim_key": "h-66bb4344c9d5", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S2", "claim_key": "h-eab5dfb617bc", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S2", "claim_key": "h-40b136a6baed", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S2", "claim_key": "h-91d9c63103b4", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S2", "claim_key": "0a53ffc65168d29f6a0784ec6741ffb0|There are 113 diesel cars listed in the table.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S2", "claim_key": "h-aae2e2de4b04", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S2", "claim_key": "os-a8c319e563214ba1-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S2", "claim_key": "os-90381af4ebd38758-missing_column", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S2", "claim_key": "3642133c0b09a25ffa48bd6356c3a58d|The total population of regions in Italy with an area greater than 20000 square kilometers is 29270492.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S2", "claim_key": "3ca51f974a30120a84a22b6e72b818ba|The average number of points received by the singers in this competition is 23.47.", "source": "T", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S2", "claim_key": "80ec47226c5b0cbb341420c031fe2f81|The average number of viewers for the first 5 episodes of the series is 15.30.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S2", "claim_key": "e067a40ab6736ac5a004d9dc69f2d5c0|The average age of the executives listed in the table is 50.41.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S2", "claim_key": "os-724df4e64babf85b-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S2", "claim_key": "2438086f1b3d0cb3f63d46f4c9eb8dbf|The total elevation of all mountains in the table is 34515.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S2", "claim_key": "h-2b4d0bc9dd75", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S3", "claim_key": "3ca51f974a30120a84a22b6e72b818ba|The average number of points received by the singers in this competition is 23.94.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S3", "claim_key": "h-8fbe058a56fe", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S3", "claim_key": "092c7277b67f6da76a00a049f8ede3b9|The minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - c\u00f4te - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region is 897.99.", "source": "T", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S3", "claim_key": "h-14fc267d22dc", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S3", "claim_key": "h-06b5f188fcfd", "source": "H", "g": "false", "verdict": "supported", "stratum": ["supported", "false"]}
+{"arm": "S3", "claim_key": "os-fbad551e74de7bb7-absent_comparison", "source": "outside", "g": "outside_schema", "verdict": "supported", "stratum": ["supported", "outside_schema"]}
+{"arm": "S3", "claim_key": "h-24fcef3c2982", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S3", "claim_key": "h-7345fa7aa546", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S3", "claim_key": "2188238068289d7a4408ca02a059bc48|The athlete won a gold medal in the 100 m event in 2007.", "source": "T", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S3", "claim_key": "h-2d71d22fcc9e", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S3", "claim_key": "h-8f694ee9ce0b", "source": "H", "g": "true", "verdict": "supported", "stratum": ["supported", "true"]}
+{"arm": "S3", "claim_key": "092c7277b67f6da76a00a049f8ede3b9|The minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - c\u00f4te - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region is 880.38.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S3", "claim_key": "c8a0829ce6f11dd2af255ba6d1e54552|The average prominence of mountain peaks in the Democratic Republic of the Congo with an elevation of at least 3000 meters is 2606.25.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S3", "claim_key": "h-b34463af9663", "source": "H", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S3", "claim_key": "03ef349b3920a798e7c9e3b44589d702|There are 14 teams that have a win percentage of 0.7 or higher.", "source": "T", "g": "true", "verdict": "contradicted", "stratum": ["contradicted", "true"]}
+{"arm": "S3", "claim_key": "h-47888afec485", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S3", "claim_key": "b24100d2cb5ed9ab25a7fdadf8258089|The total number of individuals in the age groups between 10 and 35 is 30306.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S3", "claim_key": "bdfcc7e1bb6dc5eef09456c8ba56f46d|The number of cantons that have 'yes' in the 'separate secondary schools' column is 27.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S3", "claim_key": "h-6b32b6629d14", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S3", "claim_key": "os-cef68f96a25dc064-missing_column", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S3", "claim_key": "os-7dc96da61f0fb91d-absent_entity", "source": "outside", "g": "outside_schema", "verdict": "contradicted", "stratum": ["contradicted", "outside_schema"]}
+{"arm": "S3", "claim_key": "h-a5ee9bcab04c", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S3", "claim_key": "h-288a54305f6a", "source": "H", "g": "true", "verdict": "undetermined", "stratum": ["undetermined", "true"]}
+{"arm": "S3", "claim_key": "8cf0ed38375271dc4e7e1b2c750a206f|The couple with the highest Dance Efficiency is warren & kym.", "source": "T", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S3", "claim_key": "h-4165e7f21bda", "source": "H", "g": "false", "verdict": "undetermined", "stratum": ["undetermined", "false"]}
+{"arm": "S3", "claim_key": "os-04b76513032fc512-missing_column", "source": "outside", "g": "outside_schema", "verdict": "undetermined", "stratum": ["undetermined", "outside_schema"]}
+{"arm": "S3", "claim_key": "cbcc7b1e8b1ce02508f3c40557e13e0c|There are 8 regions in Italy with a population of more than 4 million.", "source": "T", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
+{"arm": "S3", "claim_key": "h-d173d652675e", "source": "H", "g": "false", "verdict": "contradicted", "stratum": ["contradicted", "false"]}
