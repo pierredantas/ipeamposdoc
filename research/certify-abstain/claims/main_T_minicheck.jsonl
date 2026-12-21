@@ -1,0 +1,170 @@
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "g": "true", "claim": "The average number of tropical cyclones per season is 10.6.", "minicheck": 0.0252}
+{"id": "29ba53ce7ca43a979263ed36798f62a3", "g": "false", "claim": "The average number of tropical cyclones per season is 16.1.", "minicheck": 0.0346}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "g": "true", "claim": "The total GDP (nominal) of all countries with a UN budget greater than 2% is 7700143.", "minicheck": 0.0495}
+{"id": "39c3b24be6bcb3e279ecccea6b641efc", "g": "false", "claim": "The total GDP (nominal) of all countries with a UN budget greater than 2% is 11550214.", "minicheck": 0.0494}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "g": "true", "claim": "The average age of the executives listed in the table is 51.44.", "minicheck": 0.0547}
+{"id": "e067a40ab6736ac5a004d9dc69f2d5c0", "g": "false", "claim": "The average age of the executives listed in the table is 50.41.", "minicheck": 0.0529}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "g": "true", "claim": "The average number of podiums achieved by a team in a single season is 1.57.", "minicheck": 0.0325}
+{"id": "1feeafc0b774633c4b7070d7295d0b2a", "g": "false", "claim": "The average number of podiums achieved by a team in a single season is 0.75.", "minicheck": 0.0208}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "g": "true", "claim": "The total elevation of all mountains in the table is 34513.", "minicheck": 0.0352}
+{"id": "2438086f1b3d0cb3f63d46f4c9eb8dbf", "g": "false", "claim": "The total elevation of all mountains in the table is 34515.", "minicheck": 0.0329}
+{"id": "b24100d2cb5ed9ab25a7fdadf8258089", "g": "true", "claim": "The total number of individuals in the age groups between 10 and 35 is 15153.", "minicheck": 0.0586}
+{"id": "b24100d2cb5ed9ab25a7fdadf8258089", "g": "false", "claim": "The total number of individuals in the age groups between 10 and 35 is 30306.", "minicheck": 0.0979}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "g": "true", "claim": "The total number of seats won by the party across all elections listed in the table is 1702.", "minicheck": 0.3536}
+{"id": "c2d0e0b5e2f5835d65687912d1ad3d7c", "g": "false", "claim": "The total number of seats won by the party across all elections listed in the table is 2553.", "minicheck": 0.3769}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "g": "true", "claim": "The total GDP of all South American countries listed in the table according to the 2011 IMF estimates is 124339.", "minicheck": 0.0178}
+{"id": "e3cdc02ff933ead57a5ddd0f4dc189c2", "g": "false", "claim": "The total GDP of all South American countries listed in the table according to the 2011 IMF estimates is 186508.", "minicheck": 0.0183}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "g": "true", "claim": "The total population of all districts in the city is 1652171.", "minicheck": 0.0282}
+{"id": "be0223bd4b1d4dcfcb9bf7d3351329b3", "g": "false", "claim": "The total population of all districts in the city is 3304342.", "minicheck": 0.0312}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "g": "true", "claim": "The total number of Outright Titles won by all schools in Belfast is 91.", "minicheck": 0.0415}
+{"id": "ffe5d38c4973ddc4bd3ca6d9c2d34406", "g": "false", "claim": "The total number of Outright Titles won by all schools in Belfast is 89.", "minicheck": 0.0337}
+{"id": "3ca51f974a30120a84a22b6e72b818ba", "g": "true", "claim": "The average number of points received by the singers in this competition is 23.47.", "minicheck": 0.0278}
+{"id": "3ca51f974a30120a84a22b6e72b818ba", "g": "false", "claim": "The average number of points received by the singers in this competition is 23.94.", "minicheck": 0.0252}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "g": "true", "claim": "The nation that has a total of 57 medals is Puerto Rico.", "minicheck": 0.836}
+{"id": "a1e8eb2edd205ca85ff3310d4a0ad0eb", "g": "false", "claim": "The nation that has a total of 57 medals is U.S. Virgin Islands.", "minicheck": 0.088}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "g": "true", "claim": "The nation that ranked 3rd in the competition is jamaica.", "minicheck": 0.3744}
+{"id": "b991baa4ea3f9da3acf4bea043fd5b4d", "g": "false", "claim": "The nation that ranked 3rd in the competition is mexico.", "minicheck": 0.0587}
+{"id": "d2db16edd343270475522cf1f70b86c6", "g": "true", "claim": "Alpha Ambrose Kargbo made 15 3-pointers.", "minicheck": 0.6176}
+{"id": "d2db16edd343270475522cf1f70b86c6", "g": "false", "claim": "Alpha Ambrose Kargbo made 13 3-pointers.", "minicheck": 0.1137}
+{"id": "993a7fd34ef053762ab118cd5ae0a3c0", "g": "true", "claim": "The number of Indians admitted in 2005 was 22141.", "minicheck": 0.9637}
+{"id": "993a7fd34ef053762ab118cd5ae0a3c0", "g": "false", "claim": "The number of Indians admitted in 2005 was 44282.", "minicheck": 0.0836}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "g": "true", "claim": "France is the nation that ranked with a total of 8 medals, including 3 gold medals.", "minicheck": 0.1826}
+{"id": "df326b71a2a4177210d685c8bbd6cbf2", "g": "false", "claim": "Ethiopia is the nation that ranked with a total of 8 medals, including 3 gold medals.", "minicheck": 0.056}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "g": "true", "claim": "Jamaica (JAM) is the nation that won 4 gold medals and 3 silver medals.", "minicheck": 0.1851}
+{"id": "db5d51a82497e56cdd5c4b55ba02f07b", "g": "false", "claim": "Mexico (MEX) is the nation that won 4 gold medals and 3 silver medals.", "minicheck": 0.0528}
+{"id": "29915db5c65f536063c9f0a89349a75b", "g": "true", "claim": "The average relative annual growth rate of the population in Saudi Arabia is 3.41.", "minicheck": 0.9057}
+{"id": "29915db5c65f536063c9f0a89349a75b", "g": "false", "claim": "The average relative annual growth rate of the population in Saudi Arabia is 3.48.", "minicheck": 0.7973}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "g": "true", "claim": "The team with 13 points and a goal difference of 17 is corinthians.", "minicheck": 0.2161}
+{"id": "9a37bff1bac90eb54cc51e99d4abef15", "g": "false", "claim": "The team with 13 points and a goal difference of 17 is auto.", "minicheck": 0.0967}
+{"id": "6d38c7ec1308824230451156f31f1f00", "g": "true", "claim": "The total number of medals won by switzerland is 6.", "minicheck": 0.4257}
+{"id": "6d38c7ec1308824230451156f31f1f00", "g": "false", "claim": "The total number of medals won by switzerland is 5.", "minicheck": 0.0517}
+{"id": "8b3679190263b8ff21f47df999a55756", "g": "true", "claim": "The season in which the skier achieved a giant slalom of 7 was 1993.", "minicheck": 0.7531}
+{"id": "8b3679190263b8ff21f47df999a55756", "g": "false", "claim": "The season in which the skier achieved a giant slalom of 7 was 3986.", "minicheck": 0.019}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "g": "true", "claim": "The total population of regions in Italy with an area greater than 20000 square kilometers is 29270492.", "minicheck": 0.0904}
+{"id": "3642133c0b09a25ffa48bd6356c3a58d", "g": "false", "claim": "The total population of regions in Italy with an area greater than 20000 square kilometers is 58540984.", "minicheck": 0.0787}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "g": "true", "claim": "The average market value of companies in the oil and gas industry with sales of at least 300 billion is 269.28.", "minicheck": 0.0631}
+{"id": "d0a1f61b05fa1d4c1cada744578f10e0", "g": "false", "claim": "The average market value of companies in the oil and gas industry with sales of at least 300 billion is 409.31.", "minicheck": 0.0559}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "g": "true", "claim": "The difference in PSI values between the province with the highest PSI value and the province with the lowest PSI value is 6.4.", "minicheck": 0.1416}
+{"id": "9294abdf58d2fa73160b9131f16ec61d", "g": "false", "claim": "The difference in PSI values between the province with the highest PSI value and the province with the lowest PSI value is 6.5.", "minicheck": 0.1056}
+{"id": "1c199a20dd01cf16dfb6eaaa838339ba", "g": "true", "claim": "The minimum percentage increase in the Manchu population required in the \"north\" region to surpass the total Manchu population in the \"liaoning\" region is 77.73%.", "minicheck": 0.0888}
+{"id": "1c199a20dd01cf16dfb6eaaa838339ba", "g": "false", "claim": "The minimum percentage increase in the Manchu population required in the \"north\" region to surpass the total Manchu population in the \"liaoning\" region is 76.18%.", "minicheck": 0.0663}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "g": "true", "claim": "The maximum number of years that a locomotive built in 1938 could have been in service, assuming it was withdrawn in the latest possible year, is 27.", "minicheck": 0.113}
+{"id": "b68a92a9b123ed32ddae96e5ab1e3428", "g": "false", "claim": "The maximum number of years that a locomotive built in 1938 could have been in service, assuming it was withdrawn in the latest possible year, is 40.", "minicheck": 0.0944}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "g": "true", "claim": "The total population of all places where Afrikaans is the most spoken language is 5954.", "minicheck": 0.0302}
+{"id": "6e909081b29bd08e4a7c528b6b5e1d84", "g": "false", "claim": "The total population of all places where Afrikaans is the most spoken language is 5955.", "minicheck": 0.0313}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "g": "true", "claim": "The average prominence of mountain peaks in the Democratic Republic of the Congo with an elevation of at least 3000 meters is 2606.25.", "minicheck": 0.0278}
+{"id": "c8a0829ce6f11dd2af255ba6d1e54552", "g": "false", "claim": "The average prominence of mountain peaks in the Democratic Republic of the Congo with an elevation of at least 3000 meters is 2658.38.", "minicheck": 0.0306}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "g": "true", "claim": "The minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - côte - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region is 880.38.", "minicheck": 0.0384}
+{"id": "092c7277b67f6da76a00a049f8ede3b9", "g": "false", "claim": "The minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - côte - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region is 897.99.", "minicheck": 0.038}
+{"id": "3e5bae52d54ea5a02750c0f0bb794736", "g": "true", "claim": "The total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia is 860.", "minicheck": 0.0321}
+{"id": "3e5bae52d54ea5a02750c0f0bb794736", "g": "false", "claim": "The total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia is 858.", "minicheck": 0.0512}
+{"id": "2188238068289d7a4408ca02a059bc48", "g": "true", "claim": "The athlete won a gold medal in the 100 m event in 2007.", "minicheck": 0.0716}
+{"id": "2188238068289d7a4408ca02a059bc48", "g": "false", "claim": "The athlete won a gold medal in the 100 m event in 2008.", "minicheck": 0.0247}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "g": "true", "claim": "The athlete won the gold medal in the 200m event at the European Junior Championships in 2011.", "minicheck": 0.0828}
+{"id": "676e45fc03dc0b9f312ff42d35bda0d1", "g": "false", "claim": "The athlete won the gold medal in the 200m event at the European Junior Championships in 2010.", "minicheck": 0.0304}
+{"id": "04ee0f17194c6801d956b34508e32420", "g": "true", "claim": "The captain who led the United States to the most victories captained the team 3 times.", "minicheck": 0.0441}
+{"id": "04ee0f17194c6801d956b34508e32420", "g": "false", "claim": "The captain who led the United States to the most victories captained the team 4 times.", "minicheck": 0.0376}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "g": "true", "claim": "The athlete won a gold medal in a 20 km event in 2010.", "minicheck": 0.8043}
+{"id": "c3b5ccefd2f494f20227e5932ecc5f4a", "g": "false", "claim": "The athlete won a gold medal in a 20 km event in 2008.", "minicheck": 0.0262}
+{"id": "028ff73df51114e5b016e37593d548ad", "g": "true", "claim": "The university with the most winners of the award in the sport of Basketball is the University of Connecticut Huskies.", "minicheck": 0.0374}
+{"id": "028ff73df51114e5b016e37593d548ad", "g": "false", "claim": "The university with the most winners of the award in the sport of Basketball is the University of Texas Longhorns.", "minicheck": 0.0313}
+{"id": "0de7c3849d42dbb530462d3c2d393334", "g": "true", "claim": "There are 2 films directed by Mostofa Sarwar Farooki that were submitted to the Academy Awards.", "minicheck": 0.5822}
+{"id": "0de7c3849d42dbb530462d3c2d393334", "g": "false", "claim": "There are 0 films directed by Mostofa Sarwar Farooki that were submitted to the Academy Awards.", "minicheck": 0.0348}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "g": "true", "claim": "The individual won the Young Artist Award in 2003 for their performance in the movie \"Road to Perdition\".", "minicheck": 0.961}
+{"id": "2d9cd413bf7d15b7e92be8a8a9a12efb", "g": "false", "claim": "The individual won the Teen Choice Awards in 2003 for their performance in the movie \"Road to Perdition\".", "minicheck": 0.0279}
+{"id": "51dbc10938c42844de86defc6426167b", "g": "true", "claim": "The athlete won a gold medal in the 100 m event at the African Junior Championships in 1997.", "minicheck": 0.7869}
+{"id": "51dbc10938c42844de86defc6426167b", "g": "false", "claim": "The athlete won a gold medal in the 100 m event at the African Junior Championships in 2996.", "minicheck": 0.0523}
+{"id": "e98478f17f738dd3bdd2ff3352d71381", "g": "true", "claim": "There are 5 cities/municipalities that have a population density of over 3000 per km square.", "minicheck": 0.1919}
+{"id": "e98478f17f738dd3bdd2ff3352d71381", "g": "false", "claim": "There are 6 cities/municipalities that have a population density of over 3000 per km square.", "minicheck": 0.2351}
+{"id": "4f1d765413de5719e856a8856cbea802", "g": "true", "claim": "The number of players who have scored more than 3 goals in total is 5.", "minicheck": 0.0841}
+{"id": "4f1d765413de5719e856a8856cbea802", "g": "false", "claim": "The number of players who have scored more than 3 goals in total is 6.", "minicheck": 0.034}
+{"id": "c053c02d128201b79cbbd11c395f542a", "g": "true", "claim": "There are 4 universities located in London.", "minicheck": 0.0356}
+{"id": "c053c02d128201b79cbbd11c395f542a", "g": "false", "claim": "There are 3 universities located in London.", "minicheck": 0.0411}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "g": "true", "claim": "There are 111 diesel cars listed in the table.", "minicheck": 0.0174}
+{"id": "0a53ffc65168d29f6a0784ec6741ffb0", "g": "false", "claim": "There are 113 diesel cars listed in the table.", "minicheck": 0.0175}
+{"id": "f72902b09ecc9fc2500e114d8c7519c2", "g": "true", "claim": "The number of years that had 3 or fewer hurricanes is 4.", "minicheck": 0.4694}
+{"id": "f72902b09ecc9fc2500e114d8c7519c2", "g": "false", "claim": "The number of years that had 3 or fewer hurricanes is 6.", "minicheck": 0.4013}
+{"id": "cbcc7b1e8b1ce02508f3c40557e13e0c", "g": "true", "claim": "There are 7 regions in Italy with a population of more than 4 million.", "minicheck": 0.0569}
+{"id": "cbcc7b1e8b1ce02508f3c40557e13e0c", "g": "false", "claim": "There are 8 regions in Italy with a population of more than 4 million.", "minicheck": 0.0591}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "g": "true", "claim": "The number of hurricanes that occurred in the month of September is 19.", "minicheck": 0.0322}
+{"id": "66ba5aa71ed35406e5bb3d31a2a25ef1", "g": "false", "claim": "The number of hurricanes that occurred in the month of September is 20.", "minicheck": 0.0301}
+{"id": "03ef349b3920a798e7c9e3b44589d702", "g": "true", "claim": "There are 14 teams that have a win percentage of 0.7 or higher.", "minicheck": 0.0333}
+{"id": "03ef349b3920a798e7c9e3b44589d702", "g": "false", "claim": "There are 15 teams that have a win percentage of 0.7 or higher.", "minicheck": 0.0276}
+{"id": "a6bf1a5c7ab44c8674bb88b508865392", "g": "true", "claim": "There are 7 cities that have a residential monthly usage of 1000 kwh above 12.", "minicheck": 0.0743}
+{"id": "a6bf1a5c7ab44c8674bb88b508865392", "g": "false", "claim": "There are 4 cities that have a residential monthly usage of 1000 kwh above 12.", "minicheck": 0.1314}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "g": "true", "claim": "There are 10 songs or hymns in the table that have a source from the book of Psalms.", "minicheck": 0.5792}
+{"id": "6bf0106b75631feb6f504e4d48bb895c", "g": "false", "claim": "There are 20 songs or hymns in the table that have a source from the book of Psalms.", "minicheck": 0.2484}
+{"id": "bdfcc7e1bb6dc5eef09456c8ba56f46d", "g": "true", "claim": "The number of cantons that have 'yes' in the 'separate secondary schools' column is 18.", "minicheck": 0.0278}
+{"id": "bdfcc7e1bb6dc5eef09456c8ba56f46d", "g": "false", "claim": "The number of cantons that have 'yes' in the 'separate secondary schools' column is 27.", "minicheck": 0.0296}
+{"id": "663af775c49891f680893517237e7158", "g": "true", "claim": "The number of transcription factors with an occurrence count greater than 1 is 3.", "minicheck": 0.1719}
+{"id": "663af775c49891f680893517237e7158", "g": "false", "claim": "The number of transcription factors with an occurrence count greater than 1 is 5.", "minicheck": 0.0845}
+{"id": "8cf0ed38375271dc4e7e1b2c750a206f", "g": "true", "claim": "The couple with the highest Dance Efficiency is brooke & derek.", "minicheck": 0.0516}
+{"id": "8cf0ed38375271dc4e7e1b2c750a206f", "g": "false", "claim": "The couple with the highest Dance Efficiency is warren & kym.", "minicheck": 0.0912}
+{"id": "223b47a687dda4049cbd996cc8e111be", "g": "true", "claim": "The airport with the largest Airport Traffic Growth Rate from 2008 to 2009 is george enescu international airport.", "minicheck": 0.0592}
+{"id": "223b47a687dda4049cbd996cc8e111be", "g": "false", "claim": "The airport with the largest Airport Traffic Growth Rate from 2008 to 2009 is traian vuia international airport.", "minicheck": 0.1147}
+{"id": "195f4751f33beb034c12cad860c293c0", "g": "true", "claim": "The driver with the highest Points Per Lap in this dataset is brian vickers.", "minicheck": 0.0753}
+{"id": "195f4751f33beb034c12cad860c293c0", "g": "false", "claim": "The driver with the highest Points Per Lap in this dataset is kyle petty.", "minicheck": 0.094}
+{"id": "955db57fe1895a7e2d1e08c2105c8dc3", "g": "true", "claim": "The township with the highest population density is osborn.", "minicheck": 0.0225}
+{"id": "955db57fe1895a7e2d1e08c2105c8dc3", "g": "false", "claim": "The township with the highest population density is otis.", "minicheck": 0.0153}
+{"id": "07ff6fa731c9061bf28789d3352ccd5c", "g": "true", "claim": "The dairy producer with the lowest Failure Rate is inner mongolia yili industrial group.", "minicheck": 0.2342}
+{"id": "07ff6fa731c9061bf28789d3352ccd5c", "g": "false", "claim": "The dairy producer with the lowest Failure Rate is guangzhou jinding dairy products factory.", "minicheck": 0.2664}
+{"id": "39987999e1badc7cd1a6f52f52b106cc", "g": "true", "claim": "The centre with the highest rating growth is tallinn.", "minicheck": 0.0801}
+{"id": "39987999e1badc7cd1a6f52f52b106cc", "g": "false", "claim": "The centre with the highest rating growth is taipei.", "minicheck": 0.0308}
+{"id": "d8ac38ac5b42068555d9ce6ab619d048", "g": "true", "claim": "The average number of episodes per season for 'The Wire' between 2002 and 2004 is 18.33.", "minicheck": 0.0356}
+{"id": "d8ac38ac5b42068555d9ce6ab619d048", "g": "false", "claim": "The average number of episodes per season for 'The Wire' between 2002 and 2004 is 8.80.", "minicheck": 0.0288}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "g": "true", "claim": "The total s ton that has the highest increase from the previous year between 2000 and 2006 is 3527469.", "minicheck": 0.0786}
+{"id": "12419b5c2150c7e8e68d32f85ffc9faf", "g": "false", "claim": "The total s ton that has the highest increase from the previous year between 2000 and 2006 is 5291204.", "minicheck": 0.0454}
+{"id": "412f39ec15ed20c84370029b2ff39ce5", "g": "true", "claim": "Transparency International published its highest-ranked index in 2011.", "minicheck": 0.0496}
+{"id": "412f39ec15ed20c84370029b2ff39ce5", "g": "false", "claim": "Transparency International published its highest-ranked index in 2009.", "minicheck": 0.0552}
+{"id": "e22a374e087942766de36d3bd733f72a", "g": "true", "claim": "The total quantity of orders placed in the earliest two years represented in the table is 31.", "minicheck": 0.1542}
+{"id": "e22a374e087942766de36d3bd733f72a", "g": "false", "claim": "The total quantity of orders placed in the earliest two years represented in the table is 32.", "minicheck": 0.0588}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "g": "true", "claim": "The year in which the number of typhus cases decreased the most compared to the previous year was 1929.", "minicheck": 0.0614}
+{"id": "e9e9a6d74cf7166df1967b0f0a2980ae", "g": "false", "claim": "The year in which the number of typhus cases decreased the most compared to the previous year was 1931.", "minicheck": 0.0558}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "g": "true", "claim": "The highest-rated indicator in 2005 achieved a rank of 7.", "minicheck": 0.0458}
+{"id": "1d89eced1aa8f63f0c2c2cce640a2209", "g": "false", "claim": "The highest-rated indicator in 2005 achieved a rank of 14.", "minicheck": 0.0225}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "g": "true", "claim": "The year in which the percentage of Catholics decreased the most compared to the previous year was 2005.", "minicheck": 0.0748}
+{"id": "a9c67600eb25ab046e30bae4b5075d92", "g": "false", "claim": "The year in which the percentage of Catholics decreased the most compared to the previous year was 4010.", "minicheck": 0.0231}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "g": "true", "claim": "The average number of viewers for the first 5 episodes of the series is 15.61.", "minicheck": 0.0278}
+{"id": "80ec47226c5b0cbb341420c031fe2f81", "g": "false", "claim": "The average number of viewers for the first 5 episodes of the series is 15.30.", "minicheck": 0.0252}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "g": "true", "claim": "The difference in elevation between the highest peak and the lowest peak in the table is 2851.", "minicheck": 0.068}
+{"id": "f70dbcddfad0dc93b70e326d3001cb0c", "g": "false", "claim": "The difference in elevation between the highest peak and the lowest peak in the table is 2852.", "minicheck": 0.0518}
+{"id": "426ece7cddb74096a231a636656e3cd3", "g": "true", "claim": "The total number of students at the universities located in London is 38375.", "minicheck": 0.0384}
+{"id": "426ece7cddb74096a231a636656e3cd3", "g": "false", "claim": "The total number of students at the universities located in London is 57562.", "minicheck": 0.0353}
+{"id": "d30106ae342799d7eb4975e6b88790d0", "g": "true", "claim": "The total number of episodes across Seasons 1, 2, and 3 is 116.", "minicheck": 0.03}
+{"id": "d30106ae342799d7eb4975e6b88790d0", "g": "false", "claim": "The total number of episodes across Seasons 1, 2, and 3 is 174.", "minicheck": 0.0409}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "g": "true", "claim": "The total number of locomotives built in the year 1909 is 5.", "minicheck": 0.0156}
+{"id": "cc21a2e2ee8475bf4f2f7e6bc0021832", "g": "false", "claim": "The total number of locomotives built in the year 1909 is 10.", "minicheck": 0.0156}
+{"id": "199a04fdbb34f602ab199c202f64f5be", "g": "true", "claim": "The total amount of energy produced from wind power and biomass and waste in China and the United States in 2011 is 283.6.", "minicheck": 0.0454}
+{"id": "199a04fdbb34f602ab199c202f64f5be", "g": "false", "claim": "The total amount of energy produced from wind power and biomass and waste in China and the United States in 2011 is 289.3.", "minicheck": 0.0974}
+{"id": "447813cef258e268820b0788458283ad", "g": "true", "claim": "The difference in enrollment between the institution with the highest enrollment and the institution with the lowest enrollment is 5702.", "minicheck": 0.0524}
+{"id": "447813cef258e268820b0788458283ad", "g": "false", "claim": "The difference in enrollment between the institution with the highest enrollment and the institution with the lowest enrollment is 5704.", "minicheck": 0.0518}
+{"id": "f51a77d4ffba1aedfe3cc6743ed3e054", "g": "true", "claim": "Animal 6 has the highest metabolic rate among all the females.", "minicheck": 0.0508}
+{"id": "f51a77d4ffba1aedfe3cc6743ed3e054", "g": "false", "claim": "Animal 5 has the highest metabolic rate among all the females.", "minicheck": 0.018}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "g": "true", "claim": "The region with the highest rainfall by volume (km³/year) is huetar atlántico.", "minicheck": 0.8082}
+{"id": "d5f9a7bbcbc5f26735c8f332d75a2c36", "g": "false", "claim": "The region with the highest rainfall by volume (km³/year) is brunca.", "minicheck": 0.3676}
+{"id": "f99e2389f5d1f9e1ea48c27d37ec0ec2", "g": "true", "claim": "The election year in which the party achieved the highest percentage of popular vote was 1958.", "minicheck": 0.4781}
+{"id": "f99e2389f5d1f9e1ea48c27d37ec0ec2", "g": "false", "claim": "The election year in which the party achieved the highest percentage of popular vote was 3916.", "minicheck": 0.0259}
+{"id": "682533d22442892ff958f52e5523cead", "g": "true", "claim": "The team achieved the highest success rate in 2011.", "minicheck": 0.0638}
+{"id": "682533d22442892ff958f52e5523cead", "g": "false", "claim": "The team achieved the highest success rate in 1006.", "minicheck": 0.0455}
+{"id": "cfc333f2e1854df6737ffb8535ee51e5", "g": "true", "claim": "The country with the highest percentage of orphans as a percentage of all children in 2001 was malawi (2001).", "minicheck": 0.1745}
+{"id": "cfc333f2e1854df6737ffb8535ee51e5", "g": "false", "claim": "The country with the highest percentage of orphans as a percentage of all children in 2001 was lesotho (2001).", "minicheck": 0.438}
+{"id": "da3b06794c40fc042b0b94985865f012", "g": "true", "claim": "The state with the highest HIV awareness percentage among females is manipur.", "minicheck": 0.3898}
+{"id": "da3b06794c40fc042b0b94985865f012", "g": "false", "claim": "The state with the highest HIV awareness percentage among females is madhya pradesh.", "minicheck": 0.1062}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "g": "true", "claim": "ayala high school has a higher total number of medals.", "minicheck": 0.9064}
+{"id": "7982e29a97a23d0882ec57e3f0ef5106", "g": "false", "claim": "franklin central hs has a higher total number of medals.", "minicheck": 0.1951}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "g": "true", "claim": "The difference in enrollment between the school with the highest enrollment and the school with the lowest enrollment is 1279.", "minicheck": 0.0402}
+{"id": "be9cbb9a182bb4bf349e35b9d80a915c", "g": "false", "claim": "The difference in enrollment between the school with the highest enrollment and the school with the lowest enrollment is 1918.", "minicheck": 0.0772}
+{"id": "641049a7c6d1991bcab451db8e49ac54", "g": "true", "claim": "The average relative annual growth rate of Egypt is 1.21 greater than that of Morocco.", "minicheck": 0.4385}
+{"id": "641049a7c6d1991bcab451db8e49ac54", "g": "false", "claim": "The average relative annual growth rate of Egypt is 1.19 greater than that of Morocco.", "minicheck": 0.3773}
+{"id": "0e1c11b51f0f810b21d0e25a20b82fc1", "g": "true", "claim": "The difference between the average score of the top-ranked couple and the bottom-ranked couple is 9.8.", "minicheck": 0.1598}
+{"id": "0e1c11b51f0f810b21d0e25a20b82fc1", "g": "false", "claim": "The difference between the average score of the top-ranked couple and the bottom-ranked couple is 9.6.", "minicheck": 0.1532}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "g": "true", "claim": "The value of 'dp / da' in the 2004 election is 7 greater than the value in the 1999 election.", "minicheck": 0.2243}
+{"id": "2cc20a5dd6173fffd764c084e131854e", "g": "false", "claim": "The value of 'dp / da' in the 2004 election is 6 greater than the value in the 1999 election.", "minicheck": 0.2168}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "g": "true", "claim": "The total number of executions in Córdoba compared to Valencia is 34 greater.", "minicheck": 0.1066}
+{"id": "4fbaad0b3bacf8c4a5741ff081c032c4", "g": "false", "claim": "The total number of executions in Córdoba compared to Valencia is 32 greater.", "minicheck": 0.1165}
+{"id": "15fc361cf762e783b8cb8befaff00759", "g": "true", "claim": "The year in which the number of typhus cases had the least difference compared to the number of smallpox cases was 1929.", "minicheck": 0.2132}
+{"id": "15fc361cf762e783b8cb8befaff00759", "g": "false", "claim": "The year in which the number of typhus cases had the least difference compared to the number of smallpox cases was 1928.", "minicheck": 0.1229}
+{"id": "371bc736c7ec115f86c9e1a7ddd9c568", "g": "true", "claim": "The difference between the highest and second-highest points scores is 39.", "minicheck": 0.1799}
+{"id": "371bc736c7ec115f86c9e1a7ddd9c568", "g": "false", "claim": "The difference between the highest and second-highest points scores is 20.", "minicheck": 0.0935}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "g": "true", "claim": "The average high temperature in July is 51.93 degrees higher than the average high temperature in January across all cities.", "minicheck": 0.1197}
+{"id": "58c12f5c85dc3306c3e383b2ae5f130c", "g": "false", "claim": "The average high temperature in July is 52.97 degrees higher than the average high temperature in January across all cities.", "minicheck": 0.0986}

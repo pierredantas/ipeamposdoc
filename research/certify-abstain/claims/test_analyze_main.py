@@ -136,12 +136,46 @@ class ConditionTest(unittest.TestCase):
         self.assertEqual((out["certified_c1"], out["certified_on_effective"]), (2, 1))
 
 
+class S0rTest(unittest.TestCase):
+    """Truncation handling and the B17 reading rule."""
+
+    def setUp(self):
+        self.rows = []
+        for i in range(10):
+            verdict = "supported" if i < 2 else "contradicted"
+            self.rows.append(rec("S0r", f"c{i}", "undetermined" if i in (8, 9) else verdict, "false", table=f"t{i}",
+                                 kind="truncated" if i in (8, 9) else "answered"))
+            self.rows.append(rec("S4", f"c{i}", "supported" if i == 9 else "contradicted", "false", table=f"t{i}", kind="decided"))
+
+    def test_truncated_detection(self):
+        self.assertEqual(sum(am.is_truncated(r) for r in self.rows), 2)
+        outside = {**rec("S0r", "x", "undetermined", "outside_schema", source="outside"), "kind": "missing_column", "arm_kind": "truncated"}
+        self.assertTrue(am.is_truncated(outside))
+
+    def test_sensitivity_removes_claims_from_both_arms(self):
+        frame = am.Frame(self.rows, draws=20)
+        out = am.truncation_sensitivity(frame, self.rows, ("S4",))
+        cw = next(r for r in out if r["metric"] == "CW")
+        self.assertEqual((cw["claims_kept"], cw["claims_removed"]), (8, 2))
+        self.assertAlmostEqual(cw["diff"], 2 / 8 - 0)
+
+    def test_reading_rule(self):
+        def row(arm, group, rate, low, high):
+            return {"arm": arm, "group": group, "rate": rate, "low": low, "high": high}
+        table = [row("S0r", "pooled N", 0.1, 0.05, 0.15), row("S4", "pooled N", 0.12, 0.08, 0.2),
+                 row("S0r", "pooled true", 0.5, 0.4, 0.6), row("S4", "pooled true", 0.4, 0.3, 0.5)]
+        self.assertTrue(am.reading_rule(table).startswith("not separable"))
+        table[0].update(low=0.3, high=0.4, rate=0.35)
+        table[1].update(low=0.0, high=0.05, rate=0.02)
+        self.assertEqual(am.reading_rule(table), "S4 certifies fewer wrong claims than S0r")
+
+
 @unittest.skipUnless(TABLEBENCH.exists(), "TableBench file not present")
 class PilotSmokeTest(unittest.TestCase):
     """The script runs end to end on the pilot records. Main-run files are never read here."""
 
     def test_pilot_run(self):
-        args = type("A", (), {"tablebench": str(TABLEBENCH), "t": str(HERE / "pilot_run_v1.jsonl"), "outside": None, "seth": None})()
+        args = type("A", (), {"tablebench": str(TABLEBENCH), "t": [str(HERE / "pilot_run_v1.jsonl")], "outside": None, "seth": None})()
         records = am.load_all(args)
         self.assertTrue(all(r["table"] for r in records))
         self.assertEqual(len(records), 1398)

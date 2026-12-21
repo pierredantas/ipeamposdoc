@@ -1,7 +1,7 @@
 """Analysis of the main run as fixed in analysis_plan.md (ledger gate AP), standard library only.
 
-Usage: python3 -I analyze_main.py TABLEBENCH_JSONL --t FILE [--outside FILE] [--seth FILE] [--detectors PREFIX]
-       [--seth-key FILE] [--json OUT]
+Usage: python3 -I analyze_main.py TABLEBENCH_JSONL --t FILE... [--outside FILE...] [--seth FILE...] [--detectors PREFIX]
+       [--seth-key FILE]
 PREFIX names the detector files PREFIX_T_minicheck.jsonl, PREFIX_outside_selfcheck.jsonl and so on.
 The script prints tables and writes nothing else; the plan says no result is read before the script hash is logged.
 """
@@ -407,6 +407,86 @@ def cost_report(records, arms=ARMS):
     return out
 
 
+def is_truncated(r):
+    """An S0r call that reached the cap without a final answer (B15)."""
+    return r["arm"] == "S0r" and (r.get("arm_kind") or r["kind"]) == "truncated"
+
+
+def rate_ci(frame, rows, num, den):
+    """Rate with a percentile interval from the cluster bootstrap."""
+    n_vec = frame.vec(rows, lambda r: den(r) and num(r))
+    d_vec = frame.vec(rows, den)
+    values = boot_values(frame, lambda w: ratio(dot(w, n_vec), dot(w, d_vec)))
+    return {"k": sum(n_vec), "n": sum(d_vec), "rate": ratio(sum(n_vec), sum(d_vec)),
+            "low": percentile(values, 0.025), "high": percentile(values, 0.975)}
+
+
+def bootstrap_table(frame, records, arms=("S0", "S0r", "S4")):
+    """B17: CW and R per source group, pooled over N and over true claims, and C1 on effective corruption."""
+    out = []
+    for arm in arms:
+        c0 = list(per_claim(records, arm).values())
+        for name, pred in source_groups().items():
+            sub = [r for r in c0 if pred(r)]
+            if sub:
+                metric = "R" if name in ("T_true", "H_entailed") else "CW"
+                out.append({"arm": arm, "group": name, "metric": metric, **rate_ci(frame, sub, supported, everything)})
+        out.append({"arm": arm, "group": "pooled N", "metric": "CW", **rate_ci(frame, c0, supported, non_true)})
+        out.append({"arm": arm, "group": "pooled true", "metric": "R", **rate_ci(frame, c0, supported, is_true)})
+        c1 = [r for r in per_claim(records, arm, "C1").values() if r.get("corruption_effective") and r["g"] == "false"]
+        if c1:
+            out.append({"arm": arm, "group": "C1 effective false", "metric": "CW", **rate_ci(frame, c1, supported, everything)})
+    return out
+
+
+def reading_rule(table):
+    """B17: compare S0r with S4 on pooled CW and R."""
+    row = {(r["arm"], r["group"]): r for r in table}
+    r_cw, s_cw = row.get(("S0r", "pooled N")), row.get(("S4", "pooled N"))
+    r_r, s_r = row.get(("S0r", "pooled true")), row.get(("S4", "pooled true"))
+    if not (r_cw and s_cw and r_r and s_r):
+        return "S0r or S4 missing"
+    overlap = r_cw["low"] <= s_cw["high"] and s_cw["low"] <= r_cw["high"]
+    if overlap and r_r["rate"] >= s_r["rate"]:
+        return "not separable: S4's advantage over S0 cannot be separated from reasoning and computation"
+    if r_cw["low"] > s_cw["high"]:
+        return "S4 certifies fewer wrong claims than S0r"
+    return "no verdict on cause: report the numbers"
+
+
+def truncation_report(records):
+    """Truncated S0r calls per source and condition."""
+    counts = Counter()
+    for r in records:
+        if r["arm"] == "S0r":
+            counts[(r["source"], r["condition"], "truncated" if is_truncated(r) else "answered")] += 1
+    return [{"source": k[0], "condition": k[1], "kind": k[2], "calls": v} for k, v in sorted(counts.items())]
+
+
+def truncation_sensitivity(frame, records, others=("S0", "S4")):
+    """B15: CW and R of S0r and of another arm with the claims S0r truncated removed from both."""
+    dropped = {metrics.claim_key(r) for r in records if is_truncated(r) and r["condition"] == "C0"}
+    out = []
+    for other in others:
+        rows_a, rows_b, _ = aligned(records, "S0r", other)
+        keep = [(a, b) for a, b in zip(rows_a, rows_b) if metrics.claim_key(a) not in dropped]
+        rows_a, rows_b = [a for a, _ in keep], [b for _, b in keep]
+        for metric in ("CW", "R"):
+            out.append({"a": "S0r", "b": other, "metric": metric, "claims_kept": len(keep), "claims_removed": len(dropped),
+                        **paired(frame, rows_a, rows_b, metric)})
+    return out
+
+
+def exploratory_pairs(frame, records, arms):
+    """Pairs with S0r on the five metrics, outside the BH family (B17)."""
+    out = []
+    for other in arms:
+        rows_a, rows_b, unmatched = aligned(records, "S0r", other)
+        for metric in METRIC_DEFS:
+            out.append({"a": "S0r", "b": other, "metric": metric, "unmatched": unmatched, **paired(frame, rows_a, rows_b, metric)})
+    return out
+
+
 def load_all(args):
     """Read and validate the arm records and attach sources and clusters."""
     questions = {q["id"]: q for q in read_jsonl(args.tablebench)}
@@ -415,9 +495,11 @@ def load_all(args):
     def table_of(question_id):
         return outside_schema.table_hash(*outside_schema.load_table(questions[question_id]))
 
-    records = attach(read_jsonl(args.t), "T", table_of)
-    for path, source in ((args.outside, "outside"), (args.seth, "H")):
-        if path:
+    records = []
+    for path in args.t:
+        records += attach(read_jsonl(path), "T", table_of)
+    for paths, source in ((args.outside, "outside"), (args.seth, "H")):
+        for path in paths or ():
             records += attach(read_jsonl(path), source)
     validate(records, "arm records")
     return records
@@ -452,9 +534,9 @@ def main():
     """Run the analysis of analysis_plan.md on the files named on the command line."""
     parser = argparse.ArgumentParser()
     parser.add_argument("tablebench")
-    parser.add_argument("--t", required=True)
-    parser.add_argument("--outside")
-    parser.add_argument("--seth")
+    parser.add_argument("--t", required=True, nargs="+")
+    parser.add_argument("--outside", nargs="+")
+    parser.add_argument("--seth", nargs="+")
     parser.add_argument("--detectors")
     parser.add_argument("--seth-key")
     args = parser.parse_args()
@@ -465,6 +547,13 @@ def main():
     show("per-source table", source_table(records, arms))
     base_arms = [a for a in arms if a != "S0r"]
     show("family (B8, BH 0.10, pooled C0)", family(frame, records, base_arms))
+    if "S0r" in arms:
+        show("S0r truncation by source and condition", truncation_report(records))
+        show("S0r pairs, exploratory (outside the BH family)", exploratory_pairs(frame, records, base_arms))
+        show("S0r truncation sensitivity (B15)", truncation_sensitivity(frame, records))
+        table = bootstrap_table(frame, records)
+        show("B17 CW and R with table-bootstrap intervals", table)
+        print("\n## B17 reading rule:", reading_rule(table))
     t_only = [r for r in records if r["source"] == "T"]
     show("set T alone (exploratory)", family(Frame(t_only), t_only, base_arms))
     result = h1(frame, records, [a for a in TAU_ARMS if a in arms])
