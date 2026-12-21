@@ -1,0 +1,168 @@
+item,label,complete_list,note
+V001,FALSE,no,11 of 31 listed players are not French (not less than 10); alphabetical excerpt (M names only)
+V002,TRUE,no,"Estadio Monumental, Santiago, Chile hosted 2014 FIFA World Cup qualification matches"
+V003,TRUE,unsure,Average age of the 9 listed executives is 51.44 (51.444...)
+V004,FALSE,unsure,"Table lists 1993-1995 before 1996 (1993 was in Orlando, Florida); Cape Town was 1996, not first"
+V005,TRUE,unsure,2 events listed in Turin (1909: rings and team all-round)
+V006,FALSE,yes,"Highest average is brooke & derek (27.1), not warren & kym (24.8); 'Dance Efficiency' is not a column"
+V007,FALSE,yes,"Highest increase from previous year is 2004->2005 (+441,716) to total s ton 3,527,469, not 5,291,204"
+V008,FALSE,unsure,"Only 2 players have transfer fee 'free' (jean-claude darcheville, chris burke), not 5"
+V009,TRUE,yes,Highest 'orphans as % of all children' in 2001 is malawi (2001) at 17.5%
+V010,NOT_IN_TABLE,no,cwmgors rfc is not in the table; table has 12 clubs and appears to be an excerpt or different division
+V011,FALSE,no,"manu ginobili (44) was on february 21, 2008 (spurs at timberwolves); february 28, 2008 (mavericks at spurs) was tim duncan (31)"
+V012,FALSE,yes,57 total medals is Puerto Rico; U.S. Virgin Islands has 5
+V013,FALSE,yes,"hyatt regency hotel height is 271 ft / 83 m, not 1414"
+V014,FALSE,yes,"27.1 - 17.3 = 9.8, not 9.6"
+V015,FALSE,yes,1982 is norman sisisky's 'first elected' year; re-elected refers to the current election row
+V016,TRUE,yes,"good old boy appears 5 times between 1995 and 2009 (1995, 2002x2, 2005, 2009)"
+V017,FALSE,yes,"Highest in 2001 is malawi (2001) at 17.5%, not lesotho (2001) at 17.0%"
+V018,UNCLEAR,unsure,"Dec values in table are missing degree numbers/signs (malformed: 'degree18′04″'), so '°59′28″' cannot be verified"
+V019,FALSE,yes,"Only 4 seasons took place in Australia (1, 2, 3, 6), not 5; erin dooley was the mole in season 6"
+V020,FALSE,yes,"49ers lost 4 games (l) in 1947, not 8 (they won 8)"
+V021,TRUE,unsure,"may 30, 1982 corning classic runner-up is patty sheehan"
+V022,FALSE,yes,No round 2 row in table; estevan bruins (wchl) defensemen were drafted in rounds 3 and 6
+V023,FALSE,yes,"In 2008, int yds is 8 (not greater than 8); other values match (solos 98, sacks 1 < 2, tackles 132)"
+V024,TRUE,yes,"Average viewers for the first 5 episodes listed (series 25-29) is 15.614, which rounds to 15.61"
+V025,FALSE,yes,"tom reynolds elected 1998, sherwood boehlert elected 1982: 16 years apart, not 10"
+V026,FALSE,yes,"Egypt 2.29 - Morocco 1.08 = 1.21, not 1.19"
+V027,FALSE,unsure,"john crotty is listed as guard (virginia), not center"
+V028,NOT_IN_TABLE,no,"covasna is not in the table (table lists US counties, not Romanian counties)"
+V029,TRUE,yes,2007 NACAC Championships 100 m position is 1st
+V030,TRUE,yes,14 of 31 teams have win pct >= 0.7
+V031,TRUE,yes,"London universities sum: 19,020 + 7,615 + 7,215 + 4,525 = 38,375"
+V032,TRUE,yes,Rank 3 (iraq) 3.06 > rank 2 (algeria) 2.11
+V033,FALSE,yes,"damon hill completed 63 laps and michael schumacher 10: hill completed 53 more laps, not fewer"
+V034,NOT_IN_TABLE,no,great britain is not in the table
+V035,TRUE,yes,Season 3 episode 12 (busy box) was directed by rick morales
+V036,FALSE,yes,"4 gold and 3 silver is Jamaica (JAM), not Mexico (MEX)"
+V037,TRUE,yes,reestore requested 50000 from deborah meaden & theo paphitis
+V038,TRUE,yes,hale irwin has total = wd
+V039,TRUE,yes,Highest 2008->2009 growth rate is george enescu international airport (+68.06%)
+V040,TRUE,yes,"rob thomas wrote 'credit where credit 's due' (episode, not song)"
+V041,FALSE,yes,"kings island opened in 1999, not before 1999"
+V042,FALSE,yes,"Game 3 was at dodger stadium (and table is 1978, not 1997)"
+V043,FALSE,yes,"Earthquakes >=7.7 in Asia: Iran (35) + Pakistan (825) = 860, not 858"
+V044,FALSE,yes,1 blackfriars height is not 2336 m (table top building is 225 m)
+V045,FALSE,yes,"Only 1 opponent (naomi cavaday) played on hard surface, not 2"
+V046,FALSE,yes,Played steelers 2 times and colts 1 time
+V047,FALSE,unsure,"'reno' is the place where the record/time was set, not donovan bailey's hometown"
+V048,TRUE,yes,"geelong lost with 109 pts; only collingwood (184) and carlton (109, tied) are not below them"
+V049,NOT_IN_TABLE,no,.40 s&w is not in the table
+V050,TRUE,yes,Every row lists 4 rowers
+V051,TRUE,yes,Sum of podiums (1+1+1+6+0+2+0 = 11) / 7 = 1.5714 -> 1.57
+V052,TRUE,yes,"2 films directed by Mostofa Sarwar Farooki submitted to Academy Awards (Television, Doob: No Bed of Roses)"
+V053,FALSE,yes,"Earliest two years (1893, 1894) total quantity is 31, not 32"
+V054,TRUE,yes,"Highest-rated (lowest rank number) in 2005 is annual diesel consumption in agriculture, rank 7"
+V055,NOT_IN_TABLE,no,"Osaka, Japan is not in the table"
+V056,FALSE,yes,"Match against marc lopez and rafael nadal resulted in runner-up (loss), not victory"
+V057,UNCLEAR,unsure,4 february scores are 97-77 and 81-89; 4485 is a crowd figure from 6 february
+V058,TRUE,yes,"Rolling Stones theme (top 12, wild horses) has order = 6"
+V059,NOT_IN_TABLE,no,Year 2010 is not in the table (table covers 2000-2006)
+V060,FALSE,yes,"3 gold and 8 total medals is France, not Ethiopia"
+V061,FALSE,yes,"la haute-cote-nord min = 660, avg = 1540.375; diff = 880.38, not 897.99"
+V062,TRUE,yes,brian snitker managed 3 years vs jeff cox 1 year
+V063,TRUE,yes,Highest single-game rebounds in the table is 20
+V064,FALSE,yes,Table has no year of establishment column; career spans are 1921-1979
+V065,NOT_IN_TABLE,no,ningxia is not in the table
+V066,TRUE,yes,Episode 4x05 has ulrika jonsson and michael mcintyre on sean's team
+V067,FALSE,yes,"Ages 10-35 sum: 4,428 + 2,396 + 2,656 + 5,673 = 15,153, not 30,306"
+V068,FALSE,yes,"Nov 29 melbourne tigers game was at marrara stadium, not state sports centre"
+V069,TRUE,yes,"July 28, 2013 final opponent is tommy robredo"
+V070,FALSE,yes,"Alpha Ambrose Kargbo made 15 3-pointers, not 13"
+V071,NOT_IN_TABLE,no,guizhou is not in the table (table lists Italian regions)
+V072,TRUE,yes,demetrius jemison height is 6 - 8
+V073,FALSE,yes,franklin central hs has 6 total medals; max in table is 7 (ayala high school)
+V074,NOT_IN_TABLE,no,chepunyal hills is not in the table
+V075,FALSE,yes,"7 regions have population > 4,000,000, not 8"
+V076,FALSE,yes,"In the 2-3 game (dec 26, pittsburgh at st louis), points is 20 (not less than 20)"
+V077,FALSE,yes,"Average viewers for the first 5 episodes is 15.614 (15.61), not 15.30"
+V078,FALSE,yes,"Oil and gas companies with sales >=300B average market value is 269.28, not 409.31"
+V079,NOT_IN_TABLE,no,Season 2016 is not in the table (table ends at 2013)
+V080,FALSE,yes,"Total population sum is 1,652,171, not 3,304,342"
+V081,TRUE,yes,4 of 27 rows had transfer window != summer
+V082,TRUE,yes,Regions with area > 20000 km2 population sum = 29270492
+V083,FALSE,yes,"2008 club olympiacos players: ['boyan yordanov', 'krasimir gaydarski']"
+V084,FALSE,yes,"Rows with built year > 2008: [('downer rail', '2009'), ('pacific national', '2009 - 2011'), ('whitehaven coal', '2011'), ('genesee & wyoming australia', '2011 - 2012')]"
+V085,TRUE,yes,"Soviet union teams: [(2, 'marina cherkasova / sergei shakhrai'), (4, 'irina vorobieva / igor lisovski'), (5, 'marina pestova / stanislav leonovich')]"
+V086,FALSE,yes,Top 10 missing at least one medal: ['south africa']
+V087,FALSE,yes,"The Wire 2002-2004 episodes: [11, 9, 4, 11, 8, 12], avg=9.17"
+V088,FALSE,yes,"13.52 m year=2015, 1:26:21 year=None"
+V089,UNCLEAR,unsure,AT&T Pebble Beach is not listed in the wins table; cannot verify if it is the only one never played
+V090,NOT_IN_TABLE,no,cody zeller not in table
+V091,TRUE,yes,"5.8 row: [['5.8', '5.8 m', '2.5 m', '22.8 m square', '2', 'daggerboards design : roy seaman']]"
+V092,TRUE,yes,"berger grid=[7], panis grid=[11]"
+V093,TRUE,yes,"France row: [['3.', 'France', '3', '3', '2', '8']]"
+V094,FALSE,yes,"Sept 11 max attendance: south florida vs no 8 florida (90612), not south florida vs washington"
+V095,TRUE,yes,"Win by TKO: [['win', '6 - 3', 'stanislav nuschik', 'tko', 'bars - moscow vs st petersburg', '2', 'moscow , russia'], ['win', '2 - 0', 'zabir elbiev', 'tko (cut)', 'iafc - pankration russian championship 1999', '1', 'russia']]"
+V096,FALSE,yes,"Existing members row: [['existing members (1973)', '192457106', '1299536', '2381396', '12374']]"
+V097,FALSE,yes,Diesel count = 111
+V098,FALSE,yes,No gold medal in 100 m in 2996 (typo year in claim)
+V099,TRUE,yes,diff=880.38
+V100,FALSE,yes,"Total rows=5, 1985 count=3"
+V101,FALSE,yes,15 jul set 2 16-25: []
+V102,TRUE,yes,"Match: [['dongshan district', '东山区', '東山區', 'dōngshān qū', '4575', '175239', '38']]"
+V103,FALSE,yes,Attempts sum=499
+V104,FALSE,yes,1938 locomotives max years in table=27
+V105,FALSE,yes,'final' stage wins=1
+V106,FALSE,yes,national bank building: []
+V107,TRUE,yes,"Rankin county projects: ['flowood site', 'sonford products']"
+V108,FALSE,yes,"Lowest failure rate: (0.02857142857142857, 'inner mongolia yili industrial group')"
+V109,TRUE,yes,"Switzerland: [['11', 'switzerland', '2', '2', '2', '6']]"
+V110,FALSE,yes,"Wins==losses: ['north carolina tar heels', 'notre dame fighting irish', 'pitt panthers', 'syracuse orange']"
+V111,NOT_IN_TABLE,no,bohemian rhapsody not in table
+V112,NOT_IN_TABLE,no,giving back not in table
+V113,FALSE,yes,Gaps > 6 yrs: []
+V114,NOT_IN_TABLE,no,iraq not in table
+V115,FALSE,yes,"santos=[20], portuguesa santista=[15]"
+V116,FALSE,yes,"Nationalists=[26.0], SR=[]"
+V117,NOT_IN_TABLE,no,government 31 not in table
+V118,TRUE,yes,"Match: [['13', '18 november 2007', 'adelaide united', '1 - 1', 'newcastle jets', '10256', 'hindmarsh stadium', 'report summary']]"
+V119,FALSE,yes,US events: 9 of 14
+V120,TRUE,yes,"silvio moser: [['silvio moser', 'brabham - ford', '9', 'fuel leak', '13']]"
+V121,TRUE,yes,Egypt 2.29 - Morocco 1.08 = 1.21
+V122,TRUE,yes,2011 IMF GDP sum=124339
+V123,FALSE,yes,Elevation sum=34513
+V124,FALSE,yes,Points avg=23.4706
+V125,FALSE,yes,"Rank 3: [['3', 'jamaica', '5', '3', '5', '13']]"
+V126,FALSE,yes,MN QB: []
+V127,TRUE,yes,"DRC >=3000 prominence: [3951, 3312, 1592, 1570], avg=2606.25"
+V128,FALSE,yes,Unique directors=7
+V129,NOT_IN_TABLE,no,lynmouth not in table
+V130,FALSE,yes,Table has no year of establishment column; 2004 election row has no 1927 value
+V131,NOT_IN_TABLE,no,"Theoretical Carnot cycle limit, source 10 C is not in the table"
+V132,FALSE,yes,"Raymond James: [['4', 'september 28 , 2008', 'tampa bay', 'noon cdt', 'raymond james stadium', 'l , 30 - 21', '2 - 2', 'recap']]"
+V133,TRUE,yes,Highest increase 2005 has total s ton 3527469
+V134,FALSE,yes,"diff gold=4, silver=3"
+V135,NOT_IN_TABLE,no,Scheduled tribe not in table
+V136,TRUE,yes,"Ships: [['hostile', 'h55', '27 february 1935', '24 january 1936', '10 september 1936'], ['hotspur', 'h01', '27 february 1935', '23 march 1936', '29 december 1936']]"
+V137,TRUE,yes,Lincoln Financial Field games=8
+V138,FALSE,yes,"Ercan: [['altay', 'güvenç kurtar', 'contract ended', '31.05.2010', 'ercan ertemçöz', '12.06.2010']]"
+V139,TRUE,yes,Elevation sum=34513
+V140,TRUE,yes,Belfast outright titles sum=91
+V141,NOT_IN_TABLE,no,jiangsu not in table
+V142,NOT_IN_TABLE,no,Table has no visitors column; 10 g / 1.89 cm not in table
+V143,FALSE,yes,Goalies 64-84: 2
+V144,FALSE,yes,Avg age=51.4444
+V145,FALSE,yes,"The Wire 2002-2004 episodes: [11, 9, 4, 11, 8, 12], avg=9.17"
+V146,TRUE,yes,"100s=3, 90s=3"
+V147,TRUE,yes,Psalms count=10
+V148,TRUE,yes,"Match: [['1', 'september 21 , 1975', 'st louis cardinals', 'l 23 - 20', '42172']]"
+V149,FALSE,yes,"Rating 82.7: [['neil lomax', '1817', '3153', '57.6%', '22771', '136', '90', '82.7']]"
+V150,TRUE,yes,"Max att: ['april 19', 'rangers', '6 - 0', 'hill (1 - 2)', '44206', '8 - 6']"
+V151,FALSE,yes,"2007=[337], 2012=[]"
+V152,FALSE,yes,Yes count=18
+V153,TRUE,yes,"Best TI: ['bribe payers index', 'transparency international', '2011', '19', '28']"
+V154,TRUE,yes,BRM P153 count=2
+V155,TRUE,unsure,"2003 row: [['2003', '2,795', '1,285', '985', '520', '5']]"
+V156,FALSE,yes,Distinct numeric height values=0
+V157,TRUE,yes,"Mario & Karina: [['mario & karina', '21 (7 , 6 , 8)', 'tango', 'el tango de roxanne- moulin rouge! soundtrack', 'last to be called safe']], last=kristi & mark"
+V158,TRUE,yes,Giant slalom 7 seasons: ['1993']
+V159,FALSE,yes,"Largest 2008->2009 growth rate is george enescu international airport, not traian vuia"
+V160,FALSE,yes,"2011/2012: [['2011', 'European Indoor Championships', 'Paris, France', '4th', '60 m', '7.21'], ['2011', 'European Junior Championships', 'Tallinn, Estonia', '1st', '100 m', '11.18'], ['2011', 'European Junior Championships', 'Tallinn, Estonia', '1st', '200 m', '22.94'], ['2011', 'European Junior Championships', 'Tallinn, Estonia', '3rd', '4 × 100 m', '45.00']]"
+V161,TRUE,yes,"Arizona 6: [['arizona 6', 'jeff flake', 'republican', '2000', 're - elected']]"
+V162,TRUE,yes,Points avg=23.4706
+V163,FALSE,yes,Highest % of popular vote is not in year 3916 (table years are 1945+)
+V164,TRUE,yes,"Total forest area: [['total forest area', '47', '220', 'united nations', '2007']]"
+V165,FALSE,yes,"north=3002873, liaoning=5336895, pct_req=77.73%"
+V166,FALSE,yes,Friendly goals=3
+V167,TRUE,yes,"Highest density: (9.40718246633219, 'osborn')"
