@@ -58,15 +58,22 @@ def main():
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--rounds", type=int, default=2)
     parser.add_argument("--t", type=float, default=0.6)
+    parser.add_argument("--resume", action="store_true")
     args = parser.parse_args()
     smoke_arms.ARGS = args
     ft.PROMPT = (ft.PROMPTS / "translate_v4.txt").read_text(encoding="utf-8")
     items = list(outside_items(args.source) if args.kind == "outside" else seth_items())
     if args.limit:
         items = items[:args.limit]
+    done = set()
+    if args.resume and Path(args.out).exists():
+        with open(args.out, encoding="utf-8") as src:
+            done = {(r["claim_id"], r["arm"]) for r in map(json.loads, src)}
     with open(args.out, "a", encoding="utf-8") as out:
         for item in items:
             for arm in args.arms.split(","):
+                if (item["claim_id"], arm) in done:
+                    continue
                 result = smoke_arms.run_arm(arm, item["claim"], item["columns"], item["rows"])
                 meta = {k: v for k, v in item.items() if k not in ("columns", "rows")}
                 out.write(json.dumps({**result, **meta, "arm": arm, "condition": "C0", "arm_kind": result["kind"]}, ensure_ascii=False) + "\n")
