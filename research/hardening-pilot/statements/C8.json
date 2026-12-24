@@ -1,0 +1,346 @@
+[
+ {
+  "statement": "The primary adversary network is a Niger Delta-origin kidnap-for-ransom organization.",
+  "file": "doc_02_2.md",
+  "quote": "The primary adversary network is assessed as a Niger Delta-origin kidnap-for-ransom (K&R) organization",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_05_5.md",
+   "quote": "held by the Niger Delta pirate network aboard the unlocated MV *AURORA STAR*"
+  }
+ },
+ {
+  "statement": "The Niger Delta pirate network is composed of 4 to 6 active cells operating from coastal hides in the Niger Delta swamps.",
+  "file": "doc_02_2.md",
+  "quote": "The network is composed of an estimated 4–6 active cells operating from coastal hides in the Niger Delta swamps",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The motor vessel AURORA STAR is in the network of hides between the Brass River and Forcados River estuaries.",
+  "file": "doc_02_2.md",
+  "quote": "the assessed actual position is in the network of hides between the Brass River and Forcados River estuaries.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The third pirate team that boarded the motor vessel KINIPELA HOPE consisted of 2 skiffs with 4 to 5 pirates each.",
+  "file": "doc_02_2.md",
+  "quote": "a third pirate team (assessed at 2 skiffs with 4–5 pirates each) boarded the Marshall Islands-flag chemical tanker MV *KINIPELA HOPE*",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The quick release of the motor vessel KINIPELA HOPE indicates insufficient pirate manpower to hold three vessels or deliberate signaling.",
+  "file": "doc_02_2.md",
+  "quote": "atypical brevity, assessed as indicating either insufficient pirate manpower to maintain three simultaneous prizes or deliberate signaling.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Two to three senior network figures control ransom-negotiation infrastructure and coordinate the pirate cells.",
+  "file": "doc_02_2.md",
+  "quote": "Cell coordination is assessed as facilitated by 2–3 senior network figures who control ransom-negotiation infrastructure",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The name ALATA-1 is a pseudonym of a senior pirate network figure.",
+  "file": "doc_02_2.md",
+  "quote": "one named individual (“ALATA-1,” likely pseudonym) has appeared in IMB reporting since 2023",
+  "cue_type": "soft",
+  "cue": "likely",
+  "confirmed_elsewhere": {
+   "file": "doc_03_3.md",
+   "quote": "one pseudonymous individual (“ALATA-1”) in IMB reporting since 2023"
+  }
+ },
+ {
+  "statement": "The pirate network will conduct 2 to 4 additional coordinated attacks over the next 60 to 90 days.",
+  "file": "doc_02_2.md",
+  "quote": "The network will conduct 2–4 additional coordinated attacks over the next 60–90 days, escalating to higher-value targets (15,000+ DWT crude carriers, FPSO support vessels, possibly LNG carriers) if the initial response is judged insufficient. Hostage demands will be staged: lower-value hostage releases in exchange for sub-million-dollar ransoms in the near term, building toward higher-value hostage demand cycles. **Confidence: moderate.**",
+  "cue_type": "explicit",
+  "cue": "Confidence: moderate",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The 09 February 2027 event is a probing operation to assess coalition response capacity before a campaign against higher-value strategic infrastructure.",
+  "file": "doc_02_2.md",
+  "quote": "The 09 February 2027 event is a network probing operation to assess coalition response capacity prior to a campaign against higher-value strategic infrastructure",
+  "cue_type": "explicit",
+  "cue": "Most Dangerous Adversary COA",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The pirate network has, or is developing, contacts with state-actor proxies possibly aligned with the Russian Federation.",
+  "file": "doc_02_2.md",
+  "quote": "The network may have, or be developing, contacts with state-actor proxies (assessed possibly Russian Federation-aligned given Sahel arms-trafficking patterns)",
+  "cue_type": "explicit",
+  "cue": "assessed possibly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The 09 February 2027 event is a one-off coordinated operation rather than the opening of a sustained campaign.",
+  "file": "doc_10_8.md",
+  "quote": "**Adversary intent:** The 09 February event is a single coordinated demonstration intended to establish ransom-negotiation leverage on the *AURORA STAR* hostages. After ransom is settled, network tempo returns to 2025–2026 controlled-baseline levels.\n\n**Operational pattern:** Rapid ransom negotiation (within 30–60 days); absence of further coordinated attacks; return to opportunistic baseline.\n\n**Confidence:** MODERATE.",
+  "cue_type": "explicit",
+  "cue": "Confidence:** MODERATE",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The pirate network can sustain 2 to 4 major coordinated kidnap-for-ransom operations per quarter.",
+  "file": "doc_02_2.md",
+  "quote": "**Capabilities (high confidence):** Pirate network capabilities are well-characterized through 6+ years of IMB reporting and Yaoundé Architecture intelligence sharing. Network can sustain 2–4 major coordinated K&R operations per quarter at current capacity",
+  "cue_type": "explicit",
+  "cue": "high confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The pirate network will not attack military vessels.",
+  "file": "doc_07_7.md",
+  "quote": "#### (f) Assumptions\n\n- The pirate network will not conduct attacks against military vessels.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Communications intercept activity of the pirate network increased in late 2026.",
+  "file": "doc_02_2.md",
+  "quote": "pirate-network communications intercept activity (assessed) increased",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The 09 February 2027 attacks exploited the post-drawdown patrol gap.",
+  "file": "doc_02_2.md",
+  "quote": "**Assessed exploitation of post-drawdown patrol gap; shift toward coordinated higher-value targeting**",
+  "cue_type": "explicit",
+  "cue": "Assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "indicate coordinated action exploiting the December 2026 EU Coordinated Maritime Presence (CMP) drawdown"
+  }
+ },
+ {
+  "statement": "The Maritime Multinational Coordination Center in Douala is one of the more capable Yaoundé coordination centers.",
+  "file": "doc_02_2.md",
+  "quote": "MMCC Douala assessed as one of the more capable Yaoundé MMCCs.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The mission availability of major Nigerian Navy surface units is 65 to 70 percent.",
+  "file": "doc_02_2.md",
+  "quote": "mission availability of major surface units assessed at 65–70%.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "Nigerian Navy mission availability historically 65–70%"
+  }
+ },
+ {
+  "statement": "Nigerian Navy surge readiness during Operation STEADFAST MARINER will be 80 percent.",
+  "file": "doc_04_4.md",
+  "quote": "surge readiness during STEADFAST MARINER assessed at 80% based on political priority",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Coalition patrol coverage of the Bonny-Forcados sector is about 40 percent of pre-drawdown levels.",
+  "file": "doc_02_2.md",
+  "quote": "has assessed coalition patrol coverage of approximately 40% of pre-drawdown levels.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The destroyer USS FORREST SHERMAN can be allocated for 21 days without disrupting the Sixth Fleet standing-presence requirement.",
+  "file": "doc_04_4.md",
+  "quote": "NAVAF assessment is that the destroyer can be allocated for 21 days (vs 30-day apportionment) without disrupting SIXTH Fleet’s standing-presence requirement.",
+  "cue_type": "explicit",
+  "cue": "assessment",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The motor vessel AURORA STAR is held in the hide network of Cell BRAVO.",
+  "file": "doc_03_3.md",
+  "quote": "**MV *AURORA STAR* assessed currently held in Cell BRAVO hide network.**",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cell BRAVO carried out the attack on the motor vessel AURORA STAR.",
+  "file": "doc_03_3.md",
+  "quote": "**Recent activity:** Attributed to MV *AURORA STAR* attack (09 February 2027).",
+  "cue_type": "explicit",
+  "cue": "Attributed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cell ALPHA has 25 to 30 active personnel.",
+  "file": "doc_03_3.md",
+  "quote": "- **Estimated strength:** 25–30 active personnel",
+  "cue_type": "explicit",
+  "cue": "Estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cell DELTA is reconstituting after Nigerian Navy captures made after 2025.",
+  "file": "doc_03_3.md",
+  "quote": "**DELTA:** Possibly reconstituting post-2025 Nigerian Navy captures",
+  "cue_type": "soft",
+  "cue": "Possibly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The pirate network has 100 to 150 active personnel across all cells.",
+  "file": "doc_03_3.md",
+  "quote": "Estimated 100–150 active personnel total across all cells",
+  "cue_type": "explicit",
+  "cue": "Estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The pirate network holds 80 to 100 AK-pattern rifles.",
+  "file": "doc_03_3.md",
+  "quote": "| Type | Estimated network inventory | Source |\n| AK-pattern rifles (7.62 × 39 mm) | 80–100 units |",
+  "cue_type": "explicit",
+  "cue": "Estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Intelligence from corrupt officials is available to the pirate network across multiple coastal-state governments.",
+  "file": "doc_03_3.md",
+  "quote": "**Corrupt-official intelligence:** Variable but assessed as available across multiple coastal-state governments",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "on-shore observation from port-area informants; corrupt-official intelligence streams."
+  }
+ },
+ {
+  "statement": "The Government of Nigeria will exercise primary law-enforcement jurisdiction within the Nigerian exclusive economic zone.",
+  "file": "doc_07_7.md",
+  "quote": "#### (f) Assumptions\n\n- The pirate network will not conduct attacks against military vessels.\n\n- The Government of Nigeria will exercise primary law-enforcement jurisdiction within the Nigerian EEZ",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "**Status:** Primary jurisdiction within NGA EEZ; coordination via Eastern Naval Command HQ Calabar and MMCC Douala"
+  }
+ },
+ {
+  "statement": "The Government of Nigeria will accept US military assistance to the hostage-recovery effort upon request.",
+  "file": "doc_07_7.md",
+  "quote": "will accept US military assistance to the hostage-recovery effort upon request through diplomatic channels.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Maritime Multinational Coordination Center in Douala is functional and will pass coalition tasking to host-nation navies.",
+  "file": "doc_07_7.md",
+  "quote": "Yaoundé Architecture coordination via MMCC Douala is functional and will support coalition tasking pass-through to host-nation navies.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_14_11.md",
+   "quote": "MMCC Douala: Standing functional; 2–4 Cameroonian LNOs assigned to NAVAF MOC by D+7"
+  }
+ },
+ {
+  "statement": "The four US mariners aboard the AURORA STAR are alive and in pirate custody.",
+  "file": "doc_07_7.md",
+  "quote": "The four US-flag-state mariners aboard *AURORA STAR* are alive and in pirate custody",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Coalition partner contributions will continue and can be integrated without national-level renegotiation.",
+  "file": "doc_07_7.md",
+  "quote": "Coalition partner contributions (UK, FRA, ESP, ITA, PRT) will continue under existing arrangements and can be integrated with STEADFAST MARINER tasking without national-level renegotiation.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Niger Delta swamps between the Brass and Forcados rivers contain more than 40 potential hide sites.",
+  "file": "doc_06_6.md",
+  "quote": "estimated 40+ potential hide sites for skiffs and captured vessels.",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The December 2026 EU drawdown reduced coalition patrol density in the Gulf of Guinea by 35 percent.",
+  "file": "doc_01_1.md",
+  "quote": "has reduced coalition patrol density in the Gulf of Guinea by an estimated 35%.",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "reduced coalition Gulf of Guinea patrol density by approximately thirty-five percent (35%)."
+  }
+ },
+ {
+  "statement": "Operations near the Punta Europa facility might draw pirate attention to it.",
+  "file": "doc_05_5.md",
+  "quote": "will be sensitive to operations that might draw pirate attention to the Marathon facility.",
+  "cue_type": "soft",
+  "cue": "might",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Encrypted communications between coalition and US tactical nets are available and reliable.",
+  "file": "doc_14_11.md",
+  "quote": "### 1.3 Assumptions\n\n- Coalition partner OPCON arrangements continue under existing frameworks\n\n- MMCC Douala is functional and will support coalition tasking pass-through\n\n- Communications architecture (encrypted UHF SATCOM coalition-aligned tactical net + national US tactical net via Sigonella) is available and reliable",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "National Security Agency cryptologic support is available to exploit the pirate network's encrypted messaging.",
+  "file": "doc_14_11.md",
+  "quote": "- NSA cryptologic support is available for pirate-network encrypted-messaging exploitation",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The amphibious dock ship USS FORT LAUDERDALE will arrive in the operating area on D+11.",
+  "file": "doc_14_11.md",
+  "quote": "arrival operating area assessed D+11",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Port-call access at Kribi will be approved within 72 hours of request.",
+  "file": "doc_14_11.md",
+  "quote": "### 6.3 Assumptions\n\n- Sigonella forward-staging capacity is sufficient\n\n- Kribi port-call access is approved within 72 hours of request",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The DIA-DAO human intelligence network in Lagos, Yaoundé, Malabo and Libreville continues to function.",
+  "file": "doc_14_11.md",
+  "quote": "- DIA-DAO HUMINT network in Lagos / Yaoundé / Malabo / Libreville continues to function",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ }
+]

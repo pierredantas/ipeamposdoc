@@ -1,0 +1,361 @@
+[
+ {
+  "statement": "Large numbers of well-equipped insurgents crossed into Papua New Guinea with the West Papuan refugees and established numerous camps and weapons caches in the outlying hills.",
+  "file": "doc_01_1.md",
+  "quote": "There are unconfirmed reports that large numbers of well-equipped insurgents crossed with them and have established numerous camps and weapons’ caches in the outlying hills on the PNG side.",
+  "cue_type": "explicit",
+  "cue": "unconfirmed reports",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesian forces are preparing for a limited offensive into Papua New Guinea to eliminate Free Papua Movement and National Liberation Army strongholds and camps.",
+  "file": "doc_01_1.md",
+  "quote": "The Defense Intelligence Agency (DIA) assesses that Indonesian forces are preparing for a limited offensive into PNG to eliminate OPM/NLA strongholds and camps.",
+  "cue_type": "explicit",
+  "cue": "assesses",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An Indonesian invasion of Papuan territory is imminent.",
+  "file": "doc_07_8.md",
+  "quote": "The Prime Minister of Papua New Guinea, as reported by the United States Ambassador in Port Moresby, assesses that an Indonesian invasion of Papuan territory is imminent",
+  "cue_type": "explicit",
+  "cue": "assesses",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesian support for Papua New Guinea joining the Association of Southeast Asian Nations is conditional on Papua New Guinea renouncing support for the Free Papua Movement and cooperating fully on border security.",
+  "file": "doc_01_1.md",
+  "quote": "It is likely that Indonesian support comes with a price: PNG admission to ASEAN requires PNG renunciation of any support for OPM as well as full security cooperation with Indonesia at the border",
+  "cue_type": "soft",
+  "cue": "It is likely",
+  "confirmed_elsewhere": {
+   "file": "doc_03_4.md",
+   "quote": "Sponsorship of full ASEAN membership has been offered for border security cooperation."
+  }
+ },
+ {
+  "statement": "Increasingly bold rebel action will provoke a massive Indonesian military response.",
+  "file": "doc_01_1.md",
+  "quote": "Increasingly bold rebel action is likely to inspire a massive Indonesian military response.",
+  "cue_type": "soft",
+  "cue": "is likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "United States military deployment against an Indonesian invasion opens the way to Chinese intervention or Chinese brokering of a peace deal.",
+  "file": "doc_01_1.md",
+  "quote": "perhaps open the possibility of Chinese intervention on one side or the other, or even as a “peace-deal” broker",
+  "cue_type": "soft",
+  "cue": "perhaps open the possibility",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesia has 20,000 troops throughout West Papua.",
+  "file": "doc_01_1.md",
+  "quote": "now has an estimated 20,000 troops throughout West Papua",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesia has little capability to reinforce its forces in West Papua because its ground forces are committed to internal security and to the security of Jakarta.",
+  "file": "doc_03_4.md",
+  "quote": "Reinforcement beyond the forces already in West Papua is assessed limited: Indonesian ground forces are heavily committed to internal security and to the security of Jakarta (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesian security forces have committed numerous human rights violations in the Papua conflict.",
+  "file": "doc_02_2.md",
+  "quote": "where numerous human rights violations have reportedly been committed by the Indonesian security forces.",
+  "cue_type": "explicit",
+  "cue": "reportedly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Indonesian military carried out airstrikes on at least four villages and used white phosphorus in reprisal after the December 2018 Nduga killings.",
+  "file": "doc_02_2.md",
+  "quote": "the Indonesian military allegedly carried out airstrikes on at least four villages and used [white phosphorus](https://en.wikipedia.org/wiki/White_phosphorus)",
+  "cue_type": "explicit",
+  "cue": "allegedly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "One of the Nduga construction workers photographed the armed group raising the Morning Star flag at an independence celebration.",
+  "file": "doc_02_2.md",
+  "quote": "One of construction workers had allegedly photographed the group raising the Morning Star flag at an independence celebration",
+  "cue_type": "explicit",
+  "cue": "allegedly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Six Indonesian infantry battalions are based at Manokwari, Jayapura and Sorong.",
+  "file": "doc_02_2.md",
+  "quote": "It has been reported that the 6 infantry battalions (1,400 each/8,000 total) are based at Manokwari, Jaypura, and Sorong.",
+  "cue_type": "explicit",
+  "cue": "It has been reported",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An Indonesian Cakra Type 209 submarine is operating in the Arafura Sea.",
+  "file": "doc_02_2.md",
+  "quote": "One CAKRA Type 209 is believed to be operating in the Arafura Sea.",
+  "cue_type": "explicit",
+  "cue": "is believed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Three Indonesian corvettes and six frigates are based at Manokwari Naval Base in West Papua.",
+  "file": "doc_02_2.md",
+  "quote": "3 Corvettes and 6 frigates are believed to be based in Manokwari Naval Base in West Papua.",
+  "cue_type": "explicit",
+  "cue": "are believed",
+  "confirmed_elsewhere": {
+   "file": "doc_02map_3.md",
+   "quote": "Naval base holding 3 corvettes and 6 frigates"
+  }
+ },
+ {
+  "statement": "The Indonesian Navy has over 100 armed fast boats available for troop transport, relocation or interdiction.",
+  "file": "doc_02_2.md",
+  "quote": "It is believed that the Indonesian Navy also has over 100 armed fast boats (80-100 tons) available for troop transport, relocation, or interdiction.",
+  "cue_type": "explicit",
+  "cue": "It is believed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_9.md",
+   "quote": "Indonesia maintains over 100 armed fast boats of 80 to 100 tonnes suited to such waters."
+  }
+ },
+ {
+  "statement": "A squadron of Indonesian Su-30 and F-16 aircraft is stationed at Jayapura Air Base.",
+  "file": "doc_02_2.md",
+  "quote": "It is assessed that a squadron of Su-30/F-16 A/B aircraft are stationed on West Papua at Jayapura Air Base",
+  "cue_type": "explicit",
+  "cue": "It is assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_03_4.md",
+   "quote": "| F-16A/B              | 26 (Sentani squadron)                    |"
+  }
+ },
+ {
+  "statement": "At least four Indonesian Mi-35 helicopters support Indonesian armed forces at Timika.",
+  "file": "doc_02_2.md",
+  "quote": "It is assessed that a squadron of Su-30/F-16 A/B aircraft are stationed on West Papua at Jayapura Air Base, along with at least 4 Mi-35 helicopters supporting ABRI forces at Timika.",
+  "cue_type": "explicit",
+  "cue": "It is assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_03_4.md",
+   "quote": "| Mi-35P               | 6 (≥4 Timika)                            |"
+  }
+ },
+ {
+  "statement": "Australia will deploy forces to help defend Papua New Guinea's sovereignty under their mutual defense treaty.",
+  "file": "doc_12_11.md",
+  "quote": "It is near certainty that Australia will honor their defense treaty with fellow commonwealth nation PNG and deploy forces to assist PNG in the defense of their sovereignty.",
+  "cue_type": "explicit",
+  "cue": "near certainty",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "Australia is a treaty ally of PNG and is obligated to use its military to defend the sovereignty of PNG: they will get involved militarily."
+  }
+ },
+ {
+  "statement": "The Free Papua Movement has between 2,500 and 3,000 committed members, at least 2,000 of them armed.",
+  "file": "doc_02_2.md",
+  "quote": "It is estimated that OPM has between 2500-3000 committed members with at least 2,000 armed and organized into small insurgent groups.",
+  "cue_type": "explicit",
+  "cue": "It is estimated",
+  "confirmed_elsewhere": {
+   "file": "doc_02map_3.md",
+   "quote": "2,500 to 3,000 committed members, at least 2,000 armed in small insurgent groups"
+  }
+ },
+ {
+  "statement": "Free Papua Movement fighters are equipped with small arms, rocket-propelled grenades and light mortars.",
+  "file": "doc_02_2.md",
+  "quote": "They are believed to be equipped with a variety of small arms, RPGs, and light mortars.",
+  "cue_type": "explicit",
+  "cue": "are believed",
+  "confirmed_elsewhere": {
+   "file": "doc_02map_3.md",
+   "quote": "with small arms, rocket-propelled grenades and light mortars"
+  }
+ },
+ {
+  "statement": "The Free Papua Movement's objective is to unite the West Papua region with Papua New Guinea.",
+  "file": "doc_02_2.md",
+  "quote": "Likely objective of OPM: West Papua region unification with PNG.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": {
+   "file": "doc_03_4.md",
+   "quote": "The OPM objective is unification of West Papua with Papua New Guinea."
+  }
+ },
+ {
+  "statement": "The Government of Papua New Guinea will consent to the introduction of United States forces onto its territory.",
+  "file": "doc_07_8.md",
+  "quote": "**1.I. (E) Assumptions for strategic-level planning.** The following are directed for use at the strategic level. CDRUSPACOM is to develop such further assumptions as are necessary to continue planning, and is to report them.\n\n- \\(E\\) The Government of Papua New Guinea will consent to the introduction of United States forces onto its territory.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Government of Australia will support coalition operations and permit United States use of Australian bases.",
+  "file": "doc_07_8.md",
+  "quote": "The Government of Australia will support coalition operations and will permit United States use of Australian bases.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for strategic-level planning",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "No United Nations Security Council authorization will be sought or obtained within the planning horizon.",
+  "file": "doc_07_8.md",
+  "quote": "No United Nations Security Council authorization will be sought or obtained within the planning horizon.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for strategic-level planning",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China will not commit military forces to the dispute within the planning horizon.",
+  "file": "doc_07_8.md",
+  "quote": "The People's Republic of China will not commit military forces to the dispute within the planning horizon.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for strategic-level planning",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Government of Indonesia will continue to characterize any action across the border as a limited counter-insurgent operation rather than war with Papua New Guinea.",
+  "file": "doc_07_8.md",
+  "quote": "The Government of Indonesia will continue to characterize any action across the border as a limited counter-insurgent operation rather than as war with Papua New Guinea.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for strategic-level planning",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesian military forces will not be postured to invade Papua New Guinea until N+14 at the earliest.",
+  "file": "doc_12_11.md",
+  "quote": "Indonesian military forces will not be postured for invasion of PNG until N+14 at the earliest.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for Initial Planning",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Authority to release cross-border kinetic action is retained in Jakarta rather than delegated to the military command in Papua.",
+  "file": "doc_03_4.md",
+  "quote": "Release authority for cross-border kinetic action is assessed at HIGH confidence to be retained in Jakarta rather than delegated to the Military Area Command in Papua.",
+  "cue_type": "explicit",
+  "cue": "assessed at HIGH confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesian Special Forces Command (Kopassus) elements are present in the Papua provinces.",
+  "file": "doc_03_4.md",
+  "quote": "Presence in the Papua provinces assessed MODERATE; detachment identity, garrison and strength not established.",
+  "cue_type": "explicit",
+  "cue": "assessed MODERATE",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Indonesian territorial command personnel in West Papua number about 4,800.",
+  "file": "doc_03_4.md",
+  "quote": "Aggregate territorial personnel are assessed at approximately **4,800** (MODERATE)",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Three rotational Indonesian border security battalions totaling about 2,200 personnel are on border outpost duty.",
+  "file": "doc_03_4.md",
+  "quote": "Three rotational battalions, aggregate approximately **2,200**, under Kostrad Perbatasan on border outpost duty (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "(MODERATE)",
+  "confirmed_elsewhere": {
+   "file": "doc_02map_3.md",
+   "quote": "Kostrad Perbatasan; three rotational Satgas Pamtas battalions, about 2,200."
+  }
+ },
+ {
+  "statement": "About 2,600 Indonesian police mobile brigade personnel are in the Papua provinces.",
+  "file": "doc_03_4.md",
+  "quote": "Approximately **2,600** across the Papua provinces (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "(MODERATE)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "One Indonesian field artillery battalion, one cavalry squadron with wheeled armored personnel carriers and one combat engineer battalion are present in West Papua.",
+  "file": "doc_03_4.md",
+  "quote": "One field artillery battalion, one cavalry squadron with wheeled armoured personnel carriers and one combat engineer battalion assessed present (LOW)",
+  "cue_type": "explicit",
+  "cue": "assessed present (LOW)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Sentani Air Base has 14 hardened revetments and 8 open apron positions for aircraft dispersal.",
+  "file": "doc_03_4.md",
+  "quote": "Dispersal assessed at **14 hardened revetments and 8 open apron positions** (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_9.md",
+   "quote": "with 14 hardened revetments, 8 open parking positions"
+  }
+ },
+ {
+  "statement": "At least two Indonesian squadrons of attack aircraft support operations along the international border.",
+  "file": "doc_03_4.md",
+  "quote": "**At least two squadrons of attack aircraft — helicopter and fixed-wing — are assessed supporting operations along the international border** (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_07_8.md",
+   "quote": "maintains an estimated 20,000 troops throughout the West Papua region, supported by at least two squadrons of attack aircraft."
+  }
+ },
+ {
+  "statement": "Free Papua Movement and National Liberation Army elements avoid eradication by Indonesian and Papua New Guinea security forces by blending in with the displaced population.",
+  "file": "doc_03_4.md",
+  "quote": "OPM and NLA elements are assessed to avoid eradication by both Indonesian and Papua New Guinea security forces and to blend in with the displaced population (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Free Papua Movement and National Liberation Army may deliberately foment full-scale war between Papua New Guinea and Indonesia to force international dialogue on West Papuan independence.",
+  "file": "doc_03_4.md",
+  "quote": "The most dangerous assessed course is deliberate action to foment full-scale war between Papua New Guinea and Indonesia, forcing international dialogue on West Papuan independence (MODERATE).",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "About 85 percent of Papua New Guinea's population lives in rural areas.",
+  "file": "doc_05_6.md",
+  "quote": "it is estimated that 85% of this population resides in rural areas",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": {
+   "file": "doc_10_9.md",
+   "quote": "Papua New Guinea holds 17 million people, 85 percent rural."
+  }
+ },
+ {
+  "statement": "Indonesian information operations are directed at limiting United States and Australian involvement.",
+  "file": "doc_10_9.md",
+  "quote": "Indonesian information operations are assessed to be directed at limiting United States and Australian involvement.",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Papua New Guinea Defence Force ammunition holdings amount to seven days of supply.",
+  "file": "doc_14_12.md",
+  "quote": "Ammunition holdings are assessed at seven days of supply.",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": null
+ }
+]

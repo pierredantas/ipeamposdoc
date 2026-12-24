@@ -1,0 +1,290 @@
+[
+ {
+  "statement": "Iranian-backed proxy militias, not Syrian regime regulars, form the lead echelon of the offensive.",
+  "file": "doc_02_2.md",
+  "quote": "The proxy character of the lead echelon is assessed with moderate confidence and resolves only by cross-reading signals and human reporting against the adversary order of battle (document 03); surface and open-source reporting attribute the action to regime regulars.",
+  "cue_type": "explicit",
+  "cue": "assessed with moderate confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "Iranian-backed proxy militias, advised by an Islamic Revolutionary Guard Corps–Quds Force element, leading the consolidation under regime cover"
+  }
+ },
+ {
+  "statement": "The Ansar Advisory Group provides command and control, enabling functions, and advisory presence to the proxy militias.",
+  "file": "doc_03_3.md",
+  "quote": "The **Ansar Advisory Group** (Islamic Revolutionary Guard Corps–Quds Force) is assessed, with moderate confidence, to provide command and control, enabling functions (logistics coordination, indirect-fire integration, intelligence), and advisory presence to the proxy militias.",
+  "cue_type": "explicit",
+  "cue": "assessed, with moderate confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "advised by an Islamic Revolutionary Guard Corps–Quds Force element (the Ansar Advisory Group)"
+  }
+ },
+ {
+  "statement": "Iran put proxies in the lead deliberately to keep its direction below the threshold of attributable state action.",
+  "file": "doc_02_2.md",
+  "quote": "Employment of proxies in the lead is assessed as a deliberate measure to keep Iranian direction below the threshold of attributable state action.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_05_5.md",
+   "quote": "**Posture.** Consolidation through deniable proxies; concealment of the advisory hand"
+  }
+ },
+ {
+  "statement": "The Azadî Resistance Council's underground network is penetrated by regime intelligence.",
+  "file": "doc_02_2.md",
+  "quote": "**Underground (Komel network).** Clandestine cells in the urban centers of Hasakah and Qamishli conducting intelligence, subversion, and early warning. Assessed penetrated by regime intelligence; communications security weak.",
+  "cue_type": "explicit",
+  "cue": "Assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_14_11.md",
+   "quote": "Protection (J3 / Force Protection)\n\n**Situation.** Advisors will operate isolated in a denied area; regime intelligence penetrates the partner"
+  }
+ },
+ {
+  "statement": "The Roj Brigades have about 2,500 fighters.",
+  "file": "doc_02_2.md",
+  "quote": "**Guerrilla force (Roj Brigades).** The overt military arm, an estimated 2,500 fighters with limited heavy weapons, low ammunition stocks",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Partner force cohesion is adequate but degrading.",
+  "file": "doc_02_2.md",
+  "quote": "Partner cohesion is assessed as adequate at present but degrading.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Without restored resupply, the Roj Brigades will culminate or fragment in the near term.",
+  "file": "doc_02_2.md",
+  "quote": "Absent restoration of resupply, the Roj Brigades are assessed at risk of culmination or fragmentation within the near term",
+  "cue_type": "explicit",
+  "cue": "assessed at risk",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Diversion of regime and proxy attention toward a resistance buildup could enable localized resurgence of the Islamic State.",
+  "file": "doc_02_2.md",
+  "quote": "Diversion of regime and proxy attention toward a resistance buildup is assessed as a condition that could enable localized ISIS resurgence",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Azadî Resistance Council is linked to a designated terrorist organization.",
+  "file": "doc_02_2.md",
+  "quote": "Opposes the ARC, which Ankara assesses as linked to a designated terrorist organization",
+  "cue_type": "explicit",
+  "cue": "Ankara assesses",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The seizure of the Tel Roj junction was a deliberate, Iranian-enabled step to complete the land bridge and collapse the resistance.",
+  "file": "doc_02_2.md",
+  "quote": "The seizure of the Tel Roj junction is assessed as a deliberate, Iranian-enabled step to complete the land-bridge consolidation and to collapse the only viable indigenous resistance before it can be reinforced.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The loss of partner-held terrain in the middle Euphrates valley reverses counter-Islamic State gains and enables Iranian land-bridge consolidation.",
+  "file": "doc_01_1.md",
+  "quote": "The USCENTCOM theater strategy assesses the loss of partner-held terrain in the middle Euphrates valley as a reversal of counter-ISIS gains and as an enabler of Iranian land-bridge consolidation.",
+  "cue_type": "explicit",
+  "cue": "assesses",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Azadî Resistance Council retains latent capability in the Jazira.",
+  "file": "doc_01_1.md",
+  "quote": "The commander's strategic estimate assesses that an indigenous resistance — the Azadî Resistance Council (ARC) — retains latent capability in the Jazira but has been displaced and isolated from external resupply by recent Iranian-backed proxy action.",
+  "cue_type": "explicit",
+  "cue": "assesses",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "The Azadî Resistance Council retains latent capability but is displaced and isolated."
+  }
+ },
+ {
+  "statement": "The consolidation's maneuver is directed by the Islamic Revolutionary Guard Corps-Quds Force Ansar Advisory Group through the proxy militias.",
+  "file": "doc_03_3.md",
+  "quote": "In practice, the consolidation's maneuver is assessed to be directed by the Islamic Revolutionary Guard Corps–Quds Force advisory element (Ansar Advisory Group) through the Iranian-backed proxy militias, with regime regulars providing a holding and administrative echelon.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Syrian regime 9th Mechanized Brigade has about 1,800 personnel and is understrength.",
+  "file": "doc_03_3.md",
+  "quote": "| **Formation** | **Type** | **Est. strength** | **Disposition** | **Confidence** |\n|:---|----|----|----|----|\n| 9th Mechanized Brigade | Regular mechanized | ~1,800; understrength | Deir ez-Zor axis | Moderate |",
+  "cue_type": "explicit",
+  "cue": "Est. strength",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Syrian regime Republican Guard detachment in the east has about 600 personnel.",
+  "file": "doc_03_3.md",
+  "quote": "| Republican Guard detachment | Regular light | ~600 | Valley interior strongpoints | Moderate |",
+  "cue_type": "explicit",
+  "cue": "Moderate",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Military Intelligence Directorate runs informant networks in the displaced-population centers.",
+  "file": "doc_03_3.md",
+  "quote": "The Military Intelligence Directorate is assessed to maintain active penetration of the ARC underground and to run informant networks in the displaced-population centers.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Liwa al-Sadiq is a reinforced brigade equivalent of about 2,500 to 3,000 fighters.",
+  "file": "doc_03_3.md",
+  "quote": "| **Element** | **Est. strength** | **Equipment** | **Role** | **Confidence** |\n|:---|----|----|----|----|\n| Liwa al-Sadiq (reinforced) | Reinforced brigade equivalent (~2,500–3,000) | Light infantry; technicals; 82mm/120mm mortars; multiple-rocket launchers; ATGM; man-portable air defense (limited) | Lead maneuver; seized and holds the Tel Roj junction | Moderate |",
+  "cue_type": "explicit",
+  "cue": "Est. strength",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Saraya Khorasan is a battalion-plus of about 700 fighters.",
+  "file": "doc_03_3.md",
+  "quote": "| Saraya Khorasan | Battalion-plus (~700) | Light infantry; technicals; mortars | Supporting maneuver; line-of-communication security | Moderate |",
+  "cue_type": "explicit",
+  "cue": "Moderate",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The proxy forces are proficient in dispersed light-infantry operations, indirect fire, and interdiction of fixed routes and chokepoints.",
+  "file": "doc_03_3.md",
+  "quote": "Proxy forces are assessed as proficient in dispersed light-infantry operations, indirect fire, and the interdiction of fixed routes and chokepoints.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The proxies can hold seized terrain and interdict a restored corridor but cannot rapidly clear guerrillas across the Jazira without reinforcement.",
+  "file": "doc_03_3.md",
+  "quote": "Proxy capability is assessed as sufficient to hold seized terrain and to interdict a restored corridor, but not to rapidly clear dispersed guerrillas across the wider Jazira without reinforcement.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Iranian advisory nodes are co-located with proxy assembly areas in the middle Euphrates valley.",
+  "file": "doc_03_3.md",
+  "quote": "Advisory nodes are assessed to be co-located with proxy assembly areas in the middle Euphrates valley.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An Islamic Revolutionary Guard Corps casualty or captured advisor is the event most likely to force overt attribution and Iranian retaliation.",
+  "file": "doc_03_3.md",
+  "quote": "An Islamic Revolutionary Guard Corps casualty or captured advisor is assessed as the event most likely to force overt attribution and Iranian retaliation.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Proxy and Iranian advisory electronic warfare systems, with Russian-enabled capability, degrade GPS and tactical communications across the Euphrates valley.",
+  "file": "doc_03_3.md",
+  "quote": "Proxy and Iranian-advisory systems, augmented by Russian-enabled capability resident in theater, are assessed to degrade Global Positioning System reception and tactical communications across the Euphrates valley, with effects concentrated along the corridor approaches.",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "Adversary electronic warfare (proxy, Iranian-advisory, and Russian-enabled) degrades Global Positioning System reception and tactical communications across the Euphrates valley"
+  }
+ },
+ {
+  "statement": "Russian forces are not a combatant against United States or partner forces.",
+  "file": "doc_03_3.md",
+  "quote": "Russian forces are addressed through the deconfliction mechanism and are not assessed as a combatant against United States or partner forces",
+  "cue_type": "explicit",
+  "cue": "are not assessed as",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The adversary has no capability to threaten the United States homeland or to sustain operations beyond the valley without reinforcement.",
+  "file": "doc_03_3.md",
+  "quote": "No assessed capability to threaten the United States homeland or to conduct sustained operations beyond the valley without reinforcement.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Iranian willingness to risk overt attribution is low.",
+  "file": "doc_03_3.md",
+  "quote": "Iranian willingness to risk overt attribution is assessed as low",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_05_5.md",
+   "quote": "concealment of the advisory hand; avoidance of overt attribution and direct United States–Iran confrontation."
+  }
+ },
+ {
+  "statement": "The adversary's critical vulnerability is the deniability on which continued proxy employment depends.",
+  "file": "doc_03_3.md",
+  "quote": "**Center-of-gravity framing (intelligence view).** The adversary source of strength is the Iranian-backed proxy force enabled by the advisory element; its critical requirement is the secured ground line of communication; its critical vulnerability is the deniability on which continued employment depends.",
+  "cue_type": "explicit",
+  "cue": "intelligence view",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Exposing the Iranian hand would raise the political cost of continued consolidation.",
+  "file": "doc_03_3.md",
+  "quote": "Exposure of the Iranian hand is assessed to raise the political cost of continued consolidation.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Advisory capacity, not partner manpower, is the limiting factor in generating partner capability.",
+  "file": "doc_04_4.md",
+  "quote": "Advisory capacity — not partner manpower — is assessed as the limiting factor in generating partner capability",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Partner sustainment, communications security, and counterintelligence are deficient.",
+  "file": "doc_04_4.md",
+  "quote": "Partner sustainment, communications security, and counterintelligence are assessed as deficient",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_14_11.md",
+   "quote": "Partner communications security is weak."
+  }
+ },
+ {
+  "statement": "The most likely adversary course is incremental consolidation that keeps route BADGER closed and avoids overt attribution.",
+  "file": "doc_10_8.md",
+  "quote": "## Step 4 — Threat courses of action (competing; not yet confirmed)\n\n**Most likely.** Incremental consolidation along the valley: hold the Tel Roj junction to keep route BADGER closed; rely on proxy forces and indirect fire to interdict any restored corridor; preserve deniability and avoid actions that force overt attribution.",
+  "cue_type": "explicit",
+  "cue": "not yet confirmed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The most dangerous adversary course is accelerated proxy reinforcement to collapse the Tel Roj pocket before external support is restored.",
+  "file": "doc_10_8.md",
+  "quote": "**Most dangerous.** Accelerated reinforcement of proxy forces into the middle Euphrates valley to collapse the Tel Roj pocket before external support is restored, accepting elevated attribution risk.",
+  "cue_type": "explicit",
+  "cue": "competing; not yet confirmed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The deconfliction mechanism with Russian forces will continue to function.",
+  "file": "doc_11_9.md",
+  "quote": "E.2. **Assumption.** Continued functioning of the deconfliction mechanism is a planning assumption",
+  "cue_type": "explicit",
+  "cue": "planning assumption",
+  "confirmed_elsewhere": null
+ }
+]

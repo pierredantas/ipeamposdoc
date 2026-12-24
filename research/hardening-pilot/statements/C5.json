@@ -1,0 +1,180 @@
+[
+ {
+  "statement": "The Cuban regime's overriding aim is survival, pursued by sealing the coast, deterring organized opposition through terror and shifting blame for Cuban suffering to the United States.",
+  "file": "doc_02_2.md",
+  "quote": "The regime's overriding aim is assessed to be survival: to seal the coast and halt the exodus, to deter organized opposition through terror, and to shift blame for Cuban suffering onto the United States.",
+  "cue_type": "explicit",
+  "cue": "is assessed to be",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "There will be further perimeter incidents, harassment or propaganda exploitation of the crisis at the United States Naval Base at Guantanamo Bay.",
+  "file": "doc_02_2.md",
+  "quote": "further perimeter incidents, harassment, or attempts to exploit the crisis for propaganda are assessed as likely.",
+  "cue_type": "explicit",
+  "cue": "are assessed as likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Cuban regime's strategic center of gravity is regime survival through coercive control of the population and the coast.",
+  "file": "doc_10_9.md",
+  "quote": "The Cuban regime's strategic center of gravity is assessed to be regime survival through coercive control of the population and the coast.",
+  "cue_type": "explicit",
+  "cue": "is assessed to be",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Russian Federation and the People's Republic of China confine their support for Cuba to diplomatic and information measures.",
+  "file": "doc_07b_8.md",
+  "quote": "Russia and China are assessed, for now, to confine their support to diplomatic and information measures.",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_12_11.md",
+   "quote": "even as Moscow and Beijing confine themselves, for now, to diplomatic cover."
+  }
+ },
+ {
+  "statement": "The Cuban regime will continue lethal repression ashore and along the coast.",
+  "file": "doc_10_9.md",
+  "quote": "Most likely: the regime continues lethal repression ashore and along the coast",
+  "cue_type": "soft",
+  "cue": "Most likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Cuban regime will sustain its denial-and-blame information campaign.",
+  "file": "doc_10_9.md",
+  "quote": "Most likely: the regime continues lethal repression ashore and along the coast, employs armed drones against civilians, conducts occasional coastal patrol-craft interceptions near its ports, sustains its denial-and-blame information campaign",
+  "cue_type": "soft",
+  "cue": "Most likely",
+  "confirmed_elsewhere": {
+   "file": "doc_12_11.md",
+   "quote": "The regime's public line holds the United States blockade responsible for Cuban suffering and casts any United States presence as aggression against Cuban sovereignty."
+  }
+ },
+ {
+  "statement": "The Cuban regime will avoid any deliberate clash with United States forces.",
+  "file": "doc_10_9.md",
+  "quote": "Most likely: the regime continues lethal repression ashore and along the coast, employs armed drones against civilians, conducts occasional coastal patrol-craft interceptions near its ports, sustains its denial-and-blame information campaign, and probes the Guantanamo perimeter, while avoiding any deliberate clash with United States forces it cannot win.",
+  "cue_type": "soft",
+  "cue": "Most likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The oil blockade and the State Sponsor of Terrorism relisting will remain in effect.",
+  "file": "doc_07b_8.md",
+  "quote": "The oil blockade and the State-Sponsor-of-Terrorism relisting remain in effect",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The seaborne exodus from Cuba will continue or accelerate.",
+  "file": "doc_07b_8.md",
+  "quote": "The oil blockade and the State-Sponsor-of-Terrorism relisting remain in effect and the seaborne exodus continues or accelerates.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cuba cannot contest the Straits, the no-fly zone or United States naval forces with its naval and air capability.",
+  "file": "doc_07b_8.md",
+  "quote": "Cuba cannot contest the Straits, the no-fly zone, or United States naval forces with its negligible naval and air capability;",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "Cuba cannot contest the Straits, the declared no-fly zone, or United States forces with the negligible naval and air power it retains;"
+  }
+ },
+ {
+  "statement": "Coastal incidents involving Cuban forces will occur.",
+  "file": "doc_07b_8.md",
+  "quote": "Cuba cannot contest the Straits, the no-fly zone, or United States naval forces with its negligible naval and air capability; coastal incidents, armed-drone attacks on civilians, and miscalculation remain likely.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cuban armed-drone attacks on civilians will occur.",
+  "file": "doc_07b_8.md",
+  "quote": "Cuba cannot contest the Straits, the no-fly zone, or United States naval forces with its negligible naval and air capability; coastal incidents, armed-drone attacks on civilians, and miscalculation remain likely.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "A miscalculation involving Cuban and United States forces will occur.",
+  "file": "doc_07b_8.md",
+  "quote": "Cuba cannot contest the Straits, the no-fly zone, or United States naval forces with its negligible naval and air capability; coastal incidents, armed-drone attacks on civilians, and miscalculation remain likely.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Reception and processing capacity can be established outside the continental United States at Guantanamo Bay and in Puerto Rico.",
+  "file": "doc_07b_8.md",
+  "quote": "No intercepted Cuban will be returned to Cuba, and reception and processing capacity can be established outside the continental United States at Guantanamo Bay and in Puerto Rico.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_06_6.md",
+   "quote": "Together with Guantanamo Bay it forms the outside-the-continental-United-States processing base the operation requires;"
+  }
+ },
+ {
+  "statement": "Willing regional partners and the United Nations will provide burden-sharing reception and processing once terms are agreed.",
+  "file": "doc_07b_8.md",
+  "quote": "Willing regional partners and the United Nations will provide burden-sharing reception and processing once terms are agreed.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "A national decision on onward movement of Cubans to processing sites in the continental United States is still pending.",
+  "file": "doc_07b_8.md",
+  "quote": "Onward movement of Cubans to processing sites in the continental United States remains a national decision, pending.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_11_10.md",
+   "quote": "Onward movement of Cubans to processing sites in the continental United States, as was done during the Mariel influx, is a national decision to be planned as a branch."
+  }
+ },
+ {
+  "statement": "Guantanamo Bay remains defensible and available as a reception and processing site.",
+  "file": "doc_07b_8.md",
+  "quote": "Guantanamo Bay remains defensible and available as a reception and processing site.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "United States Transportation Command will apportion sufficient strategic lift and sustainment to establish and support the reception and processing basing.",
+  "file": "doc_07b_8.md",
+  "quote": "United States Transportation Command will apportion sufficient strategic lift and sustainment to establish and support the reception and processing basing.",
+  "cue_type": "explicit",
+  "cue": "Planning Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "A foreign actor is supporting Cuba's armed drones.",
+  "file": "doc_12_11.md",
+  "quote": "The provenance of those drones and of any external support is not established, and I am making it a priority intelligence requirement; I will not assume it, and planners should be alert to the possibility of a foreign hand even as Moscow and Beijing confine themselves, for now, to diplomatic cover.",
+  "cue_type": "soft",
+  "cue": "possibility",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cuba's S-75 and S-125 surface-to-air missiles are not ready for use.",
+  "file": "doc_03_3.md",
+  "quote": "| S-75 / S-125 surface-to-air missiles | Legacy; doubtful readiness; localized risk only |",
+  "cue_type": "soft",
+  "cue": "doubtful",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "Its air-defense and fighter inventory is largely non-operational."
+  }
+ }
+]

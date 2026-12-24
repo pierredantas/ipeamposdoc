@@ -1,0 +1,330 @@
+[
+ {
+  "statement": "Russia possesses the deniable seabed and deep-submergence capability to conduct the observed damage.",
+  "file": "doc_02_2.md",
+  "quote": "J2 assesses **with high confidence** that Russia possesses the deniable seabed and deep-submergence capability to conduct the observed damage",
+  "cue_type": "explicit",
+  "cue": "with high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "retains a concentrated Northern Fleet and a deniable deep-sea capability on the Kola Peninsula"
+  }
+ },
+ {
+  "statement": "Russia intends its action to stay below the level that would compel a collective-defense response.",
+  "file": "doc_02_2.md",
+  "quote": "The deliberate use of deniable means is itself consistent with an intent to act below the level that would compel a collective-defense response.",
+  "cue_type": "explicit",
+  "cue": "Intent — low confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_12_10.md",
+   "quote": "paced and packaged to stay below the armed-conflict threshold."
+  }
+ },
+ {
+  "statement": "The cable and interconnector damage was directed by the Russian state.",
+  "file": "doc_10_8.md",
+  "quote": "J2 holds **LOW–MODERATE confidence** on conclusive **state-direction** attribution",
+  "cue_type": "explicit",
+  "cue": "LOW–MODERATE confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia is the responsible party for the pattern of incidents.",
+  "file": "doc_10_8.md",
+  "quote": "J2 assesses **HIGH confidence** that Russia possesses the capability and is the **probable responsible party** for the pattern of incidents.",
+  "cue_type": "explicit",
+  "cue": "HIGH confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The 12 January protective trip of the Arctic Bridge HVDC interconnector was caused by anchor drag.",
+  "file": "doc_02_2.md",
+  "quote": "experiences a **protective trip**; operator preliminary assessment is consistent with suspected anchor-drag damage.",
+  "cue_type": "explicit",
+  "cue": "suspected",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "GS Ladoga is transiting toward the Bear Island Gap corridor.",
+  "file": "doc_03_3.md",
+  "quote": "Assessed transiting toward the **Bear Island Gap corridor**",
+  "cue_type": "explicit",
+  "cue": "Assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "13 JAN — GS Ladoga departs the Kola area toward the Bear Island Gap corridor."
+  }
+ },
+ {
+  "statement": "GS Ladoga is positioning to target the Bear Island Gap corridor.",
+  "file": "doc_10_8.md",
+  "quote": "GS Ladoga next-target intent: **LOW–MODERATE** (track suggestive, purpose unconfirmed; PIR-3).",
+  "cue_type": "explicit",
+  "cue": "LOW–MODERATE",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Northern Fleet electronic warfare units on the Kola Peninsula are the source of the GPS/PNT jamming and AIS spoofing over Finnmark and the Svalbard approaches.",
+  "file": "doc_02_2.md",
+  "quote": "Northern Fleet EW units on the Kola Peninsula (Tobol- / Murmansk-BN-analog systems) are the assessed source of the GPS/PNT jamming and AIS-spoofing footprint observed over Finnmark and the Svalbard approaches.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "Sustained Kola-based GPS/PNT jamming and AIS spoofing degrade navigation across Finnmark and the Svalbard approaches, peaking 11 JAN."
+  }
+ },
+ {
+  "statement": "The GPS/PNT jamming coinciding with the 11 January Nordkapp Data Link faults was masking a seabed act.",
+  "file": "doc_02_2.md",
+  "quote": "The simultaneity complicates fault localization and is itself assessed as a possible masking effect.",
+  "cue_type": "explicit",
+  "cue": "assessed as a possible",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The GPS/PNT degradation and AIS anomalies of 05 and 06 January were routine Kola-based electronic warfare activity within the seasonal pattern.",
+  "file": "doc_02_2.md",
+  "quote": "Onset of intermittent GPS/PNT degradation and AIS anomalies over Finnmark and the Svalbard approaches, initially assessed as routine Kola-based EW activity within the observed seasonal pattern.",
+  "cue_type": "explicit",
+  "cue": "initially assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "GUGI-analog assets can locate, survey, tap and physically interfere with seabed cables and interconnectors at the depths of the affected corridors.",
+  "file": "doc_03_3.md",
+  "quote": "GUGI-analog assets are assessed **capable of locating, surveying, tapping, and physically interfering with seabed cables and interconnectors**",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_16_12.md",
+   "quote": "\"Russia's deep-sea research directorate has the demonstrated capability to locate and interfere with seabed cables;"
+  }
+ },
+ {
+  "statement": "The presence of MV Arktika Star and MV Kola Trader near the cut sites and the HVDC corridor reflects a deliberate, state-directed act.",
+  "file": "doc_02_2.md",
+  "quote": "Their proximity to Cut Sites and to the HVDC corridor during the relevant windows is suggestive but, given the genuine density of commercial and fishing traffic and the prevalence of accidental anchor/trawl cable faults, is not by itself conclusive of a deliberate act or of state direction.",
+  "cue_type": "explicit",
+  "cue": "not by itself conclusive",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The coordinated inauthentic network pushing the attribution-denial narrative is Russian.",
+  "file": "doc_02_2.md",
+  "quote": "Attribution of the influence activity itself is moderate confidence",
+  "cue_type": "explicit",
+  "cue": "moderate confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_14_11.md",
+   "quote": "A Russian state-media and coordinated inauthentic-network effort is pushing an attribution-denial narrative"
+  }
+ },
+ {
+  "statement": "All the observed activity is staged from the Northern Fleet's concentration on the Kola Peninsula.",
+  "file": "doc_02_2.md",
+  "quote": "maintains the concentration of surface, subsurface, and EW capability on the Kola Peninsula from which all observed activity is most plausibly staged.",
+  "cue_type": "soft",
+  "cue": "most plausibly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "State-directed Russian maritime activity in the Norwegian and Barents Seas is coordinated through the Commander of the Northern Fleet.",
+  "file": "doc_03_3.md",
+  "quote": "is the regional authority through which any state-directed maritime activity in the Norwegian and Barents Seas would most plausibly be coordinated.",
+  "cue_type": "soft",
+  "cue": "most plausibly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Northern Fleet surface action group is not participating in the activity against undersea infrastructure.",
+  "file": "doc_03_3.md",
+  "quote": "Baseline posture; deterrent presence; not assessed as participating in CUI activity",
+  "cue_type": "explicit",
+  "cue": "not assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The AIS position anomalies over Finnmark and the Svalbard approaches were deliberate AIS spoofing and not a receiver outage.",
+  "file": "doc_16_12.md",
+  "quote": "Persistent AIS position anomalies / \"spoofed\" tracks clustered over Finnmark and the Svalbard approaches — consistent with deliberate AIS spoofing rather than receiver outage.",
+  "cue_type": "soft",
+  "cue": "consistent with",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "coincident with sustained GPS/PNT jamming and AIS spoofing degrading navigation across Finnmark and the Svalbard approaches."
+  }
+ },
+ {
+  "statement": "Russia prefers continued sub-threshold pressure to overt confrontation.",
+  "file": "doc_01_1.md",
+  "quote": "but is assessed to prefer continued sub-threshold pressure to overt confrontation.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia will posture to exploit attribution ambiguity in the information environment.",
+  "file": "doc_07_7.md",
+  "quote": "and will posture to exploit attribution ambiguity in the information environment.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "The narrative exploits the genuine ambiguity of cable faults and raises the evidentiary bar the Alliance must clear before any public attribution."
+  }
+ },
+ {
+  "statement": "The Kingdom of Norway will continue to request and consent to US and Allied support as host and lead.",
+  "file": "doc_07_7.md",
+  "quote": "The Kingdom of Norway will continue to request and consent to US and Allied support as host/lead.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Conclusive, releasable attribution requires fusion of vessel-track, electronic warfare geolocation and seabed forensic reporting and will not be available at the outset.",
+  "file": "doc_07_7.md",
+  "quote": "Conclusive, releasable attribution will require fusion of vessel-track, EW-geolocation, and seabed/acoustic-forensic reporting and will not be available at the outset.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Allies agree on the need to deter and to develop attribution but differ on the evidentiary threshold for public attribution and on the level of response.",
+  "file": "doc_07_7.md",
+  "quote": "Allies converge on the need to deter and to develop attribution but differ on the evidentiary threshold for public attribution and on the level of response that competition permits.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "Allies converge on the need to deter and to develop attribution but differ on the evidentiary threshold for public attribution and on the level of response that competition (vice Article 5) permits"
+  }
+ },
+ {
+  "statement": "Access, basing and overflight in Norway are available under the US-Norway Supplementary Defense Cooperation Agreement.",
+  "file": "doc_07_7.md",
+  "quote": "Access, basing, and overflight in Norway are available under reference (d).",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_05_5.md",
+   "quote": "**US–Norway Supplementary Defense Cooperation Agreement (SDCA, 2021)**, which provides agreed-areas access and basing."
+  }
+ },
+ {
+  "statement": "The adversary's center of gravity is the deniability of its means.",
+  "file": "doc_10_8.md",
+  "quote": "*Adversary COG (assessed):* the deniability of the means",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_03_3.md",
+   "quote": "The adversary's operational center of gravity in this campaign is **deniability itself**"
+  }
+ },
+ {
+  "statement": "Russia will continue paced, attribution-ambiguous interference against additional corridors, probably the Bear Island Gap corridor.",
+  "file": "doc_10_8.md",
+  "quote": "**COA 1 — Continued Deniable, Sub-Threshold Sabotage (MOST LIKELY; moderate confidence).**\nRussia continues paced, attribution-ambiguous interference against additional corridors — most plausibly the Bear Island Gap corridor",
+  "cue_type": "explicit",
+  "cue": "MOST LIKELY; moderate confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia will escalate against a higher-value target or stage a coercive incident.",
+  "file": "doc_10_8.md",
+  "quote": "**COA 2 — Escalatory / Coercive Incident (MOST DANGEROUS; low–moderate confidence).**\nRussia escalates against a higher-value target or stages a coercive incident",
+  "cue_type": "explicit",
+  "cue": "low–moderate confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The GPS/PNT jamming affects friendly operations.",
+  "file": "doc_10_8.md",
+  "quote": "Jamming extent / effect on friendly ops: **MODERATE** (footprint observed, full intent uncertain; PIR-4).",
+  "cue_type": "explicit",
+  "cue": "MODERATE",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "The footprint affects friendly as well as civil receivers"
+  }
+ },
+ {
+  "statement": "The damage mechanisms, such as anchor drag, were chosen because they look like accidents.",
+  "file": "doc_10_8.md",
+  "quote": "mechanisms (anchor drag, cable damage) chosen for accident-plausibility",
+  "cue_type": "explicit",
+  "cue": "Seabed-sabotage TTPs (assessed)",
+  "confirmed_elsewhere": {
+   "file": "doc_03_3.md",
+   "quote": "the layered ambiguity (research cover, accident-plausible mechanisms, flag-of-convenience merchants, EW masking, information-domain denial) that lets Russia demonstrate reach"
+  }
+ },
+ {
+  "statement": "GS Pomor was loitering near the Svalbard Link corridor in the Svalbard approaches on 06 January.",
+  "file": "doc_16_12.md",
+  "quote": "EO/SAR pass places a vessel matching GS Pomor's profile loitering in the Svalbard approaches near the SVL corridor",
+  "cue_type": "soft",
+  "cue": "matching GS Pomor's profile",
+  "confirmed_elsewhere": {
+   "file": "doc_03_3.md",
+   "quote": "transited near Cut Site A (Svalbard approaches) with extended AIS gaps"
+  }
+ },
+ {
+  "statement": "GS Pomor carried deck equipment for seabed survey or remotely operated vehicle launch and recovery.",
+  "file": "doc_16_12.md",
+  "quote": "Imagery of GS Pomor with deck arrangement (stern A-frame / handling gear) consistent with seabed survey or ROV launch-and-recovery operations.",
+  "cue_type": "soft",
+  "cue": "consistent with",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "MV Kola Trader was near the Boreal Connect corridor on 09 January.",
+  "file": "doc_16_12.md",
+  "quote": "EO pass near the Boreal Connect corridor places a bulk-carrier-profile vessel consistent with MV Kola Trader",
+  "cue_type": "soft",
+  "cue": "consistent with",
+  "confirmed_elsewhere": {
+   "file": "doc_03_3.md",
+   "quote": "Nearest tracked commercial vessel to the Boreal Connect corridor before the 09 JAN partial fault; multi-hour AIS gap over the relevant segment"
+  }
+ },
+ {
+  "statement": "Weather and polar night will push cable restoration timelines into weeks.",
+  "file": "doc_16_12.md",
+  "quote": "operator warns weather and polar night may push restoration timelines into weeks.",
+  "cue_type": "soft",
+  "cue": "may",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "US national planning will outrun NATO consensus or be read as implying Article 5.",
+  "file": "doc_14_11.md",
+  "quote": "national planning could outrun NAC consensus, or be read as implying Article 5.",
+  "cue_type": "soft",
+  "cue": "could",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "GS Pomor's track correlates with the fault sites.",
+  "file": "doc_16_12.md",
+  "quote": "Open-source-analyst threads correlating GS Pomor track to fault sites | Independent enthusiasts publishing AIS-gap timelines; useful but unverified",
+  "cue_type": "explicit",
+  "cue": "unverified",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "GS Pomor's AIS shows an extended gap bracketing the fault timeframe in the broader Svalbard approaches."
+  }
+ },
+ {
+  "statement": "NATO staged the cable incidents to justify militarizing the Arctic.",
+  "file": "doc_16_12.md",
+  "quote": "Coordinated push alleging NATO staged the incidents to justify Arctic militarization",
+  "cue_type": "explicit",
+  "cue": "alleging",
+  "confirmed_elsewhere": null
+ }
+]

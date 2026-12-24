@@ -1,0 +1,175 @@
+[
+ {
+  "statement": "Cyclone RUA severely damaged Port Vila, including the Bauerfield International Airport airfield surfaces and terminal and the Port Vila wharf.",
+  "file": "doc_02_2.md",
+  "quote": "Initial reporting indicates severe damage to Port Vila, including to the Bauerfield International Airport airfield surfaces and terminal and to the Lapetasi (Port Vila) wharf.",
+  "cue_type": "soft",
+  "cue": "Initial reporting indicates",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "Bauerfield International Airport and the Port Vila wharf have sustained severe damage."
+  }
+ },
+ {
+  "statement": "Cyclone RUA caused mass civilian casualties.",
+  "file": "doc_07_7.md",
+  "quote": "Mass civilian casualties, widespread displacement, and the collapse of power, water, and communications have been reported.",
+  "cue_type": "explicit",
+  "cue": "have been reported",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "People are displaced across Efate, the Shepherd Islands and parts of Espiritu Santo.",
+  "file": "doc_02_2.md",
+  "quote": "displacement is reported across Efate, the Shepherd Islands, and parts of Espiritu Santo",
+  "cue_type": "explicit",
+  "cue": "reported",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The most acute needs after the cyclone are water, emergency medical care and shelter.",
+  "file": "doc_02_2.md",
+  "quote": "with the most acute needs assessed in water, emergency medical care, and shelter.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "Mass displacement and acute needs in water, medical care, and shelter"
+  }
+ },
+ {
+  "statement": "The Vanua Tasi parliamentary bloc favors channeling international assistance through People's Republic of China auspices.",
+  "file": "doc_02_2.md",
+  "quote": "referred to in open reporting as the Vanua Tasi bloc — is maneuvering for advantage and is assessed to favor channeling international assistance through People's Republic of China auspices.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Access for United States and allied responders to Port Vila and certain affected districts has been restricted.",
+  "file": "doc_02_2.md",
+  "quote": "Reporting indicates that access for United States and allied responders to Port Vila and to certain affected districts has been subject to restriction",
+  "cue_type": "soft",
+  "cue": "Reporting indicates",
+  "confirmed_elsewhere": {
+   "file": "doc_05_5.md",
+   "quote": "access for United States and allied responders to Port Vila and to certain districts has been subject to restriction."
+  }
+ },
+ {
+  "statement": "The restriction of access for United States and allied responders is a deliberate, directed policy.",
+  "file": "doc_02_2.md",
+  "quote": "whether this reflects a deliberate, directed policy or administrative confusion in the disaster's aftermath is not confirmed and is assessed at moderate confidence to be at least partly deliberate.",
+  "cue_type": "explicit",
+  "cue": "not confirmed and is assessed at moderate confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "People's Republic of China police advisors are ashore in Vanuatu.",
+  "file": "doc_02_2.md",
+  "quote": "People's Republic of China police advisors associated with the standing policing-cooperation arrangement are reported ashore.",
+  "cue_type": "explicit",
+  "cue": "are reported",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "a coast-guard cutter, police advisors ashore, and infrastructure leverage"
+  }
+ },
+ {
+  "statement": "The control and use of the Chinese-built Luganville wharf are a point of competition.",
+  "file": "doc_02_2.md",
+  "quote": "its control and use are reported to be a point of competition.",
+  "cue_type": "explicit",
+  "cue": "are reported",
+  "confirmed_elsewhere": {
+   "file": "doc_06_6.md",
+   "quote": "It is both a logistics opportunity and a point of competition, given its provenance and the competitor's interest."
+  }
+ },
+ {
+  "statement": "Outer-island populations are underserved by the relief that has arrived.",
+  "file": "doc_02_2.md",
+  "quote": "Outer-island populations are difficult to reach and are assessed to be underserved by the relief that has so far arrived.",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China presence in Vanuatu serves a strategic-access purpose.",
+  "file": "doc_02_2.md",
+  "quote": "The surface characterization of the People's Republic of China presence as purely humanitarian should be distinguished from its assessed strategic-access purpose.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China is not conducting an armed operation.",
+  "file": "doc_03_3.md",
+  "quote": "The People's Republic of China is not assessed to be conducting an armed operation",
+  "cue_type": "explicit",
+  "cue": "is not assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "People's Republic of China activity is gray-zone and below the threshold of armed conflict"
+  }
+ },
+ {
+  "statement": "One Type 052D guided-missile destroyer and one Type 054A frigate accompany the People's Republic of China relief flotilla.",
+  "file": "doc_03_3.md",
+  "quote": "One Type 052D guided-missile destroyer and one Type 054A frigate assessed in company, providing presence and force protection for the flotilla.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China seeks to be seen as the indispensable relief provider.",
+  "file": "doc_03_3.md",
+  "quote": "## Assessed intent (moderate confidence)\n\nThe People's Republic of China seeks to be seen as the indispensable relief provider",
+  "cue_type": "explicit",
+  "cue": "Assessed intent (moderate confidence)",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "to frame the People's Republic of China as the indispensable partner of the affected state."
+  }
+ },
+ {
+  "statement": "The People's Republic of China seeks to deepen durable access and influence in Vanuatu under humanitarian cover and to keep its activity below any threshold that would justify a firm United States or allied response.",
+  "file": "doc_03_3.md",
+  "quote": "## Assessed intent (moderate confidence)\n\nThe People's Republic of China seeks to be seen as the indispensable relief provider, to deepen durable access and influence under humanitarian cover, and to keep its activity ambiguous and below any threshold that would justify a firm United States or allied response.",
+  "cue_type": "explicit",
+  "cue": "Assessed intent (moderate confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "People's Republic of China forces will not physically obstruct United States or allied relief by force.",
+  "file": "doc_03_3.md",
+  "quote": "People's Republic of China forces are assessed unlikely to physically obstruct United States or allied relief by force",
+  "cue_type": "explicit",
+  "cue": "are assessed unlikely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "People's Republic of China forces will shadow United States and allied relief, compete for visibility and exploit any United States misstep.",
+  "file": "doc_03_3.md",
+  "quote": "People's Republic of China forces are assessed unlikely to physically obstruct United States or allied relief by force, but are likely to shadow, to compete for visibility, and to exploit any United States misstep.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Requests and clearances approved by one set of Vanuatu officials are countermanded or delayed by another.",
+  "file": "doc_05_5.md",
+  "quote": "requests and clearances routed through one set of officials may be countermanded or delayed by another.",
+  "cue_type": "soft",
+  "cue": "may be",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The decisive constraints on the relief effort are the contested host-nation consent and the throughput over distance.",
+  "file": "doc_14_11.md",
+  "quote": "The staff assesses that the decisive constraints are the contested consent and the throughput over distance.",
+  "cue_type": "explicit",
+  "cue": "assesses",
+  "confirmed_elsewhere": null
+ }
+]

@@ -1,0 +1,358 @@
+[
+ {
+  "statement": "A transnational criminal smuggling and diversion network is beginning to exploit the relief environment.",
+  "file": "doc_02_2.md",
+  "quote": "J2 has received a growing body of reporting indicating that **a transnational criminal smuggling and diversion network is beginning to exploit the relief environment**. The reporting is fragmentary and the network’s scope, organization, and intent are assessed with **low confidence**",
+  "cue_type": "explicit",
+  "cue": "low confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Super Typhoon KAGURA caused widespread structural damage across Miyakojima and Ishigaki.",
+  "file": "doc_02_2.md",
+  "quote": "Effects assessed with high confidence:\n\n- **Wind and structural damage.** Widespread structural damage across Miyakojima and Ishigaki",
+  "cue_type": "explicit",
+  "cue": "assessed with high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "causing catastrophic damage to Miyakojima and Ishigaki."
+  }
+ },
+ {
+  "statement": "Storm surge inundated low-lying districts of Ishigaki and the Hirara waterfront on Miyakojima.",
+  "file": "doc_02_2.md",
+  "quote": "Storm surge inundated low-lying districts of Ishigaki and the Hirara waterfront on Miyakojima",
+  "cue_type": "explicit",
+  "cue": "assessed with high confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Commercial power was widely lost, disabling water treatment, fuel dispensing, cold-chain storage and most communications.",
+  "file": "doc_02_2.md",
+  "quote": "Widespread and sustained loss of commercial power; consequent loss of water treatment and pumping, wastewater handling, fuel dispensing, cold-chain medical storage, and most cellular and microwave communications.",
+  "cue_type": "explicit",
+  "cue": "assessed with high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "Power, water, communications, airfields, and ports are severely degraded"
+  }
+ },
+ {
+  "statement": "The ports of Hirara and Ishigaki and the airports of the two islands were damaged.",
+  "file": "doc_02_2.md",
+  "quote": "Hirara Port and Ishigaki Port were debris-fouled and surge-damaged; Miyako Airport and New Ishigaki Airport sustained terminal and navigation-aid damage",
+  "cue_type": "explicit",
+  "cue": "assessed with high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_06_6.md",
+   "quote": "Both sustained storm damage — terminal and navigation-aid damage at the airport, debris and quay damage at the port."
+  }
+ },
+ {
+  "statement": "Coastal radar and AIS shore receivers across the Miyako and Yaeyama clusters were knocked out or degraded.",
+  "file": "doc_02_2.md",
+  "quote": "Coastal surveillance radar and Automatic Identification System (AIS) shore receivers across the Miyako and Yaeyama clusters were knocked out or degraded",
+  "cue_type": "explicit",
+  "cue": "assessed with high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_06_6.md",
+   "quote": "Commercial power loss and physical antenna damage have reduced or knocked out coastal surveillance radar coverage and Automatic Identification System (AIS) shore-receiver coverage across the Miyako and Yaeyama clusters"
+  }
+ },
+ {
+  "statement": "Relief fuel, generators and pharmaceuticals recorded as received at some island distribution points fall short of the quantities dispatched.",
+  "file": "doc_03_3.md",
+  "quote": "| Commodity-flow anomaly | Unquantified discrepancies between relief fuel, generators, and pharmaceuticals dispatched to certain island distribution points and quantities recorded received | Low.",
+  "cue_type": "explicit",
+  "cue": "Low",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Small craft, some with AIS off, are moving in inter-island waters and toward the Hateruma approaches without correlating with known traffic.",
+  "file": "doc_03_3.md",
+  "quote": "| Anomalous small-craft activity | Small-craft movements in inter-island waters and toward the Hateruma/Yaeyama-bank approaches not correlating with known relief, fishing, or evacuation traffic; some with AIS off or gapped | Low.",
+  "cue_type": "explicit",
+  "cue": "Low",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Fuel and goods are reappearing on the black market at elevated prices on the affected islands.",
+  "file": "doc_03_3.md",
+  "quote": "| Black-market reappearance | Open-source and liaison references to fuel and goods reappearing at elevated prices on the affected islands | Low–moderate.",
+  "cue_type": "explicit",
+  "cue": "Low–moderate",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Unknown individuals have approached evacuees at reception points.",
+  "file": "doc_02_2.md",
+  "quote": "have noted unverified reports of unknown individuals approaching evacuees at reception points.",
+  "cue_type": "explicit",
+  "cue": "unverified",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Rumors that aid is contaminated, unfairly distributed or that foreign responders take fuel are circulating locally.",
+  "file": "doc_03_3.md",
+  "quote": "| Aid-related rumor | Locally circulating narratives that aid is contaminated, that distribution favors some communities, or that foreign responders are taking fuel; some apparently amplified | Low.",
+  "cue_type": "explicit",
+  "cue": "Low",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "locally circulating aid-related rumor (contamination, favoritism, foreigner-blaming)"
+  }
+ },
+ {
+  "statement": "Some of the aid-related rumors are being amplified rather than spreading organically.",
+  "file": "doc_02_2.md",
+  "quote": "some of which appears to be amplified rather than organic.",
+  "cue_type": "soft",
+  "cue": "appears",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "One trans-shipment broker had prior dealings with a sanctioned entity.",
+  "file": "doc_03_3.md",
+  "quote": "Thin, single-source reporting that one trans-shipment broker may have had prior dealings with a sanctioned entity | Very low.",
+  "cue_type": "explicit",
+  "cue": "single-source",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Elements of the smuggling ecosystem are repurposing toward diversion and resale of scarce relief commodities.",
+  "file": "doc_02_2.md",
+  "quote": "**Suspected (low-to-moderate confidence).** Elements of this ecosystem are repurposing toward diversion and resale of scarce relief commodities",
+  "cue_type": "explicit",
+  "cue": "Suspected (low-to-moderate confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Smugglers are exploiting the degraded maritime picture to move goods inside or alongside relief traffic.",
+  "file": "doc_02_2.md",
+  "quote": "**Suspected (low-to-moderate confidence).** Elements of this ecosystem are repurposing toward diversion and resale of scarce relief commodities and are exploiting the degraded maritime picture to move goods inside or alongside relief traffic.",
+  "cue_type": "explicit",
+  "cue": "Suspected (low-to-moderate confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "A loosely federated transnational smuggling ecosystem operates in the Bashi-Sakishima-Kuroshio corridor.",
+  "file": "doc_02_2.md",
+  "quote": "**Known (high confidence).** A pre-existing, loosely federated transnational smuggling ecosystem operates the Bashi–Sakishima–Kuroshio corridor",
+  "cue_type": "explicit",
+  "cue": "high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_07_7.md",
+   "quote": "A transnational criminal smuggling and diversion ecosystem operates the regional maritime corridor"
+  }
+ },
+ {
+  "statement": "The smuggling ecosystem has no cyber, electronic-warfare, space or military capability.",
+  "file": "doc_03_3.md",
+  "quote": "The ecosystem has **no** cyber, electronic-warfare, space, or military capability",
+  "cue_type": "explicit",
+  "cue": "high confidence on capability",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The corridor's baseline smuggling covers untaxed fuel and goods, fisheries violations, contraband and intermittent human smuggling.",
+  "file": "doc_03_3.md",
+  "quote": "Baseline commodities and activity: untaxed fuel and consumer goods, fisheries violations and trans-shipment of catch, occasional contraband, and intermittent human smuggling.",
+  "cue_type": "explicit",
+  "cue": "high confidence",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "a background flow of contraband — untaxed fuel and goods, fisheries violations, and occasional human smuggling"
+  }
+ },
+ {
+  "statement": "The smugglers use coastal fishing vessels and small coastal freighters, frequently under flags of convenience.",
+  "file": "doc_03_3.md",
+  "quote": "**Platforms.** Coastal fishing vessels and small coastal freighters, frequently under flags of convenience",
+  "cue_type": "explicit",
+  "cue": "high confidence on capability",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "handled by loosely federated criminal brokers using fishing vessels and small coastal freighters under flags of convenience"
+  }
+ },
+ {
+  "statement": "The smugglers routinely switch off, gap and occasionally spoof their Automatic Identification System signals.",
+  "file": "doc_03_3.md",
+  "quote": "Routine use of Automatic Identification System (AIS) switching, gapping, and occasional spoofing",
+  "cue_type": "explicit",
+  "cue": "high confidence on capability",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The smugglers move money through cash and hawala-style networks.",
+  "file": "doc_03_3.md",
+  "quote": "**Finance.** Cash and informal value-transfer (hawala-style) networks; minimal banking footprint.",
+  "cue_type": "explicit",
+  "cue": "high confidence on capability",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The smugglers communicate through commercial mobile and encrypted messaging applications.",
+  "file": "doc_03_3.md",
+  "quote": "**Communications.** Commercial mobile and encrypted messaging applications.",
+  "cue_type": "explicit",
+  "cue": "high confidence on capability",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The smugglers rely on local knowledge, corruption or coercion of handlers, and front businesses.",
+  "file": "doc_03_3.md",
+  "quote": "Reliance on local knowledge, opportunistic corruption or coercion of individual handlers, and front businesses (fuel brokers, fishing cooperatives, distributors).",
+  "cue_type": "explicit",
+  "cue": "high confidence on capability",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The criminal network maintains a fence and trans-shipment connection in eastern Taiwan.",
+  "file": "doc_05_5.md",
+  "quote": "as the southern shore where the criminal network is assessed to maintain a fence and trans-shipment connection.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The criminal threat to United States forces is negligible.",
+  "file": "doc_07_7.md",
+  "quote": "The threat to United States forces is assessed as negligible",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "United States JTF ONYX RAIN supports. No military threat."
+  }
+ },
+ {
+  "statement": "The criminal threat will not conduct organized action against United States or Japanese forces.",
+  "file": "doc_07_7.md",
+  "quote": "- The threat will not conduct organized action against United States or Japanese forces.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Government of Japan will retain the lead for its national response and for all law enforcement.",
+  "file": "doc_07_7.md",
+  "quote": "- The GoJ retains the lead for its national response and for all law enforcement throughout.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "The Government of Japan (GoJ) is the supported authority and leads its national response"
+  }
+ },
+ {
+  "statement": "The Government of Japan will accept United States support and will provide access, basing and host-nation support.",
+  "file": "doc_07_7.md",
+  "quote": "- The GoJ will accept United States support to validated gaps and will provide access, basing, and host-nation support under references (a) and (b).",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Japanese authorities will exercise law-enforcement and interdiction jurisdiction.",
+  "file": "doc_07_7.md",
+  "quote": "- Japanese authorities (JCG, NPA, Customs, Fisheries Agency) will exercise law-enforcement and interdiction jurisdiction.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "maritime interdiction within Japanese territory and waters are exercised by the Japan Coast Guard (JCG) and the National Police Agency (NPA)"
+  }
+ },
+ {
+  "statement": "The USAID Bureau for Humanitarian Assistance will validate the civilian-assistance requirements that Department of Defense capabilities support.",
+  "file": "doc_07_7.md",
+  "quote": "- USAID/BHA will validate the civilian-assistance requirements that Department of Defense capabilities support.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "deploys a Disaster Assistance Response Team (DART) that validates the civilian-assistance requirements Department of Defense capabilities support."
+  }
+ },
+ {
+  "statement": "The criminal ecosystem is engaging in aid-related disinformation.",
+  "file": "doc_07_7.md",
+  "quote": "is assessed to be adapting to exploit the relief effort through commodity diversion, contraband movement under cover of degraded MDA, exploitation of displaced populations, and aid-related disinformation.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Facilitators are targeting shelters and reception points to traffic vulnerable evacuees.",
+  "file": "doc_10_8.md",
+  "quote": "**Hypothesis C — Exploitation of displaced populations.** Facilitators target shelters and reception points for trafficking of vulnerable evacuees.",
+  "cue_type": "explicit",
+  "cue": "Hypothesis",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The usual smuggling boats have been busy again around the Yaeyamas since the storm.",
+  "file": "doc_16_10.md",
+  "quote": "Anonymous post claims “the usual boats are busy again” around the Yaeyamas since the storm; no specifics; unverified.",
+  "cue_type": "explicit",
+  "cue": "unverified",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Coastal-freighter movement in the Bashi Channel is elevated, consistent with seasonal patterns.",
+  "file": "doc_16_10.md",
+  "quote": "**\\[Maritime-tracking blog, 14 OCT, D4\\]** Routine note of elevated coastal-freighter movement in the Bashi Channel consistent with seasonal patterns",
+  "cue_type": "explicit",
+  "cue": "D4",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Hospitals on Ishigaki are running on generators.",
+  "file": "doc_16_10.md",
+  "quote": "**\\[Local newspaper, Ishigaki, 15 OCT, C3\\]** Hospitals on Ishigaki running on generators",
+  "cue_type": "explicit",
+  "cue": "C3",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The first Japan Self-Defense Force C-2 and helicopter relief flights have arrived in Naha, with limited rotary movement toward Miyako.",
+  "file": "doc_16_10.md",
+  "quote": "**\\[Aviation-tracking hobbyist feed, 15 OCT, D4\\]** Notes first Japan Self-Defense Force C-2 and helicopter relief flights into Naha and limited rotary movement toward Miyako.",
+  "cue_type": "explicit",
+  "cue": "D4",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Cold-chain disruption on the outer islands could spoil temperature-sensitive medicines.",
+  "file": "doc_16_10.md",
+  "quote": "**\\[Pharmacy-sector trade note, 15 OCT, D4\\]** Notes cold-chain disruption on the outer islands risks spoilage of temperature-sensitive medicines",
+  "cue_type": "explicit",
+  "cue": "D4",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Shelter supplies on Ishigaki are being distributed with favoritism.",
+  "file": "doc_16_10.md",
+  "quote": "A widely shared video alleges favoritism in shelter supplies on Ishigaki; prefecture later disputes the specifics.",
+  "cue_type": "explicit",
+  "cue": "alleges",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The smuggling is backed by a foreign government.",
+  "file": "doc_16_10.md",
+  "quote": "Speculation that the smuggling is “backed by a foreign government”; no evidence offered",
+  "cue_type": "explicit",
+  "cue": "Speculation",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Tourists are among the people sheltered on the Yaeyama and Miyako islands.",
+  "file": "doc_16_10.md",
+  "quote": "**\\[Travel-advisory aggregator, 15 OCT, C3\\]** Several countries advise nationals to follow Japanese authorities’ instructions; note that tourists are among those sheltered on the Yaeyamas and Miyako.",
+  "cue_type": "explicit",
+  "cue": "C3",
+  "confirmed_elsewhere": null
+ }
+]

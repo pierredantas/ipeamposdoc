@@ -1,0 +1,358 @@
+[
+ {
+  "statement": "The objective of the Russian Federation's campaign is to reverse or paralyze Moldova's Western-aligned trajectory below the threshold of armed conflict.",
+  "file": "doc_02_2.md",
+  "quote": "The assessed objective (HIGH confidence) is to reverse or paralyze Moldova’s Western-aligned trajectory below the threshold of armed conflict",
+  "cue_type": "explicit",
+  "cue": "assessed objective (HIGH confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Moldova is currently the Russian Federation's most active influence line of effort in the European theater.",
+  "file": "doc_02_2.md",
+  "quote": "JIOC-EUR assesses (MODERATE confidence) that Moldova is currently the Russian Federation’s most active influence line of effort in the European theater.",
+  "cue_type": "explicit",
+  "cue": "assesses (MODERATE confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russian assets and contractor capacity previously committed to the Ukraine information and cyber fight have shifted toward Moldova.",
+  "file": "doc_02_2.md",
+  "quote": "Assets and contractor capacity previously committed to the Ukraine information and cyber fight are assessed to have shifted toward the Moldova line",
+  "cue_type": "explicit",
+  "cue": "are assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The EMBER LATTICE campaign is nationally directed and synchronized across lines.",
+  "file": "doc_02_2.md",
+  "quote": "EMBER LATTICE is assessed (HIGH confidence) to be nationally directed and synchronized across lines",
+  "cue_type": "explicit",
+  "cue": "assessed (HIGH confidence)",
+  "confirmed_elsewhere": {
+   "file": "doc_14_11.md",
+   "quote": "the integrated EMBER LATTICE campaign (Mediakontur cloned media; MATREȘCA amplification; Leer-3 SMS injection; the “RĂZBOI/CĂLDURĂ” themes; energy coercion), nationally directed and synchronized to the 5 December election."
+  }
+ },
+ {
+  "statement": "The contractor Mediakontur runs the production of the cloned-media campaign.",
+  "file": "doc_02_2.md",
+  "quote": "Production is assessed (MODERATE confidence) to be run by the contractor **Mediakontur** under direction associated with GRU Unit 54777",
+  "cue_type": "explicit",
+  "cue": "assessed (MODERATE confidence)",
+  "confirmed_elsewhere": {
+   "file": "doc_14_11.md",
+   "quote": "the integrated EMBER LATTICE campaign (Mediakontur cloned media;"
+  }
+ },
+ {
+  "statement": "GRU Unit 54777 (72nd Special Service Center) directs the production run by Mediakontur.",
+  "file": "doc_02_2.md",
+  "quote": "Production is assessed (MODERATE confidence) to be run by the contractor **Mediakontur** under direction associated with GRU Unit 54777 (72nd Special Service Center).",
+  "cue_type": "explicit",
+  "cue": "assessed (MODERATE confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The GRU cluster BIRCH BLIZZARD collected the material for the Dosarele Chișinău hack-and-leak.",
+  "file": "doc_03_3.md",
+  "quote": "| **BIRCH BLIZZARD** | GRU (26165 designation) | Spear-phishing; credential theft; cloud-token abuse | Collection against coalition/government targets; “Dosarele Chișinău” feedstock | MODERATE |",
+  "cue_type": "explicit",
+  "cue": "MODERATE",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The TUNDRA BLIZZARD cluster that probed the CEC results-publication contractor and telecom providers belongs to the GRU.",
+  "file": "doc_03_3.md",
+  "quote": "| **TUNDRA BLIZZARD** | GRU (74455 designation) | Disruptive/wiper tooling; OT/ICS interest | Probing CEC results-publication contractor and telecom providers (28 Aug) | MODERATE/LOW on intent |",
+  "cue_type": "explicit",
+  "cue": "Attributed (assessed)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The FSB Center 16 cluster GRANITE VESPER has a long-dwell espionage presence in at least one Moldovan government network.",
+  "file": "doc_02_2.md",
+  "quote": "A long-dwell espionage presence associated with FSB Center 16 (**GRANITE VESPER**) is assessed in at least one government network.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russian cyber actors are pre-positioning against the Central Electoral Commission's results-publication chain.",
+  "file": "doc_03_3.md",
+  "quote": "Cyber intent is mixed and unresolved: espionage, hack-and-leak feedstock, and possible pre-positioning against the CEC’s results-publication chain (the COA 3 vector).",
+  "cue_type": "explicit",
+  "cue": "unresolved",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The 05 September readiness exercises of the Operational Group of Russian Forces are signaling and a provocation reserve, not preparation for offensive operations.",
+  "file": "doc_03_3.md",
+  "quote": "The 05 Sep “readiness exercises” are assessed (MODERATE confidence) as signaling and a provocation reserve, not preparation for offensive operations.",
+  "cue_type": "explicit",
+  "cue": "assessed (MODERATE confidence)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Colonel Igor A. Rebtov commands the Operational Group of Russian Forces.",
+  "file": "doc_03_3.md",
+  "quote": "OGRF commander: **Col Igor A. Rebtov** (assessed; MODERATE confidence).",
+  "cue_type": "explicit",
+  "cue": "assessed; MODERATE confidence",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Grigore Tabără's Patria-Renaștere Bloc is the principal domestic beneficiary of the Russian campaign.",
+  "file": "doc_03_3.md",
+  "quote": "**Grigore Tabără** — leader, Patria-Renaștere Bloc; principal domestic beneficiary of the campaign (HIGH on role; linkage to direction LOW).",
+  "cue_type": "explicit",
+  "cue": "HIGH on role",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Networks of the fugitive financier Vadim Ostrovschi are linked to campaign financing and vote-buying.",
+  "file": "doc_03_3.md",
+  "quote": "**Vadim Ostrovschi** — fugitive financier; networks linked to campaign financing and vote-buying (MODERATE on linkage).",
+  "cue_type": "explicit",
+  "cue": "MODERATE on linkage",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "Targeted financial measures against campaign entities/financiers (Mediakontur, Ostrovschi networks)"
+  }
+ },
+ {
+  "statement": "The Patria-Renaștere Bloc receives organizational and financial support through networks tied to Vadim Ostrovschi.",
+  "file": "doc_05_5.md",
+  "quote": "assessed to receive organizational and financial support through networks tied to fugitive financier **Vadim Ostrovschi**.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Irina Cazacu, Bashkan of Gagauzia, is not a Russian-directed actor.",
+  "file": "doc_03_3.md",
+  "quote": "**Irina Cazacu** — Bashkan of Gagauzia; a platform for lawful influence, not assessed as a Russian-directed actor (HIGH on role; not adversary-controlled).",
+  "cue_type": "explicit",
+  "cue": "not assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An RB-636 Svet-KU signals intelligence system is present with the adversary's electronic warfare forces.",
+  "file": "doc_03_3.md",
+  "quote": "| **RB-636 Svet-KU** (assessed present) | SIGINT / EW support | COMINT collection |",
+  "cue_type": "explicit",
+  "cue": "assessed present",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Leer-3 system can push SMS messages to about 2,000 subscribers per session.",
+  "file": "doc_03_3.md",
+  "quote": "UAV emulates a GSM base station; can push SMS to ~2,000 subscribers per session and disrupt local cellular",
+  "cue_type": "explicit",
+  "cue": "Effect / specifications (assessed)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The R-330Zh Zhitel system jams GSM-1800, Iridium, Inmarsat, Thuraya and GPS L1 with an effective range of tens of kilometers.",
+  "file": "doc_03_3.md",
+  "quote": "Jams GSM-1800, Iridium/Inmarsat/Thuraya, GPS L1; effective range tens of km",
+  "cue_type": "explicit",
+  "cue": "Effect / specifications (assessed)",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "R-330Zh Zhitel (GSM-1800/SATCOM/GPS L1 jamming)"
+  }
+ },
+ {
+  "statement": "The four Pridnestrovian motor-rifle brigades have about 18 T-64BV tanks, BMP-1/-2 and BTR vehicles, BM-21 Grad rocket launchers, D-30 howitzers and Strela/Igla air-defense missiles.",
+  "file": "doc_03_3.md",
+  "quote": "| 4 motor-rifle brigades (Tiraspol, Bender, Rîbnița, Dubăsari) | ~5,000–7,500 active; ~15,000 mobilizable reserve | ~18 T-64BV; BMP-1/-2; BTR series; BM-21 Grad MLRS; D-30 122mm towed artillery; Strela/Igla MANPADS |",
+  "cue_type": "explicit",
+  "cue": "Equipment (assessed)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The 82nd Separate Motor-Rifle Battalion in Transnistria has BTR-70 and BTR-82A vehicles, mortars and small arms.",
+  "file": "doc_03_3.md",
+  "quote": "| 82nd Separate Motor-Rifle Battalion | ~500 | BTR-70/-82A; mortars; small arms |",
+  "cue_type": "explicit",
+  "cue": "Equipment (assessed)",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The operational center of gravity of the Russian campaign is the coherence and perceived credibility of the Russian narrative among targeted Moldovan and diaspora audiences.",
+  "file": "doc_03_3.md",
+  "quote": "The campaign’s **operational center of gravity** is assessed as the coherence and perceived credibility of the Russian narrative within targeted Moldovan and diaspora audiences.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_12_10.md",
+   "quote": "**Adversary COG:** the coherence and perceived credibility of the Russian narrative among target audiences."
+  }
+ },
+ {
+  "statement": "Authority to escalate across the armed-conflict threshold is reserved at the Russian national level.",
+  "file": "doc_03_3.md",
+  "quote": "Authority to escalate across the armed-conflict threshold — a staged provocation (COA 2) or an election-day disruption (COA 3) — is assessed to be reserved at the national level.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia's strategic objective in Moldova is to demonstrate that the Western-aligned path is reversible through coercion short of war.",
+  "file": "doc_01_1.md",
+  "quote": "The strategic Russian objective in Moldova is assessed to be demonstration: to Moldova, to other frontline states, and to Western publics, that the Western-aligned path is reversible through coercion short of war.",
+  "cue_type": "explicit",
+  "cue": "is assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "Moldova’s value to Moscow is demonstrative rather than intrinsic: a cheap, deniable success here would be advertised as a template against other small partners"
+  }
+ },
+ {
+  "statement": "The 18 March 2027 Russia-Ukraine ceasefire holds through the planning horizon.",
+  "file": "doc_01_1.md",
+  "quote": "The 18 March 2027 Russia–Ukraine ceasefire holds through the planning horizon, allowing the Russian Federation to concentrate informational, cyber, electromagnetic, and proxy resources on Moldova.",
+  "cue_type": "explicit",
+  "cue": "Strategic assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Government of Moldova continues to request and consent to US and EU support, with bounded tolerance for visible US or NATO activity on its soil.",
+  "file": "doc_01_1.md",
+  "quote": "The Government of Moldova continues to request and consent to US and EU support, but its tolerance for *visible* US/NATO activity on Moldovan soil is bounded by domestic political risk",
+  "cue_type": "explicit",
+  "cue": "Strategic assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_05_5.md",
+   "quote": "The Government of Moldova requests and consents to US and EU assistance against the hybrid campaign, but is acutely sensitive to the domestic-political risk of *visible* US or NATO activity on Moldovan soil"
+  }
+ },
+ {
+  "statement": "The Russian Federation seeks its objectives below the threshold that would produce a unified Western military response.",
+  "file": "doc_01_1.md",
+  "quote": "The Russian Federation seeks its objectives below the threshold that would produce a unified Western military response and will calibrate activity to remain ambiguous and deniable.",
+  "cue_type": "explicit",
+  "cue": "Strategic assumptions",
+  "confirmed_elsewhere": {
+   "file": "doc_03_3.md",
+   "quote": "kept ambiguous and below the armed-conflict threshold."
+  }
+ },
+ {
+  "statement": "Moldova's audience splits by language, age, geography and platform.",
+  "file": "doc_05_5.md",
+  "quote": "**Reach segmentation (assessed):** the audience splits roughly by language (Romanian vs Russian), age (under-40 EU-platform vs over-50 TV/Telegram), geography (urban Romanian-leaning vs rural/minority Russian-leaning), and platform.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_8.md",
+   "quote": "Segmented by language (Romanian vs Russian), age, geography (urban vs rural), and platform (EU platforms/Telegram vs Russian platforms)."
+  }
+ },
+ {
+  "statement": "Several hundred US citizens reside in or near Chișinău.",
+  "file": "doc_05_5.md",
+  "quote": "An estimated **several hundred US citizens** reside in or near Chișinău",
+  "cue_type": "explicit",
+  "cue": "estimated",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "several hundred US persons in/near Chișinău (embassy personnel and dependents, NGO/business community, dual nationals) are not at risk."
+  }
+ },
+ {
+  "statement": "Bender (Tighina) is the most plausible location for a staged or accidental incident in the Security Zone.",
+  "file": "doc_06_6.md",
+  "quote": "it is the most plausible location for a staged or accidental incident that could be framed either as Moldovan aggression against Transnistria or as a threat to the Russian peacekeeping presence.",
+  "cue_type": "soft",
+  "cue": "most plausible",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia will continue and intensify the information, cyber, electromagnetic and economic campaign through election day without a kinetic provocation.",
+  "file": "doc_02_2.md",
+  "quote": "**COA 1 — Sustained perception campaign (most likely).** Continue and intensify the information/cyber/EW/economic campaign through election day without a kinetic provocation. *Confidence: MODERATE.*",
+  "cue_type": "explicit",
+  "cue": "most likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia will augment the campaign with a staged Security-Zone incident in the final weeks.",
+  "file": "doc_02_2.md",
+  "quote": "**COA 2 — Provocation-augmented campaign.** Augment with a staged Security-Zone incident to dominate the narrative and shift attention in the final weeks. *Confidence: MODERATE.*",
+  "cue_type": "explicit",
+  "cue": "Confidence: MODERATE",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Russia will add a cyber-enabled disruption of the Central Electoral Commission's results infrastructure or a fabricated results perception attack on election day.",
+  "file": "doc_02_2.md",
+  "quote": "Add a cyber-enabled disruption to CEC results infrastructure or a fabricated “results” perception attack. *Confidence: LOW — limited reporting, high consequence.*",
+  "cue_type": "explicit",
+  "cue": "Confidence: LOW",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Moscow's risk tolerance is high for ambiguous and deniable activity and low for activity that would unify a Western military response.",
+  "file": "doc_10_8.md",
+  "quote": "| Risk tolerance | High for ambiguous/deniable activity; low for activity that would unify a Western military response | MODERATE |",
+  "cue_type": "explicit",
+  "cue": "MODERATE",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Moscow's triggers to escalate are a trajectory toward a decisive pro-EU result, exposure that neutralizes the campaign, and a perceived low-cost opportunity to dominate the narrative.",
+  "file": "doc_10_8.md",
+  "quote": "| Escalation triggers (to COA 2/3) | Trajectory toward a decisive pro-EU result; exposure that neutralizes the campaign; a perceived low-cost opportunity to dominate the narrative | LOW |",
+  "cue_type": "explicit",
+  "cue": "LOW",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Moscow would de-escalate if it judged that escalation costs exceed benefits or that the result was already acceptable.",
+  "file": "doc_10_8.md",
+  "quote": "| De-escalation conditions | Judgment that escalation costs (attribution, sanctions, Western cohesion, a unified response) exceed benefits; a result already judged acceptable | LOW |",
+  "cue_type": "explicit",
+  "cue": "LOW",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "EEAS East StratCom can attribute on open-source information faster than the United States.",
+  "file": "doc_04_4.md",
+  "quote": "Overt; parallel lead in the EU information space; may attribute on open-source faster than US",
+  "cue_type": "soft",
+  "cue": "may",
+  "confirmed_elsewhere": {
+   "file": "doc_11_9.md",
+   "quote": "Exposure and counter-narrative in the EU information space; faster on open-source attribution"
+  }
+ },
+ {
+  "statement": "The Government of Moldova's consent to US support will narrow as the election nears.",
+  "file": "doc_12_10.md",
+  "quote": "Consent will likely narrow as the election nears; plan for that, do not be surprised by it.",
+  "cue_type": "soft",
+  "cue": "likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The pending requests for forces (RFF-RH-001 to 003) will not be filled in time.",
+  "file": "doc_14_11.md",
+  "quote": "the RFFs (001–003) may not be filled in time and the plan must account for that.",
+  "cue_type": "explicit",
+  "cue": "Assumptions",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Gazprom revived the disputed legacy-debt claim of about US$680 million against Moldovagaz on 02 July 2027.",
+  "file": "doc_02_2.md",
+  "quote": "Gazprom revives the disputed ~US\\$680M Moldovagaz legacy-debt claim; MGRES/Cuciurgan notifies reduced winter electricity deliveries | Economic lever pre-positioned ahead of the election (HIGH) |",
+  "cue_type": "explicit",
+  "cue": "(HIGH)",
+  "confirmed_elsewhere": {
+   "file": "doc_06_6.md",
+   "quote": "By reviving the gas-debt claim in July and cutting deliveries in September"
+  }
+ }
+]

@@ -1,0 +1,373 @@
+[
+ {
+  "statement": "The speed of the United States build-up is the decisive factor in the People's Republic of China's decision-making.",
+  "file": "doc_01_1.md",
+  "quote": "The speed of the United States build-up is assessed to be the decisive factor in PRC decision-making.",
+  "cue_type": "explicit",
+  "cue": "is assessed to be",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China's strategic center of gravity is its economic interdependence with Taiwan and the wider world.",
+  "file": "doc_01_1.md",
+  "quote": "the assessed PRC strategic center of gravity, its economic interdependence with Taiwan and the wider world.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_12_11.md",
+   "quote": "Strategic Center of Gravity (PRC) is economic interdependence with Taiwan and indeed, the global economy."
+  }
+ },
+ {
+  "statement": "The People's Republic of China's diplomatic initiatives toward the Philippines, Japan and Vietnam were part of an effort to categorize Taiwan's ambition for United Nations admission as deliberately provocative and regionally destabilizing.",
+  "file": "doc_02_2.md",
+  "quote": "American and Taiwanese leadership assessed that these PRC initiatives were part of an effort to categorize Taiwan’s ambition for formal admission to the UN as deliberately provocative and regionally destabilizing",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Roughly 100 People's Liberation Army Navy vessels were operating across the East China Sea and adjacent regions in December 2025.",
+  "file": "doc_02_2.md",
+  "quote": "In December 2025, assessments indicated roughly 100 PLAN vessels operating across the East China Sea and adjacent regions",
+  "cue_type": "explicit",
+  "cue": "assessments indicated",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The aircraft carrier Fujian's December 2025 Taiwan Strait transit was a rehearsal for an invasion.",
+  "file": "doc_02_2.md",
+  "quote": "In December 2025, the fleet's aircraft carrier *Fujian* conducted its first Taiwan Strait transit post-commissioning, accompanied by escorts, heightening concerns over potential invasion rehearsals amid U.S. and allied freedom-of-navigation operations.",
+  "cue_type": "soft",
+  "cue": "potential",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Liberation Army Navy's amphibious lift could be augmented by civilian ferries.",
+  "file": "doc_02_2.md",
+  "quote": "the need for massive amphibious lift—potentially augmented by civilian ferries",
+  "cue_type": "soft",
+  "cue": "potentially",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Chinese People's Liberation Army originated the November 2025 distributed denial-of-service attack on Taiwan's stock exchange.",
+  "file": "doc_02_2.md",
+  "quote": "On November 1, 2025 the Taiwanese Stock Markets International Exchange was the subject of an unexpected Distributed Denial of Service (DDoS) attack and the RPI satellite communications systems suffered sporadic and unexplained outages. Although no one claimed responsibility for this DDoS attack some cyber security industry experts strongly suspected the Chinese PLA as the originators.",
+  "cue_type": "explicit",
+  "cue": "strongly suspected",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "Following a sustained gray-zone campaign — an expanded Air Defense Identification Zone over the South and East China Seas, a distributed denial-of-service attack against the Taipei exchange"
+  }
+ },
+ {
+  "statement": "The cheering crowds shown on People's Republic of China television were the population of Quemoy.",
+  "file": "doc_02_2.md",
+  "quote": "PRC television showed throngs of cheering crowds, allegedly the population of Quemoy, rejoicing at the arrival of Chinese security forces.",
+  "cue_type": "explicit",
+  "cue": "allegedly",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "China's military capability exceeds its stated defensive purpose and potential regional needs.",
+  "file": "doc_02_2.md",
+  "quote": "Furthermore, China is rapidly building a modern, capable military that appears to far exceed its stated defensive purpose or potential regional needs.",
+  "cue_type": "soft",
+  "cue": "appears",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An objective of the People's Republic of China is to intimidate Taiwan's leadership by demonstrating the ability to control its economic lifeline.",
+  "file": "doc_02_2.md",
+  "quote": "Likely strategic objectives of the PRC:\n\n        1.  \\(E\\) Intimidate Taiwan leadership by demonstrating the ability to control their economic lifeline.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": {
+   "file": "doc_07_6.md",
+   "quote": "PRC strategic objectives include:\n\n    1.  \\(E\\) Intimidating Taiwan leadership by demonstrating the ability to control their economic lifeline"
+  }
+ },
+ {
+  "statement": "An objective of the People's Republic of China is to deter the Taiwan President and other political factions from pursuing pro-independence policies.",
+  "file": "doc_02_2.md",
+  "quote": "Likely strategic objectives of the PRC:\n\n        1.  \\(E\\) Intimidate Taiwan leadership by demonstrating the ability to control their economic lifeline.\n\n        2.  \\(E\\) Deter the Taiwan President and other political factions from pursuing pro-independence policies.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": {
+   "file": "doc_07_6.md",
+   "quote": "PRC strategic objectives include:\n\n    1.  \\(E\\) Intimidating Taiwan leadership by demonstrating the ability to control their economic lifeline\n\n    2.  \\(E\\) Deterring the Taiwan president and other political leadership from pursuing pro-independence policies"
+  }
+ },
+ {
+  "statement": "An objective of the People's Republic of China is to limit United States and international support for Taiwan.",
+  "file": "doc_02_2.md",
+  "quote": "Likely strategic objectives of the PRC:\n\n        1.  \\(E\\) Intimidate Taiwan leadership by demonstrating the ability to control their economic lifeline.\n\n        2.  \\(E\\) Deter the Taiwan President and other political factions from pursuing pro-independence policies.\n\n        3.  \\(E\\) Limit U.S. and international support for Taiwan.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": {
+   "file": "doc_07_6.md",
+   "quote": "PRC strategic objectives include:\n\n    1.  \\(E\\) Intimidating Taiwan leadership by demonstrating the ability to control their economic lifeline\n\n    2.  \\(E\\) Deterring the Taiwan president and other political leadership from pursuing pro-independence policies\n\n    3.  \\(E\\) Limit U.S. and international support for Taiwan"
+  }
+ },
+ {
+  "statement": "The People's Liberation Army Navy Eastern Sea Fleet, specifically its amphibious forces, is the People's Republic of China's operational center of gravity.",
+  "file": "doc_03_3.md",
+  "quote": "The PLAN Eastern Sea Fleet (Ningbo) — specifically its amphibious forces — is assessed as the People's Republic of China (PRC) operational center of gravity for the seizure and consolidation of the offshore islands and any cross-strait operation.",
+  "cue_type": "explicit",
+  "cue": "is assessed as",
+  "confirmed_elsewhere": {
+   "file": "doc_12_11.md",
+   "quote": "Operational Center of Gravity is the PLAN EASTERN SEA FLEET (NINGBO) and specifically, the amphibious forces."
+  }
+ },
+ {
+  "statement": "The People's Liberation Army Navy's diesel-electric submarines can be employed on patrol beyond the second island chain.",
+  "file": "doc_03_3.md",
+  "quote": "Submarines (diesel-electric). Four Kilo class (364, 365, 366, 367); three Song class (320, 321, 322). Assessed employable on patrol beyond the second island chain",
+  "cue_type": "explicit",
+  "cue": "Assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_02_2.md",
+   "quote": "It has deployed multiple fast-attack diesel submarines on so-called routine patrols far beyond the second island chain."
+  }
+ },
+ {
+  "statement": "The People's Liberation Army Navy's amphibious lift is sufficient for a division-scale assault only if an undamaged port is secured.",
+  "file": "doc_03_3.md",
+  "quote": "Assessed lift is sufficient for a division-scale assault only if an undamaged port is secured",
+  "cue_type": "explicit",
+  "cue": "Assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "has begun preparing an amphibious force for a division-sized assault. PRC weaknesses are equally consequential: no experience in joint operations below the operational level, weakness in anti-submarine warfare and underway replenishment, scarce amphibious lift that requires an undamaged port"
+  }
+ },
+ {
+  "statement": "The People's Republic of China's most likely course of action is to de-escalate.",
+  "file": "doc_03_3.md",
+  "quote": "**7. ADVERSARY COURSES OF ACTION (theater baseline).** De-escalate (most likely)",
+  "cue_type": "soft",
+  "cue": "most likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "Taiwan's forces cannot retake Quemoy and Matsu unaided.",
+  "file": "doc_04_4.md",
+  "quote": "Assessed limits: cannot retake Quemoy and Matsu unaided",
+  "cue_type": "explicit",
+  "cue": "Assessed limits",
+  "confirmed_elsewhere": {
+   "file": "doc_10_7.md",
+   "quote": "Taiwan military forces cannot field an offensive to retake Quemoy and Matsu Islands on their own."
+  }
+ },
+ {
+  "statement": "Taiwan's forces cannot repel a large-scale invasion unaided for more than approximately fifteen days.",
+  "file": "doc_04_4.md",
+  "quote": "Assessed limits: cannot retake Quemoy and Matsu unaided; cannot repel a large-scale invasion beyond approximately fifteen days unaided.",
+  "cue_type": "explicit",
+  "cue": "Assessed limits",
+  "confirmed_elsewhere": {
+   "file": "doc_10_7.md",
+   "quote": "Taiwan military cannot repel PRC amphibious invasion for longer than 15 days on their own."
+  }
+ },
+ {
+  "statement": "The People's Republic of China will actively interfere with the flow of United States, friendly and neutral shipping in the South and East China Seas.",
+  "file": "doc_07_6.md",
+  "quote": "PRC will actively interfere with the flow of U.S., friendly, and neutral shipping in the South and East China Seas.",
+  "cue_type": "explicit",
+  "cue": "ASSUMPTIONS",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China will activate a more restrictive Air Defense Identification Zone over the Taiwan Strait.",
+  "file": "doc_07_6.md",
+  "quote": "PRC will activate a more restrictive ADIZ over the Taiwan Strait.",
+  "cue_type": "explicit",
+  "cue": "ASSUMPTIONS",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China will deploy naval forces to enforce its claims on disputed islands in the South China Sea.",
+  "file": "doc_07_6.md",
+  "quote": "PRC will deploy its naval forces to enforce its claims on disputed islands in the South China Sea.",
+  "cue_type": "explicit",
+  "cue": "ASSUMPTIONS",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Panama Canal and the Strait of Malacca will remain open to United States, friendly and neutral shipping.",
+  "file": "doc_07_6.md",
+  "quote": "The Panama Canal and the Strait of Malacca will remain open to U.S., friendly, and neutral shipping.",
+  "cue_type": "explicit",
+  "cue": "ASSUMPTIONS",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The Philippines, Japan, Australia and Singapore have agreed to operate under United States political guidance with forces to be determined.",
+  "file": "doc_07_6.md",
+  "quote": "Philippines, Japan, Australia, and Singapore have agreed to operate under U.S. political guidance with forces TBD.",
+  "cue_type": "explicit",
+  "cue": "ASSUMPTIONS",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "A People's Liberation Army invasion will be masked by a large-scale naval exercise in the Strait of Taiwan.",
+  "file": "doc_10_7.md",
+  "quote": "PLA invasion will likely be masked by large scale naval exercise in Strait of Taiwan (SOT).",
+  "cue_type": "soft",
+  "cue": "likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China's special forces intelligence investments follow lines similar to the United States Army's objective force.",
+  "file": "doc_10_7.md",
+  "quote": "PRC investment in special forces intelligence capabilities such as mounting digital cameras on helmets and the use of Micro Air Vehicles (MAV) which are powered by model airplane engines suggests that the PRC are following similar lines as the US Army’s objective force.",
+  "cue_type": "soft",
+  "cue": "suggests",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "People's Republic of China elements developed in place on Taiwan over many years will mitigate friendly tactical intelligence capability.",
+  "file": "doc_10_7.md",
+  "quote": "Extensive capability but may be mitigated by PRC elements in place on Taiwan developed over many years.",
+  "cue_type": "soft",
+  "cue": "may be",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "People's Republic of China forces do not possess sufficient amphibious lift to successfully execute a cross-strait invasion.",
+  "file": "doc_10_7.md",
+  "quote": "Current assessment indicates that PRC forces do not possess sufficient amphibious lift to successfully execute a cross-strait invasion.",
+  "cue_type": "explicit",
+  "cue": "Current assessment indicates",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An operational objective of the People's Republic of China is to establish maritime superiority around Taiwan and its ports.",
+  "file": "doc_12_11.md",
+  "quote": "Likely operational objectives of the PRC:\n\n        1.  \\(E\\) Establish maritime superiority around Taiwan and ports",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An operational objective of the People's Republic of China is to establish air superiority over the Taiwan Strait.",
+  "file": "doc_12_11.md",
+  "quote": "Likely operational objectives of the PRC:\n\n        1.  \\(E\\) Establish maritime superiority around Taiwan and ports\n\n        2.  \\(E\\) Establish air superiority over the Taiwan Strait.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An operational objective of the People's Republic of China is to disrupt commercial shipping to Taiwan ports.",
+  "file": "doc_12_11.md",
+  "quote": "Likely operational objectives of the PRC:\n\n        1.  \\(E\\) Establish maritime superiority around Taiwan and ports\n\n        2.  \\(E\\) Establish air superiority over the Taiwan Strait.\n\n        3.  \\(E\\) Disrupt commercial shipping to Taiwan ports.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "An operational objective of the People's Republic of China is to posture missile and drone forces for strikes against Taiwan.",
+  "file": "doc_12_11.md",
+  "quote": "Likely operational objectives of the PRC:\n\n        1.  \\(E\\) Establish maritime superiority around Taiwan and ports\n\n        2.  \\(E\\) Establish air superiority over the Taiwan Strait.\n\n        3.  \\(E\\) Disrupt commercial shipping to Taiwan ports.\n\n        4.  \\(E\\) Posture missile and drone forces for strikes against Taiwan.",
+  "cue_type": "soft",
+  "cue": "Likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China will seek to neutralize United States forces on Okinawa.",
+  "file": "doc_12_11.md",
+  "quote": "The PRC will likely seek to neutralize our forces on Okinawa, which threatens Mainland PRC bases (~400 nm distance) and protects air and sea space vicinity Taiwan",
+  "cue_type": "soft",
+  "cue": "likely",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "The People's Republic of China will employ cyberspace operations and space-domain activities to degrade United States Pacific Command positioning, navigation and timing.",
+  "file": "doc_12_11.md",
+  "quote": "PRC will employ cyberspace operations and engage in activities in the Space domain to degrade USPACOM PNT.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for Initial Planning.",
+  "confirmed_elsewhere": null
+ },
+ {
+  "statement": "There is no combined Taiwan and United States shared rules of engagement.",
+  "file": "doc_12_11.md",
+  "quote": "There is no combined Taiwan/US shared ROE at this time.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for Initial Planning.",
+  "confirmed_elsewhere": {
+   "file": "doc_01_1.md",
+   "quote": "No combined Taiwan–United States rules of engagement exist at this time."
+  }
+ },
+ {
+  "statement": "Japan will join the coalition for defense and protection of maritime trade but will not engage in offensive operations against the People's Republic of China.",
+  "file": "doc_12_11.md",
+  "quote": "Japan will join the coalition for defense and protection of maritime trade but will not engage in offensive operations against the PRC.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for Initial Planning.",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "Japan will contribute to defense and the protection of maritime trade but will conduct no offensive operations against the People's Republic of China."
+  }
+ },
+ {
+  "statement": "The Republic of Korea will allow United States forces to operate from bases on the Korean Peninsula but will not engage People's Republic of China forces beyond the defense of Korea.",
+  "file": "doc_12_11.md",
+  "quote": "Korea will allow US Forces to operate from bases on the Korean Peninsula but will not engage PRC military forces beyond defense of Korea.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for Initial Planning.",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "The Republic of Korea will allow use of bases on the peninsula but will not engage People's Republic of China forces beyond the defense of Korea."
+  }
+ },
+ {
+  "statement": "The Republic of the Philippines will not restrict United States forces to non-combatant personnel, equipment and supplies.",
+  "file": "doc_12_11.md",
+  "quote": "Republic of Philippines will not restrict US forces to non-combatant personnel, equipment, and supplies.",
+  "cue_type": "explicit",
+  "cue": "Assumptions for Initial Planning.",
+  "confirmed_elsewhere": {
+   "file": "doc_04_4.md",
+   "quote": "The Philippines will not restrict United States forces to non-combatant personnel, equipment, and supplies."
+  }
+ },
+ {
+  "statement": "United States precision-guided-munition stocks are inadequate for a protracted campaign.",
+  "file": "doc_14_12.md",
+  "quote": "Precision-guided-munition stocks are assessed inadequate for a protracted campaign.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_7.md",
+   "quote": "INADEQUATE PGM STOCKS"
+  }
+ },
+ {
+  "statement": "Friendly mine-countermeasures capacity is inadequate.",
+  "file": "doc_14_12.md",
+  "quote": "Mine-countermeasures capacity and detection against conventionally-powered submarines are assessed inadequate.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_7.md",
+   "quote": "INADEQUATE MCM CAPABILITIES"
+  }
+ },
+ {
+  "statement": "Friendly detection capability against conventionally powered submarines is inadequate.",
+  "file": "doc_14_12.md",
+  "quote": "Mine-countermeasures capacity and detection against conventionally-powered submarines are assessed inadequate.",
+  "cue_type": "explicit",
+  "cue": "assessed",
+  "confirmed_elsewhere": {
+   "file": "doc_10_7.md",
+   "quote": "POOR DETECTION CAPABILITIES AGAINST CONVENTIONALLY-POWERED SUBMARINES"
+  }
+ }
+]
