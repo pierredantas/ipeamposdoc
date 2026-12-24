@@ -1,6 +1,6 @@
 """Label the pairs with the plain question; every pair gets a session of its own.
 
-Usage: python3 label.py <opus|sonnet|qwen> [workers]
+Usage: python3 label.py <opus|sonnet|gemma> [workers]
 """
 import json
 import re
@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).parent
-MODELS = {"opus": "claude-opus-5-6", "sonnet": "claude-sonnet-5-6", "qwen": "qwen/qwen3-coder-30b"}
+MODELS = {"opus": "claude-opus-5-6", "sonnet": "claude-sonnet-5-6", "gemma": "google/gemma-4-26b-a4b-qat"}
 LABELS = ("fact", "uncertain", "missing")
 ATTEMPTS = 3
 MIN_QUOTE = 12
@@ -37,9 +37,10 @@ def parse(reply, brief):
     if not isinstance(answer, dict) or answer.get("label") not in LABELS:
         return None, "", "The reply is not a JSON object with one of the three labels."
     label, quote = answer["label"], str(answer.get("quote") or "")
-    if label != "missing" and (len(plain(quote)) < MIN_QUOTE or plain(quote) not in plain(brief)):
-        return label, quote, ("The quote is not one continuous verbatim passage of the brief. Keep the label you find right, "
-                              "and copy only the passage that contains the statement, without its heading.")
+    short = plain(quote)
+    if label != "missing" and (len(short) < MIN_QUOTE or short not in plain(brief)):
+        return label, quote, ("The quote is not one continuous verbatim passage of the brief. Keep the label you find "
+                              "right, and copy only the passage that contains the statement, without its heading.")
     return label, quote, None
 
 
@@ -55,7 +56,7 @@ def ask_claude(model, prompt):
 
 
 def ask_local(model, prompt):
-    body = json.dumps({"model": model, "temperature": 0, "max_tokens": 400, "messages": [
+    body = json.dumps({"model": model, "temperature": 0, "reasoning_effort": "none", "max_tokens": 400, "messages": [
         {"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]}).encode()
     request = urllib.request.Request("http://127.0.0.1:1234/v1/chat/completions", body,
                                      {"Content-Type": "application/json"})
@@ -65,7 +66,7 @@ def ask_local(model, prompt):
 
 
 def label_pair(name, pair, statement, brief):
-    ask = ask_local if name == "qwen" else ask_claude
+    ask = ask_local if name == "gemma" else ask_claude
     template = (HERE / "plain_question.md").read_text(encoding="utf-8")
     prompt = template.format(statement=statement["statement"], quote=statement["quote"], cue=statement["cue"], brief=brief)
     note, attempts = "", []

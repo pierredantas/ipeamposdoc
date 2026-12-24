@@ -52,3 +52,11 @@ the original rule is reported too.
    alone. We report how often a label changes between attempts.
 3. **Limit:** a rough check found that 84 of the 200 briefs stop mid-text, because of the benchmark's 3,000-word cap or
    the author model's own output. This can raise the share of `missing`.
+
+## Amendment 4, December 24, 2026
+
+**Seen when made:** no label. Qwen3 Coder 30B did not load: LM Studio estimates 22.4 GiB for it at the context the
+longest brief needs, on a machine with 24 GB.
+
+**Gemma 4 26B QAT replaces Qwen3 Coder 30B** as the third labeler, at temperature 0 with reasoning off. The larger Gemma 4
+31B wrote 10 of the 200 briefs, so the self-judging check also leaves out the briefs of that model.
