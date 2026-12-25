@@ -43,3 +43,5 @@ Natural plans were not generated, so H4 is not run. H1 is not run.
 ## Reading the results
 
 D1 and D3 are checked against the rules they implement, so their detection of injected errors is close to certain by design. D3 uses the gold specification, which Pierre has not yet reviewed. The three D2 runs flag every valid plan, so their detection is not a fair measure of a working detector.
+
+The injected set has fewer plans than the plan asks for. Order (3 plans) and corridor (6) are too small to read as rates; see the injection shortfall in amendments.md. Read their rows as counts only.

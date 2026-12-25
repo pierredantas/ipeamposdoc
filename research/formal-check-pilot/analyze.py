@@ -146,7 +146,11 @@ def main():
              'injected errors is close to certain by design. D3 uses the gold specification, which '
              'Pierre has not yet reviewed. The three D2 runs flag every valid plan, so their '
              'detection '
-             'is not a fair measure of a working detector.', '']
+             'is not a fair measure of a working detector.', '',
+             'The injected set has fewer plans than the plan asks for. Order (3 plans) and '
+             'corridor '
+             '(6) are too small to read as rates; see the injection shortfall in '
+             'amendments.md. Read their rows as counts only.', '']
     with open('results.md', 'w') as f:
         f.write('\n'.join(lines))
     print('\n'.join(lines[:14]))
