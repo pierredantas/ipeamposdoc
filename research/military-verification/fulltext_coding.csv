@@ -52,3 +52,4 @@ M0193,exclude,X5,audio control interface for UAVs,,,abstract and key passages
 M0226,include,,resource scheduling scheme in a military testbed,rule;model,Deterministic evaluation returns error codes for iterative correction; four-agent loop; borderline scope,abstract and key passages
 M0232,exclude,X2,"wildfire UAV tasking, no military framing",,,abstract and key passages
 M0325,include,,tasking of uncrewed systems from a helicopter cockpit,person,Pilot stays in the loop; human-in-the-loop experiments in a simulator,abstract and key passages
+M0353,include,,"campaign strategy, tactical course of action, and execution commands in air-sea wargame scenarios",rule;model,Output validation tests command structure against a reference schema and a logic loss; invalid outputs regenerate up to three times. Reflective memory lets the model correct itself. No person in the loop (left to future work); no simulator check on the plan,full text
