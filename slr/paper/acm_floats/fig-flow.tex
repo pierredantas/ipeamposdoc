@@ -16,7 +16,7 @@
 \draw[arr] (mdbident) -- (sdbident.west);
 \draw[arr] (ndbscreened.south) -- (ndbassessed.north);
 \coordinate (mdbscreened) at ($(ndbscreened.south)!0.5!(ndbassessed.north)$);
-\node[side] (sdbscreened) at ($(mdbscreened)+(2.2,0)$) {Records excluded (n\,=\,6052) \\   by human (n\,=\,193) \\   by automation tools (n\,=\,5859)};
+\node[side] (sdbscreened) at ($(mdbscreened)+(2.2,0)$) {Records excluded (n\,=\,6052) \\   also screened by author (n\,=\,338) \\   Claude alone (n\,=\,5714)};
 \draw[arr] (mdbscreened) -- (sdbscreened.west);
 \coordinate (jdb) at (0.0, -14.30);
 \draw (ndbassessed.south) -- (jdb);
@@ -30,7 +30,7 @@
 \draw[arr] (motherident) -- (sotherident.west);
 \draw[arr] (notherscreened.south) -- (notherassessed.north);
 \coordinate (motherscreened) at ($(notherscreened.south)!0.5!(notherassessed.north)$);
-\node[side] (sotherscreened) at ($(motherscreened)+(2.2,0)$) {Records excluded (n\,=\,967) \\   by human (n\,=\,0) \\   by automation tools (n\,=\,967)};
+\node[side] (sotherscreened) at ($(motherscreened)+(2.2,0)$) {Records excluded (n\,=\,967) \\   also screened by author (n\,=\,0) \\   Claude alone (n\,=\,967)};
 \draw[arr] (motherscreened) -- (sotherscreened.west);
 \coordinate (jother) at (7.6, -14.30);
 \draw (notherassessed.south) -- (jother);
