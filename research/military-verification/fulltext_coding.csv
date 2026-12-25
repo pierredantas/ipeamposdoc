@@ -53,3 +53,14 @@ M0226,include,,resource scheduling scheme in a military testbed,rule;model,Deter
 M0232,exclude,X2,"wildfire UAV tasking, no military framing",,,abstract and key passages
 M0325,include,,tasking of uncrewed systems from a helicopter cockpit,person,Pilot stays in the loop; human-in-the-loop experiments in a simulator,abstract and key passages
 M0353,include,,"campaign strategy, tactical course of action, and execution commands in air-sea wargame scenarios",rule;model,Output validation tests command structure against a reference schema and a logic loss; invalid outputs regenerate up to three times. Reflective memory lets the model correct itself. No person in the loop (left to future work); no simulator check on the plan,full text
+M0330,include,,"complex task plan, meta-task sequence, in a military game context",none,Compared with other algorithms on the authors dataset; no check on a plan described; borderline scope (military game),abstract only
+M0333,include,,high-level tactics for multi-UAV air combat,none,Environmental feedback tunes the prompt; it does not gate a plan; borderline: the abstract does not say what the model outputs,abstract only
+M0335,include,,task plan and commands in a wargame,none,Commands executed in a wargame simulation; compared with reinforcement learning; no check on a plan described,abstract only
+M0338,include,,replanning group and task allocation after unexpected combat events,none,Output feeds a replanning algorithm; no check on the group described,abstract only
+M0348,include,,team-level task plan and individual task decomposition in a wargame,model,"Planning, communication, memory, and reflection; reflection lets the model improve its plans",abstract only
+M0349,include,,global task plan for wargaming,model,Two-stage planning with an original-task evaluation step and dynamic update; evaluator not described in the abstract,abstract only
+M0351,include,,flight deck support schedule and replanning,rule;person,"Proposed closed loop of generation, verification, screening, and confirmation; operational rules and safety separation are built in; framework proposal; borderline: partly a review",abstract only
+M0352,include,,operational action plan,model,"A second chain of thought, the critical one, analyzes threat and risk and adjusts the plan the creative one wrote",abstract only
+M0359,include,,course of action,simulation,Generated plans validated in a StarCraft II emulation of the Tiger Claw scenario,abstract only
+M0366,unclear,,,not read,The abstract does not show that a model writes a plan; full text needed,abstract only
+M0385,include,,firepower schedule for time-sensitive strike,none,A mechanism model and an optimizer frame the schedule; the language model advises and explains; no check described in the abstract,abstract only
