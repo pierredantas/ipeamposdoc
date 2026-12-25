@@ -55,7 +55,7 @@ unclear records are not read.
 
 **Coding.** For each record we coded whether a model writes a plan, the plan type, and the kind of check on the plan:
 none, simulation, written rule, second model, person, or formal method. We read 10 studies in more depth and coded 25
-from the abstract plus key passages. 17 of the 52 were dropped on a closer look: 5 reviews or position papers, 8 with
+from the abstract plus key passages. 17 of the 52 were dropped on a closer look: 4 reviews or position papers, 9 with
 no plan as output (benchmarks, question answering, map queries), 2 with no military framing, 1 without a language model,
 and 1 data sheet.
 
