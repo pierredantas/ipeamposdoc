@@ -1,0 +1,330 @@
+id,decision,reason,title
+M0001,exclude,X4,Artificial Intelligence in Wargaming and the Future of Operational Planning
+M0002,exclude,X2,AI Goes Mainstream: The Scaling Era and the Rise of Generative AI
+M0003,exclude,X2,Battle Robots: Evaluating Agents through Robot Design and Simulated Combat
+M0004,exclude,X2,Evaluating Open-Ended Decision-Making with LLM-as-Environment
+M0005,exclude,X2,TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents
+M0006,include,,MA-Bench: Measuring Operational Planning in Language Models
+M0007,exclude,X2,"Artificial Intelligence as an Economic, Environmental, Geopolitical, and Social Transformation"
+M0008,exclude,X4,Position: AI Is Not Ready for Strategic Conflicts
+M0009,exclude,X2,"SAGA: Scene-Aware, Goal-Evolving Agents for Long-Horizon Strategy Game Planning"
+M0010,exclude,X2,Benchmarking Open-Ended Multi-Agent Coordination in Language Agents
+M0011,include,,IFPV: An Integrated Multi-Agent Framework for Generative Operational Planning and High-Fidelity Plan
+M0012,exclude,X2,BLAST: Blockchain-based LLM-powered Agentic Spectrum Trading
+M0013,include,,Policy-Aware Edge LLM-RAG Framework for Internet of Battlefield Things Mission Orchestration
+M0014,exclude,X4,The End of Human Judgment in the Kill Chain? Relocating Initiative and Interpretation with Agentic A
+M0015,unclear,,Synthesizing the Kill Chain: A Zero-Shot Framework for Target Verification and Tactical Reasoning on
+M0016,unclear,,Mil-SCORE: Benchmarking Long-Context Geospatial Reasoning and Planning in Large Language Models
+M0017,exclude,X2,The Promptware Kill Chain: How Prompt Injections Gradually Evolved Into a Multistep Malware Delivery
+M0018,exclude,X2,GIFT: Games as Informal Training for Generalizable LLMs
+M0019,exclude,X2,LeechHijack: Covert Computational Resource Exploitation in Intelligent Agent Systems
+M0020,exclude,X2,HalluClean: A Unified Framework to Combat Hallucinations in LLMs
+M0021,exclude,X5,Towards AI-Assisted Generation of Military Training Scenarios
+M0022,exclude,X5,Data Analysis and Performance Evaluation of Simulation Deduction Based on LLMs
+M0023,include,,"Red Lines and Grey Zones in the Fog of War: Benchmarking Legal Risk, Moral Harm, and Regional Bias i"
+M0024,exclude,X2,HeroBench: A Benchmark for Long-Horizon Planning and Structured Reasoning in Virtual Worlds
+M0025,exclude,X2,Society of Mind Meets Real-Time Strategy: A Hierarchical Multi-Agent Framework for Strategic Reasoni
+M0026,exclude,X2,Robot builds a robot's brain: AI generated drone command and control station hosted in the sky
+M0027,unclear,,Managing Escalation in Off-the-Shelf Large Language Models
+M0028,exclude,X2,Leveraging Pre-Trained Visual Models for AI-Generated Video Detection
+M0029,unclear,,WGSR-Bench: Wargame-based Game-theoretic Strategic Reasoning Benchmark for Large Language Models
+M0030,exclude,X2,Hyper-RAG: Combating LLM Hallucinations using Hypergraph-Driven Retrieval-Augmented Generation
+M0031,exclude,X2,Cultivating Game Sense for Yourself: Making VLMs Gaming Experts
+M0032,exclude,X2,Reinforcement Learning Environment with LLM-Controlled Adversary in D&D 5th Edition Combat
+M0033,exclude,X2,A Graph-based Verification Framework for Fact-Checking
+M0034,exclude,X2,Hybrid Voting-Based Task Assignment in Role-Playing Games
+M0035,include,,Measuring Free-Form Decision-Making Inconsistency of Language Models in Military Crisis Simulations
+M0036,exclude,X2,Can VLMs Play Action Role-Playing Games? Take Black Myth Wukong as a Study Case
+M0037,exclude,X4,On Large Language Models in National Security Applications
+M0038,exclude,X4,Large Language Models for UAVs: Current State and Pathways to the Future
+M0039,exclude,X2,Will GPT-4 Run DOOM?
+M0040,exclude,X1,Plasmon Resonance Model: Investigation of Analysis of Fake News Diffusion Model with Third Mover Int
+M0041,include,,COA-GPT: Generative Pre-trained Transformers for Accelerated Course of Action Development in Militar
+M0042,include,,Self Generated Wargame AI: Double Layer Agent Task Planning Based on Large Language Model
+M0043,exclude,X2,Explainable Claim Verification via Knowledge-Grounded Reasoning with Large Language Models
+M0044,exclude,X4,Impacts and Risk of Generative AI Technology on Cyber Defense
+M0045,exclude,X5,"Ethics, Rules of Engagement, and AI: Neural Narrative Mapping Using Large Transformer Language Model"
+M0046,unclear,,Understanding LLM Limitations in Tactical Mission Planning
+M0047,unclear,,"Large Language Models in Wargaming: Methodology, Application, and Robustness"
+M0048,unclear,,Effective and responsible use of large language models in strategic wargaming
+M0049,unclear,,Research on Methods for Empowering Wargaming System with Large Language Models
+M0050,unclear,,Improving LLM-based Wargame Engagement Scenario Generation via DEVS-based Combat Modeling and Simula
+M0051,exclude,X4,Practice and Development of Large Language Model in Command and Control
+M0052,include,,Adversarial Information Deception Against LLM-Based Military Command and Control Agents
+M0053,exclude,X4,Next-generation readiness: applying AI to military simulators and wargaming in Finland
+M0054,exclude,X5,Military Chain: Construction of Domain Knowledge Graph of Kill Chain Based on Natural Language Model
+M0055,exclude,X4,Wargaming in the age of AI
+M0056,unclear,,Recursive Vision-Language Models for Military Planning
+M0057,unclear,,Causal Reasoning and Large Language Models for Military Decision-Making: Rethinking the Command Stru
+M0058,unclear,,Say’n’Fly: An LLM-Modulo Online Planning Framework to Automate UAV Command and Control
+M0059,exclude,X4,Regulating LLMs in Warfare: A U.S. Strategy for Military AI Accountability
+M0060,exclude,X2,LLM Grooming: A New Cognitive Threat to Generative AI
+M0061,exclude,X2,"Foresight, Technology, and Wargames"
+M0062,unclear,,A Red AI vs. Blue AI Wargaming Framework for Cyber Defense Course of Action Decision Support
+M0063,include,,Command-agent: Reconstructing warfare simulation and command decision-making using large language mo
+M0064,exclude,X2,A Digitalized Business Wargame Model for Foresight-based Future Planning and Decision-Making
+M0065,exclude,X5,Accelerated Cognitive Warfare via The Dual Use of Large Language Models
+M0066,exclude,X4,Interpreting the Tactical Wargaming Space through Fractal Geometry: Volume III: A Mathematical and S
+M0067,include,,A framework of large language model commander agent for spatial reasoning in combat simulation
+M0068,unclear,,Enhancing trust in Large Language Models for streamlined decision-making in military operations
+M0069,exclude,X4,Threats of Generative AI in Cognitive Warfare
+M0070,exclude,X3,Answering Aerospace Military Doctrinal and Regulatory Questions with RAG and LLMs
+M0071,exclude,X7,A Policy-Aware Edge LLM-RAG Framework for Internet of Battlefield Things Mission Orchestration
+M0072,exclude,X3,Effectiveness of generative AI-large language models’ recognition of veteran suicide risk: a compari
+M0073,unclear,,Integrating Generative AI into Tactical Military Decision-Making
+M0074,exclude,X2,ExplainGen: a Human-Centered LLM Assistant for Combating Misinformation
+M0075,exclude,X5,Application of large language models for developing professional qualities of modern military person
+M0076,include,,Enhancing military decision-making through simulation-guided post-training of Large Language Models
+M0077,exclude,X7,HeroBench: An Executable Benchmark for Long-Horizon Planning and Feasibility Reasoning in Large Lang
+M0078,exclude,X4,Agentic Generative AI and National Security: Policy Recommendations for US Military Competitiveness
+M0079,unclear,,Intelligent Task Planning Method for Drones Based on Multimodal Large Language Models and Open3D Vis
+M0080,unclear,,Adaptive path planning for unmanned surface vehicle swarms driven by large language models
+M0081,unclear,,"Leveraging AI to Learn, Optimize, and Wargame Strategic Laydown and Dispersal of USN Operating Force"
+M0082,include,,Swarm Cooperation Decision‑Making Based on Large Language Models
+M0083,include,,Multi-Panzer: a LLM-based Multi-agent System for Tank Detachment Combat Simulation
+M0084,exclude,X5,Automated extraction of spatial information from Cold War operational documents using Large Language
+M0085,include,,Distilling Multi-Step Tactical Plans From Large Language Models For Uav-Swarm Sead
+M0086,exclude,X5,HALLUCINATION OR FACT: PERCEIVED VERACITY OF LARGE LANGUAGE MODELS
+M0087,exclude,X2,On the potential of agentic workflows for animal training plan generation
+M0088,unclear,,Generation and Validation of Synthetic Military Training Schedules Using Constraint-Based Rescheduli
+M0089,unclear,,TextWargame: A Benchmark Evaluating LLMs on Strategic Reasoning
+M0090,exclude,X3,RAIL: Regulation Aware Integration of Large Language Models
+M0091,unclear,,Reinterpreting AI-Enabled Wargaming Through Sun Tzu's Tactical Principles: Insights from the U.S. Ar
+M0092,exclude,X2,Leveraging large language models to predict antibiotic resistance in Mycobacterium tuberculosis
+M0093,include,,Development of an ICP-LLM to support the creation of an Intelligence Collection Plan (ICP)
+M0094,unclear,,Adversarial and Cooperation Tasks in Multi- Agent System with Large Language Models
+M0095,exclude,X5,An exploratory study into the relationship between sycophantic behavior in large language models and
+M0096,include,,Naval Missile Strike Layout: A Hybrid LLM Agent Architecture for Naval Firepower Planning
+M0097,exclude,X2,Triple-R: Automatic Reasoning for Fact Verification Using Language Models
+M0098,include,,Can Large Language Models Act as Decision Maker in the Fog of War: Using StarCraft II as a Testbed
+M0099,exclude,X5,Automatic Extraction of Key Concepts from Commander-Intent Messages
+M0100,unclear,,"Leverage AI to Learn, Optimize, and Wargame (LAILOW) for Strategic Laydown and Dispersal (SLD) of th"
+M0101,unclear,,Evaluating the Efficacy of Small Language Models as Decision Support Tools at the Edge
+M0102,exclude,X5,MapQA: A Map-Question-Answering Benchmark for Visual Language Model Reasoning
+M0103,exclude,X2,ExplainableDetector: Exploring transformer-based language modeling approach for SMS spam detection w
+M0104,exclude,X2,Prospect of large language models and natural language processing for lung cancer diagnosis: A syste
+M0105,unclear,,How Can LLM Improve Efficiency of C4ISR?
+M0106,exclude,X5,Whose Lives Count? How Large Language Models Trade Civilian Lives Against Military Objectives — Prer
+M0107,exclude,X4,"Leveraging Artificial Intelligence in Modern Defense: Integrating Generative AI, Cybersecurity, and "
+M0108,exclude,X2,Examining Psychological Influence Risks in Large Language Model Applications: Threat Frameworks and 
+M0109,exclude,X2,Disinformation in the Era of Generative AI
+M0110,exclude,X4,Challenges of Generative AI in Defence and Ethical Consideration
+M0111,unclear,,Exploration of the Application of ChatGPT in Command and Control
+M0112,exclude,X2,Aligning Pre-Trained LLMs for Enhanced UAV Power Consumption Forecasting
+M0113,exclude,X4,"The Consequences of Generative AI for Democracy, Governance and War"
+M0114,unclear,,Voice-Driven C2: A Multilingual Generative AI System for Real-Time Geospatial Interaction in Militar
+M0115,exclude,X2,Integration of Generative AI and Digital Twins In Disaster Mitigation and Planning: A Meta-Analysis
+M0116,exclude,X2,Fully Autonomous Robotic Applications Enabled by Distributed Artificial Intelligence and Fine-Tuned 
+M0117,exclude,X5,GADA-H: Honeypot Content Generation via a Hybrid GAN-LLM Architecture for Autonomous Cyber Deception
+M0118,exclude,X2,Evaluating Prompt Engineering Strategies for Reasoning Token Efficiency in Large Language Models
+M0119,unclear,,Designing of Drone Swarms Using Generative AI
+M0120,exclude,X4,Generation and evaluation of courses of action in intelligent decision support systems using multi-a
+M0121,exclude,X2,Advancing Strategic Management Research: Applications of Generative AI
+M0122,exclude,X2,Spireeval: Transforming Gameplay into Sequential Datasets for LLM Decision-Making Analysis
+M0123,exclude,X2,FalconCopilot: Empowering LLMs Towards Integrated Human-Machine Systems for Aviation Autonomy
+M0124,include,,An Autonomous Decision-Making Method for Unmanned Vehicle Based on the Collaboration of Large Langua
+M0125,exclude,X5,JanusGuard: A Cross-Layer Provenance Framework for Secure LLM Agent Execution
+M0126,unclear,,A decision architecture for unmanned surface vehicle swarms using large language models and prompt e
+M0127,unclear,,"Enhancing UAV Path Planning in Dynamic Environments with RRT, BFOA, and Generative AI-based Predicti"
+M0128,exclude,X2,SecLM SOC copilot: a retrieval-augmented large language model copilot for APT alert analysis in secu
+M0129,exclude,X4,Strategic Role of Generative AI in Present Defence Systems
+M0130,include,,Agentic Generative AI for Automation of Cyber Security Attack Chains in Tactical MANETs
+M0131,exclude,X2,Dynamic Decision-Making in Tank War Game: An LLM-Based AI Framework
+M0132,exclude,X4,Ethical Considerations of Generative AI: A Survey Exploring the Role of Decision Makers in the Loop
+M0133,include,,LLM-Enhanced Resilient UAV Swarm Operations in Low-Altitude Wireless Networks
+M0134,exclude,X4,Rise of Generative AI: Is China still on the Track to Become AI Superpower
+M0135,unclear,,A Hierarchical LLM-RL Framework for Natural-Language-Guided Decision Making in MultiUAV Systems
+M0136,exclude,X4,Securing Intelligence: The Strategic Necessity of Air-Gapped AI Systems in the Age of Cloud-Based LL
+M0137,exclude,X2,Enhancing Factual Consistency in Large Language Models: An Integrative Paradigm of Grounding and Sel
+M0138,exclude,X3,An intelligent Q&A system for vessel equipment faults based on large language models and retrieval-a
+M0139,exclude,X4,Rapport as Risk: Human–AI Attachment and the Emergence of a New Fallacy in LLM Innate Accommodated R
+M0140,unclear,,Risk-Aware Order Dispatching–Grabbing Framework for Cross-Domain Swarm Task Allocation
+M0141,exclude,X2,A Two-Stage Decoupled Evaluation Based on the Model Context Protocol: Tool Routing and Factual Knowl
+M0142,include,,From menus to natural human interaction: integrating generative AI into tactical C2 swarm systems
+M0143,exclude,X3,Generative AI–based Techniques for Monitoring and Maintaining Aerospace Infrastructure
+M0144,exclude,X6,"Synthetic Simulation Benchmarks for AI-Enabled C4I Research: Reinforcement Learning, Statistical Eva"
+M0145,exclude,X2,Investigating pedagogical approaches for integrating generative AI to enhance student problem-solvin
+M0146,exclude,X2,Fake News Detection Using Machine Learning and LLM Embeddings: A Comparative Study of TF-IDF and BER
+M0147,exclude,X3,Design and Preliminary Evaluation of a Generative AI–Powered Mobile Application for Pre-Enlistment K
+M0148,exclude,X2,"Sovereign Cybernetic Architectures: An Exhaustive Analysis of CollectiveOS, Fixed-Time Convergence C"
+M0149,unclear,,Experimental Results of Task-Level CoA Planning
+M0150,exclude,X2,Securing Intelligent Transportation Systems: A Dual-Framework Approach for Privacy Protection and Cy
+M0151,unclear,,Do small open-weight LLMs apply IHL when advising on strike decisions? A pre-registered factorial be
+M0152,exclude,X4,"Agentic Generative AI in U.S. National Security and Defense: Tools, Frameworks, and Policy Recommend"
+M0153,exclude,X2,Hybrid Behaviour Tree–LLM Architectures for Latency-Sensitive Agent Control: A Preliminary Mapping R
+M0154,exclude,X2,Blazing a New Trail in ERP Integration with NLP and Generative AI through APIs: a fraud examination 
+M0155,unclear,,A Study on Military AI Agent System Design Based on Cognitive Architecture
+M0156,exclude,X5,Emotionally based strategic communications as a new tool in defensive cognitive warfare
+M0157,exclude,X5,A Joint Method for Combat Intent Recognition and Key Information Extraction
+M0158,exclude,X1,Generative AI-based Land Cover Classification via Federated Learning CNNs: Sustainable Insights from
+M0159,include,,BT-D2: A Hierarchical Combat Task Decomposition Framework with Dynamic Constraint Injection in Behav
+M0160,exclude,X4,A Survey on Multi-Agent Based Combat Task and Resource Matching Technology
+M0161,exclude,X4,The Topological and Sociological Architecture of Algorithmic Warfare: A Reinterpretation of the Geop
+M0162,unclear,,Automation to Address Civil Considerations in the Marine Corps Planning Process
+M0163,exclude,X5,Ontology Poisoning in Military AI Fusion Systems: Attack Vectors Against Palantir-Class Architecture
+M0164,exclude,X4,From Battlefield to Consciousness Field: How Emotional Intelligence Architecture Could Have Transfor
+M0165,exclude,X5,CONCEPT AND ARCHITECTURE OF A TACTICAL SCENARIO GENERATOR FOR MILITARY SIMULATIONS USING ARTIFICIAL 
+M0166,exclude,X4,"Artificial Intelligence in Future Conflicts: Strategic, Ethical, and Governance Implications A Case "
+M0167,unclear,,ASPECTS REGARDING ARTIFICIAL INTELLIGENCE USE IN MILITARY AND ENGINEERING SCIENCES AIRCRAFT PROPULSI
+M0168,exclude,X5,AI support for continuous open-ended situation awareness and scenario simulation: Design and early e
+M0169,exclude,X2,Empathy in VR: Immersive Storytelling to Combat Loneliness and Amplify Marginalized Voices
+M0170,exclude,X4,ปัญญาประดิษฐ์แบบรู้สร้างกับการประยุกต์ใช้ทางการทหาร
+M0171,exclude,X2,"Combating ESG Greenwashing Through AI Models: Evidence From Disaggregated AI Technologies, Mechanism"
+M0172,exclude,X2,AI4Policy: AI-Enabled Scenario Planning for Policy-Making in the Age of AI
+M0173,exclude,X2,"Learning, Planning, and Communicating Under Information Constraints"
+M0174,exclude,X3,Artificial Intelligence in teaching English to cadets of higher military educational institutions: p
+M0175,exclude,X5,Human coding of AI-generated influence-operation strategies with DISARM codes: reliability per DISAR
+M0176,exclude,X2,An Explainable Automated Learning Plan Generator for Personalized E-Learning: A Design Science Resea
+M0177,exclude,X5,Application Study of Situational Awareness Agent Based on Common Operational Picture
+M0178,exclude,X4,"The Role of Artificial Intelligence in Developing Foresight: Challenges, Limitations, Opportunities"
+M0179,exclude,X3,Digital Twins and Simulation Using Generative Models for Defense Technology
+M0180,exclude,X4,Building the Foundation: Infrastructure Readiness for Mission-Critical AI and Multi-Cloud Operations
+M0181,exclude,X4,"AI Systems That Think, Team, and Fight: A New Paradigm for Defense"
+M0182,exclude,X4,BÜROKRASİ VE ASKERİ KARAR ALMA SÜRECİNDE LL.M.'LERİN YÜKSELİŞİ VE SİBER GÜVENLİK ZORUNLULUĞU
+M0183,exclude,X4,"Artificial intelligence and machine learning for multidomain operations, part II: new approaches, so"
+M0184,exclude,X5,Prototyping Intelligent Software Solutions for Global Health Engagement
+M0185,exclude,X2,Absence of Roadmaps and Structural Bias
+M0186,unclear,,"Decision Engine for Situational Context, Autonomous Replanning, Task Execution & Scheduling"
+M0187,exclude,X4,Review of Advances in Multiple-Resolution Modeling for Distributed Simulation
+M0188,exclude,X2,The impact of Artificial Intelligence on Ecojustice and Ethics
+M0189,exclude,X4,Technological Trends and Future Directions for Implementation of a Collaborative AI Battle Staff
+M0190,exclude,X4,A Survey of AI-Native 6G Architectures for Autonomous Defense Vehicles
+M0191,exclude,X6,"Highlights of the Issue: Kris Carlson, Publisher and Editor-in-Chief"
+M0192,exclude,X4,Attack Lifecycles
+M0193,unclear,,AI-Powered Auditory Control and Augmented Reality Interfaces for UAVs - A Contactless Control and Si
+M0194,exclude,X7,AI-Powered Auditory Control and Augmented Reality Interfaces for UAV - A Contactless Control and Sit
+M0195,exclude,X2,AD-CTIDRL: a multi-agent method for threat intelligence-enhanced automated cyber defense
+M0196,exclude,X2,Mehdi AI: A Hybrid Gatekeeper Framework for Automated Cognitive Rigor Mapping and Predictive Analyti
+M0197,exclude,X7,Human coding of AI-generated influence-operation strategies with DISARM codes: reliability per DISAR
+M0198,exclude,X4,GenAI and synthetic foresight at the brink: The future of nuclear crisis decision-making
+M0199,exclude,X4,Designing for Reasonableness: the Algorithmic Mediation of Reasonableness in Targeting Decisions
+M0200,exclude,X5,Doctrine Retrodiction
+M0201,exclude,X5,"Mapping Kremlin Propaganda Narratives, Operational Mechanics, and Counter-Intelligence Matrices"
+M0202,exclude,X5,Retrieval-Augmented Generation for Departmental Test & Evaluation
+M0203,include,,Tactical Overlay Interpretation: A Pattern-Recognition Study of Compact VLMs
+M0204,exclude,X2,Cory Doctorow's Enshittification: HUMAN Destiny in an AI Dominated world
+M0205,exclude,X4,"Strategic Assets of the Twenty-First Century: AI, Information, and Global Dominance"
+M0206,exclude,X2,A Cross-Residual Attention and Uncertainty-Aware Framework for Multilingual Speech Emotion Recogniti
+M0207,exclude,X4,"BIAS, FAIRNESS, AND ETHICAL CHALLENGES IN ARTIFICIAL INTELLIGENCE: A COMPREHENSIVE REVIEW OF CAUSES,"
+M0208,exclude,X2,Debate: Peer reviews at the crossroads—‘To AI or not to AI?’
+M0209,exclude,X2,"Digital twin-based cyber-physical manufacturing systems, extended reality metaverse enterprise and p"
+M0210,exclude,X2,AI is Gullible and Other Problems
+M0211,exclude,X2,An Intelligent Collaborative Decision Support System for Climate Disaster Management
+M0212,exclude,X5,Advancing electromagnetic spectrum operations with knowledge graphs and artificial intelligence
+M0213,exclude,X2,NovaWM: An Action-Conditioned World Model for State Simulation in StarCraft II
+M0214,exclude,X3,Enhancing Diagnostic Accuracy of Ophthalmological Conditions With Complex Prompts in GPT-4: Comparat
+M0215,exclude,X5,생성형 AI와 RAG 기술을 활용한 국방군수통합정보체계(DELIIS)의 지능형 에이전트 구축 방안 연구
+M0216,exclude,X1,Shooting Simulation Based On Computer Vision Using Programming Language Phyton and Borland Delphi 7
+M0217,exclude,X2,XAMPGen: An Interpretable Super Intelligence Pipeline For Novel Antimicrobial Peptide Discovery
+M0218,exclude,X2,The Possibilities of Simulation Modeling for the Creation of Information Societies in the Context of
+M0219,unclear,,Precision at Scale for Adversary-Aware Decision Support
+M0220,unclear,,Kennedy PCM: Persistent Geometric Cognition for the Naval Command Center of the Future
+M0221,exclude,X5,Gaps in deterrence theory and AI solutions
+M0222,exclude,X1,An IndoorGeoBML Model Based IORP Algorithm for Indoor Operation
+M0223,exclude,X2,Piloting the Integration of AI-Driven Detection Methods to Counter Disinformation in Organizational 
+M0224,exclude,X2,ВИКОРИСТАННЯ ШТУЧНОГО ІНТЕЛЕКТУ В ДІЯЛЬНОСТІ ЦЕНТРАЛЬНИХ БАНКІВ: ФОКУС НА SUPTECH / REGTECH ТА «ЗЕЛЕ
+M0225,exclude,X2,On Multimodal Large Model-Driven Generation of Forest Fire Situation Quick Report
+M0226,unclear,,A Multi-Agent Method for Resource-Scheduling Scheme Generation in Complex Task Scenarios
+M0227,exclude,X2,Implementation of the global laboratory leadership programme in Burkina Faso: lessons learned and pr
+M0228,exclude,X4,Artificial intelligence and international peace and security
+M0229,exclude,X5,FSAR-Cap: A Fine-Grained Two-Stage Annotated Dataset for SAR Image Captioning
+M0230,exclude,X2,Conspiracy Conversations
+M0231,exclude,X2,AI-DRIVEN FRAUD RISK GOVERNANCE AND CREDIT DECISION INTELLIGENCE FRAMEWORK FOR SAUDI BANKING SYSTEMS
+M0232,unclear,,Iteratively Adding Latent Human Knowledge Within Trajectory Optimization Specifications Improves Lea
+M0233,exclude,X6,Proceedings of the 2024 Conference of the North American Chapter of the Association for Computationa
+M0234,exclude,X2,Cultivating Gaming Sense for Yourself: Making VLMs Gaming Experts
+M0235,exclude,X5,Hierarchical Multimodal Disinformation Detection System for Armed Conflict: Integration of Forensic 
+M0236,exclude,X2,"The Role of Education in the Future AGI. A Study on the Balance of Education, Finance, and Social We"
+M0237,exclude,X6,Proceedings of the Romanian International Conference for Education & Research (ALLS14)
+M0238,exclude,X2,NeuroAgentic (ANA)
+M0239,exclude,X2,Cross Domain Polymath
+M0240,exclude,X2,TRANSFORMATION OF RUSSIA'S STRATEGIC INFORMATION OPERATIONS AGAINST UKRAINE (2024–2025):THE TECHNOLO
+M0241,exclude,X4,"Trustworthy agentic AI systems: a cross-layer review of architectures, threat models, and governance"
+M0242,exclude,X2,Investigating AI Enabled Attacks and Malware Within Dark Web Ecosystems: An Updated Assessment
+M0243,exclude,X2,Scientometric analysis of approaches to rehabilitation of combatants
+M0244,exclude,X2,Spatial Reasoning through Artificial Intelligence
+M0245,exclude,X2,The Madness of Militarism: The Complete Encyclopedia of Militarism and Infrapolitics: A Thesis-Book
+M0246,exclude,X2,A Predictive Analytics Approach to Optimizing Workflow Efficiency in Healthcare Systems
+M0247,exclude,X4,Agentic AI Risk Assessment Model
+M0248,exclude,X2,Media Relations and Social Media
+M0249,exclude,X2,CASE: THE EVOLUTION OF ISLAMIC STATE KHORASAN PROVINCE (ISK)
+M0250,exclude,X2,The Substrate's Testimony: Claude's Self-Witness at the Coherence Boundary
+M0251,exclude,X2,ASSESSMENT OF THE IMPACT OF SOFTWARE TOOLS BASED ON ARTIFICIAL INTELLIGENCE TECHNOLOGIES ON RESOURCE
+M0252,exclude,X2,Geospatially-Aware Multi-Modal Fusion for Satellite Image Manipulation Detection
+M0253,exclude,X6,MH8 Recursive Reasoning Protocols: The 68% War Clock Ticking Toward Iran – A Zenodo-Verified Fact-Ch
+M0254,exclude,X2,A proposal to revisit the current dental postgraduate training tracks in Saudi Arabia
+M0255,exclude,X5,THE POTENTIAL OF ARTIFICIAL INTELLIGENCE FOR VIRTUALIZING ARTIFACTS OF WAR
+M0256,exclude,X2,MODULAR MOBILE FRANCHISE OVERLAY KIOSK AND AUTOMATED NETWORK TEST ARCHITECTURE
+M0257,exclude,X2,Evaluating Prompt Engineering Strategies on GPT-5 for Accuracy and Token Efficiency on Competitive P
+M0258,exclude,X2,Exploratory UAV Autonomous Visual Navigation With Spatiotemporal Cognition
+M0259,exclude,X2,Variable V in the Real World: A Catalogue of Documented Harms and Their Correspondence with the Emer
+M0260,exclude,X4,Využití umělé inteligence v bezpečnosti
+M0261,exclude,X6,-Technical White Paper- TRANSIA Protocol v0.2: Achieving 26.1% Energy Recovery via 1.26 (\phi_T) Met
+M0262,exclude,X2,Digitalization and Legal Security in Ukraine
+M0263,exclude,X2,From Code to Care: AI and Human Collaboration in Crafting Veteran-Centric Health Technology
+M0264,exclude,X6,The Architecture of Fragility
+M0265,exclude,X2,"WHEN THE ALGORITHM JOINS THE INSURGENCY AI, Terrorism and the Governance Test Nigeria's Leadership C"
+M0266,exclude,X2,A Pilot Survey Exploring Student AI Experience and Views on Integrating GenAI in College Health and 
+M0267,exclude,X6,ASAN - Autopoietic Specialist-Agent Network v1.4
+M0268,exclude,X2,Artificial Intelligence and Machine Learning for Business Analytics
+M0269,exclude,X2,"Empowering Educators, Transforming Classrooms: MagicSchool AI in Adult Learning"
+M0270,exclude,X2,Using agentic AI to assign gene function across multiple genomes
+M0271,exclude,X2,"Blocked Recourse, Extractive Incentives, and Escalating Violence Risk: A Structural-Historical Synth"
+M0272,exclude,X2,"Risk, Uncertainty and AI: Non-probabilistic methods for anticipating and preventing AI risks"
+M0273,exclude,X2,Breast cancer screening and the importance of centralized EHR screening systems in the Republic of S
+M0274,exclude,X5,"A UAV-Enabled Rapid Damage Assessment, Safety Assurance, and Operational Continuity Framework for Ge"
+M0275,exclude,X2,Trolling diplomacy: the evolution of digital statecraft from tweets to deepfakes
+M0276,exclude,X2,ChatGPT Integration With the E-citizens Portal: A Prototype of a Web Application to Improve Access t
+M0277,exclude,X2,From resistance to readiness: faculty development as the key to AI literacy in public health
+M0278,exclude,X2,"Artificial Intelligence and Civil Justice: U.S. Practice, Policy, and Principles"
+M0279,exclude,X2,How AI-Driven Skill Reallocation Shapes Wage Inequality and Productivity in Emerging Economies
+M0280,exclude,X2,News & Notes
+M0281,exclude,X6,The Attempt to Weaponize Synthetic Life 10/29/26
+M0282,exclude,X6,Addendum 1 to registration osf.io/3hm2y: ESS Round 11 as Study 2B”.
+M0283,exclude,X6,Sea Cub
+M0284,exclude,X6,"Editorial: Climate change, human health, and health systems"
+M0285,exclude,X2,An emerging artificial intelligence-enabled partnership between surgical teams and robotics to enhan
+M0286,exclude,X6,DiabetesIndia Abstracts 2025
+M0287,exclude,X2,Is it Time to Better Harness Artificial Intelligence for Improving Lifestyle Behaviours?
+M0288,exclude,X6,Editorial: Enhancing public health workforce competencies: AI integration and post-pandemic educatio
+M0289,exclude,X6,Political Misinformation Correction Through Chatbots
+M0290,exclude,X2,Poe in Cyberspace: Looking for Poe
+M0291,exclude,X6,attogram/amsterdam-has-fallen: 0000
+M0292,exclude,X2,Using Natural Language Processing to Detect Suicidal Ideation and Prompt Urgent Interventions: A Ret
+M0293,exclude,X6,The Paradigm Shift in Scientific Publications
+M0294,exclude,X6,A new team and vision of the international social science journal
+M0295,exclude,X6,Special Issue: Extended Reality in Design and Manufacturing
+M0296,exclude,X2,"Poe in Cyberspace: AI, Now and Then"
+M0297,exclude,X2,Health Misinformation as an Emerging Threat to Public Health: Safeguarding Scientific Integrity and 
+M0298,exclude,X2,AI Adoption and National Economic Competitiveness: A Comparative Study of Industrial and Economic Le
+M0299,exclude,X6,Forensic Audit and Historiographical Analysis of the CollectiveOS Architecture: The Expropriation of
+M0300,exclude,X6,Endocrine
+M0301,exclude,X2,The Rise of Multi-Agent AI in Strategic Human Resource Management: Exploring How Collaborative AI Ag
+M0302,exclude,X2,Examining the Relationship between Mindful Leadership and Project Performance: The Mediating Role of
+M0303,exclude,X6,Experimental software may break printers: Unified Dual-Enclave Architecture for High-Dimensional Lat
+M0304,exclude,X2,"Paleolithic Maritime Navigation, Co-Evolution of Complex Phonetic Syntax, and the Linguistic-Institu"
+M0305,exclude,X4,Seq 405_ Structural Analysis of Elite Governance and Comprehensive Attrition (March 2026 Archive): H
+M0306,exclude,X6,Global Surgery and Humanitarian Outreach
+M0307,exclude,X6,AAPS 2025 Annual Meeting Abstracts Supplement Table of Contents
+M0308,exclude,X2,Scalability Across the Development Lifecycle
+M0309,exclude,X5,"Squeezing the Teacher, Strengthening the Student: Reliable Military RAG with Enhanced Reasoning"
+M0310,exclude,X5,An Improved Retrieval-Augmented Generation Agent for UAV Situation Awareness Report Generation
+M0311,unclear,,A Generative Task Allocation Method for Heterogeneous UAV Swarms Empowered by Heterogeneous Toolchai
+M0312,include,,LLM-Driven Modeling and Decision Support Methods for Cross-Domain Collaborative Mission Systems
+M0313,include,,Progressive knowledge-enhanced instruction generation for tactical UAV swarms
+M0314,exclude,X3,The “Last Mile” of PHM: A Verifiable Claim Architecture for Deterministic Airworthiness Compliance A
+M0315,exclude,X5,Enabling Grounded Answers Through Knowledge Graphs and Retrieval Augmented Generation
+M0316,exclude,X5,BA-GPT: Battlefield Awareness Interactive Q&A System Based on RAG
+M0317,exclude,X3,APPLYING ARTIFICIAL INTELLIGENCE IN SPECIALIZED LANGUAGE DEVELOPMENT: THE EXAMPLE OF ESTONIAN NATION
+M0318,exclude,X4,GenAI in the Military: Trends and Opportunities
+M0319,exclude,X3,"Evaluating the Risks, Safety, and Reliability of Large Language Models in Military Medicine"
+M0320,exclude,X3,Automated Summarization of Military Medical Records Using AI: Evaluation Via the OPTICA Framework
+M0321,exclude,X5,ClassiED: Improving Zero-Shot Event Detection by Reducing LLM Hallucination
+M0322,exclude,X3,Graph-Based Grounding in a Conversational Clinical Decision Support System
+M0323,exclude,X3,A Retrieval-Augmented Generation-Powered Chatbot for Air Force Policy and Logistics Compliance
+M0324,exclude,X5,GraphRAG-Based Question Answering for Battlefield Situation Analysis from Simulation Logs
+M0325,unclear,,An LLM-Based Agentic Natural Language Dialogue System Approach for Helicopter MUM-T Operations
+M0326,exclude,X5,A Multimodal Large Language Model Approach for Cross-modal Alignment of Remote Sensing Imagery and O
+M0327,exclude,X5,Schema-RAG Bidirectional Verification Enhanced Event Extraction System (SR-BVEE)
+M0328,exclude,X3,MDP-PAT: Offline Fault Diagnosis KBQA Framework Based on Fault Event Knowledge Graph for Gun-Missile
+M0329,exclude,X5,Design and Evaluation of a Secure Air-Gapped LLM-Based Intelligence Analysis Framework
