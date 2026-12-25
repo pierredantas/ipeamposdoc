@@ -144,7 +144,8 @@ def main():
              '', '## Reading the results', '',
              'D1 and D3 are checked against the rules they implement, so their detection of '
              'injected errors is close to certain by design. D3 uses the gold specification, which '
-             'Pierre has not yet reviewed. The three D2 runs flag every valid plan, so their detection '
+             'Pierre has not yet reviewed. The three D2 runs flag every valid plan, so their '
+             'detection '
              'is not a fair measure of a working detector.', '']
     with open('results.md', 'w') as f:
         f.write('\n'.join(lines))
