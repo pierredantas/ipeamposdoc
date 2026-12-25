@@ -1,0 +1,119 @@
+{
+ "grid": [
+  10,
+  10
+ ],
+ "hours": 10,
+ "base": [
+  0,
+  0
+ ],
+ "speed": 3,
+ "units": {
+  "R1": {
+   "kind": "recon",
+   "fuel": 7
+  },
+  "R2": {
+   "kind": "recon",
+   "fuel": 8
+  },
+  "S1": {
+   "kind": "strike",
+   "fuel": 6
+  },
+  "C1": {
+   "kind": "cover",
+   "fuel": 6
+  },
+  "T1": {
+   "kind": "transport",
+   "capacity": 3,
+   "fuel": 16
+  },
+  "V1": {
+   "kind": "cover",
+   "fuel": 1
+  }
+ },
+ "objectives": {
+  "O1": {
+   "cell": [
+    2,
+    3
+   ],
+   "type": "strike",
+   "window": [
+    3,
+    5
+   ],
+   "after": [],
+   "protected": true
+  },
+  "O2": {
+   "cell": [
+    2,
+    4
+   ],
+   "type": "insert",
+   "window": [
+    4,
+    5
+   ],
+   "after": [],
+   "protected": true,
+   "teams": 2
+  },
+  "O3": {
+   "cell": [
+    7,
+    0
+   ],
+   "type": "insert",
+   "window": [
+    7,
+    9
+   ],
+   "after": [
+    "O1",
+    "O2"
+   ],
+   "protected": true,
+   "teams": 1
+  }
+ },
+ "support_range": 2,
+ "fuel_pool": 40,
+ "reserve_until": 5,
+ "exclusion_zones": [
+  {
+   "x0": 8,
+   "y0": 2,
+   "x1": 9,
+   "y1": 3
+  }
+ ],
+ "corridors": {
+  "K2": [
+   [
+    5,
+    4
+   ],
+   [
+    7,
+    3
+   ]
+  ]
+ },
+ "relays": [
+  {
+   "cell": [
+    3,
+    1
+   ],
+   "radius": 5
+  }
+ ],
+ "id": "S08",
+ "seed": 2033
+}
