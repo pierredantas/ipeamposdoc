@@ -328,3 +328,263 @@ M0326,exclude,X5,A Multimodal Large Language Model Approach for Cross-modal Alig
 M0327,exclude,X5,Schema-RAG Bidirectional Verification Enhanced Event Extraction System (SR-BVEE)
 M0328,exclude,X3,MDP-PAT: Offline Fault Diagnosis KBQA Framework Based on Fault Event Knowledge Graph for Gun-Missile
 M0329,exclude,X5,Design and Evaluation of a Secure Air-Gapped LLM-Based Intelligence Analysis Framework
+M0330,unclear,,Autonomous Planning and Processing Framework for Complex Tasks Based on Large Language Models; [基于大语言模型的复杂任务自主规划处理框架]
+M0331,exclude,X6,"2024 IEEE 4th International Conference on Human-Machine Systems, ICHMS 2024"
+M0332,exclude,X6,"2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering, CBASE 2026"
+M0333,unclear,,LLM-RL hierarchical decision-making algorithm for intelligent aerial combat; [面向智能空中博弈的大语言模型-强化学习分层决策算法]
+M0334,exclude,X2,The moderating effect of large language models hallucinations on the relationship between task–technology fit and healthcare AI utilization among physicians in Jordan: A cross-sectional study
+M0335,include,,Self generated wargame AI: Double layer agent task planning based on large language model; [自生成兵棋AI: 基于大语言模型的双层Agent任务规划]
+M0336,exclude,X4,Generative AI for Next-Gen Defence Strategies
+M0337,exclude,X2,Generative AI could revolutionize health care — but not if control is ceded to big tech
+M0338,unclear,,LLM-Based Prompt for Group Selection in Combat System Unexpected Situation Management
+M0339,exclude,X6,"24th IFIP TC 14 International Conference on Entertainment Computing, ICEC 2025"
+M0340,exclude,X2,HAL: A Centralized Multi-Agent Large Language Model System for Reliable Natural Language Hybrid Data Query and Decision Support in Power Grid Command Centers
+M0341,exclude,X2,Intelligent agent based on large language model
+M0342,exclude,X6,"43rd SGAI International Conference on Innovative Techniques and Applications of Artificial Intelligence, SGAI 2023"
+M0343,exclude,X6,"20th International Multidisciplinary Congress on Science and Technology, CIT 2025"
+M0344,exclude,X6,"Proceedings of 2025 IEEE International Conference on Unmanned Systems, ICUS 2025"
+M0345,exclude,X2,"Artificial Intelligence in Operations: Strategy, Efficiency, and the Future of Execution"
+M0346,exclude,X6,"1st International Workshop on Value Engineering in Artificial Intelligence, VALE 2023"
+M0347,exclude,X2,Strategy-Augmented Planning for Large Language Models via Opponent Exploitation
+M0348,include,,Decision Technology Based on Large Language Model for Wargame; [基于大语言模型的兵棋推演智能决策技术]
+M0349,include,,Dynamic Task Planning for Wargaming Based on Large Language Models; [基于大语言模型的兵棋推演动态任务规划]
+M0350,exclude,X2,"Artificial intelligence and machine learning in antimicrobial discovery, resistance prediction, and precision therapy"
+M0351,unclear,,Key technologies and prospects of large models for decision support in aircraft carrier flight deck aviation operations; [面向航空母舰甲板航空保障决策 支持的大模型关键技术与展望]
+M0352,include,,Method for Generating Operational Action Plans Based on Large Language Model Guided by Chain-of-Thought; [基于大模型的行动方案生成思维链模型构建研究]
+M0353,include,,HOLA: Hierarchical OODA-LLM Agent Architecture With Commander-Like Cognition
+M0354,exclude,X2,Explaining Black-Box Malware Detectors: A Machine Learning Approach for Behaviour Analysis
+M0355,exclude,X2,"DataAgent: Evaluating Large Language Models' Ability to Answer Zero-Shot, Natural Language Queries"
+M0356,exclude,X4,Digital Yes-Men: How to Deal With Sycophantic Military AI?
+M0357,exclude,X2,Semantic-edge learning for off-road scene segmentation: A clip-guided SAM framework with refinement blocks
+M0358,exclude,X6,"15th International Conference on Simulation and Modeling Methodologies, Technologies and Applications, SIMULTECH 2025"
+M0359,include,,COA Generation Based on Pre-trained Large Language Models; [基于预训练大语言模型的COA生成]
+M0360,exclude,X2,Story Exchange Engines (SEEs): A Model for AI-Augmented Storytelling in Organisational Decision-Making
+M0361,exclude,X6,"5th International Conference on Autonomous Unmanned Systems, ICAUS 2025"
+M0362,exclude,X2,Research on the Construction and Resource Optimization of a UAV Command Information System Based on Large Language Models
+M0363,exclude,X4,Integrating artificial intelligence with nuclear weapons: a new paradigm of irreversible transformation
+M0364,exclude,X6,"Editorial: Enhancing resilience in military personnel: insights into physiological, physical, psychological dimensions"
+M0365,exclude,X6,"Proceedings - 2024 International Conference on Computers, Information Processing and Advanced Education, CIPAE 2024"
+M0366,unclear,,Research on Construction and Application Technology of Intelligent Command Models for Joint Operations; [面向联合作战的智能指挥模型的构建与应用技术研究]
+M0367,exclude,X6,"38th China Simulation Conference, CSC 2026"
+M0368,exclude,X2,"Hidden Figures: The Missing Connection in Women, Careers and the Video Game Industry"
+M0369,exclude,X6,"26th International Conference on Enterprise Information Systems, ICEIS 2024"
+M0370,exclude,X6,"International Workshops which were held in conjunction with 27th European Symposium on Research in Computer Security, ESORICS 2022"
+M0371,exclude,X4,Social Cognition Simulation with Large Language Model-driven Agents; [基于大语言模型智能体的社会认知模拟]
+M0372,exclude,X6,"9th International Symposium on Artificial Intelligence and Robotics, ISAIR 2024"
+M0373,exclude,X2,Aneurysm Vessel 3D Reconstruction from Multi-View 2D Images via Fine-Tuned 3D Generative Model with Optimized Inference
+M0374,exclude,X6,"8th International Conference on Applied Cognitive Computing, ACC 2024, and 26th International Conference on Artificial Intelligence, ICAI 2024, held as part of the World Congress in Computer Science, Computer Engineering and Applied Computing, CSCE 2024"
+M0375,exclude,X6,"21st Conference of the Spanish Association for Artificial Intelligence, CAEPIA 2026"
+M0376,exclude,X5,A Workflow-based Intelligent Strategy Assessment Method
+M0377,exclude,X6,"35th Australasian Database Conference, ADC 2024"
+M0378,exclude,X6,"4th International Conference on Cognitive Computation and Systems, ICCCS 2025"
+M0379,exclude,X4,Formal Logic-based Cooperative Task Planning for Multi-robot Systems: Survey of Recent Advances and Future Directions; [集群协同任务规划的形式逻辑方法: 综述与展望]
+M0380,exclude,X4,How malicious AI swarms can threaten democracy The fusion of agentic AI and LLMs marks a new frontier in information warfare
+M0381,exclude,X2,TypeFly: Low-Latency Drone Planning With Large Language Models
+M0382,exclude,X2,Executable Natural-Language Task Planning for UGV Patrol via Retrieval-Augmented Constraint-Guided Refinement
+M0383,exclude,X6,"21st AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, AIIDE 2025"
+M0384,exclude,X2,STREET RENAMING AS CULTURAL RESISTANCE: DECOMMUNIZATION AND IDENTITY IN RURAL UKRAINIAN SETTLEMENTS
+M0385,include,,"Order-based, LLM-augmented Kill-chain for Time-sensitive Target Engagement; [基于杀伤链与大模型的时敏目标订单式打击]"
+M0386,exclude,X5,Exploring Potential Prompt Injection Attacks in Federated Military LLMs and Their Mitigation
+M0387,exclude,X5,ARMOR 2025: A Military-Aligned Benchmark for Evaluating Large Language Model Safety Beyond Civilian Contexts
+M0388,exclude,X2,Towards Hierarchical Cyber Defense with Large Language Models: From Planning to Execution
+M0389,exclude,X5,Toward an Ontology of Wargame Design
+M0390,exclude,X2,Large Language Models for Automatic Standardization of Cyber Deception Plans based on the Adversary Engagement Ontology
+M0391,exclude,X2,BIFROST: An Adaptive Decision Framework for Regulating Depth of Thought in LLM Agents
+M0392,exclude,X5,KMOE: Knowledge-Augmented Pre-trained Language Model for Military NLP via Masking Optimization and Two-Stage Entity Replacement
+M0393,exclude,X5,Leveraging Edge Intelligence and LLMs to Advance 6G-Enabled Internet of Automated Defense Vehicles
+M0394,exclude,X2,CausalRAP: Causal Graph-Driven Retrieval Augmented Long-Horizon Task Planning for Large Language Models
+M0395,exclude,X2,Automating Cyber Threat Intelligence and Attack Chain Generation using Cyber Security Knowledge Graphs and Large Language Models
+M0396,exclude,X2,Dehallucinating Large Language Models Using Formal Methods Guided Iterative Prompting
+M0397,exclude,X2,Counterexample Guided Inductive Synthesis Using Large Language Models and Satisfiability Solving
+M0398,exclude,X2,The Moderator Mechanism: A Novel Design in Distributed Multi-Agent Large Language Models
+M0399,exclude,X5,GenMilTAP: A Constrained Generative Reasoning Framework for Secure Policy Enforcement in Military VPN Systems
+M0400,exclude,X5,A Large-Language-Model-Oriented Dual-Channel Agent Framework for Intelligent Generation of Simulation Scenarios
+M0401,exclude,X5,A Model-Based Systems Engineering Framework for Technology Roadmaps (MBSE-TRM): Application to Electronic Warfare Systems
+M0402,exclude,X2,Semantics of Aviation Data
+M0403,exclude,X4,3 Algorithms of War: The Rise of Generative AI on the Battlefield
+M0404,exclude,X2,CLEAR-Mem: Claim-Level Regulation of Learner-State Memory in LLM Tutoring Systems
+M0405,exclude,X2,Agentic AI for Cyber Defense: LLM-Guided Hierarchical Multi-Agent Reinforcement Learning
+M0406,exclude,X1,A Conversion Method from IDEF3 to Stochastic Behavior Tree
+M0407,exclude,X2,Enterprise Governance of Information Technology (EGIT) Maturity Assessment Using Large Language Models
+M0408,exclude,X4,Modern Trends in Trajectory Planning for Two-Tiered Learning Architectures
+M0409,exclude,X2,Knowledge-Augmented Planning and Pruning for Multi-Hop Question Answering
+M0410,exclude,X2,SyzScout: Automated Syzkaller Specification Generation via LLM-Based Agents
+M0411,exclude,X2,On the Potential of LLMs for Offensive Security: Benchmarks vs. Operational Reality
+M0412,exclude,X2,TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking
+M0413,exclude,X2,LLM Based Edge-Assisted Uav Inference Against Jamming
+M0414,exclude,X4,"GenAI in the Cyber Kill Chain: A Comprehensive Review of Risks, Threat Operative Strategies and Adaptive Defense Approaches"
+M0415,exclude,X2,Generative AI Powered Business Analytics Capability for Strategic Human Resource Management
+M0416,exclude,X2,SkyQuery: Evaluating LLMs for Decision Making in the CAGE Challenge
+M0417,exclude,X2,Artificial Intelligence. Invasion. Empathy in a Human-Machine World.
+M0418,exclude,X4,"Cognitive Electronic Warfare: An Artificial Intelligence Approach, Second Edition"
+M0419,exclude,X2,A Hybrid Framework of Large Language Models and Retrieval-Augmented Generation for Emergency Command Decision-Making
+M0420,exclude,X2,No One Architecture Fits All: A Cross-Environment Evaluation of Hierarchical Red Team Agents
+M0421,exclude,X2,TARA-LLM: A Knowledge-Driven Model for Task Assignment of Multiplayer Reach-Avoid Games
+M0422,exclude,X2,PE-Sleuth: Program-Level Semantics and Static Feature Fusion for Interpretable Ransomware Detection with LLMs
+M0423,exclude,X2,Try Before You Buy: Solving Multi-Model Complex Tasks by Model Competitions
+M0424,exclude,X2,Learning Multi-Modal Grid-Based Path Planning with Autoregressive Transformers
+M0425,exclude,X2,Design of an Autonomous Cyber Defence Agent using Hybrid AI models
+M0426,exclude,X2,A Survey on LLM-Enabled AAV Digital Twins for Internet of Vehicles Systems
+M0427,exclude,X2,Advancing AI Safely: Frameworks and Strategies for the Development of GPT-5 and Beyond
+M0428,exclude,X2,Risk Assessment and LLM-Based Decision Support Framework for Urban Air Mobility Flight Operations in Hazardous Weather Conditions
+M0429,exclude,X5,ChatGPT Act as an Intelligence Officer
+M0430,exclude,X2,From Built-In Knowledge to Situated Understanding: A Framework for LLM Situation Awareness Using Real-Time Environmental Data
+M0431,exclude,X2,"Human-Guided Artificial Intelligence (HGAI), a Framework for Overcoming AI's Blind Spots"
+M0432,exclude,X2,GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks
+M0433,exclude,X2,AMC-MAS: Adaptive Memory Compression for Long-Horizon Multi-Agent LLM Systems
+M0434,exclude,X2,StanceBank: An Efficient Reasoning Framework for Large-Scale Stance Detection on Social Media
+M0435,exclude,X2,A Survey on the Application of Artificial Intelligence in Combating Telecom Fraud
+M0436,exclude,X2,PenPlan-PDDL: A Multi-Agent Framework for Automated Penetration Testing Planning With PDDL-Based Verification
+M0437,exclude,X2,"Reason, Construct, Rehearse:A Dynamic Framework for Generating Verifiable Behavior Trees in Open Worlds"
+M0438,exclude,X2,CogNav: Cognitive Process Modeling for Object Goal Navigation with LLMs
+M0439,exclude,X2,AeroKV: Lifetime-Aware Resilient Collaborative LLM Inference for UAV Swarms
+M0440,exclude,X2,Malicious Use of Artificial Intelligence
+M0441,exclude,X2,A Comprehensive LLM-powered Framework for Driving Intelligence Evaluation
+M0442,exclude,X1,Intelligent 3D Trajectory Planning and Resource Allocation for Heterogeneous Multi-UAV Communications Using Deep Learning
+M0443,exclude,X2,Intelligent 6G Networks: From Connected Things to Connected Cognition—An Agentic-Native Framework
+M0444,exclude,X2,Morphogenic Shape Grammars for the Design of Engineering Structures
+M0445,exclude,X2,AI in the Real World: Applications and Use Cases
+M0446,exclude,X4,"40 The Dark Side of AI: Risks, Challenges, and the Need for Responsible Development"
+M0447,exclude,X4,11 Can We Stop Robots from Replacing Humans
+M0448,exclude,X2,RefAssist: An AI Based Voice Assistant Framework to Notify Hospital Referral for Pregnant Women in Bangladesh
+M0449,exclude,X2,Horses for Courses: Category-Guided MLLM Planning and Scheduling for Harmful Meme Detection
+M0450,exclude,X2,From Text to Actionable Intelligence: Automating STIX Entity and Relationship Extraction
+M0451,exclude,X2,Adaptive Generative AI for Elderly-Assisted Living Environments: A Proactive Approach
+M0452,exclude,X2,Human Implicit Preference-Based Policy Fine-tuning for Multi-Agent Reinforcement Learning in USV Swarm
+M0453,exclude,X2,A Case for Agentic Transceivers in Physical AI-RF Circuits and Systems
+M0454,exclude,X2,TrapMI: A Data Protection Method to Resist Model Inversion Attacks in Split Learning
+M0455,exclude,X2,A Hierarchically Autonomous Multi-Agent Framework with Target-Centered DAG Memory for Long-Horizon Penetration Testing
+M0456,exclude,X2,MobiLLM: An Agentic AI Framework for Closed-Loop Threat Mitigation in 6G Open RANs
+M0457,exclude,X4,"Recent Trends, Techniques, and Applications of AI Based Autonomous Drones"
+M0458,exclude,X2,Empowering Evidence-Based Therapy and Multi-Dimensional Diagnosis of Breast Cancer: A Novel Framework Based on Advanced Enhanced MRI Features
+M0459,exclude,X2,Covert Knowledge Poisoning Attacks in Retrieval-Augmented Code Generation
+M0460,exclude,X2,"Implementing ChronoGeoAgent: Agentic, Conversational and Temporally-Aware Multi-Hazard GeoAI for Change Detection"
+M0461,exclude,X2,Attack Graph Generation for Satellite–Ground Systems with Physical Constraint Verification
+M0462,exclude,X2,A Deep Benchmark Study on Bangladeshi Food Classification Using VGG-Based CNNs and OpenCLIP
+M0463,exclude,X2,Topology Linearization for Multi-Agent Systems Security: Mitigating Malicious Propagation via Path Decomposition
+M0464,exclude,X2,Web Application Performance Engineering Using Gemini AI
+M0465,exclude,X2,Lightweight HSV-Based 3D Color Classification Module for Zero-Shot 3D Visual Grounding
+M0466,exclude,X2,"Advancing Multi-Robot Networks via MLLM-Driven Sensing, Communication, and Computation: A Comprehensive Survey"
+M0467,exclude,X5,An Equipment Tactical Scenario Agent Based on Multimodal Data Governance
+M0468,exclude,X2,Artificial Intelligence and Health Care
+M0469,exclude,X2,Satellite-Enabled Edge Intelligence for Climate-Resilient Emergency Mobility: A Survey of On-Orbit Edge Computing
+M0470,exclude,X2,Research on Key Technique Requirements of Standard Digitalization for New Power System
+M0471,exclude,X2,"Agentic AI in Healthcare 5.0: Reference Architecture, Applications, and Challenges"
+M0472,exclude,X2,Transforming Adolescent Healthcare in Rwanda: Sustainable and Scalable Features in Digital Health
+M0473,exclude,X2,Multimodal Hate Speech Detection With Explanability Using LIME
+M0474,exclude,X5,Hierarchical Knowledge Masking for Edge-Deployable Mixed Language Models
+M0475,exclude,X2,From Competence Mapping to ESCO-Aligned Job Profiles for Generative AI and Large Language Models
+M0476,exclude,X2,"Automate, Assist, Avoid: Caseworkers’ Perspectives on Applying Large Language Model-Based Assistance in Public Sector Decision-Making Processes"
+M0477,exclude,X2,VisLN: An Interactive Visualization System for Vision Language Navigation
+M0478,exclude,X2,PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants
+M0479,exclude,X2,Video is Worth a Thousand Images: Exploring the Latest Trends in Long Video Generation
+M0480,exclude,X2,From Explanations to Reflective Questions in Human-AI Decision-Making
+M0481,exclude,X2,"Human–AI Co-Orchestration in Data Science Education: Interactive, Adaptive, and Personalized Lecture Design for Diverse Learners"
+M0482,exclude,X2,Enhance Trust-worthiness of LLM-Based Social agent through Self-calibration
+M0483,exclude,X2,"A 'watch your replay videos' Reflection Assignment on Comparing Programming without versus with Generative AI: Learning about Programming, Critical AI Use and Limitations, and Reflection"
+M0484,exclude,X2,Generating and Reviewing Programming Codes with Large Language Models: A Systematic Mapping Study
+M0485,exclude,X2,Development trends of large language models and their applications in green digital intelligence of supply chains
+M0486,exclude,X2,"A Study on a Precision Guidance Model for Integrating Red Culture into Ideological and Political Education Courses, Driven by Generative AI (GAI) and Based on BERT and Knowledge Graphs"
+M0487,exclude,X2,"Recent Advances in Medical Imaging Segmentation: Generative, Few-Shot, Foundation and Universal Models"
+M0488,exclude,X2,"Large Language Models for Recommendation: Past, Present, and Future"
+M0489,exclude,X2,Base on GAN Combined with CNN Architecture to Generate Brain Stroke CT Images
+M0490,exclude,X2,Towards Automatic Translation of Machine Learning Visual Insights to Analytical Assertions
+M0491,exclude,X2,LLM-Driven Professional English Training: A space-Oriented Adaptive Learning Framework
+M0492,exclude,X2,A Teaching-Learning Model for the Management of AI Research and Innovation Projects in the Master's Degree in Intelligent Systems
+M0493,exclude,X2,From Lab to Reality: An Eye-tracking Study of How Users are Influenced to Search in the Era of GenAI
+M0494,exclude,X2,Caste and Technology: Interpretations and Explorations in CSCW and Beyond
+M0495,exclude,X2,Navigating Large Language Models for Recommendation: From Architecture to Learning Paradigms and Deployment
+M0496,exclude,X2,CaFGD: Context Auto-Filling via Gradient Descent
+M0497,exclude,X2,Towards Pervasive Distributed Agentic Generative AI–A State of The Art
+M0498,exclude,X2,Knowledge engineering for planning and scheduling in the LLM era
+M0499,exclude,X2,Task Planning and Decision-Making Methods for Intelligent Agents Based on Large Language Models
+M0500,exclude,X6,KEIR @ CIKM 2026: The Third Workshop on Knowledge-Enhanced Information Retrieval
+M0501,exclude,X2,XAI for Medicine by ChatGPT Code interpreter
+M0502,exclude,X2,LLM-enhanced Career Knowledge Graph Understanding for Job Mobility Prediction
+M0503,exclude,X2,Scalable SRL Conversational Scaffolding for Student–LLM Interaction
+M0504,exclude,X6,The 5th Workshop on AI Agent for Information Retrieval: Generating and Ranking
+M0505,exclude,X2,Kumu Connect: Culturally-Authentic AI Tools to Enable Educator Agency and Data Sovereignty for Hawaiian K-12 CS Education
+M0506,exclude,X2,Personality-Driven Decision Making in LLM-Based Autonomous Agents
+M0507,exclude,X2,AI Teaching Assistants at Scale: Cross-Disciplinary Patterns of Adoption and Cognitive Engagement Across Hundreds of University Courses
+M0508,exclude,X2,Online Course Feature Evaluation Based on University Student Feedback Supported by Word-Embeddings
+M0509,exclude,X2,Spec2V: Planning-Guided Specification-to-Verilog Generation Framework with Verification-Driven Debugging
+M0510,exclude,X2,Engagement-aware agentic pursuit-evasion
+M0511,exclude,X2,TowerMind: a tower defence game learning environment and benchmark for LLM as agents
+M0512,exclude,X2,When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output
+M0513,exclude,X2,EmbroidVR: Weaving Cultural Heritage with AI-Powered Immersive Interaction
+M0514,exclude,X2,Matrix as Plan: Structured Logical Reasoning with Feedback-Driven Replanning
+M0515,exclude,X2,BacktestBench: Benchmarking Large Language Models for Automated Quantitative Strategy Backtesting
+M0516,exclude,X2,A Hybrid Approach for Reliable Field Extraction and Error Detection in LLM-Driven Web Agents
+M0517,exclude,X2,Evaluating Large Language Models for Chemical Reaction Planning and Diverse Synthesis Route Generation
+M0518,exclude,X2,Forensic Analysis of Artifacts from Microsoft's Multi-Agent LLM Platform AutoGen
+M0519,exclude,X2,Exploring LLM Agents as Interactive Mind Map Creators Tailored for Students with ADHD
+M0520,exclude,X2,Agents in the Wild: Where Research Meets Deployment
+M0521,exclude,X2,Towards a common framework for autoformalization
+M0522,exclude,X2,A Document Parsing System for Power Communication Network Reports Based on LLM: Power Report Parsing System Based on LLM
+M0523,exclude,X2,LLM-Powered Embodied Intelligence for Socially-Aware Robot Navigation in Human-Robot Interaction
+M0524,exclude,X2,Integrating AI Planning with Natural Language Processing:&nbsp;A&nbsp;Combination of Explicit and Tacit Knowledge
+M0525,exclude,X2,DiffCamera: Arbitrary Refocusing on Images
+M0526,exclude,X2,"Data Management for Agentic Memory: Foundations, Systems, and Challenges"
+M0527,exclude,X2,A Survey on Large Reasoning Models with Self-Play Deep Reinforcement Learning and Chain-of-Thought
+M0528,exclude,X2,Using Large Language Models to Detect Socially Shared Regulation of Collaborative Learning
+M0529,exclude,X2,Chatbots or Apps? Design Tradeoffs and the Opportunity for Hybrid Health Interfaces
+M0530,exclude,X2,Research Hotspots and Trends in Language Technology in the Age of Artificial Intelligence: A Bibliometric Visualization Analysis Based on CiteSpace
+M0531,exclude,X2,Reasoning and Planning with Large Language Models in Code Development
+M0532,exclude,X2,GANDALF: A LLM-based approach to map bark beetle outbreaks in semantic stories of Sentinel-2 images
+M0533,exclude,X2,Holding AI Platforms Accountable: A Benchmark-Based Audit of Interpretive Delivery Drift in Consumer Generative AI Interfaces
+M0534,exclude,X2,Large Language Model Powered Agents for Information Retrieval
+M0535,exclude,X2,Designing a Proactive Context-Aware AI Chatbot for People's Long-Term Goals
+M0536,exclude,X6,AdKDD 2025
+M0537,exclude,X2,"A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools"
+M0538,exclude,X2,AutoCSMap: A Multi-Agent Automated Framework for Computer Science Problem-Solving Roadmap Generation
+M0539,exclude,X2,VisionTasker: Mobile Task Automation Using Vision Based UI Understanding and LLM Task Planning
+M0540,exclude,X2,Large Language Models for Recommendation: Progresses and Future Directions
+M0541,exclude,X2,Reasoning and Planning for Multimodal Large Language Models: A Multilingual and Cross-Domain Exploration
+M0542,exclude,X2,Getting pwn’d by AI: Penetration Testing with Large Language Models
+M0543,exclude,X2,Scaling High-Leverage Curriculum Scaffolding in Middle-School Mathematics
+M0544,exclude,X2,CLEAR: Claim-Level Evidence-Aware Reconstruction for Cross-Layer Cloud-Native Incidents
+M0545,exclude,X2,Shifting the Unit of Safety: From Model to System in the Generative and Agentic Era
+M0546,exclude,X2,Automatic Generation of Industry-Education Course Resources Based on LoRA Fine-Tuning of an Education-Specific Large Model
+M0547,exclude,X2,"Rethinking Social Computing Research in the Age of AI: Agency, Collaboration, and Governance"
+M0548,exclude,X2,A large-language model-driven approach to chronic disease follow-up
+M0549,exclude,X2,PRIMA: Enabling User Agency and Control in Mobile GUI Agent Autonomy
+M0550,exclude,X2,AI That Helps Us Help Each Other: A Proactive System for Scaffolding Mentor-Novice Collaboration in Entrepreneurship Coaching
+M0551,exclude,X2,Kairotask: Probing the Bridge Between Vague Intents and Spatiotemporal Contexts
+M0552,exclude,X6,AdKDD 2024
+M0553,exclude,X2,Trust and Reliance in Evolving Human-AI Workflows (TREW)
+M0554,exclude,X2,Delegating Design Critique to AI While Preserving Human Decision Authority: An AI Design Director for a Small Apparel Brand
+M0555,exclude,X2,DARS: Dual-Level Credit Assignment RL with Structured Reasoning for Instruction-Based Image Editing
+M0556,exclude,X2,BlueSky: How to Raise a Robot - A Case for Neuro-Symbolic AI in Constrained Task Planning for Humanoid Assistive Robots
+M0557,exclude,X2,PhysPatch: a physically realizable and transferable adversarial patch attack for multimodal large language models-based autonomous driving systems
+M0558,exclude,X2,Towards a Trajectory-powered Foundation Model of Mobility
+M0559,exclude,X6,AdKDD 2023
+M0560,exclude,X2,A Pre-training Method Inspired by Large Language Model for Power Named Entity Recognition
+M0561,exclude,X2,Artificial Intelligence Helps Teachers Personalise Their Teaching--Take ChatGPT as an Example
+M0562,exclude,X2,ChatGPT in Nutrition: Trends Challenges and Future Directions
+M0563,exclude,X2,The Evolution of Multimodal Embodied Intelligence: Cutting-Edge Exploration in Empowering Soft Robotics
+M0564,exclude,X2,VeriPlan: Integrating Formal Verification and LLMs into End-User Planning
+M0565,exclude,X2,Agentic Feedback Loop Modeling Improves Recommendation and User Simulation
+M0566,exclude,X2,Graph Transformers for Query Plan Representation: Potentials and Challenges
+M0567,exclude,X2,Pneuma-Seeker: Relational Reification of Information Needs for Agentic Data Discovery and Preparation
+M0568,exclude,X2,Generative AI for Self-Adaptive Systems: State of the Art and Research Roadmap
+M0569,exclude,X2,LayoutLLM-T2I: Eliciting Layout Guidance from LLM for Text-to-Image Generation
+M0570,exclude,X2,VRDU: A Benchmark for Visually-rich Document Understanding
+M0571,exclude,X2,Delving into Global Dialogue Structures: Structure Planning Augmented Response Selection for Multi-turn Conversations
+M0572,exclude,X2,From Daytime Diary to Nighttime Deactivation: Designing a Diary-Grounded LLM Sleep Companion for Young Adults
+M0573,exclude,X6,The 4th Workshop on AI Agent for Information Retrieval: Generating and Ranking
+M0574,exclude,X2,Lingo2Action: Fusing Semantic Risk and Perceptual Uncertainty for Adaptive 3D Value Maps
+M0575,exclude,X6,K-CAP '23: Proceedings of the 12th Knowledge Capture Conference 2023
+M0576,exclude,X6,The 3rd Workshop on AI Agent for Information Retrieval: Generating and Ranking
+M0577,exclude,X2,Facilitating Trustworthy Human-Agent Collaboration in LLM-based Multi-Agent System oriented Software Engineering
+M0578,exclude,X6,AI Agent for Information Retrieval: Generating and Ranking
+M0579,exclude,X2,ARAS: LLM-Supported Augmented Reality Assistance System for Pancreatic Surgery
+M0580,exclude,X2,A Survey of Personalization: From RAG to Agent
+M0581,exclude,X2,Human-in-the-Loop AI-Enhanced Smart Physical Education: Fitness-Test-Driven Profiling and Personalized Training Recommendation
+M0582,exclude,X2,Poster: Legal Imprints as an Identity Anchor for Web Measurement
+M0583,exclude,X2,Research on Personalized Track and Field Training Programs Based on Advanced Artificial Intelligence Models
+M0584,exclude,X2,Causal Software Engineering: A Vision and Roadmap
+M0585,exclude,X2,STELLA: An Open-Source Platform for Auditable Voice-First Conversational Health Coaching Agents
+M0586,exclude,X2,"A Provenance-First Discovery Layer for Research Gaps, Limitations, and Future Directions in ETDs"
+M0587,exclude,X2,LLM-Based Interaction for Content Generation: A Case Study on the Perception of Employees in an IT Department
+M0588,exclude,X6,AI in Software Engineering at Google: Progress and the Path Ahead (Invited Talk)
+M0589,exclude,X2,A Prompt Engineering Approach for Structured Data Extraction from Unstructured Text Using Conversational LLMs

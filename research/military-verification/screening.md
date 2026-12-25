@@ -41,3 +41,23 @@ abstract here, so Claude decided them from the title and the earlier coding in `
 unclear decisions rest on a title alone or on a short abstract. All 70 include and unclear records go to full-text
 reading, so a wrong include costs reading time and a wrong exclude is lost. Claude read the exclusions of type X2 and
 X5 most quickly; those are the codes to sample.
+
+## Second batch, December 25, 2026
+
+260 new records from Scopus, IEEE Xplore, and the ACM Digital Library (M0330 to M0589), same rules, title and
+abstract, one pass, screener `claude-sonnet-5-5`. Fourteen IEEE records before 2022 were dropped before screening
+(`exports/out_of_window.txt`). Web of Science was not searched (`amendments.md`).
+
+| Decision | Records |
+|---|---|
+| Include | 7 |
+| Unclear | 5 |
+| Exclude | 248 |
+
+Exclusions by first code: X1 2, X2 191, X4 13, X5 12, X6 30. The 30 X6 records are whole conference proceedings
+or workshop entries, which the databases return as one record each; 191 X2 records have no military framing, mostly
+from the loose ACM abstract search. About 25 of the 191 X2 records mention unmanned vehicles or cyber defense but no
+military setting; those are the ones to sample. Four records are dated 2027 (M0360, M0367, M0375, and one more) and were
+screened on content.
+
+Both batches together: 589 records, 32 include, 50 unclear, 507 exclude.
