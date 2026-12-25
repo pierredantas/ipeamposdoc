@@ -13,3 +13,17 @@ M0042,include,,task plan and commands in a wargame,simulation;model,Commands run
 M0057,include,,course-of-action decisions in scenarios,none,"Outputs compared with officers afterward; human oversight is recommended, not tested; borderline scope",full text
 M0311,include,,task allocation for heterogeneous UAV swarms,simulation;rule,Tool calls include a geospatial and risk calculator and a closed-loop simulation evaluation,full text
 M0312,include,,kill chains and mission system models,formal;simulation,Petri net static logic verification and Monte Carlo evaluation,full text
+M0063,include,,commands to units in a digital-twin simulation,model;simulation,Multi-agent LLM with a vector knowledge base; the digital twin executes commands; low confidence on the check,abstract and key passages
+M0076,include,,course of action,none,Combat simulator gives the training reward only; nothing checks an output before use,abstract and key passages
+M0083,include,,tactical commands in a combat simulation,rule;simulation,Symbolic planner turns decisions into executable simulator behavior; simulation scores them,abstract and key passages
+M0085,include,,multi-step tactical plan for a UAV swarm,rule;simulation,Each action is validated at use time against the simulator legality mask,abstract and key passages
+M0093,include,,intelligence collection plan,none,No check in the tool; tests with human feedback are planned; borderline scope (intelligence),abstract and key passages
+M0096,include,,naval firepower plan,model;simulation,Multi-LLM generate-verify-evaluate loop with self-checks; combat simulation scores the plan,abstract and key passages
+M0098,include,,decisions in a StarCraft II wargame,model,Reflection and re-planning step inside the prompt; borderline scope (wargame decisions),abstract and key passages
+M0124,include,,decisions for an unmanned vehicle,none,LLM calls dedicated models; no check on the output stated,abstract and key passages
+M0130,include,,cyberattack chain in a tactical network,rule,Knowledge graph returns only actions whose preconditions hold; borderline scope (cyber),abstract and key passages
+M0133,include,,UAV swarm supervision and replanning,person;rule,Human-in-the-loop oversight; LLM limited to validated control calls,abstract and key passages
+M0142,include,,reconnaissance mission for a swarm,person,Operator validates or corrects the mission before it starts,abstract and key passages
+M0159,include,,combat task decomposition,rule,Doctrinal rules injected; multi-level validation and conflict resolution; behavior tree checks executability,abstract and key passages
+M0203,include,,course of action drafted from a tactical overlay,none,"Rubric and human evaluation after the fact; checklist validation recommended, not tested",abstract and key passages
+M0313,include,,instruction sequences for tactical UAV swarms,model;rule;simulation,Constraint boundary on generation; anomaly-triggered agentic validation; AFSIM simulation,abstract and key passages
