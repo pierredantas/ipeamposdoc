@@ -28,6 +28,11 @@ for name, total in (("db", 6052), ("other", 967)):
     pattern = rf"(Records excluded \(n\\,=\\,{total}\) \\\\   )by human \(n\\,=\\,\d+\)( \\\\   )by automation tools \(n\\,=\\,\d+\)"
     s, done = re.subn(pattern, lambda m: rf"{m[1]}also screened by author (n\,=\,{human}){m[2]}Claude alone (n\,=\,{total - human})", s)
     assert done == 1
+admitted = sum(any("amendment 9" in x["note"] and x["screener"] == "final:pierre" for x in v) for v in decisions.values())
+assert admitted == 1480
+included = r"Records included at title and abstract level (n\,=\,12446)"
+assert included in s
+s = s.replace(included, included + rf" \\ admitted by rule, amendment 9 (n\,=\,{admitted})")
 assert not re.search(r"\(12\.0|\(6\.0", s)
 ARR = "  arr/.style={-{Stealth[length=2mm]}, thick}]\n"
 assert ARR in s

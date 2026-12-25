@@ -14,7 +14,7 @@ out = ["The database strings appear as run. Each entry gives the query identifie
 for r in rows:
     if r["stream"] == "db" and r["query_id"] not in superseded:
         out.append(f"\\paragraph{{{r['query_id']}, {tex(r['source'])}, {r['run_date']}, {int(r['hits']):,} hits.}} "
-                   f"Limits: {tex(r['limits'])}.\n\n{{\\raggedright\\sloppy\\ttfamily\\footnotesize {tex(r['string'])}\\par}}")
+                   f"Limits: {tex(r['limits'])}. Filters: {tex(r['filters'])}.\n\n{{\\raggedright\\sloppy\\ttfamily\\footnotesize {tex(r['string'])}\\par}}")
 for q in sorted(superseded):
     r = next(r for r in rows if r["query_id"] == q)
     out.append(f"\\noindent Query {q} ({tex(r['source'])}, {int(r['hits']):,} hits) used a wildcard that the interface did not match; "

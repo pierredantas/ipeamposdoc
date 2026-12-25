@@ -9,7 +9,7 @@ LABEL = {
     "metric": "Metric only", "mitigation": "Mitigation only", "both": "Both",
     "factuality": "Factuality", "faithfulness": "Faithfulness", "informativeness_specificity": "Informativeness, specificity",
     "uncertainty_abstention": "Uncertainty, abstention", "other": "Other", "not_reported": "Not reported",
-    "claim": "Claim", "response": "Response", "token": "Token",
+    "claim": "Claim", "response": "Response", "token": "Token", "unclear": "Unclear",
     "retrieval_grounding": "Retrieval and grounding", "verification_correction": "Verification and correction",
     "training_decoding": "Training and decoding", "abstention_refusal": "Abstention and refusal",
     "question_answering": "Question answering", "summarization": "Summarization", "dialogue": "Dialogue",
@@ -26,7 +26,7 @@ def field(name, variant="all"):
     return {r["value"]: int(r[variant]) for r in rows}
 
 
-RESIDUAL = {"other", "other_named", "not_reported"}
+RESIDUAL = {"other", "other_named", "not_reported", "unclear"}
 AXIS_MAX = 70
 SCALE = 0.036
 LABEL_W = 3.7
@@ -75,7 +75,7 @@ NOTE = (r"A study with several values counts once in each, so the bars of a pane
         r"Lighter bars are residual categories. Percentages use the \num{12262} classified studies.")
 contribution = ("Contribution type", [(k, N[k]) for k in ("mitigation", "metric", "both")], total)
 metric_group = ("Metric group", ranked("metric_group", ["factuality", "faithfulness", "uncertainty_abstention", "informativeness_specificity", "other"]), total)
-level = ("Evaluation level", ranked("evaluation_level", ["claim", "response", "token"], ()), total)
+level = ("Evaluation level", ranked("evaluation_level", ["claim", "response", "token"], ("not_reported", "unclear")), total)
 figure("fig-rq1", r"Studies per value for the three fields of RQ1: contribution type, metric group, and evaluation level. " + NOTE
        + r" All three fields are below the agreement gate of Section~\ref{sec:reliability}.", "fig:rq1",
        [[contribution, level], [metric_group]])
@@ -140,7 +140,7 @@ for i, (v, name) in enumerate(variants):
     out.append(rf"\node[anchor=north west,font=\scriptsize] at ({x0 + 0.08:.2f},{BOX_H - 0.06:.2f}) {{metric}};")
     out.append(rf"\node[anchor=north east,font=\scriptsize] at ({x0 + BOX_W - 0.08:.2f},{BOX_H - 0.06:.2f}) {{mitigation}};")
     rest = 1 - sum(share.values())
-    out.append(rf"\node[anchor=south west,font=\scriptsize,text=gray!60!black] at ({x0 + 0.08:.2f},0.05) {{{100 * rest:.0f}\% unclear}};")
+    out.append(rf"\node[anchor=south west,font=\scriptsize,text=gray!60!black] at ({x0 + 0.08:.2f},0.05) {{{100 * rest:.0f}\% unclear or not reported}};")
     out.append(rf"\node[anchor=north,font=\footnotesize\bfseries] at ({x0 + BOX_W / 2:.2f},-0.1) {{{name}}};")
     out.append(rf"\node[anchor=north,font=\scriptsize] at ({x0 + BOX_W / 2:.2f},-0.5) {{$n={fmt(tot)}$}};")
 out += [r"\end{tikzpicture}}",

@@ -9,7 +9,7 @@
 \node[head] at (0.0, 1.00) {Identification of studies via databases and registers};
 \node[main, anchor=north] (ndbident) at (0.0, 0.00) {Identified from: \\ Databases (n\,=\,35430) \\   ACL Anthology (n\,=\,2395) \\   ACM Digital Library (n\,=\,1335) \\   IEEE Xplore (n\,=\,3668) \\   Scopus (n\,=\,11261) \\   Web of Science (n\,=\,6638) \\   arXiv (n\,=\,10133)};
 \node[main, anchor=north] (ndbscreened) at (0.0, -7.54) {Records screened (n\,=\,18498)};
-\node[main, anchor=north] (ndbassessed) at (0.0, -11.08) {Records included at title and abstract level (n\,=\,12446)};
+\node[main, anchor=north] (ndbassessed) at (0.0, -11.08) {Records included at title and abstract level (n\,=\,12446) \\ admitted by rule, amendment 9 (n\,=\,1480)};
 \draw[arr] (ndbident.south) -- (ndbscreened.north);
 \coordinate (mdbident) at ($(ndbident.south)!0.5!(ndbscreened.north)$);
 \node[side] (sdbident) at ($(mdbident)+(2.2,0)$) {Removed before screening: \\ Duplicates (n\,=\,14477) \\ Ineligible by automation tools (n\,=\,2455)};
