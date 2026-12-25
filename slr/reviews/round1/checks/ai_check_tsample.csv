@@ -1,0 +1,352 @@
+id,decision,reason_code,note
+Q2-00012,include,,uncertain: criterion 1 multimodal; shared task scoring hallucination detection
+Q2-00016,include,,uncertain: criterion 1 multimodal; span detection system
+Q2-00018,include,,uncertain: criterion 1 multimodal; span detection with scores
+Q2-00021,include,,uncertain: criterion 1 multimodal; character-level detector
+Q2-00030,include,,uncertain: criterion 1 multimodal; detector with IoU scores
+Q2-00351,include,,uncertain: criterion 1 multimodal; mitigation and benchmarks
+Q2-00352,include,,uncertain: criterion 1 multimodal; contrastive decoding method
+Q2-00471,exclude,R1,detects factual errors in human-written text rather than generated text
+Q2-00488,include,,UQ ensembles for hallucination detection
+Q2-00570,include,,uncertain: criterion 1 multimodal; hidden-state mitigation
+Q2-00591,include,,uncertain: criterion 1 multimodal; ablation reduces object hallucination
+Q2-01032,include,,summary hallucination verifier evaluated
+Q2-02125,exclude,R2,studies persona instability with no hallucination measurement
+Q2-02196,include,,topic-guided generation to reduce hallucination
+Q3-00229,include,,factual consistency mitigation in summarization
+Q3-00558,include,,contrastive decoding against MT hallucinations
+Q3-00609,include,,uncertain: criterion 1 multimodal; post-hoc hallucination revisor
+Q3-00637,include,,uncertain: criterion 1 multimodal; object hallucination measure
+Q3-00763,include,,counterfactual data improves grounding
+Q3-00868,include,,uncertain: criterion 1 multimodal; video hallucination mitigation
+Q3-00912,include,,framework uncovering factual errors in LLMs
+Q3-00955,include,,uncertain: criterion 1 multimodal; audio hallucination classification
+Q3-00956,include,,uncertain: criterion 1 multimodal; temporal hallucination mitigation
+Q3-01296,include,,prompting method to avoid hallucination
+Q3-01312,include,,factuality evaluation framework with judge model
+Q3-01889,exclude,R1,concerns image generation rather than text generation
+Q3-01970,include,,uncertain: criterion 1 multimodal; retrieval augmentation
+Q3-01973,include,,uncertain: criterion 1 multimodal; training-free mitigation
+Q3-02016,include,,code hallucination detection evaluated
+Q3-02062,include,,path-planning method mitigating hallucination
+Q3-02064,exclude,R5,scoping study of mitigation techniques
+Q3-02122,include,,uncertain: criterion 1 multimodal; contrastive decoding
+Q3-02139,include,,uncertain: criterion 1 multimodal; hallucination evaluation protocol
+Q3-02166,include,,uncertain: criterion 1 multimodal; SelfCheckGPT detection
+Q3-02233,include,,pretraining plus RAG to reduce hallucination
+Q3-02258,include,,internal-state error detection
+Q3-02351,include,,uncertain: criterion 1 multimodal; test cases and new metric
+Q3-02385,include,,benchmark that evaluates hallucination detectors
+Q3-02494,include,,uncertain: criterion 1 multimodal; triplet-level evaluation and mitigation
+Q3-02535,include,,uncertain: criterion 1 multimodal; hallucination probing benchmark
+Q3-02561,include,,prompting algorithm mitigating hallucination
+Q3-02576,include,,uncertain: criterion 1 multimodal; attention head mitigation
+Q3-02624,include,,uncertain: criterion 1 multimodal; video hallucination benchmark and task
+Q3-02639,include,,uncertain: criterion 1 multimodal; hallucination detector
+Q3-02652,include,,factuality evaluation resource and task
+Q3-02667,include,,uncertain: criterion 1 multimodal; causal probing reduces hallucination
+Q3-02685,include,,reformatting method against RAG hallucinations
+Q3-02743,include,,uncertain: criterion 1 multimodal; radiology hallucination detector
+Q3-02758,include,,uncertain: criterion 1 multimodal; metric and mitigation
+Q3-02803,include,,uncertain: criterion 1 multimodal; medical hallucination benchmark and scoring
+Q3-02810,include,,uncertain: criterion 1 multimodal; hallucination attack benchmark
+Q3-03037,include,,training method reduces inconsistent hallucinations
+Q3-03055,include,,prompting controls hallucinations
+Q3-03117,include,,uncertain: criterion 1 multimodal; visual prompting analysis
+Q3-03141,include,,RAG hallucination detector
+Q3-03282,include,,uncertain: criterion 1 multimodal; attention disentanglement
+Q3-03397,exclude,R3,studies learning dynamics with no metric or mitigation contribution
+Q3-03479,include,,uncertain: criterion 1 multimodal; confidence feedback mitigation
+Q3-03601,include,,uncertain: criterion 1 multimodal; agentic mitigation
+Q3-03723,include,,uncertain: criterion 1 multimodal; detection finetuning and benchmark
+Q3-03854,include,,uncertain: criterion 1 multimodal; preference learning
+Q3-03900,include,,uncertain: criterion 1 multimodal; latent steering
+Q3-04157,include,,fine-tuning reduces extraction hallucinations
+Q3-04249,include,,uncertain: criterion 1 multimodal; recurrent module mitigation
+Q3-04486,include,,uncertain: criterion 1 multimodal; layer-wise mitigation
+Q3-04673,exclude,R3,application evaluation reporting inaccuracy rates only
+Q3-04759,include,,affective hallucination benchmark and DPO mitigation
+Q3-04802,include,,uncertain: criterion 1 multimodal; CHAIR-based DPO
+Q3-04817,include,,uncertain: criterion 1 multimodal; video hallucination benchmark and mitigation
+Q3-04855,include,,uncertain: criterion 1 multimodal; gradient-based decoding
+Q3-04872,exclude,R4,theoretical argument without reported empirical evaluation
+Q3-05010,include,,uncertain: criterion 1 multimodal; chart hallucination evaluation framework
+Q3-05080,include,,KG structure encoding against hallucination
+Q3-05125,include,,uncertain: criterion 1 multimodal; preference optimization
+Q3-05172,include,,copy-preference training against hallucination
+Q3-05255,include,,importance-sensitive factuality metrics
+Q3-05312,include,,uncertain: criterion 1 multimodal; guidance decoding
+Q3-05488,include,,hallucination categorization with new metric
+Q3-05594,include,,uncertain: criterion 1 multimodal; causal tracing intervention
+Q3-05605,include,,uncertain: criterion 1 multimodal; low-rank hallucination ranking
+Q3-05639,include,,uncertain: criterion 1 multimodal; confidence verification
+Q3-05670,include,,uncertain: criterion 1 multimodal; detection score
+Q3-05678,include,,uncertain: criterion 1 multimodal; detector and benchmark
+Q3-05695,include,,uncertain: criterion 1 multimodal; benchmark with hallucination rate metric
+Q3-05846,include,,faithfulness metrics
+Q3-05847,include,,uncertain: criterion 1 multimodal; contrastive decoding
+Q3-05889,include,,GraphRAG hallucination detector
+Q3-05923,include,,citation-grounded retrieval preventing hallucination
+Q3-06013,include,,uncertain: criterion 1 multimodal; parametric editing mitigation
+Q3-06014,include,,materials hallucination detector and metric
+Q3-06039,include,,uncertain: criterion 1 multimodal; counterfactual training
+Q3-06059,include,,repeated sampling with judge to reduce hallucination
+Q3-06206,include,,uncertain: criterion 1 multimodal; entropy detection
+Q3-06375,include,,uncertain: criterion 1 multimodal; saliency mitigation
+Q3-06481,include,,uncertain: criterion 1 multimodal; KV smoothing
+Q3-06907,include,,uncertain: criterion 1 multimodal; counterfactual suppression
+Q3-06958,include,,uncertain: criterion 1 multimodal; detector benchmark
+Q3-06990,include,,hallucination and omission detection framework
+Q3-07163,include,,uncertain: criterion 1 multimodal; logit boosting
+Q3-07201,include,,uncertain: criterion 1 multimodal; video mitigation
+Q3-07256,include,,medical hallucination risk triage
+Q3-07327,include,,uncertain: criterion 1 multimodal; equitable attention decoding
+Q3-07342,include,,uncertain: criterion 1 multimodal; training against reasoning hallucination
+Q3-07845,include,,uncertain: criterion 1 multimodal; steered attention
+Q3-07900,include,,uncertain: criterion 1 multimodal; head intervention
+Q3-08030,include,,test-time hallucination reduction
+Q3-08096,include,,Bengali hallucination framework and metric
+Q3-08205,include,,measures hallucination across agent cascades
+Q3-08279,exclude,R3,hypothesis-generation architecture with no hallucination metric or mitigation
+Q3-08498,include,,citation hallucination verification pipeline
+Q3-08519,include,,citation hallucination filter in extraction pipeline
+Q3-08785,include,,uncertain: criterion 1 multimodal; verifier-guided decoding
+Q3-08880,include,,uncertain: criterion 1 multimodal; detect and mitigate framework
+Q3-08893,include,,uncertain: criterion 1 multimodal; representation filtering
+Q3-08907,include,,uncertain: criterion 1 multimodal; coordinate hallucination mitigation
+Q3-09055,include,,uncertain: criterion 1 multimodal; head-targeted intervention
+Q3-09115,include,,uncertain: criterion 1 multimodal; evidence compensation
+Q3-09122,include,,RAG hallucination repair strategies
+Q3-09186,include,,uncertain: criterion 1 multimodal; detection framework
+Q3-09264,include,,uncertain: criterion 1 multimodal; benchmark of detectors
+Q3-09436,include,,uncertain: criterion 1 multimodal; audio benchmark with judge
+Q3-09590,include,,uncertain: criterion 1 multimodal; context steering
+Q3-09602,include,,uncertain: criterion 1 multimodal; audio grounding audit
+Q3-09743,include,,uncertain: criterion 1 multimodal; detector robustness analysis
+Q3-09744,include,,uncertain: criterion 1 multimodal; omni-model correction
+Q3-09949,include,,uncertain: criterion 1 multimodal; detection and correction
+Q3-09975,include,,uncertain: criterion 1 multimodal; preference alignment
+Q3-09990,include,,uncertain: criterion 1 multimodal; coverage restoration
+Q3-10042,include,,uncertain: criterion 1 multimodal; binding metric and mitigation
+Q3-10098,exclude,R3,benchmark reports model performance without a hallucination metric
+Q3-10105,include,,uncertain: criterion 1 multimodal; online verifier
+Q4-00017,exclude,R2,security robustness study with no hallucination measurement
+Q4-00076,include,,RAG against package hallucinations
+Q4-00195,include,,uncertain: criterion 1 multimodal; retrieval-grounded report factuality
+Q4-00202,include,,uncertain: criterion 1 multimodal; decoding mitigation
+Q4-00217,include,,agent framework separating calculation to avoid hallucination
+Q4-00246,include,,abstention evaluation on unanswerable problems
+Q4-00249,include,,Vietnamese hallucination detection
+Q4-00262,include,,uncertain: criterion 1 multimodal; clinical detection
+Q4-00298,include,,uncertain: criterion 1 multimodal; hallucination-resistant reports
+Q4-00334,include,,uncertain: criterion 1 multimodal; consensus ranking
+Q4-00345,include,,multi-agent framework lowers hallucination rate
+Q4-00407,include,,uncertain: criterion 1 multimodal; attention re-adjustment
+Q4-00471,include,,knowledge-graph hallucination detector
+Q4-00494,include,,grounded agent with source adherence measured
+Q4-00514,exclude,R2,prompting interventions for diagnosis without hallucination treatment claimed
+Q4-00548,include,,uncertain: criterion 1 multimodal; multimodal RAG mitigation
+Q4-00594,include,,factuality-aware reranking for summarization
+Q4-00614,include,,legal RAG measures hallucination traps
+Q4-00666,include,,event extraction hallucination detector
+Q4-00719,include,,noise fine-tuning reduces hallucination
+Q4-00812,exclude,R3,tool benchmark rating hallucination among other qualities
+Q4-00851,include,,uncertain: criterion 1 multimodal; object-centric prompting
+Q4-00941,include,,verification agents address factual hallucinations
+Q4-00973,exclude,R4,educational framework without empirical evaluation
+Q4-01240,include,,router reports reduced hallucination rate
+Q4-01294,exclude,R7,Chinese-language review article
+Q4-01647,exclude,R5,essay on AI and learning
+Q4-01722,include,,Graph-RAG reducing hallucination rate
+Q4-01758,include,,graph reasoning reducing unsupported answers
+Q4-01917,include,,consensus mechanism reduces hallucination
+Q4-02018,include,,legal RAG to mitigate hallucination
+Q4-02510,include,,OOD-based hallucination detection
+Q4-02587,exclude,R3,model evaluation reporting hallucination rates only
+Q4-02655,exclude,R3,human-behavior study of co-creation factuality
+Q4-02742,exclude,R5,argumentative article on chatbot safety
+Q4-02935,include,,information-theoretic hallucination detection
+Q4-02968,exclude,R5,survey of decoding techniques
+Q4-03008,include,,uncertain: criterion 1 multimodal; attention intervention
+Q4-03098,include,,multi-agent translation reduces hallucinations
+Q4-03443,include,,uncertain: criterion 1 multimodal; latent steering
+Q4-03466,include,,uncertain: criterion 1 multimodal; self-supervised optimization
+Q4-03480,include,,uncertain: criterion 1 multimodal; detection finetuning and benchmark
+Q4-03532,include,,uncertain: criterion 1 multimodal; detector score
+Q4-03866,include,,uncertain: criterion 1 multimodal; severity-guided DPO
+Q4-03874,exclude,R5,philosophical analysis of mitigation limits
+Q4-03903,include,,uncertain: criterion 1 multimodal; vision-grounded claim verification
+Q4-04239,exclude,R3,analysis of citation hallucination causes without metric or mitigation
+Q4-04262,include,,uncertain: criterion 1 multimodal; causal tracing intervention
+Q4-04413,include,,uncertain: criterion 1 multimodal; diagnostic detection framework
+Q4-04445,exclude,R3,jailbreak output analysis with no new metric or mitigation
+Q4-04542,exclude,R3,expert survey of tool hallucination rates
+Q4-04588,include,,uncertain: criterion 1 multimodal; multi-agent debate mitigation
+Q4-04632,include,,uncertain: criterion 1 multimodal; detection metric
+Q4-04635,exclude,R5,commentary on fabricated references
+Q4-04641,include,,uncertain: criterion 1 multimodal; latent reasoning mitigation
+Q4-04643,include,,uncertain: criterion 1 multimodal; video mitigation
+Q4-04687,include,,uncertain: criterion 1 multimodal; perceptual hallucination benchmark and filtering
+Q4-04692,include,,uncertain: criterion 1 multimodal; contrastive decoding
+Q4-04945,include,,uncertain: criterion 1 multimodal; self-feedback preference data
+Q4-04949,include,,NLI-based hallucination evaluation framework
+Q4-04964,include,,medical factuality evaluation pipeline
+Q4-04983,include,,SAE steering with hallucination metrics
+Q4-05243,include,,uncertain: criterion 1 multimodal; snowballing benchmark and mitigation
+Q4-05245,exclude,R7,Korean-language article
+Q4-05325,include,,semantic isotropy predicts nonfactuality
+Q4-05408,include,,uncertain: criterion 1 multimodal; RL training against hallucination
+Q4-05434,include,,uncertain: criterion 1 multimodal; relation hallucination mitigation
+Q4-05491,include,,KV cache hallucination mitigation
+Q4-05564,exclude,R5,essay on fabricated references and peer review
+Q4-05725,exclude,R3,chatbot comparison using an existing reference hallucination score
+Q4-05783,include,,uncertain: criterion 1 multimodal; grounding metrics lower unsupported rate
+Q4-05804,include,,Russian RAG hallucination detection benchmark
+Q4-06180,include,,uncertain: criterion 1 multimodal; prompt tuning reduces hallucination
+Q4-06446,include,,legal summarization with hallucination reduction attempts
+Q4-06612,include,,hallucination detection and mitigation framework
+Q4-06698,exclude,R5,review of mitigation strategies
+Q4-06839,include,,global-to-local hallucination detection
+Q4-06887,include,,domain fine-tuning to address code hallucination
+Q4-07036,include,,uncertain: criterion 2 hallucination claim rests on title; symbolic framework
+Q4-07056,include,,multi-agent filtering against hallucination
+Q4-07061,include,,small models for hallucination detection
+Q4-07137,exclude,R5,theoretical position on inevitability of hallucination
+Q4-07175,include,,uncertain: criterion 1 multimodal; preference optimization
+Q4-07232,exclude,R3,benchmark dataset without a metric
+Q4-07274,exclude,R4,proposed approach with no reported result
+Q4-07389,include,,multi-agent hallucination correction in complaint replies
+Q4-07479,include,,uncertain: criterion 1 multimodal; latent steering
+Q4-07481,exclude,R3,plugin evaluation noting hallucinations only
+Q4-07550,include,,query checkpoint reduces QA hallucination
+Q4-07679,include,,uncertain: criterion 1 multimodal; representation steering
+Q4-07680,include,,factuality evaluation pipeline and benchmark
+Q4-07762,include,,unanswerable-problem hallucination evaluation
+Q4-07955,include,,uncertain: criterion 1 multimodal; dynamic correction decoding
+Q4-08087,exclude,R2,corrects human annotation errors rather than hallucination
+Q4-08117,include,,preference optimization against translation hallucination
+Q4-08173,include,,uncertain: criterion 1 multimodal; image-grounded guidance
+Q4-08230,include,,uncertain: criterion 1 multimodal; causal attention mitigation
+Q4-08316,include,,uncertain: criterion 1 multimodal; targeted DPO
+Q4-08328,include,,uncertain: criterion 1 multimodal; audio-visual hallucination benchmark
+Q4-08386,include,,uncertain: criterion 1 multimodal; detail hallucination evaluation and fixes
+Q4-08558,include,,uncertain: criterion 1 multimodal; ranked response training
+Q4-08571,include,,summary faithfulness evaluation by debate
+Q4-08759,include,,uncertain: criterion 1 multimodal; latent editing
+Q4-08771,include,,hallucination span detection system
+Q4-08844,include,,faithfulness and abstention evaluation pipeline
+Q4-08855,include,,uncertain: criterion 1 multimodal; causal intervention
+Q4-08902,include,,clinical hallucination detectors and metrics
+Q4-08955,exclude,R2,fairness benchmark not treating hallucination
+Q4-09089,exclude,R2,news misinformation detection rather than model hallucination
+Q4-09139,include,,fine-tuning reduces extraction hallucinations
+Q4-09473,include,,uncertain: criterion 1 multimodal; semantic hallucination mitigation
+Q4-09568,include,,uncertain: criterion 1 multimodal; radiology detection
+Q4-09721,exclude,R3,models social spread of hallucinations without metric or mitigation
+Q4-09796,include,,uncertain: criterion 1 multimodal; evidential detection
+Q4-10035,include,,contrastive decoding for medical extraction
+Q4-10045,exclude,R5,survey of factuality
+Q4-10112,include,,QA generation framework assessing hallucination
+Q4-10183,include,,shared-task hallucination detection
+Q4-10207,include,,uncertain: criterion 1 multimodal; induced optimization
+Q4-10310,include,,uncertain: criterion 1 multimodal; new object hallucination metric
+Q4-10353,include,,factuality benchmark generation method
+Q4-10372,include,,clinical summary hallucination correction
+Q4-10410,include,,mitigating unfaithful translation
+Q4-10746,include,,self-estimation and search to reduce hallucination
+Q4-10789,exclude,R2,measures stored knowledge without treating errors as hallucination
+Q4-10790,include,,knowledge-graph RAG controlling hallucination
+Q4-10847,include,,knowledge-feedback RL against hallucination
+Q4-10899,include,,self-contradiction detection and mitigation
+Q5-00023,exclude,R4,proposed detection approach with no reported result
+Q5-00467,include,,uncertain: criterion 1 multimodal; attribution and decoding
+Q5-03056,include,,uncertain: criterion 1 multimodal; entity hallucination mitigation
+Q5-04586,include,,verifier RAG for clinical QA
+Q6-00006,include,,uncertain: criterion 1 multimodal; grounded contrastive decoding
+Q6-00012,include,,structured-output hallucination detection and repair
+Q6-00022,include,,factual consistency evaluator
+Q6-00033,include,,uncertain: criterion 1 multimodal; accumulative decoding
+Q6-00052,include,,real-time hallucination detection and correction
+Q6-00135,include,,uncertain: criterion 1 multimodal; on-policy DPO
+Q6-00136,include,,uncertain: criterion 1 multimodal; weight editing
+Q6-00142,include,,uncertain: criterion 1 multimodal; guidance sampling
+Q6-00152,include,,uncertain: criterion 1 multimodal; fine-grained rewards
+Q6-00162,include,,uncertain: criterion 1 multimodal; video mitigation
+Q6-00178,include,,uncertain: criterion 1 multimodal; contrastive decoding
+Q6-00180,include,,uncertain: criterion 1 multimodal; knowledge-graph mitigation
+Q6-00210,include,,multi-source hallucination detection
+Q7-00007,include,,NER check phase mitigates hallucination
+Q7-00041,include,,uncertain: criterion 1 multimodal; RL under modality conflict
+Q7-00090,include,,verifier against entity hallucinations
+Q7-00327,exclude,R4,case study only planned with no result
+Q7-00414,include,,uncertain: criterion 1 multimodal; geometric intervention
+Q7-00418,include,,uncertain: criterion 1 multimodal; annotation cross-checking
+Q7-00482,include,,uncertain: criterion 1 multimodal; multimodal RAG
+Q7-00491,include,,verifiable retrieval reduces long-context hallucination
+Q7-00517,include,,metamorphic hallucination detection
+Q7-00529,include,,uncertain: criterion 1 multimodal; contrastive learning
+Q7-00581,include,,uncertain: criterion 1 multimodal; fuzzy contrastive decoding
+Q7-00648,include,,formal-methods guided prompting
+Q7-00742,include,,uncertain: criterion 1 multimodal; decoding penalty
+Q7-00743,include,,uncertain: criterion 1 multimodal; attention filtering
+Q7-00876,include,,financial hallucination evaluation and mitigation
+Q7-00933,include,,uncertain: criterion 1 multimodal; neuro-symbolic verification
+Q7-00986,include,,energy RAG mitigating factual hallucinations
+Q7-01020,exclude,R4,proposed approach with no reported result
+Q7-01111,include,,extraction with hallucination mitigation
+Q7-01206,include,,uncertain: criterion 1 multimodal; dual-check detection
+Q7-01231,include,,factual verification of LLM responses
+Q7-01344,exclude,R3,test-case evaluation reporting hallucination rates only
+Q7-01501,include,,uncertain: criterion 1 multimodal; chatbot hallucination reduction
+Q7-01561,include,,adaptive RAG reduces hallucinated answers
+Q7-01562,include,,Wikidata RAG reducing hallucinations
+Q7-01563,include,,abstaining self-verifying RAG
+Q7-01591,include,,multi-agent debate reduces unsupported claims
+Q7-01652,include,,uncertain: criterion 1 multimodal; hallucination definitions examined empirically
+Q7-01730,include,,RAG framework with hallucination-constrained generation
+Q7-01844,include,,contrastive decoding for dehallucination
+Q7-01988,include,,RAG chatbot measuring hallucination rate
+Q7-02019,include,,GraphRAG faithfulness comparison
+Q7-02145,include,,grounded command system reducing hallucination
+Q7-02175,include,,uncertain: criterion 1 multimodal; driving decoding mitigation
+Q7-02225,exclude,R3,question generation system only audits hallucination rate
+Q7-02231,include,,time-aware RAG with unsupported claim rate
+Q7-02353,include,,hybrid agent with factual grounding gains
+Q7-02372,include,,verification against structural hallucinations
+Q7-02385,include,,uncertain: criterion 1 multimodal; evidence-guided suppression
+Q7-02386,include,,evidence constraints reduce unsupported claims
+Q7-02456,include,,RAG chatbot for hallucination mitigation
+Q7-02499,include,,rule constraints to minimize hallucinations
+Q7-02532,include,,fabrication measure and prompting mitigation
+Q7-02781,include,,hallucination-mitigating classification agent
+Q7-02835,include,,uncertain: criterion 1 multimodal; planning hallucination mitigation
+Q7-02841,include,,uncertain: criterion 1 multimodal; flowchart structural hallucination
+Q7-02946,include,,Turkish factuality verification on controlled claims
+Q8-00066,include,,hierarchical RAG for grounded responses
+Q8-00075,include,,faithfulness-aware RAG metric
+Q8-00107,include,,guardrails with abstention reducing unsupported answers
+Q8-00135,exclude,R1,data ingestion framework unrelated to text generation
+Q8-00347,include,,uncertain: criterion 1 multimodal; chart summary mitigation
+Q9-00100,include,,factual verification solution against hallucination
+Q9-00105,exclude,R3,text-to-table benchmark without hallucination metric or mitigation contribution
+Q9-00109,include,,uncertain: criterion 1 multimodal; attention mitigation
+Q9-00140,include,,uncertain: criterion 1 multimodal; perturbed-input hallucination benchmark
+Q9-00146,include,,RAG reduces extraction hallucination
+Q9-00154,include,,uncertain: criterion 1 multimodal; hallucination evaluation framework
+Q9-00220,include,,uncertain: criterion 1 multimodal; detection via distillation
+Q9-00241,include,,uncertain: criterion 1 multimodal; hallucination evaluation benchmark
+Q9-00363,include,,uncertain: criterion 1 multimodal; captioning metric detecting hallucinations
+Q9-00505,exclude,R5,survey of RAG
+Q9-00528,exclude,R2,predictive recommendation RAG with hallucination only as background
+Q9-00534,include,,uncertain: criterion 1 multimodal; visual RAG mitigation
+Q9-00552,include,,real-time faithfulness verification
+Q9-00606,exclude,R5,survey of hallucinations
+Q9-00609,include,,uncertain: criterion 1 multimodal; multilingual mitigation
+Q9-00647,include,,factual inconsistency detection benchmark and method
+Q9-00832,include,,uncertain: criterion 1 multimodal; medical VQA detector
+Q9-00857,include,,compilation framework against numerical hallucinations
+Q9-00871,include,,uncertain: criterion 1 multimodal; spatial intervention
+Q9-00878,include,,uncertain: criterion 1 multimodal; semantic convergence intervention
+Q9-00899,include,,uncertain: criterion 1 multimodal; contrastive fine-tuning
+Q9-00941,include,,package hallucination study with detection agent
+Q9-01059,include,,uncertain: criterion 1 multimodal; reduces hallucinated artifact claims
