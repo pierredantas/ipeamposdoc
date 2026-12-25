@@ -119,16 +119,16 @@ Survey & Search reported & Screening reported & Counts per category \\ \midrule
 
 \paragraph{Systematic reviews.} Our search also returned systematic and scoping reviews of hallucination, which the eligibility criteria exclude from the map. Table~\ref{tab:reviews} compares seven of them with this study. Two cover hallucination in \glspl{llm} without limiting the domain or the method. Woesle et al.\ include 125 papers and classify them by system architecture and application domain~\cite{woesle2025}. Abdullahi et al.\ include 253 studies and analyze tasks, mitigation techniques, datasets, and evaluation metrics~\cite{abdullahi2026}, which makes theirs the closest review to ours. The other five each take one part of the topic: detection~\cite{bestetti2026}, definitions~\cite{kuramoto2026}, knowledge graphs~\cite{wagner2025}, healthcare~\cite{basu2026}, or code~\cite{gao2025code}.
 
-These reviews read fewer studies in more depth, and we classify many from their abstracts. We checked the full text or the table captions of the five narrower reviews and found no count of studies by metric and mitigation together. For the two broad reviews we had only the abstracts, which mention no such count.
+These reviews read fewer studies in more depth, and we classify many from their abstracts. We checked the full text or the table captions of all seven and found no count of studies by metric and mitigation together. Woesle et al.\ cross application domain with system architecture. Abdullahi et al.\ count evaluation metrics and mitigation techniques in separate sections.
 
 \begin{table}[ht]\centering\small
-\caption{Systematic and scoping reviews of hallucination compared with this map. The last column says whether the review counts studies by metric and mitigation together; ``not checked'' marks reviews of which we read only the abstract.}
+\caption{Systematic and scoping reviews of hallucination compared with this map. The last column says whether the review counts studies by metric and mitigation together.}
 \label{tab:reviews}
 \renewcommand{\arraystretch}{1.1}
 \begin{tabular}{@{}l>{\raggedright\arraybackslash}p{5.6cm}rl@{}}\toprule
 Review & Scope & Included & Joint count \\ \midrule
-\citet{woesle2025} & \glspl{llm}, by architecture and domain & 125 & Not checked \\
-\citet{abdullahi2026} & \glspl{llm}, by task and technique & 253 & Not checked \\
+\citet{woesle2025} & \glspl{llm}, by architecture and domain & 125 & No \\
+\citet{abdullahi2026} & \glspl{llm}, by task and technique & 253 & No \\
 \citet{bestetti2026} & Open-domain detection & 50 & No \\
 \citet{kuramoto2026} & Definitions and symptoms & 244 & No \\
 \citet{wagner2025} & Knowledge graphs at inference & 9 & No \\
