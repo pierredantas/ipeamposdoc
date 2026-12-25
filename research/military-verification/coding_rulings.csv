@@ -1,0 +1,8 @@
+id,from,to,reason,approved_by,date
+M0124,none,person,unmanned vehicle: commander confirms the action sequence before execution,Pierre,2026-12-25
+M0135,none,rule,output validation module rejects unparseable or inadmissible commands before activation,Pierre,2026-12-25
+M0073,person,none,"human oversight recommended, not built or tested",Pierre,2026-12-25
+M0046,person,none,"human review is the intended workflow, not part of the system",Pierre,2026-12-25
+M0063,model;simulation,none,retrieval grounding only; digital twin executes commands without checking them,Pierre,2026-12-25
+M0083,rule;simulation,simulation,symbolic planner converts decisions into actions; no check on them,Pierre,2026-12-25
+M0076,none,rule,training-time format and feasibility rewards check each generated plan; not a check before use,Pierre,2026-12-25

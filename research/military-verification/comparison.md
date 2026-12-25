@@ -1,20 +1,20 @@
 # Military plan checks compared with the map and the agents review
 
 December 25, 2026. Data: `fulltext_coding.csv` (37 included studies, plus M0082 at abstract level). One AI coder,
-nobody has checked the coding. 8 were coded from the full text, 22 from the abstract and key passages, and 7 from the abstract alone.
+nobody has checked the coding. 12 were coded from the full text, 18 from the abstract and key passages, and 7 from the abstract alone.
 
 ## What the 37 studies check
 
 | Check on the plan | Studies |
 |---|---|
 | None | 13 |
-| Simulation | 11 |
-| Second model | 11 |
-| Written rule | 10 |
-| Person | 6 |
+| Simulation | 10 |
+| Second model | 10 |
+| Written rule | 11 |
+| Person | 5 |
 | Formal method | 1 |
 
-A study can use more than one kind: 23 use one or none, 13 use two, 1 uses three. The one formal method is a Petri net
+A study can use more than one kind: 25 use one or none, 11 use two, 1 uses three. The one formal method is a Petri net
 (M0312). Of the 16 studies with borderline scope, 7 stay, 6 leave, and 3 wait for a full text (`scope_rulings.csv`). The
 ruling moves the share with no check from 18 of 46 (39%) to 13 of 37 (35%). The 7 abstract-only studies show a check in 4
 and none in 3; abstracts undercount checks, so those 3 may change.
@@ -41,15 +41,15 @@ military, battlefield, wargame, and combat: no match. Its categories against our
 
 | Category in the review | Military studies here |
 |---|---|
-| VERIF-LLM (a model critic or judge) | 11 (second model) |
-| ENF-RT and pre-execution rule checks | 10 (written rule) |
+| VERIF-LLM (a model critic or judge) | 10 (second model) |
+| ENF-RT and pre-execution rule checks | 11 (written rule) |
 | VERIF-MC (model checking) | 1 (Petri net) |
 | Temporal-logic specification (LTL, STL) | 0 |
 | PDDL or HTN plan validation | 0 |
 | Theorem proving, static analysis | 0 |
 | Probabilistic monitoring, system guardrails | 0 |
 | Alignment-based enforcement | 0 |
-| Simulation, person (no category in the review) | 11, 6 |
+| Simulation, person (no category in the review) | 10, 5 |
 
 The zeros hold for these 37 studies and five sources, so they are leads. Simulation and a person checking the plan
 are common in the military studies and absent from the review's taxonomy.
@@ -80,6 +80,6 @@ formal verification supports agent-written UAV mission plans. It covers UAV flee
 
 ## Limits
 
-One coder; 7 studies coded from the abstract alone and 22 from abstract and key passages; the scope ruling came after
+One coder; 7 studies coded from the abstract alone, 18 from abstract and key passages, and 12 from the full text; the scope ruling came after
 the checks were coded; 17 records unread, 4 unclear, and Web of Science not searched; the review's taxonomy was applied by Claude, not
 by its authors; the targeted search rests on two sources and on abstracts that name the method.

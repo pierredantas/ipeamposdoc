@@ -13,30 +13,30 @@ M0042,include,,task plan and commands in a wargame,simulation;model,Commands run
 M0057,include,,course-of-action decisions in scenarios,none,"Outputs compared with officers afterward; human oversight is recommended, not tested; borderline scope; scope ruling: keep",full text
 M0311,include,,task allocation for heterogeneous UAV swarms,simulation;rule,Tool calls include a geospatial and risk calculator and a closed-loop simulation evaluation,full text
 M0312,include,,kill chains and mission system models,formal;simulation,Petri net static logic verification and Monte Carlo evaluation,full text
-M0063,include,,commands to units in a digital-twin simulation,model;simulation,Multi-agent LLM with a vector knowledge base; the digital twin executes commands; low confidence on the check,abstract and key passages
-M0076,include,,course of action,none,Combat simulator gives the training reward only; nothing checks an output before use,abstract and key passages
-M0083,include,,tactical commands in a combat simulation,rule;simulation,Symbolic planner turns decisions into executable simulator behavior; simulation scores them,abstract and key passages
+M0063,include,,commands to units in a digital-twin simulation,none,"Multi-agent LLM with a vector knowledge base; the digital twin executes commands; low confidence on the check; coding ruling 2026-12-25: model;simulation to none, retrieval grounding only; digital twin executes commands without checking them",abstract and key passages
+M0076,include,,course of action,rule,"Combat simulator gives the training reward only; nothing checks an output before use; coding ruling 2026-12-25: none to rule, training-time format and feasibility rewards check each generated plan; not a check before use",full text
+M0083,include,,tactical commands in a combat simulation,simulation,"Symbolic planner turns decisions into executable simulator behavior; simulation scores them; coding ruling 2026-12-25: rule;simulation to simulation, symbolic planner converts decisions into actions; no check on them",abstract and key passages
 M0085,include,,multi-step tactical plan for a UAV swarm,rule;simulation,Each action is validated at use time against the simulator legality mask,abstract and key passages
 M0093,include,,intelligence collection plan,none,No check in the tool; tests with human feedback are planned; borderline scope (intelligence); scope ruling: keep,abstract and key passages
 M0096,include,,naval firepower plan,model;simulation,Multi-LLM generate-verify-evaluate loop with self-checks; combat simulation scores the plan,abstract and key passages
 M0098,include,,decisions in a StarCraft II wargame,model,Reflection and re-planning step inside the prompt; borderline scope (wargame decisions); scope ruling: keep,abstract and key passages
-M0124,include,,decisions for an unmanned vehicle,none,LLM calls dedicated models; no check on the output stated,abstract and key passages
+M0124,include,,decisions for an unmanned vehicle,person,"LLM calls dedicated models; no check on the output stated; coding ruling 2026-12-25: none to person, unmanned vehicle: commander confirms the action sequence before execution",abstract and key passages
 M0130,exclude,X5,cyberattack chain in a tactical network,rule,Knowledge graph returns only actions whose preconditions hold; borderline scope (cyber); scope ruling: drop,abstract and key passages
 M0133,include,,UAV swarm supervision and replanning,person;rule,Human-in-the-loop oversight; LLM limited to validated control calls,abstract and key passages
 M0142,include,,reconnaissance mission for a swarm,person,Operator validates or corrects the mission before it starts,abstract and key passages
 M0159,include,,combat task decomposition,rule,Doctrinal rules injected; multi-level validation and conflict resolution; behavior tree checks executability,abstract and key passages
 M0203,include,,course of action drafted from a tactical overlay,none,"Rubric and human evaluation after the fact; checklist validation recommended, not tested",abstract and key passages
 M0313,include,,instruction sequences for tactical UAV swarms,model;rule;simulation,Constraint boundary on generation; anomaly-triggered agentic validation; AFSIM simulation,abstract and key passages
-M0052,include,,course of action from an agent under deceptive intelligence,none,"Attack study: prompt-level doctrinal safeguards fail; cross-channel verification and human escalation are recommended, not tested; borderline scope; scope ruling: keep",abstract and key passages
-M0067,include,,point selection and real-time commands in a tank combat simulation,none,Evaluated in simulation; no check on the output stated; borderline scope (wargame commands); scope ruling: keep,abstract and key passages
+M0052,include,,course of action from an agent under deceptive intelligence,none,"Attack study: prompt-level doctrinal safeguards fail; cross-channel verification and human escalation are recommended, not tested; borderline scope; scope ruling: keep",full text
+M0067,include,,point selection and real-time commands in a tank combat simulation,none,Evaluated in simulation; no check on the output stated; borderline scope (wargame commands); scope ruling: keep,full text
 M0082,include,,task allocation and continuous spatial decisions for a swarm (COA-LLM),not read,Full text not obtained (journal site and CNKI blocked automated access); abstract names a perception-decision-execution loop and no check on the plan; kept at abstract level,abstract only
-M0046,include,,operational plan from the Military Decision-Making Process,person,Human review of commercial-model plans is required before use; the paper lists LLM limits,abstract and key passages
-M0047,include,,decisions in a commercial wargame,none,Tests robustness to misleading input; no check on outputs; borderline scope (wargame decisions); scope ruling: keep,abstract and key passages
+M0046,include,,operational plan from the Military Decision-Making Process,none,"Human review of commercial-model plans is required before use; the paper lists LLM limits; coding ruling 2026-12-25: person to none, human review is the intended workflow, not part of the system",abstract and key passages
+M0047,include,,decisions in a commercial wargame,none,Tests robustness to misleading input; no check on outputs; borderline scope (wargame decisions); scope ruling: keep,full text
 M0048,exclude,X5,"wargame texts and components, not plans",,,abstract and key passages
 M0056,exclude,X5,answers to questions about maps,,,abstract and key passages
 M0058,exclude,X2,UAV mission plan from commands,rule,Infeasible actions are discarded with domain knowledge; tested in search and rescue scenarios; borderline scope; scope ruling: drop,abstract and key passages
 M0068,exclude,X4,position paper on LLMs in military decisions,,,abstract and key passages
-M0073,include,,course of action for an attack,person,"Author evaluation of the ChatGPT course of action; human oversight recommended, not built in",abstract and key passages
+M0073,include,,course of action for an attack,none,"Author evaluation of the ChatGPT course of action; human oversight recommended, not built in; coding ruling 2026-12-25: person to none, human oversight recommended, not built or tested",abstract and key passages
 M0079,exclude,X2,UAV mission plan,simulation,Open3D visual simulation closes a decision-execution-verification loop; borderline scope; scope ruling: drop,abstract and key passages
 M0080,exclude,X2,"USV swarm path planning, military operations named only as one use",,,abstract and key passages
 M0089,exclude,X5,benchmark of strategic reasoning,,,abstract and key passages
@@ -45,7 +45,7 @@ M0094,include,,strategic plan for combat UAVs,none,"LLM plans, agents execute; s
 M0111,exclude,X4,overview of ChatGPT uses in command and control,,,abstract and key passages
 M0114,exclude,X5,map queries and routes by voice command,,,abstract and key passages
 M0127,exclude,X1,"path planning with GAN, no language model",,,abstract and key passages
-M0135,include,,high-level commands for multi-UAV missions,none,Reinforcement-learning executors follow the commands; evaluated in simulation; no check on the commands,abstract and key passages
+M0135,include,,high-level commands for multi-UAV missions,rule,"Reinforcement-learning executors follow the commands; evaluated in simulation; no check on the commands; coding ruling 2026-12-25: none to rule, output validation module rejects unparseable or inadmissible commands before activation",abstract and key passages
 M0149,exclude,X6,"data sheet of experiment scores, no description",,,spreadsheet only
 M0167,exclude,X4,concept paper on AI and simulation for commanders,,,abstract and key passages
 M0193,exclude,X5,audio control interface for UAVs,,,abstract and key passages
