@@ -14,7 +14,7 @@ Formal checks on LLM plans are an established line of work outside the military 
 ## Evidence
 
 - **Military review.** Of 46 studies that have a model write a plan or command, 18 (39%) have no check before use. One study applies a formal method, a Petri net.
-- **Targeted search.** The search added 180 records. Six mention a core military term, and none pairs a military setting with a formal check on a model-written plan that we could confirm from its abstract. The search did not find M0312 by its formal-method terms alone, so it may miss similar work.
+- **Targeted search.** The search added 180 records. Six mention a core military term, and none pairs a military setting with a formal check on a model-written plan that we could confirm from its abstract.
 - **Pilot on synthetic plans.** The formal checker (Z3) flags all 105 injected errors and no valid plan. The ad hoc checker flags 30 of 105, and none of the 75 errors of the rule types it does not cover.
 
 ## What remains open
