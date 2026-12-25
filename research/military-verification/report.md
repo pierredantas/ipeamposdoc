@@ -117,17 +117,16 @@ and a person checking the plan (6) have no category in the review's taxonomy.
 
 ## 4. Discussion
 
-First, a model's plan often reaches use with no check on it: 13 of 35 studies, and 5 of
-22 once borderline cases leave. Second, the checks that exist are tied to one simulator or one rule set, and none is
-reused across studies. Third, the stronger checks of agent-safety work, which prove a property of a plan, do not appear
-at all. The inputs they need are present: doctrine, preconditions, and simulators exist in the studies we read. What is
-missing is the translation into a form a checker reads.
+A model's plan often reaches use with no check on it: 13 of 35 studies, and 5 of 22 once the borderline cases leave. The
+stronger checks of agent-safety work, which prove a property of a plan, do not appear at all. The inputs they need are
+present: doctrine, preconditions, and simulators exist in the studies we read. What is missing is the translation into a
+form a checker reads.
 
-The third finding is the least certain. It rests on two searches and 35 studies, and
-a formal check could sit in a study whose abstract our strings did not match. We treat the zeros as leads.
+The second finding is the less certain one. It rests on two searches and 35 studies, and a formal check could sit in a
+study whose abstract our strings did not match. We treat the zeros as leads.
 
-A count of checks taken from abstracts would have put 55% of studies at
-no check. Reading the full text lowers that to 37%.
+A count of checks taken from abstracts would have put 55% of studies at no check. Reading the full text lowers that to
+37%.
 
 ## 5. Limits
 
