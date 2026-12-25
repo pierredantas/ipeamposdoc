@@ -60,3 +60,10 @@ longest brief needs, on a machine with 24 GB.
 
 **Gemma 4 26B QAT replaces Qwen3 Coder 30B** as the third labeler, at temperature 0 with reasoning off. The larger Gemma 4
 31B wrote 10 of the 200 briefs, so the self-judging check also leaves out the briefs of that model.
+
+## Amendment 5, December 24, 2026
+
+**Seen when made:** that Opus and Sonnet had finished, and their numbers of rows and retries. No label had been read.
+
+**P078 has no Opus label.** The safeguards of Opus 5.6 flagged the request twice, and we did not reword it. The rule of
+amendment 2 applies: the pair gets a final label only if the two other labelers agree.

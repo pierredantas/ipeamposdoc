@@ -73,7 +73,7 @@ def load():
             continue
         statement = statements[pair["statement_id"]]
         row = {**pair, "case_id": statement["case_id"], "cue_type": statement["cue_type"], "cue": statement["cue"]}
-        row.update({name: votes[name][pair["pair_id"]]["label"] for name in LABELERS})
+        row.update({name: votes[name].get(pair["pair_id"], {}).get("label") for name in LABELERS})
         rows.append({**row, "final": majority([row[name] for name in LABELERS])})
     return rows, votes
 
@@ -87,6 +87,7 @@ def show(title, rows, measure):
 
 def main():
     rows, votes = load()
+    print("no label:", [(r["pair_id"], n) for r in rows for n in LABELERS if r[n] is None])
     counts = Counter(r["final"] for r in rows)
     print(len(rows), "pairs", dict(counts))
     for name in LABELERS:
