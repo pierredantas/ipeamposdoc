@@ -65,8 +65,21 @@ are common in the military studies and absent from the review's taxonomy.
 
 The inputs for the first three exist in military planning work. No study writes its rules in a form a checker reads.
 
+## The targeted search for formal checks
+
+Second search, December 25, 2026 (`formal_search.md`): OpenAlex and arXiv, language-model term AND military or
+uncrewed-vehicle term AND formal-method term. 183 distinct records, 180 new. None of the 6 with a core military word pairs
+a military setting with a formal check on a plan a model writes. Four hits outside a military framing do check
+model-written commands for uncrewed vehicles formally: natural language to signal temporal logic with trajectory
+synthesis, a reachability filter on a model's temporal-logic formula, model-written PDDL domains for UAVs, and natural
+language to linear temporal logic with behavior trees. The zeros in the table above therefore hold for a military
+framing and the method exists next to it.
+
+A registered review protocol by Ogbonoko, Johnson, and Mohaghegh (INPLASY, 2026, 10.37766/inplasy2026.10.0006) asks how
+formal verification supports agent-written UAV mission plans. It covers UAV fleets and has no results.
+
 ## Limits
 
 One coder; 10 studies coded from the abstract alone and 25 from abstract and key passages; 16 borderline in scope; 17
 unclear records unread, M0366 unclear, and Web of Science not searched; the review's taxonomy was applied by Claude, not
-by its authors.
+by its authors; the targeted search rests on two sources and on abstracts that name the method.

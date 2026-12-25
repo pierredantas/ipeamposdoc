@@ -11,14 +11,15 @@ allocations, and commands to uncrewed systems. A model can write a plan that rea
 check used for plans in other fields they have not tried.
 
 **Method.** After freezing a plan, we searched arXiv, OpenAlex, Scopus, IEEE Xplore, and the ACM Digital Library for studies
-from 2022 to 2026 with no hallucination term. The military studies of our earlier hallucination map joined them. Claude
+from 2022 to 2026 with no hallucination term, then ran a second search for formal methods. The military studies of our earlier hallucination map joined them. Claude
 screened 589 records on title and abstract. Web of Science could not be searched. We read the full text or key passages of 53 of
 the 82 records that passed or stayed unclear, and coded 12 more from the abstract alone.
 
 **Results.** 46 studies write a plan or a command with a model. In 18, nothing checks the plan before use. The others
 check with a written rule (13), a simulation (12), a second model (11), a person (7), or a formal method (1, a Petri
 net). No study writes its rules as a temporal-logic formula or a planning-language model, although doctrinal rules,
-action preconditions, and simulators already exist in the studies we read.
+action preconditions, and simulators already exist in the studies we read. The second search found formal checks on
+model-written plans for uncrewed vehicles, none with a military framing.
 
 **Conclusions.** Checks that act on the plan exist but are ad hoc, and the formal checks that agent-safety work uses are
 untried for military plans. The counts rest on one AI coder, abstracts alone for 10 of the 46 studies, and four of five
@@ -53,6 +54,11 @@ Scopus (143 records), IEEE Xplore (149), and the ACM Digital Library (123) follo
 records not already held, for 589 in all. Web of Science is not searched: its search page was not available to the
 first author, and `amendments.md` records the deviation. Scopus returned 143 records, 86 of them already found by arXiv
 and OpenAlex.
+
+**Targeted search.** To test the absence of formal checks, we searched OpenAlex and arXiv again from 2022 with a language-model
+term, a military or uncrewed-vehicle term, and a formal-method term (temporal logic, PDDL, model checking, theorem prover,
+SMT, runtime verification, and others). It gave 183 distinct records, 180 of them new, and Claude screened them on title
+and abstract (`formal_search.md`).
 
 **Screening.** Claude screened title and abstract against rules written before the first decision (`screening.md`).
 The first 329 records gave 25 included, 45 unclear, and 259 excluded. Of the 260 new records, 7 were included, 5 unclear,
@@ -126,6 +132,19 @@ and a person checking the plan (7) have no category in the review's taxonomy.
 | Model checking beyond one Petri net | An executable model of the plan | Simulators exist: AFSIM (M0313), a tactics simulator (M0011), StarCraft II, a tank simulator. |
 | Static analysis, theorem proving | Plans as code or a workflow graph | Plans are mostly text or action lists. The need is not met. |
 
+**The targeted search.** Of the 180 new records, 44 mention a military, uncrewed-vehicle, or mission term and 6 a core military
+word (military, battlefield, wargame, combat, warfare, armed forces, command and control). None of the 6 pairs a military
+setting with a formal check on a plan a model writes. Outside a military framing the search found such checks for
+uncrewed vehicles: natural language translated to signal temporal logic and then to a trajectory, a reachability filter
+that tests a model's temporal-logic formula, model-written PDDL domains for UAV tasks, and natural language translated
+to linear temporal logic and then to a behavior tree. The technique exists for drone commands and has not reached a
+military framing in our results.
+
+One neighbor is a registered review protocol on agentic AI mission planning in UAV fleets by Ogbonoko, Johnson, and
+Mohaghegh (INPLASY, October 2, 2026, 10.37766/inplasy2026.10.0006), whose third question asks how formal verification
+can give safety guarantees for model-written mission plans. It covers UAV fleets, not military plans, and reports no
+results.
+
 ## 4. Discussion
 
 A model's plan often reaches use with no check on it: 18 of 46 studies, and 8 of 30 once the borderline cases leave. The
@@ -133,8 +152,10 @@ stronger checks of agent-safety work, which prove a property of a plan, do not a
 present: doctrine, preconditions, and simulators exist in the studies we read. What is missing is the translation into a
 form a checker reads.
 
-The second finding is the less certain one. It rests on five of six sources and 46 studies, and a formal check could sit
-in a study whose abstract our strings did not match. We treat the zeros as leads.
+The second finding is the less certain one. It rests on five of six sources, a targeted search, and 46 studies, and a
+formal check could sit in a study whose abstract our strings did not match. The targeted search lowers that risk and
+does not remove it. The same search found formal checks on drone commands outside a military framing, so the gap is
+the move to military plans, not the absence of the method.
 
 An earlier probe of 22 abstracts put 55% of studies at no check. The 36 studies read beyond the abstract put it at 36%.
 The 10 studies coded from the abstract alone are the part of the count most exposed to that undercount.
@@ -148,6 +169,8 @@ The 10 studies coded from the abstract alone are the part of the count most expo
   M0366 is unclear, and 17 unclear records are unread.
 - 16 studies are borderline in scope. The count of 46 falls to 30 if they leave, still above the plan's threshold of 25
   for a review.
+- The targeted search covers two sources and rests on abstracts that name the formal method. A study that uses a formal
+  check without saying so in its abstract would be missed.
 - Claude applied the agents review's taxonomy to a different domain. Its authors should confirm the mapping.
 - The screener model changed during the first screening batch and decisions were not logged per model.
 
