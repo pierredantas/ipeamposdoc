@@ -2,7 +2,7 @@ source,run_date,query,records,note
 arXiv,2026-12-25,exports/arxiv_2026-12-25_query.txt,45,title and abstract
 OpenAlex,2026-12-25,exports/openalex_2026-12-25_query.txt,307,title and abstract; stemmed; paged by page number without an API key
 map,2026-12-25,first_pass.csv,21,20 military studies and 1 review from the hallucination map; no abstracts copied
-Scopus,,search.md,,pending export
-Web of Science,,search.md,,pending export
-IEEE Xplore,,search.md,,pending export
-ACM Digital Library,,search.md,,pending export
+Scopus,2026-12-25,exports/scopus_2026-12-25.csv,143,TITLE-ABS-KEY; CSV export; 86 already in records
+Web of Science,,search.md,0,not searched; search page not available to the user; amendment 2026-12-25
+IEEE Xplore,2026-12-25,exports/ieee_2026-12-25.csv,149,All Metadata; year filter did not apply so 14 before 2022 dropped (exports/out_of_window.txt)
+ACM Digital Library,2026-12-25,exports/acm_2026-12-25.bib,123,abstract field; BibTeX; 1 dated 2027
