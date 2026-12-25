@@ -1,0 +1,49 @@
+id,decision,reason_code,note
+Q10-00070,exclude,R3,News media factuality/bias prediction; not a hallucination metric or mitigation.
+Q11-00202,exclude,R3,Clinical viewpoint/case example of ChatGPT hallucination; no metric or mitigation.
+Q11-01932,exclude,R4,Philosophical/epistemological essay without empirical dataset or benchmark evaluation.
+Q11-02232,exclude,R3,Marketing automation study with focus group; not a hallucination metric or mitigation.
+Q11-02244,exclude,R1,Prompt engineering for image generation models; not neural LM text generation.
+Q11-03830,exclude,R2,RiskAgent clinical copilot; hallucination mentioned only as background motivation.
+Q11-03843,exclude,R2,BioContextAI MCP registry; hallucination mentioned only as background motivation.
+Q11-04084,exclude,R1,VIE-Net CNN for NDVI estimation from RGB images; not neural LM text generation.
+Q11-04237,exclude,R4,Conceptual overview of RAG for English education without empirical benchmark evaluation.
+Q11-04318,exclude,R3,Feasibility study of chat-based medical summaries reporting hallucination rates; not a metric/mitigation.
+Q11-04358,exclude,R4,L-PRISMA conceptual workflow proposal without empirical dataset or benchmark evaluation.
+Q11-04873,exclude,R3,Educational experiment on student trust/accuracy with manipulated AI; not a metric/mitigation.
+Q11-04977,exclude,R3,Persona development study for dormitory chatbot; not a hallucination metric or mitigation.
+Q11-04997,include,,Proposes GRIT for repository-grounded issue resolution and evaluates hallucination reduction.
+Q11-05152,include,,"Guardrailed provenance-first fact-checking RAG system evaluated on N=1,500 claims with hallucination rate."
+Q11-05861,exclude,R4,Survey/framework on trustworthy legal reasoning without empirical benchmark evaluation.
+Q11-06626,exclude,R4,Review of LLMs for misinformation detection without empirical benchmark evaluation.
+Q11-06651,include,,Formalizes Ghost Context cross-context hallucination with mask-and-rerun detection methodology.
+Q11-07408,exclude,R4,Architectural overview of enterprise RAG for CRM without empirical benchmark evaluation.
+Q11-07417,exclude,R4,Review synthesizing detection difficulty across scenarios without empirical benchmark evaluation.
+Q11-07605,exclude,R4,EndoBot RAG workflow prototype without quantitative dataset or benchmark evaluation.
+Q11-07734,exclude,R3,Biomarker questionnaire evaluation of LLMs with HITL; not a hallucination metric/mitigation.
+Q11-07871,exclude,R4,Mathematical investigation of hallucination without empirical dataset or benchmark evaluation.
+Q11-07993,exclude,R3,Synthetic CKD medication-review benchmark reporting hallucination rates; no proposed/validated metric.
+Q11-08017,exclude,R3,SCALE qualitative coding framework; not a hallucination metric or mitigation contribution.
+Q11-08033,exclude,R3,"Tourism nudge experiment; hallucination mentioned as a boundary condition, not metric/mitigation."
+Q11-09628,exclude,R4,Review synthesizing RAG hallucination statistics without original empirical benchmark evaluation.
+Q11-09716,exclude,R2,Recruitment reranking architecture mentioning hallucination risks only as motivation.
+Q11-09751,exclude,R1,MEND latent hallucination detection/correction in visual world models; not neural LM text generation.
+Q11-09798,exclude,R6,Non-English (Indonesian) article/abstract; R6 takes highest exclusion priority.
+Q11-09940,exclude,R3,Peer-review failure characterization reporting unsupported claims; not a metric/mitigation.
+Q11-10210,exclude,R4,SRCoT exploratory prototype explicitly noting results do not establish hallucination reduction.
+Q11-10383,exclude,R2,User trust survey after hallucination briefings; hallucination not measured/detected/reduced.
+Q11-11236,exclude,R3,"Bilingual RAG chatbot using anti-hallucination prompt; evaluated on QA accuracy/latency, not hallucination."
+Q11-11267,exclude,R3,Emotional steerability evaluation of narratives; not a hallucination metric or mitigation.
+Q13-01147,exclude,R2,Survey on autonomous driving perception mentioning hallucinations only as a challenge.
+Q13-01502,exclude,R4,Conceptual design ecosystem paper without empirical dataset or benchmark evaluation.
+Q13-01634,include,,QAEncoder RAG alignment method evaluated across datasets addressing hallucination issues.
+Q13-01690,exclude,R3,Differential testing of medical rule engine reporting hallucination rates; not metric/mitigation.
+Q13-01808,exclude,R3,Evaluation of ChatGPT in clinical genetics; not a hallucination metric or mitigation.
+Q13-02544,exclude,R2,RBAC retrieval filtering for data leaks; hallucination mentioned only as background motivation.
+Q13-02607,exclude,R4,Overview of multimodal vision-language paradigms without empirical benchmark evaluation.
+Q13-06285,exclude,R3,Production taxi-dispatch thesis noting hallucinated tool calls; not a metric/mitigation.
+Q13-06297,exclude,R2,Librarian survey on phantom citations; hallucination not measured/detected/reduced in LM outputs.
+Q13-06536,exclude,R2,Psychology experiment on user dependence on labelled GAI dialogues; not metric/mitigation.
+Q13-06860,exclude,R4,Conceptual deployment-fitness framework without empirical dataset or benchmark evaluation.
+Q15-00007,exclude,R4,Article on LLM-integrated game writing without empirical dataset or benchmark evaluation.
+Q17-00001,exclude,R4,Review of LLMs as general purpose intelligence without empirical benchmark evaluation.

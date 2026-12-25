@@ -1,0 +1,151 @@
+id,decision,reason_code,note
+Q4-00143,exclude,R3,Survey/review mentioning hallucination; not a hallucination metric or mitigation method evaluation.
+Q4-02324,exclude,R4,Short commentary/editorial without empirical dataset or benchmark evaluation.
+Q4-04029,exclude,R3,Clinical LLM benchmark reporting confabulation/error rates among other ratings; not a hallucination metric or mitigation.
+Q4-07430,exclude,R3,Overview/discussion of patent AI and hallucination risks; no hallucination metric or mitigation evaluation.
+Q3-09916,include,,Evaluates hard-negative fine-tuning on VLMs with hallucination probe (CompHall/POPE).
+Q4-01163,exclude,R2,Review/call to action mentioning hallucination only as a general limitation.
+Q2-01703,exclude,R4,Tutorial overview of UQ/hallucination detection without a reported empirical benchmark evaluation.
+Q3-08535,exclude,R2,"Agent compilation/runtime guards; unfaithfulness is a secondary deopt failure mode, not hallucination metric/mitigation."
+Q3-06785,include,,Adaptive visual token pruning for LVLMs evaluated on CHAIR and hallucination benchmarks.
+Q3-06767,exclude,R2,Workflow paper mentioning hallucination only as a general limitation.
+Q3-08199,exclude,R3,Prompt perturbation sensitivity study; not a hallucination metric or mitigation method.
+Q3-08763,exclude,R3,Systematic review noting hallucinated diagram elements; no hallucination metric or mitigation.
+Q3-05532,exclude,R3,Interpretability/resampling study of CoT; not a hallucination metric or mitigation method.
+Q3-09376,include,,Knowledge-base structuring for LLM agents evaluated on Factuality and Faithfulness (WixQA).
+Q3-06439,include,,Logit Lens supervision for VLMs improving grounding and hallucination metrics.
+Q4-04419,exclude,R2,RAG retrieval optimization mentioning hallucination only as motivation.
+Q3-00842,exclude,R2,Commentary on AI writing mentioning hallucination as a general risk.
+Q3-09915,exclude,R3,Registry extraction pipeline with an audit check; not a hallucination metric or mitigation contribution.
+Q9-00967,include,,EHR-grounded benchmark using KB verification to filter hallucinated relations and evaluate LLMs.
+Q4-02933,exclude,R2,"Focuses on strategic deception in MLLMs, explicitly contrasted with hallucinations."
+Q4-04668,include,,Multi-agent RAG framework aiming to reduce hallucinations and improve factual grounding.
+Q3-08862,exclude,R3,Theoretical consistency/recovery framework; not a hallucination metric or mitigation evaluation.
+Q4-03764,exclude,R2,Domain causal inference study mentioning hallucination only as a general failure mode.
+Q3-09690,include,,Mechanistic uncertainty metric for LLM hallucinations evaluated on five QA datasets.
+Q3-08487,exclude,R3,Audit of tool-calling benchmarks; not a hallucination metric or mitigation contribution.
+Q4-04176,exclude,R2,Narrative review mentioning hallucinated outputs only as a general challenge.
+Q3-05260,include,,Curriculum-grounded RAG agent designed to reduce LLM hallucination risks.
+Q4-04930,exclude,R3,Empirical code-safety assessment reporting data hallucination; not a hallucination metric or mitigation.
+Q9-01293,include,,Decoupled spatial anchoring for VLMs addressing metric hallucination in 3D/XR.
+Q9-00958,exclude,R3,Keynote/opinion on authenticity in RAG; no hallucination metric or mitigation evaluation.
+Q3-03698,include,,End-to-end RAG optimization improving factuality across five datasets.
+Q3-03303,exclude,R3,Prompt sentiment study examining factuality among other outputs; not a hallucination metric or mitigation.
+Q3-07486,exclude,R3,Jailbreak safety study; not a hallucination metric or mitigation contribution.
+Q4-02408,exclude,R3,Systematic review noting RAG/KG mitigates hallucinations; no empirical metric/mitigation evaluation.
+Q4-00604,exclude,R2,Test-data generation paper mentioning LLM hallucination only as background context.
+Q3-00560,include,,ExpertQA benchmark evaluating attribution and factuality of language model answers.
+Q3-01530,exclude,R4,Conceptual note without empirical dataset or benchmark evaluation.
+Q9-01305,exclude,R2,"Focuses on social stereotypes/bias in transformers, not hallucination or factuality."
+Q3-06073,exclude,R3,Mechanistic introspection study; not a hallucination metric or mitigation contribution.
+Q2-00487,exclude,R3,Contamination benchmark for code analysis; not a hallucination metric or mitigation.
+Q4-06266,include,,Grounded geospatial reasoning agent mitigating spatial hallucinations on MapEval-API and MapQA.
+Q3-03494,exclude,R3,Educational design case noting occasional hallucinations; not a hallucination metric or mitigation.
+Q3-06655,exclude,R3,Reward model bias discovery; not a hallucination metric or mitigation contribution.
+Q4-07405,exclude,R3,Prompting study for FHIR conversion reporting hallucination rate; not a hallucination metric/mitigation.
+Q4-01426,exclude,R1,Image synthesis/augmentation for pest classification; not text generation hallucination.
+Q4-06415,exclude,R2,Educational study mentioning hallucinations only as a general concern.
+Q3-06698,exclude,R2,Cybersecurity risk index mentioning compounding hallucinations as a threat.
+Q4-02180,exclude,R2,Retrieval model mentioning LLM data-generation hallucination only as a limitation.
+Q3-02528,exclude,R3,Scientific information extraction pipeline; not a hallucination metric or mitigation evaluation.
+Q4-00113,exclude,R2,Context compression for agents mentioning hallucination risk only as motivation.
+Q4-02835,exclude,R3,"Conference proceedings volume, not a single paper/contribution."
+Q3-04417,exclude,R2,Pricing extraction tool mentioning hallucinations only as a remaining challenge.
+Q3-05899,exclude,R3,Clinical pathway benchmark reporting hallucinations among failures; no metric/mitigation.
+Q4-06141,exclude,R2,Audit study mentioning hallucinations only as a general limitation.
+Q3-09997,exclude,R1,Visual chain-of-thought image editing; focuses on image generation rather than LM text.
+Q3-03592,exclude,R2,Philosophy paper rebutting hallucination objections; no metric or mitigation.
+Q3-06818,exclude,R2,Formal verification framework mentioning hallucinations only as motivation.
+Q3-09443,include,,Latent reasoning framework for audio LLMs mitigating modality-gap hallucinations.
+Q4-02609,exclude,R2,Epistemic risk paper mentioning hallucinated certainty as a risk.
+Q3-05712,exclude,R3,Creative generation optimization; not primarily a hallucination metric or mitigation.
+Q3-00655,exclude,R3,Graph-QA benchmark mentioning hallucination as motivation; does not propose/validate a hallucination metric.
+Q3-04888,exclude,R3,Symbolic math dataset generation; not a hallucination metric or mitigation.
+Q4-01898,exclude,R2,Pedagogical article discussing citation risks and hallucinations.
+Q9-00974,exclude,R3,Robotics/camera agent benchmark; not a hallucination metric or mitigation contribution.
+Q4-01590,exclude,R3,Feasibility study for clinical note abstraction; not a hallucination metric or mitigation contribution.
+Q4-06355,exclude,R2,Narrative review mentioning hallucinations only as a limitation.
+Q4-05492,exclude,R3,Prompting study on perceived factuality; not a hallucination metric or mitigation.
+Q3-04331,exclude,R2,Retriever model mentioning hallucinations only as motivation for RAG.
+Q4-00364,exclude,R2,Review mentioning hallucination only as a socio-technical challenge.
+Q4-08186,exclude,R2,KBQA semantic parsing mentioning hallucinations only as motivation.
+Q9-01331,exclude,R3,HCI user-reliance study; not a hallucination metric or mitigation.
+Q3-07072,exclude,R3,Mechanistic geometry paper; not a hallucination metric or mitigation.
+Q3-09982,exclude,R2,Automated essay scoring mentioning hallucinations only as a limitation.
+Q4-06804,exclude,R2,Educational psychology study mentioning hallucinations as background.
+Q4-05298,exclude,R2,Scoping review noting hallucination as a common limitation.
+Q4-07940,exclude,R2,Extraction evaluation mentioning hallucinations only as motivation for RAG.
+Q4-00826,exclude,R2,Narrative review mentioning hallucination as a key risk.
+Q4-01105,exclude,R2,Governance review mentioning hallucinated spatial facts as a risk.
+Q3-01323,exclude,R3,Keyword extraction comparison; not a hallucination metric or mitigation.
+Q3-09556,exclude,R3,Mechanistic interpretability study of self-report; not a hallucination metric or mitigation.
+Q3-01936,exclude,R3,Educational assessment tool noting occasional hallucinations; not a metric/mitigation.
+Q3-08941,include,,Unified VLM document parsing framework addressing hallucinations across document benchmarks.
+Q3-04068,include,,LVLM unlearning method mitigating post-unlearning hallucinated responses.
+Q3-05684,include,,Knowledge-grounded conversational recommender framework mitigating hallucination.
+Q3-08517,exclude,R3,Systematic review identifying hallucination-validation gap; no metric/mitigation.
+Q3-07828,exclude,R3,Physics agent benchmark using LLM judge for fabrications; not a hallucination metric/mitigation.
+Q3-07246,include,,Hierarchical SVG tokenization for LLMs mitigating coordinate hallucinations.
+Q4-05300,include,,Dual-hypergraph RAG framework designed to combat LLM hallucinations.
+Q3-03453,exclude,R4,Overview paper on LLM memory mechanisms without empirical benchmark evaluation.
+Q3-07133,include,,Process-level supervision for VLM RL reducing visual hallucinations on multimodal benchmarks.
+Q4-04207,include,,Meta-reasoning controller for LVLMs using perceptual hallucination attribution across five benchmarks.
+Q3-01995,include,,Preference optimization for RAG mitigating hallucinations and knowledge conflicts.
+Q4-02576,exclude,R2,Book chapter mentioning hallucinations as an ethical risk.
+Q4-02791,exclude,R2,Medical QA framework mentioning hallucinations only as background limitation.
+Q3-07408,exclude,R2,Pathology extraction model mentioning hallucination risks only as motivation.
+Q3-02474,exclude,R3,Adversarial misinformation robustness evaluation; not a hallucination metric or mitigation.
+Q3-09709,exclude,R3,LLM-judge screening pipeline; not a hallucination metric or mitigation contribution.
+Q3-07792,include,,Measurement-grounded VLM learning evaluated on hallucination-sensitive benchmarks.
+Q4-01350,exclude,R3,Patent valuation hybrid model; not a hallucination metric or mitigation contribution.
+Q4-02461,exclude,R2,Domain RAG exam evaluation mentioning hallucinations only as motivation.
+Q3-00297,exclude,R2,Exam benchmark mentioning hallucination risk only as a caveat.
+Q4-06542,exclude,R3,Clinical summarization evaluation reporting hallucination rates; not a metric/mitigation.
+Q4-02293,exclude,R6,Non-English (Chinese) journal/title record; R6 takes highest exclusion priority.
+Q3-09249,include,,Evidence-audited multimodal agent improving factual consistency on crime-scene benchmark.
+Q4-03628,exclude,R2,Query rewriting for RAG mentioning hallucinations only as motivation.
+Q4-05266,exclude,R2,Inference attack agent mentioning hallucinations only as a secondary error mode.
+Q4-05872,exclude,R3,Newsroom study reporting factual errors among audits; not a hallucination metric/mitigation.
+Q4-06902,exclude,R2,Perspective article mentioning hallucinations as a technical vulnerability.
+Q3-08440,exclude,R3,Unit test refactoring noting hallucination-induced failures; not a metric/mitigation.
+Q3-01013,exclude,R3,Analysis of instruction tuning limitations; not a hallucination metric or mitigation.
+Q4-03961,exclude,R3,Systematic review mentioning hallucination mitigations; no empirical evaluation.
+Q3-03909,exclude,R2,RAG poisoning security benchmark; hallucination is only background motivation.
+Q4-01270,exclude,R6,Non-English (Chinese) journal/title record; R6 takes highest exclusion priority.
+Q3-03416,exclude,R1,Visual text/image generation framework rather than neural LM text generation.
+Q4-04982,include,,Evidence-linked oncology RAG agent designed to reduce hallucinations.
+Q4-02400,exclude,R2,Educational study on student AI literacy; hallucination is not measured/mitigated.
+Q4-07022,exclude,R2,Survey mentioning hallucinations only as a challenge.
+Q4-06882,exclude,R3,Guideline comparison noting frequent hallucinations; not a metric/mitigation.
+Q4-06596,exclude,R2,Repository RAG system mentioning hallucinations only as a limitation.
+Q4-03230,exclude,R2,Guidance review mentioning hallucinations as a risk.
+Q3-09765,exclude,R3,Taxonomy/review of RSA LLMs; not a hallucination metric or mitigation evaluation.
+Q3-01661,exclude,R2,Backdoor poisoning security study; hallucination is only a secondary symptom.
+Q4-08032,exclude,R2,Overview mentioning hallucination as a limitation.
+Q3-03663,exclude,R4,Theoretical field-theoretic model without empirical dataset/benchmark evaluation.
+Q3-07979,include,,Evidence-grounded multi-agent MLLM framework mitigating hallucinations on FetUS-VQA.
+Q3-03615,exclude,R1,Image super-resolution diffusion alignment; not neural LM text generation.
+Q3-03533,exclude,R2,Architectural proposal mentioning hallucination as motivation.
+Q3-04359,exclude,R3,AI safety monitoring study of CoT; not a hallucination metric or mitigation.
+Q3-05786,exclude,R3,Clinical VLM benchmark reporting hallucination rates among criteria; not a metric/mitigation.
+Q4-07825,exclude,R3,Participatory design study noting hallucinated content; not a metric/mitigation.
+Q4-06558,include,,RLPF summarization training evaluated on Factuality win rates across benchmarks.
+Q3-09309,exclude,R2,Privacy defense for RAG mentioning hallucinations only as motivation.
+Q3-05963,exclude,R1,Speech super-resolution audio restoration; not text generation hallucination.
+Q4-06468,exclude,R2,Survey mentioning hallucinations as a challenge.
+Q3-07407,exclude,R3,3D scene layout evaluator noting VLM judge hallucinations; not a hallucination metric/mitigation.
+Q2-00630,include,,RL search-decision framework mitigating parametric hallucination risks on QA benchmarks.
+Q4-08010,exclude,R3,Compression benchmark evaluating hallucination among many tasks; not a metric/mitigation.
+Q4-04618,exclude,R3,Multilingual VLM exam benchmark noting hallucination tendency; not a metric/mitigation.
+Q9-00971,exclude,R2,Rust vulnerability detector mentioning hallucinated paths only as motivation.
+Q3-03709,exclude,R3,General operational risk metric; not specifically a hallucination metric or mitigation.
+Q4-05283,exclude,R3,"Conference proceedings volume, not a single paper/contribution."
+Q2-00121,exclude,R3,Speech instruction-following shared task submission noting hallucinations; not a metric/mitigation.
+Q4-07939,exclude,R4,Tutorial on MLLM evaluation without a reported empirical benchmark evaluation.
+Q3-01650,exclude,R2,Query expansion method mentioning LLM hallucination only as motivation.
+Q3-00636,exclude,R3,Reasoning fault taxonomy/quantification on logic puzzles; not a hallucination metric/mitigation.
+Q4-05920,exclude,R2,Cyber defense RAG tool mentioning hallucinations only as motivation.
+Q4-06194,exclude,R2,Distributed AI architecture mentioning hallucinations as coherence debt.
+Q3-09134,exclude,R3,Dialect competence benchmark reporting hallucination share; not a metric/mitigation.
+Q4-02005,exclude,R1,CT image reconstruction model; not neural LM text generation.
+Q9-00994,exclude,R3,Dialogue response selection framework; not a hallucination metric or mitigation.
