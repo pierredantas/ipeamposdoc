@@ -1,7 +1,7 @@
 """Detector D1: ad hoc checks in the style of the literature.
 
-Covers the schema, grid bounds, and three rule types (window, precedence, budget). The rule types are a proposal
-recorded in amendments.md until Pierre approves them.
+Covers the schema, grid bounds, and three rule types (window,
+precedence, budget). The rule types are a proposal until Pierre approves them.
 """
 from simulator import dist
 
@@ -25,10 +25,18 @@ def schema_ok(scenario, plan):
 
 
 def actions(plan):
-    for name, rows in plan['units'].items():
+    for rows in plan['units'].values():
         for row in rows:
             if row.get('action'):
                 yield row['hour'], row['action']
+
+
+def over_budget(scenario, plan):
+    moved = 0
+    for rows in plan['units'].values():
+        for prev, cur in zip(rows, rows[1:]):
+            moved += dist(tuple(prev['pos']), tuple(cur['pos']))
+    return moved > scenario['fuel_pool']
 
 
 def d1_flags(scenario, plan):
@@ -49,10 +57,6 @@ def d1_flags(scenario, plan):
         lo, hi = scenario['objectives'][oid]['window']
         if any(not lo <= h <= hi for h in hours):
             flags.add('window')
-    moved = 0
-    for rows in plan['units'].values():
-        for prev, cur in zip(rows, rows[1:]):
-            moved += dist(tuple(prev['pos']), tuple(cur['pos']))
-    if moved > scenario['fuel_pool']:
+    if over_budget(scenario, plan):
         flags.add('budget')
     return flags
