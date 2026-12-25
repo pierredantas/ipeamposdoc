@@ -14,15 +14,17 @@ from 2022 to 2026 with no hallucination term, then ran a second search for forma
 screened 589 records on title and abstract. Web of Science could not be searched. We read the full text or key passages of 53 of
 the 82 records that passed or stayed unclear, and coded 12 more from the abstract alone.
 
-**Results.** 37 studies write a plan or a command with a model. In 14, nothing checks the plan before use. The others
-check with a written rule (13), a simulation (7), a second model (10), a person (6), or a formal method (1, a Petri
-net). No study writes its rules as a temporal-logic formula or a planning-language model, although doctrinal rules and
-simulators already exist in the studies we read. The second search found formal checks on model-written plans for
-uncrewed vehicles, none with a military framing.
+**Results.** Of 37 studies in which a model writes a military plan or command, one applies a formal method: a Petri
+net that checks a kill-chain model (M0312). No study writes its rules as a temporal-logic formula or in a
+planning language, although doctrinal rules, legality masks, and simulators already exist in the studies we read.
+Written rules appear in 13 studies, a second model in 10, a simulator in 7, and a person in 6. Fourteen studies check
+nothing before use. A second search found formal checks on model-written plans for uncrewed vehicles, none with a
+military framing.
 
-**Conclusions.** Checks that act on the plan exist but are ad hoc, and the formal checks that agent-safety work uses are
-almost untried for military plans. The counts rest on one AI coder, abstracts alone for 7 of the 37 studies, and five of
-six planned sources.
+**Conclusions.** The gap lies in the form of the check, not in checking itself. Military studies check plans, but none
+writes its rules in a form a formal checker reads, and only one applies a formal method at all. The formal result rests
+on one coder per study and five of six planned sources, so it describes the sources we searched. The check counts vary
+by one or two studies with each coding decision and should be read as a range.
 
 ## 1. Question and scope
 
@@ -119,6 +121,50 @@ M0385). Abstracts undercount checks, so those 3 are the likeliest to change.
 
 Four military studies of the map produce a plan. Three change code when read in full: M0313 gains a second model and a
 simulation, M0311 gains a simulation and a rule, and M0325 turns out to use a person. An earlier probe of 22 abstracts
+found no check in 12; the 30 studies read beyond the abstract find none in 11 (37%). Abstracts undercount checks.
+
+### 3.3 Against the agents review
+
+The review's text contains none of the terms military, battlefield, wargame, or combat, so its 38 studies lie outside
+this domain. Mapped to its categories, the military studies use a model as critic or judge (10), rule-based checks
+before or during execution (13), and model checking once (1). None uses a temporal-logic specification, a planning-language
+validator, theorem proving, static analysis, probabilistic monitoring, or alignment-based enforcement. Simulation (7)
+and a person checking the plan (6) have no category in the review's taxonomy.
+
+### 3.4 What the missing checks need
+
+| Missing check | Needs | In the 37 studies |
+|---|---|---|
+| Temporal-logic monitor | Rules written as formulas | Rules exist as prompts or code: doctrinal rules (M0159), line-of-sight and combat rules (M0083), engagement policies (M0013), a legality mask (M0085), a reference schema with a logic term (M0353). None is a formula. |
+| Planning-language validator | A domain model | A legality mask says when each action is allowed (M0085). Two studies outside the scope use action preconditions (M0130, M0058). None is written in a planning language. |
+| Model checking beyond one Petri net | An executable model of the plan | Simulators exist: AFSIM (M0313), a tactics simulator (M0011), StarCraft II, a tank simulator. |
+| Static analysis, theorem proving | Plans as code or a workflow graph | Plans are mostly text or action lists. The need is not met. |
+
+**The targeted search.** Of the 180 new records, 44 mention a military, uncrewed-vehicle, or mission term and 6 a core military
+word (military, battlefield, wargame, combat, warfare, armed forces, command and control). None of the 6 pairs a military
+setting with a formal check on a plan a model writes. Outside a military framing the search found such checks for
+uncrewed vehicles. Four examples: natural language translated to signal temporal logic and then to a trajectory; a
+reachability filter that tests a model's temporal-logic formula; model-written PDDL domains for UAV tasks; and natural
+language translated to linear temporal logic and then to a behavior tree. The technique exists for drone commands and has not reached a
+military framing in our results.
+
+One neighbor is a registered review protocol on agentic AI mission planning in UAV fleets by Ogbonoko, Johnson, and
+Mohaghegh (INPLASY, October 2, 2026, 10.37766/inplasy2026.10.0006), whose third question asks how formal verification
+can give safety guarantees for model-written mission plans. It covers UAV fleets, not military plans, and reports no
+results.
+
+## 4. Discussion
+
+The formal gap is the more stable result. One study in 37 applies a formal method, and both coders agreed on it. The
+share with no check is less stable: it moved between 35% and 38% as the coding changed, so we report it as a range.
+Most inputs that a formal check needs are already in these studies, including doctrinal rules, a legality mask, and
+simulators. What is missing is the translation of those rules into a form a checker reads.
+
+The targeted search is the less certain part. It rests on five of six sources and on abstracts that name the method, and
+a formal check could sit in a study whose abstract our strings did not match. The same search found formal checks on
+drone commands outside a military framing, so the gap is the move to military plans, not the absence of the method.
+
+An earlier probe of 22 abstracts
 found no check in 12; the 30 studies read beyond the abstract find none in 11 (37%). Abstracts undercount checks.
 
 ### 3.3 Against the agents review
