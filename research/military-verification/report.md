@@ -10,9 +10,9 @@ allocations, and commands to uncrewed systems. A model can write a plan that rea
 **Objective.** We ask how published studies check a plan that a model writes before anyone uses it, and which kinds of
 check used for plans in other fields they have not tried.
 
-**Method.** We froze a plan and searched arXiv, OpenAlex, Scopus, IEEE Xplore, and the ACM Digital Library for studies
-from 2022 to 2026 with no hallucination term. We added the military studies of our earlier hallucination map and screened
-589 records on title and abstract. Web of Science could not be searched. We read the full text or key passages of 53 of
+**Method.** After freezing a plan, we searched arXiv, OpenAlex, Scopus, IEEE Xplore, and the ACM Digital Library for studies
+from 2022 to 2026 with no hallucination term. The military studies of our earlier hallucination map joined them. Claude
+screened 589 records on title and abstract. Web of Science could not be searched. We read the full text or key passages of 53 of
 the 82 records that passed or stayed unclear, and coded 12 more from the abstract alone.
 
 **Results.** 46 studies write a plan or a command with a model. In 18, nothing checks the plan before use. The others
@@ -48,16 +48,16 @@ We froze the plan on December 25, 2026 (`plan.md`, commit `5242307`) before the 
 military records from our hallucination map, which covers 12,291 studies. Merging by DOI and title left 329 records.
 The search reproduced 132 of 133 records of an earlier probe; the one missing is dated 2013.
 
-The same day we searched Scopus (143 records), IEEE Xplore (149), and the ACM Digital Library (123) with the strings in
-`search.md`. The IEEE year filter did not apply, so we dropped 14 records before 2022. The three exports added 260
+Scopus (143 records), IEEE Xplore (149), and the ACM Digital Library (123) followed the same day with the strings in
+`search.md`. IEEE ignored the year filter, which left 14 records before 2022 to drop. The three exports added 260
 records not already held, for 589 in all. Web of Science is not searched: its search page was not available to the
 first author, and `amendments.md` records the deviation. Scopus returned 143 records, 86 of them already found by arXiv
 and OpenAlex.
 
 **Screening.** Claude screened title and abstract against rules written before the first decision (`screening.md`).
-The first 329 records gave 25 included, 45 unclear, and 259 excluded. The 260 new records gave 7, 5, and 248, of which
-30 were whole conference proceedings. The 21 map records have no abstract here, so Claude decided them from the title
-and the map's earlier coding. The session's model identifier changed from `claude-sonnet-5-6` to `claude-sonnet-5-5`
+The first 329 records gave 25 included, 45 unclear, and 259 excluded. Of the 260 new records, 7 were included, 5 unclear,
+and 248 excluded; 30 of those exclusions were whole conference proceedings. Claude decided the 21 map records, which have
+no abstract here, from the title and the map's earlier coding. The session's model identifier changed from `claude-sonnet-5-6` to `claude-sonnet-5-5`
 during the first batch, and decisions were not logged per model; the second batch used `claude-sonnet-5-5`.
 
 **Full text.** All 82 included and unclear records went to full-text reading. We obtained and read 53 (14 by direct
