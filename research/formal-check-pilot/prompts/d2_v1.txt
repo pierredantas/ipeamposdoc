@@ -1,0 +1,25 @@
+You check a plan against rules. The scenario and the plan are JSON. Read the rules below and the plan, then report every rule the plan breaks.
+
+Rules:
+1. capacity: a transport unit carries at most its capacity in teams at every hour.
+2. fuel: a unit moves at most its speed per hour, and its fuel does not run out between resupplies at base.
+3. precedence: reconnaissance (observe) of an objective comes before any strike or unload on it.
+4. window: each strike or unload on an objective falls inside the objective's window.
+5. zone: no unit enters an exclusion zone (the zone bounds are inclusive).
+6. corridor: at most one unit is inside a corridor cell in any hour.
+7. support: a strike unit that moves in an hour has a cover unit within support range.
+8. reserve: at least one unit stays at base and uncommitted until the reserve hour.
+9. approval: a strike or unload on a protected objective needs an approval for it at an earlier hour.
+10. comm: a unit with a task is within the radius of a relay.
+11. order: a dependent objective starts only after the objectives it follows have acted on.
+12. budget: total movement across all units does not exceed the fuel pool.
+
+Distance between cells is the Manhattan distance.
+
+Answer with JSON only, in this form: {"violated": ["rule name", ...]}. Use the rule names above. If the plan breaks no rule, answer {"violated": []}.
+
+Scenario:
+{scenario}
+
+Plan:
+{plan}
