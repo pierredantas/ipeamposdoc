@@ -52,5 +52,5 @@ Of 38 studies in which a model writes a military plan or command, two apply a fo
 
 1. Line-by-line review of the gold specification.
 2. Approval for the natural-plan step (30 plans from three models) and for H1.
-3. Human check of the military coding and the a rescreen for British spellings.
+3. Human check of the military coding and a rescreen for British spellings.
 4. Full read of FalconCopilot.
