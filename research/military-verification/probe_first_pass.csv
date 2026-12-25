@@ -1,0 +1,23 @@
+short_title,source_id,kind,output,check_on_output,simulation,rule,model,formal,person,in_scope
+IFPV,arXiv:2605.14851,system,operational plan,adversarial simulation,1,0,0,0,0,yes
+COA-GPT,arXiv:2402.01786,system,courses of action,commander reviews and approves,0,0,0,0,1,yes
+PA-LLM-RAG,arXiv:2604.09493,system,mission plan and commands,deterministic safeguards and a judge model,0,1,1,0,0,yes
+Training scenarios and operation orders,arXiv:2511.07690,system,operation order for training,person approves or edits,0,0,0,0,1,unclear
+DEVS-based course of action refinement,doi:10.9717/kmms.2026.29.1.092,system,courses of action,simulation selects and refines,1,0,0,0,0,yes
+Command-Agent,doi:10.1016/j.dt.2025.09.004,system,command decisions,none stated,0,0,0,0,0,yes
+Five-step plans for drone swarms,doi:10.1109/iccwamtip72078.2026.11769167,system,tactical plan,none stated,0,0,0,0,0,yes
+Deception against command agents,doi:10.1109/milcom67113.2026.11820141,attack study,courses of action,none tested,0,0,0,0,0,yes
+Geo-Commander,doi:10.1038/s41598-026-43365-3,system,position selection,none stated on the output,0,0,0,0,0,yes
+Simulation-guided post-training,doi:10.24405/22133,system,courses of action,simulation in training only,0,0,0,0,0,yes
+Red and blue cyber wargaming,doi:10.33778/kcsa.2026.26.4.225,system,cyber courses of action,referee compares with range evidence; operator approves,0,0,1,0,1,unclear
+COA-LLM swarm decisions,doi:10.16356/j.1005-2615.2025.06.004,system,task allocation,none stated,0,0,0,0,0,yes
+StarCraft II testbed,doi:10.1109/prai70962.2026.11808980,system,strategy,self-reflection,0,0,1,0,0,unclear
+Drone task planning,doi:10.1109/spic68204.2025.11470852,system,mission plan,none stated,0,0,0,0,0,unclear
+Surface vehicle swarms,doi:10.19693/j.issn.1673-3185.04592,system,control commands,none stated,0,0,0,0,0,yes
+Generative AI in tactical decisions,doi:10.65243/s.9.1.2,system,courses of action,none tested,0,0,0,0,0,yes
+Unmanned vehicle decisions,doi:10.1109/nnice64954.2025.11064723,system,mission decisions,none stated,0,0,0,0,0,yes
+Natural interaction for swarm control,doi:10.1117/12.3116889,system,proposed mission,operator confirms,0,0,0,0,1,yes
+BT-D2,doi:10.1109/smc58881.2025.11342652,system,task decomposition,doctrine constraints in a behavior tree,0,1,0,0,0,yes
+Military cognitive agent,doi:10.52798/kadis.2026.33.1.3,system,courses of action,person in the loop at the final decision,0,0,0,0,1,yes
+Causal reasoning for decisions,doi:10.3390/ai7010014,evaluation,decisions,none stated,0,0,0,0,0,yes
+Self-generated wargame agent,arXiv:2312.01090,system,task plans,none stated,0,0,0,0,0,yes

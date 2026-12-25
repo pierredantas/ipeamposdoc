@@ -1,73 +1,80 @@
-# Verification of LLM outputs in military tasks: study plan
+# Verification of military plans written by LLMs: study plan
 
-Draft of December 25, 2026. Not frozen: it needs Pierre's approval first. After that, changes go to `amendments.md`, as in
-the hardening pilot.
+Draft of December 25, 2026, second version. Not frozen: it needs Pierre's approval first. After that, changes go to
+`amendments.md`, as in the hardening pilot.
 
 ## Objective
 
-Show which checks are used on LLM outputs in military tasks, and which checks known from other fields have not been tried
-there. This is a review study. It needs no new experiment.
+Show how studies check a military plan that a large language model (LLM) writes or changes, and which kinds of check
+they have not tried. This is a review study. It needs no new experiment.
+
+## Scope
+
+Operational tasks only: courses of action, operation and mission plans, task allocation, and commands to units or
+uncrewed systems. Medicine, defense manufacturing, terminology, maintenance, and regulation lookup are out. So are
+situation awareness and intelligence analysis, unless the output is a plan.
+
+A **check** acts on one output before someone uses it. A test score that compares models is not a check.
 
 ## Questions
 
-1. In which military tasks do studies check the output of an LLM, and with what kind of check?
-2. Which kinds of check, common in the hallucination literature, are missing for each task?
-3. What does each check need (a source text, a written rule, an executable model, a person), and which military tasks
-   already have it?
+1. Which kinds of plan do LLMs write in these studies, and with what check: simulation, written rules, a second model, a
+   formal method, or a person?
+2. Which kinds of check used for plans in other fields are missing for military plans?
+3. What does each missing check need (a written rule, an executable model, a simulator, a person), and do military
+   planning studies already have it?
 
-Question 3 turns the empty cells into a ranked list. An empty cell is a lead only when the task has what the check needs.
+## Relation to the group's other review
+
+We read the folder that Pierre pointed to on December 25: a review of reviews on LLM reliability and a taxonomy of
+methods for detection, evaluation, and mitigation. We saw no military scope in it and no manuscript draft. Our study
+reads primary studies on one task, so the two do not overlap. We can use the detection codes of that taxonomy (D1 to D7)
+to label the checks, which keeps both studies in one vocabulary.
 
 ## What we already know
 
-**From the map.** Of 12,969 classified reports, 3,423 use verification or correction. A keyword search found 185 possible
-military reports. We read the 82 with the stronger terms: 20 studies and one review concern military or defense tasks, 5
-of the 20 with unclear scope. The rest are mostly civil drones, games, cybersecurity, and chapters of one book.
+**From the map.** Four of the 20 military studies in the first pass produce a plan or command (`first_pass.csv`). One
+checks it with a Petri net and Monte Carlo runs, one with rules, and two state no check.
 
-**First pass over the 20, abstracts only, one coder (an AI model), not checked by a person** (`first_pass.csv`). A study
-can use two kinds of check.
+**From one added search** of OpenAlex and arXiv without a hallucination term (December 25, `probe_first_pass.csv`): 133
+distinct titles. One AI coder picked the plausible ones by title and coded 22 records from abstracts. Nobody has checked
+this coding, and 4 records have unclear scope.
 
-| Task group | Studies | No check stated | Model | Rule | Formal | Simulation | Person |
-|---|---|---|---|---|---|---|---|
-| Situation awareness | 4 | 2 | 2 | 1 | 0 | 0 | 0 |
-| Planning and command | 4 | 2 | 0 | 1 | 1 | 1 | 0 |
-| Intelligence | 4 | 2 | 1 | 0 | 0 | 0 | 1 |
-| Support | 5 | 4 | 0 | 1 | 0 | 0 | 1 |
-| Medicine | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
+| Check on the output | Studies |
+|---|---|
+| None stated or tested | 12 |
+| Person | 5 |
+| Second model or self-reflection | 3 |
+| Simulation | 2 |
+| Written rule | 2 |
+| Formal method | 0 |
 
-Twelve of the 20 state no check on the output, and most of those rely on retrieval. "Not stated" in an abstract does not
-mean absent, so the full texts can change this table.
+A study can use two kinds. The search was narrow and the sources were two, so the zero is a lead and not a finding.
 
-**From the web, abstracts only.** The map alone is not enough, because its search required a hallucination term.
+**Nearby work, abstracts only.**
 
 | Work | Why it matters |
 |---|---|
 | Toward Safe LLM Agents, arXiv 2608.14590 (Dantas, Cordeiro, Nowroozi, Tihanyi) | Pierre's own review: 38 studies on specification, verification, and enforcement for agents. Reuse its taxonomy; do not repeat its question. |
-| IFPV, arXiv 2605.14851 | Checks operational plans by adversarial simulation. In our records (Q11-07910), outside the map. |
-| Multi-Aspect Runtime Verification, arXiv 2610.08928 | Checks agent actions in defense staff work against written policy. Closest to a formal check. |
-| PA-LLM-RAG, arXiv 2604.09493 | A second model checks battlefield commands. |
-| Testing and Evaluation of Agentic AI in Military C2, arXiv 2608.20597 | Reviews 240 test practices. Closest review; it studies test methods, not checks on each output. |
-
-Three web searches found no review that crosses military tasks with kinds of check. That is thin evidence, not a
-confirmed gap.
+| Practice and Development of LLMs in Command and Control, doi:10.1145/3811238.3811547 | A survey of LLMs in command and control. The abstract mentions reliability, not a count of checks. Read in full before freezing. |
+| Generation and evaluation of courses of action, doi:10.58254/viti.10.2026.02.25.367 | A review of how courses of action are generated and evaluated. |
+| Testing and Evaluation of Agentic AI in Military C2, arXiv 2608.20597 | Reviews 240 test practices; studies test methods, not checks on each output. |
+| Multi-Aspect Runtime Verification, arXiv 2610.08928 | Checks agent actions in defense staff work against written policy. |
+| MA-Bench, arXiv 2610.19138 | Measures planning quality; reports that most failures are omissions. |
 
 ## Method
 
-1. **Search.** Add one search with military and LLM terms and no hallucination term, in the sources of the map.
-2. **Select.** Keep studies where an LLM produces output for a military or defense task. Keep those without a check,
-   because they form the empty cells.
-3. **Read** the full text of each kept study and record the task, the output, the kind of check, what the check needs,
-   and any reported effect.
-4. **Compare** with the kinds of check in the map's verification reports and in the 38 studies of arXiv 2608.14590.
-5. **Report** the matrix of tasks and checks, and the ranked list of missing pairs.
+1. **Search.** Military, planning, and LLM terms, with no hallucination term, in ACM, IEEE Xplore, Scopus, Web of
+   Science, arXiv, and OpenAlex. Add the military reports of the map.
+2. **Select.** Keep studies where an LLM writes or changes a plan within the scope above, with or without a check.
+3. **Read** each full text and record the plan type, the check, what the check needs, and any reported effect.
+4. **Compare** with the checks in the map's verification reports on planning and in the 38 studies of arXiv 2608.14590.
+5. **Report** the matrix of plan types and checks, and the missing pairs ranked by whether their needs are met.
 
 Agents extract the data first. Pierre checks a sample before any count is published.
 
 ## When to stop
 
-- The search finds a review that already crosses military tasks with kinds of check.
-- Fewer than 25 studies remain after full-text reading.
-
-## Decide before freezing
-
-- What the article by Oyama and Frederico covers.
-- Whether defense manufacturing, terminology, and military medicine stay in, or only operational tasks.
+- A review turns up that already crosses military plan types with kinds of check.
+- Fewer than 25 studies remain after full-text reading. The probe has 22 records before that reading, so this can
+  happen. In that case the result is a short position paper on the gap, not a review.
