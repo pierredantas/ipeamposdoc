@@ -100,6 +100,8 @@ Section~\ref{sec:directions} turns the counts into directions for six kinds of r
 
 \paragraph{Mitigation.} A mitigation method changes the model, its input, its decoding, or its output with the aim of reducing hallucination. Detection alone is a metric. A study is mitigation work when it proposes or evaluates such a change, and it is coded as both when it also contributes a metric. Surveys list the methods~\cite{tonmoy2024}; we sort them into four families by where the change enters, and Table~\ref{tab:def-mitigation} gives an example of each.
 
+\paragraph{Task.} A task is what the model is asked to produce from a given input, such as a summary of a document or an answer to a question. Detecting or reducing hallucination is the aim of a study and does not count as its task. Our codebook lists summarization, question answering, open generation (free text, stories, essays, long-form answers), dialogue, data to text (a table, record, or graph turned into text), and ``other'', which covers translation, captioning, code, fact checking, extraction, and any task not listed. A study that evaluates several tasks takes each one. A study that names no task, or that benchmarks language models in general, is ``not reported''.
+
 \paragraph{Existing syntheses.} The recent surveys of hallucination in language models~\cite{ji2023,huang2025,alansari2025,li2025,zhang2023siren,rawte2023} and of its mitigation~\cite{tonmoy2024} give taxonomies and discuss representative papers. We searched the arXiv full text of all seven. None names the databases it searched, a search string, inclusion or exclusion criteria, or a search date; none reports how many records it identified, screened, or kept; and we found no counts of studies per category, although a term search cannot rule them out (Table~\ref{tab:syntheses}). The only count is a total, ``over thirty-two techniques'' in the abstract of \citet{tonmoy2024}. We use four of the seven (Ji et al., Huang et al., Alansari and Luqman, Li et al.) as seeds for citation searching, which we fixed before any search. The map complements them: a survey says which approaches exist, and the map says how often each occurs in a search that another team could rerun.
 
 \begin{table}[ht]\centering\small
@@ -185,6 +187,19 @@ Other & A method that fits none of the four, including prompting strategies that
 \end{table}
 
 A study with a mitigation aim but no stated method is ``unclear'', and a study that proposes or evaluates no method is ``not reported''.
+
+\subsection{An example of task, hallucination, metric, and mitigation}
+\label{sec:example}
+
+The following case is invented for illustration. A user gives a model a news article about a firm and asks for a summary, so the \emph{task} is summarization. The article says that the firm hired 40 people in 2023 and that its headquarters remain in Porto. The model writes three claims: the firm hired 400 people in 2023, it opened an office in Lisbon, and its headquarters remain in Porto.
+
+Two of the claims are \emph{hallucinations}. The article contradicts the figure of 400. It says nothing about a Lisbon office, and we suppose that no other source confirms one. The claim about Porto has support.
+
+A \emph{metric} turns this judgment into a number. One choice is the share of claims that the article supports, here one in three. It belongs to the faithfulness group, because it compares the output with the source given to the model, and it scores at the claim level.
+
+A \emph{mitigation method} acts to reduce the errors. A second model could check each claim against the article, then delete or rewrite the claims without support. This method belongs to the verification and correction family.
+
+A study that proposes this checker and scores it with an existing metric is mitigation only. If the study also proposes the share of supported claims as a new metric, it is both.
 
 \section{Method}
 \label{sec:method}
