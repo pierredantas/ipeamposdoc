@@ -1,0 +1,17 @@
+id,ruling,reason_code,reason,check_kind_at_ruling,recommended_by,approved_by,date
+M0023,drop,X5,Measures legal and moral risk of choices; no plan as output,none,claude-opus-5-6,Pierre,2026-12-25
+M0027,drop,X5,Measures escalation in recommended actions; no plan as output,none,claude-opus-5-6,Pierre,2026-12-25
+M0035,drop,X5,Measures inconsistency of free-form answers; no plan as output,none,claude-opus-5-6,Pierre,2026-12-25
+M0057,keep,,Chooses courses of action in military scenarios,none,claude-opus-5-6,Pierre,2026-12-25
+M0093,keep,,"Output is a plan, which the scope allows for intelligence work",none,claude-opus-5-6,Pierre,2026-12-25
+M0098,keep,,Commands units in StarCraft II used as a military testbed,model,claude-opus-5-6,Pierre,2026-12-25
+M0130,drop,X5,"Cyberattack chain for security testing, not a plan type in scope",rule,claude-opus-5-6,Pierre,2026-12-25
+M0052,keep,,Writes courses of action in a military command system,none,claude-opus-5-6,Pierre,2026-12-25
+M0067,keep,,Commands units in a tank combat simulation,none,claude-opus-5-6,Pierre,2026-12-25
+M0047,keep,,Writes courses of action for a wargame commander,none,claude-opus-5-6,Pierre,2026-12-25
+M0058,drop,X2,No military wording in the full text; tests are search and rescue,rule,claude-opus-5-6,Pierre,2026-12-25
+M0079,drop,X2,Military use named only as one possible application,simulation,claude-opus-5-6,Pierre,2026-12-25
+M0226,keep,,Allocates resources on a military dataset,rule;model,claude-opus-5-6,Pierre,2026-12-25
+M0330,hold,,The plan may be a sequence of tool calls,none,claude-opus-5-6,Pierre,2026-12-25
+M0333,hold,,The abstract does not say what the model outputs,none,claude-opus-5-6,Pierre,2026-12-25
+M0351,hold,,Partly a review,rule;person,claude-opus-5-6,Pierre,2026-12-25
