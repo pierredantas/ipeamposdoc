@@ -13,3 +13,4 @@ M0041,person;simulation,person,"after the commander approves, the simulation onl
 M0042,simulation;model,model,the wargame only executes the actions; the tactical agents review the plan (independent recoding),Pierre,2026-12-25
 M0311,simulation;rule,simulation,rule-based rewards exist only in training and act on tool calls (independent recoding),Pierre,2026-12-25
 M0312,formal;simulation,formal;simulation;person;rule,commander must approve; JSON completeness rules apply to the plan (independent recoding),Pierre,2026-12-25
+M0590,not counted,formal,retrieved by the targeted search and missed at screening,Pierre,2026-12-25

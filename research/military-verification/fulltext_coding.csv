@@ -64,3 +64,4 @@ M0352,include,,operational action plan,model,"A second chain of thought, the cri
 M0359,include,,course of action,simulation,Generated plans validated in a StarCraft II emulation of the Tiger Claw scenario,abstract only
 M0366,unclear,,,not read,The abstract does not show that a model writes a plan; full text needed,abstract only
 M0385,include,,firepower schedule for time-sensitive strike,none,A mechanism model and an optimizer frame the schedule; the language model advises and explains; no check described in the abstract,abstract only
+M0590,include,,tasking by tool calls in medical evacuation and logistics scenarios,formal,"Formal monitors (spatial and past-time temporal logic, plus a lexical matcher) block a call before it takes effect; authors write the specifications",abstract and key passages

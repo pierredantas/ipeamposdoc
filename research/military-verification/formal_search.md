@@ -13,6 +13,9 @@ loose terms "defense" and "mission" matched many security and agent papers: 44 o
 unmanned-vehicle, or mission term, and 6 mention a core military word (military, battlefield, wargame, combat,
 warfare, armed forces, command and control). Screened on title and abstract by Claude alone, `claude-sonnet-5-5`.
 
+**Correction, December 25, 2026.** The core-word count below matched American spelling only. It missed arXiv 2610.08928
+("defence"), now included as M0590 with a formal check. The result paragraph is the first screening and is wrong on that point.
+
 **Result.** No new study has a military framing and a formal check on a plan a model writes. The 6 with a core military
 word are an operating-systems review, a cargo-aircraft concept, two cyber-defense agent papers, an edge-AI series
 installment, and a psychology review; none writes a plan checked formally.
