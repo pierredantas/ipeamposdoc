@@ -224,6 +224,8 @@ The 7 studies coded from the abstract alone are the part of the count most expos
 - The targeted search covers two sources and rests on abstracts that name the formal method. A study that uses a formal
   check without saying so in its abstract would be missed.
 - Claude applied the agents review's taxonomy to a different domain. Its authors should confirm the mapping.
+- A registered review protocol on UAV mission planning (INPLASY, October 2, 2026) asks a related question about formal
+  verification of model-written plans. Its results may close part of the gap before this report is published.
 - The screener model changed during the first screening batch and decisions were not logged per model.
 
 ## 6. Status
