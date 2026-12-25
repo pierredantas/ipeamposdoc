@@ -56,8 +56,8 @@ A study can use two kinds. The search was narrow and the sources were two, so th
 | Work | Why it matters |
 |---|---|
 | Toward Safe LLM Agents, arXiv 2608.14590 (Dantas, Cordeiro, Nowroozi, Tihanyi) | Pierre's own review: 38 studies on specification, verification, and enforcement for agents. Reuse its taxonomy; do not repeat its question. |
-| Practice and Development of LLMs in Command and Control, doi:10.1145/3811238.3811547 | A survey of LLMs in command and control. The abstract mentions reliability, not a count of checks. Read in full before freezing. |
-| Generation and evaluation of courses of action, doi:10.58254/viti.10.2026.02.25.367 | A review of how courses of action are generated and evaluated. |
+| Practice and Development of LLMs in Command and Control, doi:10.1145/3811238.3811547 | Shi et al., 8 pages, read in full on December 25. A narrative survey with no search method and no count of studies. It asks for traceable and verifiable output but compares no checks, and reports little empirical validation in the field. Some citations do not match the claims they support, so verify any claim at its source. |
+| Generation and evaluation of courses of action, doi:10.58254/viti.10.2026.02.25.367 | Redziuk and Ustynov, in Ukrainian. Discusses a few LLM methods for courses of action, with no count by kind of check. Recommends a deterministic validator, not an LLM agent, for feasibility limits. |
 | Testing and Evaluation of Agentic AI in Military C2, arXiv 2608.20597 | Reviews 240 test practices; studies test methods, not checks on each output. |
 | Multi-Aspect Runtime Verification, arXiv 2610.08928 | Checks agent actions in defense staff work against written policy. |
 | MA-Bench, arXiv 2610.19138 | Measures planning quality; reports that most failures are omissions. |
