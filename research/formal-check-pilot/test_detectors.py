@@ -10,6 +10,8 @@ def load(path):
 
 
 class D1Test(unittest.TestCase):
+    """Checks D1 on one valid plan and on two broken copies."""
+
     def setUp(self):
         self.valid = load('data/valid/S01_01.json')
         self.scenario = load("data/scenarios/S01.json")
