@@ -1,14 +1,14 @@
-December 11, 2026
+[date of submission]
 
 Dear Editor,
 
 We submit "Measuring and reducing hallucination in language models: a systematic map of metrics and mitigation methods" for consideration as a survey article in ACM Computing Surveys.
 
-Language models produce fluent text that the input or the world does not support. Studies of this failure grew from 82 in 2022 to 5,884 in 2026 in our data, and two kinds of work make up that growth: metrics that score hallucination, and methods that reduce it. Existing surveys organize the field by taxonomy. None reports a replicable search, a screening record, or the number of studies behind each category.
+Language models produce fluent text that the input or the world does not support. Studies of this failure grew from 82 in 2022 to 5,884 in 2026 in our data, and two kinds of work make up that growth: metrics that score hallucination, and methods that reduce it. The seven surveys we read organize the field by taxonomy and report no replicable search. Systematic reviews of the topic exist, and the seven we compare in Section 2 include between 9 and 253 studies. We found no review that counts studies by metric and mitigation together, although we could read only the abstracts of the two broadest ones.
 
-The manuscript is a systematic mapping study that follows PRISMA 2020. We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. The searches returned 55,740 records, and title and abstract screening left 12,291 studies. We classified each study along seven fields of a fixed codebook. The codebook doubles as a taxonomy of four metric groups, three evaluation levels, and four mitigation families, and Section 2 defines every value with an example.
+The manuscript is a systematic mapping study that follows PRISMA 2020. We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. The searches returned 55,740 records, and title and abstract screening left 12,291 studies. We classified each study along seven fields of a fixed codebook. The codebook doubles as a taxonomy of four metric groups and four mitigation families, each with a residual group, and three evaluation levels, and Section 2 defines every value with an example.
 
-The map gives counts the surveys do not. Of the classified studies, 53% propose or evaluate a mitigation method only, 17% a metric only, and 24% both. Retrieval and grounding appears in 40% of studies and abstention and refusal in 3%. Seventy percent of abstracts name no model. Section 6 turns these counts into directions for six kinds of reader.
+The map adds counts at a larger scale. Of the classified studies, 53% propose or evaluate a mitigation method only, 17% a metric only, and 24% both. Retrieval and grounding appears in 40% of studies and abstention and refusal in 3%. Seventy percent of abstracts name no model. Section 6 turns these counts into directions for six kinds of reader.
 
 The paper states its limits. A local model (Gemma 4 26B) classified the studies from titles and abstracts, and three of the seven fields fall below the agreement gate of kappa 0.60 that we set against a 100-record reference; we report those fields as not validated. A full-text check of 30 reports changed at least one field for 28 of them. The counts describe what abstracts state, not how well any method works.
 

@@ -38,11 +38,11 @@
 \begin{document}
 
 \begin{abstract}
-\textbf{Context.} Language models produce fluent text that the input or the world does not support. Studies propose metrics that measure this failure and methods that reduce it, but no count shows which metrics and methods occur together.
+\textbf{Context.} Language models produce fluent text that the input or the world does not support. Studies propose metrics that measure this failure and methods that reduce it. We found no count of which metrics and methods occur together.
 
 \textbf{Objective.} We map which metrics studies propose or use, which mitigation methods they evaluate, which metric groups and mitigation families co-occur, and how the counts differ by year and source type.
 
-\textbf{Method.} We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. Screening and classification followed a registered protocol with 14 amendments and a hash-chained audit ledger. Claude and the first author screened titles and abstracts; a locally run model, Gemma~4~26B, classified every included record into seven fields.
+\textbf{Method.} We searched Scopus, Web of Science, IEEE Xplore, the ACM Digital Library, the ACL Anthology, and arXiv, and added citation searching from four surveys. Screening and classification followed a registered protocol with 15 amendments and a hash-chained audit ledger. Claude and the first author screened titles and abstracts; a locally run model, Gemma~4~26B, classified every included record into seven fields.
 
 \textbf{Results.} The searches returned \num{55740} records. The map holds \num{\flowStudies} studies in \num{\flowReports} reports. Of the classified studies, \shr{contributiontype}{mitigation}{all} propose or evaluate a mitigation method only, \shr{contributiontype}{metric}{all} a metric only, and \shr{contributiontype}{both}{all} both. Retrieval and grounding is the most frequent mitigation family (\cnt{mitigationfamily}{retrievalgrounding}{all} studies) and pairs most often with factuality metrics (3,368 studies). Annual counts rise from \yr{2022}{studies} in 2022 to \yr{2025}{studies} in 2025, a compound growth of 256\% a year, and reach \yr{2026}{studies} in 2026 (+60\% on 2025, with the year incomplete).
 
@@ -77,9 +77,9 @@
 
 A language model asked about a drug interaction can answer in clean prose and cite a trial that does not exist. Researchers call this failure hallucination, and the literature on it has grown from \yr{2022}{studies} studies in 2022 to \yr{2025}{studies} in 2025 in our data, a compound growth of 256\% a year. The count reaches \yr{2026}{studies} in 2026, +60\% on 2025 although the year is incomplete. Two kinds of work make up that growth. One kind proposes metrics that score whether a response is factual, faithful to a given source, specific, or calibrated about what the model does not know. The other kind proposes mitigation: retrieval and grounding, verification and correction, changes to training and decoding, and abstention.
 
-The two kinds meet badly. A mitigation paper reports its gain on one metric, and metrics disagree on what counts as a hallucination: a response can be faithful to its source and false about the world, which is the distinction that Maynez et al.\ drew for summarization~\cite{maynez2020}. A reader who sees ``reduces hallucination by 30\%'' cannot tell whether the gain survives a change of metric. Before anyone can test that question, someone has to count which metrics and methods the literature pairs. No such count exists in the surveys we found.
+The two kinds meet badly. A mitigation paper reports its gain on one metric, and metrics disagree on what counts as a hallucination: a response can be faithful to its source and false about the world, which is the distinction that Maynez et al.\ drew for summarization~\cite{maynez2020}. A reader who sees ``reduces hallucination by 30\%'' cannot tell whether the gain survives a change of metric. Before anyone can test that question, someone has to count which metrics and methods the literature pairs. We found no such count in the surveys and reviews we read (Section~\ref{sec:background}).
 
-Surveys do exist~\cite{ji2023,huang2025,alansari2025,li2025,zhang2023siren,rawte2023,tonmoy2024}. They organize the field by taxonomy and discuss selected methods. They do not report a replicable search, a screening record, or the number of studies behind each category. A systematic mapping study fills that role. It classifies a large body of work along a few dimensions and reports how many studies fall into each cell, which shows where evidence is dense and where it is thin~\cite{petersen2008,petersen2015}.
+Surveys do exist~\cite{ji2023,huang2025,alansari2025,li2025,zhang2023siren,rawte2023,tonmoy2024}. These seven organize the field by taxonomy and discuss selected methods. They do not report a replicable search, a screening record, or the number of studies behind each category. Systematic reviews of hallucination do report their searches, and the ones we compare in Table~\ref{tab:reviews} include between 9 and 253 studies. A systematic mapping study fills a different role. It classifies a large body of work along a few dimensions and reports how many studies fall into each cell, which shows where evidence is dense and where it is thin~\cite{petersen2008,petersen2015}.
 
 We built such a map for hallucination metrics and mitigation methods. Screening \num{20024} records at title and abstract left \num{\flowStudies} studies, and we classified each along seven dimensions. The unit of count is the study, so a preprint and its published version count once.
 
@@ -141,6 +141,27 @@ Survey & Search reported & Screening reported & Counts per category \\ \midrule
 \end{tabular}
 \end{table}
 
+\paragraph{Systematic reviews.} Our search also returned systematic and scoping reviews of hallucination, which the eligibility criteria exclude from the map. Table~\ref{tab:reviews} compares seven of them with this study. Two cover hallucination in \glspl{llm} without limiting the domain or the method. Woesle et al.\ include 125 papers and classify them by system architecture and application domain~\cite{woesle2025}. Abdullahi et al.\ include 253 studies and analyze tasks, mitigation techniques, datasets, and evaluation metrics~\cite{abdullahi2026}, which makes theirs the closest review to ours. The other five each take one part of the topic: detection~\cite{bestetti2026}, definitions~\cite{kuramoto2026}, knowledge graphs~\cite{wagner2025}, healthcare~\cite{basu2026}, or code~\cite{gao2025code}.
+
+These reviews read fewer studies in more depth, and we classify many from their abstracts. We checked the full text or the table captions of the five narrower reviews and found no count of studies by metric and mitigation together. For the two broad reviews we had only the abstracts, which mention no such count.
+
+\begin{table}[!htbp]\centering\small
+\caption{Systematic and scoping reviews of hallucination compared with this map. The last column says whether the review counts studies by metric and mitigation together; ``not checked'' marks reviews of which we read only the abstract.}
+\label{tab:reviews}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{4.48cm}rl@{}}\toprule
+Review & Scope & Included & Joint count \\ \midrule
+\citet{woesle2025} & \glspl{llm}, by architecture and domain & 125 & Not checked \\
+\citet{abdullahi2026} & \glspl{llm}, by task and technique & 253 & Not checked \\
+\citet{bestetti2026} & Open-domain detection & 50 & No \\
+\citet{kuramoto2026} & Definitions and symptoms & 244 & No \\
+\citet{wagner2025} & Knowledge graphs at inference & 9 & No \\
+\citet{basu2026} & Mitigation in healthcare & 44 & No \\
+\citet{gao2025code} & Code & 60 & No \\ \midrule
+This map & Metrics and mitigation & \num{\flowStudies} & Yes \\ \bottomrule
+\end{tabular}
+\end{table}
+
 \subsection{Metric groups and evaluation levels}
 \label{sec:def-metrics}
 
@@ -196,22 +217,23 @@ The review follows \gls{prisma} 2020~\cite{page2021} and its search extension \g
 \subsection{Protocol, registration, and deviations}
 \label{sec:protocol}
 
-\paragraph{Registration.} We froze the protocol in git and registered it in the \gls{osf} Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q) before any search, screening, or extraction. A hash-chained ledger records each gate: protocol freeze, search, screening, extraction, synthesis, and the final gate. Each gate carries the hash of the files it froze and the identity of the person who approved it. The ledger has 22 entries and passes its own verification. Fourteen amendments changed the protocol after registration; the next paragraph lists the ones that affect the results.
+\paragraph{Registration.} We froze the protocol in git and registered it in the \gls{osf} Registries on December 3, 2026 (DOI 10.17605/OSF.IO/UFP6Q) before any search, screening, or extraction. A hash-chained ledger records each gate: protocol freeze, search, screening, extraction, synthesis, and the final gate. Each gate carries the hash of the files it froze and the identity of the person who approved it. The ledger has 22 entries and passes its own verification. Fifteen amendments changed the protocol after registration; the next paragraph lists the ones that affect what the paper reports.
 
 \paragraph{Deviations from the registered protocol.}\label{sec:deviations}
-Four amendments changed what the paper can claim:
+These amendments changed what the paper can claim:
 \begin{itemize}[leftmargin=2em,itemsep=2pt]
 \item Amendments 9 and 10 admitted the 1,480 unchecked exclusions as includes.
 \item Amendment 11 turned the review into an abstract-level mapping study with no full-text stage and no extraction of results; it removed two research questions and the risk-of-bias step.
 \item Amendment 12 started the classification without the kappa gate and reduced the human checks to what time allowed.
 \item Amendment 14 let Gemma, not Claude, classify the 30 full-text papers.
+\item Amendment 15 added RQ5 after we had frozen the classification and the tables. It changed no data.
 \end{itemize}
 We did not update the \gls{osf} registration, which still describes the first design. Readers who need the registered design can find it in the frozen protocol file.
 
 \subsection{Eligibility}
 \label{sec:eligibility}
 
-A study is eligible when it meets all six criteria of Table~\ref{tab:eligibility}. Each failed criterion has an exclusion code, and Section~\ref{sec:selection} reports the records lost under each code. Peer-reviewed papers and preprints both qualify, and a preprint and its published version count as one study. Surveys, position papers, tutorials, editorials, and theses are excluded (code R5), and we searched their reference lists.
+A study is eligible when it meets all six criteria of Table~\ref{tab:eligibility}. Each failed criterion has an exclusion code, and Section~\ref{sec:selection} reports the records lost under each code. Peer-reviewed papers and preprints both qualify, and a preprint and its published version count as one study. Surveys, position papers, tutorials, editorials, and theses are excluded (code R5). We searched the reference lists of four surveys (Section~\ref{sec:search}), not of every excluded one.
 
 \begin{table}[!htbp]\centering\small
 \caption{Eligibility criteria and the exclusion code assigned when a record fails each. We judged every criterion on the title and abstract.}
@@ -449,7 +471,7 @@ The map describes abstracts. Three of seven classified fields fell below the agr
 
 \paragraph{Competing interests.} The authors declare no financial relationship with the developers of any model, metric, or benchmark under review.
 
-\paragraph{Use of \glsentryshort{ai} tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts and drafting of this text. The first author approved every protocol gate, and both authors take responsibility for the content.
+\paragraph{Use of \glsentryshort{ai} tools.} Claude screened titles and abstracts. Gemma~4~26B screened 1,480 records and classified every included report. DeepSeek drafted the calibration labels. Claude Code assisted with scripts, drafting of this text, and the check of the reviews in Table~\ref{tab:reviews}. The first author approved every protocol gate, and both authors take responsibility for the content.
 
 \paragraph{Registration and availability.} We registered the protocol at the \gls{osf} (DOI 10.17605/OSF.IO/UFP6Q). We will release the search strings, screening decisions, codebook, classifications, prompts, and scripts in the project's public repository. Exports from databases that forbid redistribution stay out; we release their strings and hit counts instead.
 
