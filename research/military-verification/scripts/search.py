@@ -26,20 +26,19 @@ def get(url):
 
 def openalex():
     query = ' AND '.join('(' + ' OR '.join(map(q, b)) + ')' for b in (LLM, MIL, PLAN))
-    cursor, page, n = '*', 0, 0
-    while cursor:
-        url = 'https://api.openalex.org/works?' + urllib.parse.urlencode({
+    page, n, total = 1, 0, 1
+    while n < total:
+        raw = get('https://api.openalex.org/works?' + urllib.parse.urlencode({
             'filter': f'title_and_abstract.search:{query},from_publication_date:2022-01-01',
-            'per-page': 200, 'cursor': cursor})
-        raw = get(url)
+            'per-page': 200, 'page': page}))
         d = json.loads(raw)
+        total = d['meta']['count']
         if not d['results']:
             break
         (OUT / f'openalex_{date.today()}_p{page}.json').write_bytes(raw)
-        n += len(d['results'])
-        cursor, page = d['meta']['next_cursor'], page + 1
+        n, page = n + len(d['results']), page + 1
     (OUT / f'openalex_{date.today()}_query.txt').write_text(query + '\n')
-    print('openalex', n, 'of', d['meta']['count'])
+    print('openalex', n, 'of', total)
 
 def arxiv():
     blocks = ['(' + ' OR '.join(f'{f}:{q(t)}' for t in b for f in ('ti', 'abs')) + ')' for b in (LLM, MIL, PLAN)]

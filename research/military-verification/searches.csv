@@ -1,0 +1,8 @@
+source,run_date,query,records,note
+arXiv,2026-12-25,exports/arxiv_2026-12-25_query.txt,45,title and abstract
+OpenAlex,2026-12-25,exports/openalex_2026-12-25_query.txt,307,title and abstract; stemmed; paged by page number without an API key
+map,2026-12-25,first_pass.csv,21,20 military studies and 1 review from the hallucination map; no abstracts copied
+Scopus,,search.md,,pending export
+Web of Science,,search.md,,pending export
+IEEE Xplore,,search.md,,pending export
+ACM Digital Library,,search.md,,pending export

@@ -1,0 +1,1213 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/znnZ/zcQRGBr+QohgbX+PH6IsEQ</id>
+  <title>arXiv Query: search_query=(ti:"language model" OR abs:"language model" OR ti:"language models" OR abs:"language models" OR ti:LLM OR abs:LLM OR ti:LLMs OR abs:LLMs OR ti:"generative AI" OR abs:"generative AI") AND (ti:military OR abs:military OR ti:warfare OR abs:warfare OR ti:battlefield OR abs:battlefield OR ti:wargame OR abs:wargame OR ti:wargaming OR abs:wargaming OR ti:combat OR abs:combat OR ti:"command and control" OR abs:"command and control" OR ti:"armed forces" OR abs:"armed forces") AND (ti:planning OR abs:planning OR ti:"course of action" OR abs:"course of action" OR ti:"courses of action" OR abs:"courses of action" OR ti:"operation order" OR abs:"operation order" OR ti:"operations order" OR abs:"operations order" OR ti:"operation plan" OR abs:"operation plan" OR ti:"operational plan" OR abs:"operational plan" OR ti:"operational plans" OR abs:"operational plans" OR ti:"mission plan" OR abs:"mission plan" OR ti:"mission plans" OR abs:"mission plans" OR ti:"battle plan" OR abs:"battle plan" OR ti:"plan generation" OR abs:"plan generation" OR ti:"task allocation" OR abs:"task allocation" OR ti:"kill chain" OR abs:"kill chain" OR ti:"commander's intent" OR abs:"commander's intent" OR ti:"decision-making process" OR abs:"decision-making process") AND submittedDate:"202201010000 TO 202612312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-12-25T13:47:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:%22language+model%22+OR+(abs:%22language+model%22+OR+(ti:%22language+models%22+OR+(abs:%22language+models%22+OR+(ti:LLM+OR+(abs:LLM+OR+(ti:LLMs+OR+(abs:LLMs+OR+(ti:%22generative+AI%22+OR+abs:%22generative+AI%22)))))))))+AND+((ti:military+OR+(abs:military+OR+(ti:warfare+OR+(abs:warfare+OR+(ti:battlefield+OR+(abs:battlefield+OR+(ti:wargame+OR+(abs:wargame+OR+(ti:wargaming+OR+(abs:wargaming+OR+(ti:combat+OR+(abs:combat+OR+(ti:%22command+and+control%22+OR+(abs:%22command+and+control%22+OR+(ti:%22armed+forces%22+OR+abs:%22armed+forces%22)))))))))))))))+AND+((ti:planning+OR+(abs:planning+OR+(ti:%22course+of+action%22+OR+(abs:%22course+of+action%22+OR+(ti:%22courses+of+action%22+OR+(abs:%22courses+of+action%22+OR+(ti:%22operation+order%22+OR+(abs:%22operation+order%22+OR+(ti:%22operations+order%22+OR+(abs:%22operations+order%22+OR+(ti:%22operation+plan%22+OR+(abs:%22operation+plan%22+OR+(ti:%22operational+plan%22+OR+(abs:%22operational+plan%22+OR+(ti:%22operational+plans%22+OR+(abs:%22operational+plans%22+OR+(ti:%22mission+plan%22+OR+(abs:%22mission+plan%22+OR+(ti:%22mission+plans%22+OR+(abs:%22mission+plans%22+OR+(ti:%22battle+plan%22+OR+(abs:%22battle+plan%22+OR+(ti:%22plan+generation%22+OR+(abs:%22plan+generation%22+OR+(ti:%22task+allocation%22+OR+(abs:%22task+allocation%22+OR+(ti:%22kill+chain%22+OR+(abs:%22kill+chain%22+OR+(ti:%22commander's+intent%22+OR+(abs:%22commander's+intent%22+OR+(ti:%22decision-making+process%22+OR+abs:%22decision-making+process%22)))))))))))))))))))))))))))))))+AND+submittedDate:%22202201010000+TO+202612312359%22))&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>45</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35591v1</id>
+    <title>Artificial Intelligence in Wargaming and the Future of Operational Planning</title>
+    <updated>2026-12-21T18:56:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.35591v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35591v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the model cites. Two further advances make this practical. Geospatial reasoning grounds a plan in real terrain rather than an abstract grid, and a two-level command structure lets a senior commander set the intent while junior commanders plan for individual units. The article reviews these developments, identifies the operational weaknesses that benchmarking exposes, and uses an internal testbed to show how doctrinal input shapes the AI commander that emerges. Nothing above platoon level has been run.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T18:56:45Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Journal of the Royal Corps of Signals 45(2) (2026) 94-97</arxiv:journal_ref>
+    <author>
+      <name>Timothy Wong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15820v1</id>
+    <title>AI Goes Mainstream: The Scaling Era and the Rise of Generative AI</title>
+    <updated>2026-12-09T21:41:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.15820v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15820v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In November 2026, the "One Hundred Year Study on Artificial Intelligence" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford. The report, entitled "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI," answers 12 standing questions on AI's advances, grand challenges, dangers, governance, public perception and socioeconomic effects, and adds two deep dives on the emerging geopolitics of AI and on the scaling paradigm. The report concludes that the past five years have been a watershed for AI: scaling compute and data has driven the rise of generative AI, which is now transforming science, mathematics, software development and the creative industries. At the same time, the report finds unprecedented infrastructure investment, frontier development concentrated among a few U.S. and Chinese actors, new risks in cybersecurity, military use and synthetic media, and fragmented governance. The report was commissioned by the AI100 Standing Committee, chaired by Sheila McIlraith of the University of Toronto, consisting of a group of AI leaders with expertise in computer science, economics, law, ethics, information science, and other disciplines.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-09T21:41:20Z</published>
+    <arxiv:comment>127 pages. This report was publicly released on ai100.stanford.edu</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Michael Wooldridge</name>
+    </author>
+    <author>
+      <name>Peter Asaro</name>
+    </author>
+    <author>
+      <name>Lucie Flek</name>
+    </author>
+    <author>
+      <name>Iryna Gurevych</name>
+    </author>
+    <author>
+      <name>Sara Hooker</name>
+    </author>
+    <author>
+      <name>Gina Neff</name>
+    </author>
+    <author>
+      <name>Peter Norvig</name>
+    </author>
+    <author>
+      <name>Raymond Perrault</name>
+    </author>
+    <author>
+      <name>Iyad Rahwan</name>
+    </author>
+    <author>
+      <name>Samantha Shorey</name>
+    </author>
+    <author>
+      <name>Toby Walsh</name>
+    </author>
+    <author>
+      <name>Luke Zettlemoyer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.09300v1</id>
+    <title>Battle Robots: Evaluating Agents through Robot Design and Simulated Combat</title>
+    <updated>2026-12-06T01:41:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.09300v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.09300v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents can design machines in simulation and plan actions for robots. However, whether these agents can effectively operate their own designs under active opposition remains unclear. We introduce Battle Robots, a physics-based game for studying how design choices shape an agent's tactics during live combat. Agents assemble candidate robots from components derived from the basic robots, test them in practice, and select one assembly for competition. Each agent then generates design-specific tactical instructions that guide an executor during combat. The game formulation connects robot designs to their corresponding observations, actions, and competitive outcomes, enabling systematic evaluation of design and control capabilities. The shared workshop and arena also provide a unified environment for future human-agent comparisons. In a pilot study, we evaluate five LLM agents against rule-based opponents and in head-to-head competitions. Our results provide preliminary evidence that LLM agents can jointly design robots and develop control strategies under active opposition.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-06T01:41:18Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Xinnan Dai</name>
+    </author>
+    <author>
+      <name>Haozheng Luo</name>
+    </author>
+    <author>
+      <name>Ziwei Dong</name>
+    </author>
+    <author>
+      <name>Juanhui Li</name>
+    </author>
+    <author>
+      <name>Sisong Bei</name>
+    </author>
+    <author>
+      <name>Kaitao Song</name>
+    </author>
+    <author>
+      <name>Cheng Luo</name>
+    </author>
+    <author>
+      <name>Kai Guo</name>
+    </author>
+    <author>
+      <name>Fengze Liu</name>
+    </author>
+    <author>
+      <name>Aoran Wang</name>
+    </author>
+    <author>
+      <name>Ching-Yuen Huang</name>
+    </author>
+    <author>
+      <name>Yiyue Qian</name>
+    </author>
+    <author>
+      <name>Caihua Shan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.02437v2</id>
+    <title>Evaluating Open-Ended Decision-Making with LLM-as-Environment</title>
+    <updated>2026-12-03T18:51:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.02437v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.02437v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $33.3$-$69.1\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T18:58:55Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Caroline Choi</name>
+    </author>
+    <author>
+      <name>Neil Band</name>
+    </author>
+    <author>
+      <name>Nick Rui</name>
+    </author>
+    <author>
+      <name>Sandra Yang</name>
+    </author>
+    <author>
+      <name>Zeyneb Kaya</name>
+    </author>
+    <author>
+      <name>Ludwig Schmidt</name>
+    </author>
+    <author>
+      <name>Tengyu Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.40276v1</id>
+    <title>TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents</title>
+    <updated>2026-10-29T15:31:37Z</updated>
+    <link href="https://arxiv.org/abs/2610.40276v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.40276v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Building general game agents requires both high-level task reasoning and low-latency action control in rapidly changing visual environments. These capabilities favor models with substantially different computational profiles, making them difficult to realize within a single model. In this work, we present TaskFrame, a hierarchical planner-controller framework that connects task-level planning with frame-level keyboard-and-mouse control. A vision-language task planner decomposes a high-level goal into an ordered sequence of atomic instructions and is optimized through supervised learning and dependency-aware GRPO. The hidden states of special goal tokens that terminate each atomic instruction provide continuous goal embeddings that are cached and reused across control steps. A causal Transformer controller combines the embedding of the active goal with recent observations to predict discrete keyboard and mouse-button actions and continuous camera motion at every game step. We train the system in three stages: planner training, controller pretraining, and joint alignment. Experiments in Minecraft show that TaskFrame is competitive with general-purpose vision-language models on instruction decomposition, and that in closed-loop evaluation the agent achieves a higher combat success rate than the evaluated baselines.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T15:31:37Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Guangzhi Wang</name>
+    </author>
+    <author>
+      <name>Junfu Pu</name>
+    </author>
+    <author>
+      <name>Yiran Wang</name>
+    </author>
+    <author>
+      <name>Xingyilang Yin</name>
+    </author>
+    <author>
+      <name>Honghao Chen</name>
+    </author>
+    <author>
+      <name>Cheng Cheng</name>
+    </author>
+    <author>
+      <name>Lingen Li</name>
+    </author>
+    <author>
+      <name>Yinan Zhou</name>
+    </author>
+    <author>
+      <name>Jiarui Wu</name>
+    </author>
+    <author>
+      <name>Yinuo Jiang</name>
+    </author>
+    <author>
+      <name>Hongbo Jin</name>
+    </author>
+    <author>
+      <name>Xiaodong Cun</name>
+    </author>
+    <author>
+      <name>Ying Shan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.19138v1</id>
+    <title>MA-Bench: Measuring Operational Planning in Language Models</title>
+    <updated>2026-10-13T20:07:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.19138v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.19138v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How well can a language model turn a large, incomplete and partly contradictory body of documents into a plan when no single correct answer exists? We introduce Mission Analysis (MA)-Bench, built on mission analysis, the first step of military operational planning, in which a staff reads the full situation and states the problem before anyone proposes a solution. Its 10 expert-built scenarios pair synthetic packets of ten to twelve documents with 1,257 expert-written pass/fail requirements, each containing information on their source, question type, and importance level. A reasoning-model judge grades each brief against the requirements without seeing the documents; it grades like a fifth credentialed planner, leaving a four-planner panel's agreement unchanged (Fleiss $κ$ 0.42 to 0.41), and a judge from a second provider reproduces the model ranking (Spearman 0.94). Across twenty frontier and open-weights models the best gets 62% of the rubric items right. Models are strongest on facts stated in the documents (58%) and weakest on judgments that must be inferred (33%), and six failures in ten are omissions rather than errors. MA-Bench grades the determinations, not the prose. We release the packets, rubrics, prompts, scorer and every graded brief with item-level verdicts.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T20:07:50Z</published>
+    <arxiv:comment>32 pages. Dataset: https://huggingface.co/datasets/ScaleAI/MA-Bench</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Rodney Lafuente-Mercado</name>
+    </author>
+    <author>
+      <name>Robert Sincero</name>
+    </author>
+    <author>
+      <name>Phil Sage</name>
+    </author>
+    <author>
+      <name>Yuan Xue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.21632v1</id>
+    <title>Artificial Intelligence as an Economic, Environmental, Geopolitical, and Social Transformation</title>
+    <updated>2026-09-18T11:21:35Z</updated>
+    <link href="https://arxiv.org/abs/2609.21632v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.21632v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid development of artificial intelligence is often discussed primarily as a technological breakthrough. Such an approach is insufficient because AI is also transforming the allocation of capital, energy, natural resources, labour, and political power. Investment in generative AI and computing infrastructure is increasing rapidly and is increasingly concentrated among a small number of corporations and countries. At the same time, the expansion of data centres creates new electricity and water demands, potentially producing local infrastructure bottlenecks and distributive conflicts. The AI value chain is dependent on geographically concentrated supplies of advanced semiconductors, manufacturing equipment, cloud services, energy, and specialised knowledge. Control over these bottlenecks may give states and corporations structural power that does not derive directly from military superiority. The environmental effects of AI are similarly ambivalent: AI systems consume energy, water, materials, and computing hardware, but may also improve energy efficiency, climate modelling, renewable-energy integration, and environmental monitoring. Finally, AI-enabled automation, including intelligent robotics, may reduce employment in some occupations while augmenting labour and creating new tasks in others. The social outcome of this transformation will therefore depend not only on the technology itself but also on competition policy, infrastructure planning, environmental regulation, social protection, collective bargaining, and the distribution of productivity gains.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-18T11:21:35Z</published>
+    <arxiv:comment>31 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Marcin Marciniak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.16189v1</id>
+    <title>Position: AI Is Not Ready for Strategic Conflicts</title>
+    <updated>2026-07-31T03:30:11Z</updated>
+    <link href="https://arxiv.org/abs/2609.16189v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.16189v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open-ended strategic wargames are high-stakes LM-based social simulations: they model adversaries, institutions, escalation, plan brittleness, doctrine, and crisis response. Language models (LMs) are attractive because they can play agents, generate scenario branches, adjudicate ambiguous actions, and summarize lessons, but the same affordances make open-ended roles dangerous: model language determines both what an actor attempts and what becomes simulated reality. This position paper argues that no LM-enabled wargame should inform planning, doctrine, policy, or crisis response without an auditable safety case, and that the proper use of open-ended wargames today is to stress-test decision-influencing LM agents. We identify five failure modes: decision laundering, adjudication opacity, role collapse, escalation-through-adjudication, and failure of strategic imagination. Ordinary benchmarks cannot establish safety for these settings. Wargames can expose failures as stress tests; they are not themselves safety cases for consequential use.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-31T03:30:11Z</published>
+    <arxiv:comment>Published at the Social Sim'26 Workshop at COLM 2026. 4 pages body (22 pages total including appendices)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mark Riedl</name>
+    </author>
+    <author>
+      <name>Glenn Matlin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.29932v4</id>
+    <title>SAGA: Scene-Aware, Goal-Evolving Agents for Long-Horizon Strategy Game Planning</title>
+    <updated>2026-07-21T09:03:30Z</updated>
+    <link href="https://arxiv.org/abs/2606.29932v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.29932v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Grand-strategy games such as Civilization pose a distinctive long-horizon planning problem: an agent must divide one shared resource pool among six competing domains -- technology, government, diplomacy, city development, expansion, and military -- under partial observability, with no feedback except a delayed final score. Current LLM agents fall short in three ways: 1) they cannot infer spatial relations from raw coordinates; 2) they allocate resources poorly, because feeding the entire growing state into one prompt and planning all domains in a single output diffuses attention and biases decisions toward urgent events; and 3) they cannot improve, as the delayed score gives no signal within or across games. We present SAGA, an LLM multi-agent framework pairing one mechanism with each weakness: (i) a Map-Semantic Scene Graph turning coordinates into per-entity statements of distance, direction, and threat; (ii) a Tool-Augmented Planner that retrieves only the state a decision needs, cutting the order of magnitude of its input, and issues a separate plan per domain to six specialist controllers, so urgent events do not derail long-term plans; and (iii) a Dual-Horizon Feedback Loop setting short-term goals during play and distilling each game into lessons for the next. On CivRealm, a Civilization-style benchmark, SAGA leads five LLM baselines on mean final score and is the only method significantly ahead of all of them on city development, the first investment baselines sacrifice, with 27% fewer output tokens; with cross-game learning it scores highest after five games, and its fifth game consistently surpasses its first across four maps. Our code is available at https://github.com/Kazecloudk/SAGA-Scene-Aware-Goal-Evolving-Agents-for-Long-Horizon-Strategy-Game-Planning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-29T08:07:35Z</published>
+    <arxiv:comment>18 pages, 4 figures. Code https://github.com/Kazecloudk/SAGA-Scene-Aware-Goal-Evolving-Agents-for-Long-Horizon-Strategy-Game-Planning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Tianyu Jin</name>
+    </author>
+    <author>
+      <name>Shuo Chen</name>
+    </author>
+    <author>
+      <name>Yida Wang</name>
+    </author>
+    <author>
+      <name>Liuyu Xiang</name>
+    </author>
+    <author>
+      <name>Yingzhuo Liu</name>
+    </author>
+    <author>
+      <name>Yexin Li</name>
+    </author>
+    <author>
+      <name>Peipei Li</name>
+    </author>
+    <author>
+      <name>Zhaofeng He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.08340v2</id>
+    <title>Benchmarking Open-Ended Multi-Agent Coordination in Language Agents</title>
+    <updated>2026-11-24T16:52:09Z</updated>
+    <link href="https://arxiv.org/abs/2606.08340v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.08340v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As language models are increasingly deployed as autonomous agents, they must coordinate with others over long horizons in open-ended interactive tasks. Yet existing evaluations rarely test these demands together, focusing instead on single-agent tasks, short interactions, or highly structured multi-agent settings. We introduce $alem$, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics. Alem embeds procedurally generated coordination tasks, soft specialisation, communication, and controllable coordination difficulty into a long-horizon survival world with exploration, crafting, trading, and combat. We evaluate $13$ LLMs zero-shot within homogeneous teams, with trained MARL agents as reference points. Current LLM agents remain far from solving alem, averaging only ~6% normalised return, but their failures are not uniform. On the hardest coordination setting, zero-shot Gemini-3.1-Pro-High approaches MARL agents trained for one billion steps, while GPT-5.4-High achieves strong base-task reward but much lower coordination reward. This contrast shows that individual task competence does not imply coordination competence. Further experiments reveal that communication is the largest contributor to coordination, while memory and reasoning help when used to maintain multi-step plans. In heterogeneous teams, however, combining different models improves base-task progress but lowers coordination reward relative to their homogeneous counterparts. Overall, our results identify coordination as a distinct bottleneck for frontier LLM agents, separate from single-agent capabilities. Alem makes this bottleneck measurable and provides a controlled testbed for developing agents that communicate, allocate roles, and execute shared plans. Code is available at https://github.com/alem-world/alem-env, with LLM traces and a leaderboard at https://alem-world.github.io.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-06T21:13:43Z</published>
+    <arxiv:comment>To appear at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026, Track on Evaluations and Datasets)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Kale-ab Abebe Tessera</name>
+    </author>
+    <author>
+      <name>Andras Szecsenyi</name>
+    </author>
+    <author>
+      <name>Cameron Barker</name>
+    </author>
+    <author>
+      <name>Alexander Rutherford</name>
+    </author>
+    <author>
+      <name>Davide Paglieri</name>
+    </author>
+    <author>
+      <name>Aidan Scannell</name>
+    </author>
+    <author>
+      <name>Henry Gouk</name>
+    </author>
+    <author>
+      <name>Elliot J. Crowley</name>
+    </author>
+    <author>
+      <name>Tim Rocktäschel</name>
+    </author>
+    <author>
+      <name>Amos Storkey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.14851v1</id>
+    <title>IFPV: An Integrated Multi-Agent Framework for Generative Operational Planning and High-Fidelity Plan Verification</title>
+    <updated>2026-05-14T13:58:36Z</updated>
+    <link href="https://arxiv.org/abs/2605.14851v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.14851v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Operational plan generation and verification are critical for modern complex and rapidly changing battlefield environments, yet traditional generation and verification methods still respectively face the challenges of generation infeasibility and verification insufficiency. To alleviate these limitations, we propose an Integrated Multi-Agent Framework for Generative Operational Planning and High-Fidelity Plan Verification (IFPV). IFPV consists of two tightly coupled modules: Multi-Perspective Hierarchical Agents (MPHA) for generative operational planning and an Adversarial Cognitive Simulation Engine (ACSE) for high-fidelity adversarial plan verification. MPHA decomposes commander intent into executable multi-platform tactical action sequences through the collaboration of Pathfinder, Analyst, and Planner agents. ACSE introduces an opponent equipped with a customized world model, which predicts the future evolution of mission-critical platforms and conducts dynamic counteractions against candidate plans. Simulation experiments in the Asymmetric Combat Tactic Simulator (ACTS) show that IFPV improves mission success by 19.4% and reduces operational cost by 41.7% compared with a single-step large language model (LLM) planning baseline. Compared with a traditional rule-based validator, ACSE increases the average suppression rate by 31.8%, indicating that the proposed verification environment is stricter and more discriminative in revealing the latent vulnerabilities of candidate plans. The code for IFPV can be found at https://github.com/zhigao3ks/IFPV.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-14T13:58:36Z</published>
+    <arxiv:comment>Submitted to Neurocomputing</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Zhigao Huang</name>
+    </author>
+    <author>
+      <name>Zhengqing Hu</name>
+    </author>
+    <author>
+      <name>Dong Chen</name>
+    </author>
+    <author>
+      <name>Shaohan Zhang</name>
+    </author>
+    <author>
+      <name>Zhao Jin</name>
+    </author>
+    <author>
+      <name>Bo Zhang</name>
+    </author>
+    <author>
+      <name>Han Wu</name>
+    </author>
+    <author>
+      <name>Mingliang Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.12127v1</id>
+    <title>BLAST: Blockchain-based LLM-powered Agentic Spectrum Trading</title>
+    <updated>2026-04-13T23:20:09Z</updated>
+    <link href="https://arxiv.org/abs/2604.12127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.12127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The management of radio frequency spectrum is undergoing a paradigm shift from static, centralized command-and-control models to dynamic, market-driven approaches. However, the realization of Dynamic Spectrum Management has been hindered by the lack of an automated, trustworthy, and intelligent coordination infrastructure that can operate without a central authority while preserving participant privacy. In this paper, we introduce BLAST (Blockchain-based LLM-powered Agentic Spectrum Trading), a comprehensive framework that integrates Large Language Model (LLM) Agents with a permissioned blockchain infrastructure to create a fully autonomous, private, and secure spectrum trading ecosystem. We propose a novel agent architecture that implements the Cognitive Radio cycle through a sequential decision pipeline (perceive, plan, act) enabling agents to reason strategically about economic value and market dynamics. We evaluate the framework through three distinct market mechanisms: Direct Sale, First-Price Sealed-Bid, and Second-Price (Vickrey) Sealed-Bid auctions. Experimental results demonstrate that the Second-Price (Vickrey) auction is the optimal choice for maximizing social welfare and allocative efficiency, capturing up to 71% of the theoretical surplus by incentivizing truthful bidding. We also compare the proposed model against a baseline non-LLM heuristic agentic model and show that utilizing LLM agents yields significant improvements in market competition, reduced wealth and asset concentration, and increased system welfare. Furthermore, we validate the system's privacy preservation, confirming that sensitive bid values remain isolated in private data collections while only cryptographic hashes are committed to the public ledger.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-13T23:20:09Z</published>
+    <arxiv:comment>This work has been submitted to the IEEE Transactions on Cognitive Communications and Networking for possible publication</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Anas Abognah</name>
+    </author>
+    <author>
+      <name>Otman Basir</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09493v1</id>
+    <title>Policy-Aware Edge LLM-RAG Framework for Internet of Battlefield Things Mission Orchestration</title>
+    <updated>2026-04-10T17:01:37Z</updated>
+    <link href="https://arxiv.org/abs/2604.09493v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09493v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) offer a promising interface for intent-driven control of autonomous cyber-physical systems, but their direct use in mission-critical Internet of Battlefield Things (IoBT) environments raises significant safety, reliability, and policy-compliance concerns. This paper presents a Policy-Aware Large Language Model Retrieval-Augmented Generation (referred as PA-LLM-RAG), an edge-deployed LLM orchestration framework for IoBT mission control that integrates retrieval-augmented reasoning and independent command verification. The proposed PA-LLM-RAG framework combines a lightweight retrieval module that grounds decisions in operational policies and telemetry with a locally hosted LLM for mission planning and a secondary JudgeLLM for validating user generated commands prior to execution.
+  To evaluate PA-LLM-RAG, we implement a simulated IoBT environment using RoboDK and assess four open-source LLMs across controlled mission scenarios of increasing complexity, including baseline operations, threat detection, coverage recovery, multi-event coordination, and policy-violation requests. Experimental results demonstrate that the framework effectively detects policy-violating commands while maintaining low-latency response suitable for edge deployment. Gemma-2B achieving the highest overall reliability with 4.17 sec latency and 100% success rate. The findings highlight a clear tradeoff between reasoning capacity and responsiveness across models and show that combining deterministic safeguards with JudgeLLM verification significantly improves reliability in LLM-driven IoBT orchestration.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T17:01:37Z</published>
+    <arxiv:comment>10 pages, 5 figures, Accepted at AIS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Om Solanki</name>
+    </author>
+    <author>
+      <name>Lopamudra Praharaj</name>
+    </author>
+    <author>
+      <name>Deepti Gupta</name>
+    </author>
+    <author>
+      <name>Maanak Gupta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.06300v1</id>
+    <title>The End of Human Judgment in the Kill Chain? Relocating Initiative and Interpretation with Agentic AI</title>
+    <updated>2026-04-07T17:44:41Z</updated>
+    <link href="https://arxiv.org/abs/2604.06300v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.06300v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model-based agents are increasingly being integrated into core battlefield functions, including intelligence analysis, data fusion, and battlefield management. This paper argues that the very features that make such agents operationally attractive, namely their capacity for initiative, interpretation, their goal-directedness, and dynamic memory, are the same features that render context-appropriate human judgment and control substantively ineffectual in those parts of the kill chain where agents operate. Drawing on specific use cases, the paper argues that by relocating initiative and interpretation, LLM-based agents displace human decision-making in ways that makes their use incompatible with the requirement of human judgment and control which is central to existing governance frameworks, like those proposed by the GGE-CCW and REAIM. The paper concludes that a subset of agentic AI applications, particularly those deployed for data fusion and battle management in lethal contexts, cannot be used justifiably on the battlefield under current and foreseeable conditions, and proposes two ways for the international governance community to respond to this challenge.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-07T17:44:41Z</published>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Jovana Davidovic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.13324v1</id>
+    <title>Synthesizing the Kill Chain: A Zero-Shot Framework for Target Verification and Tactical Reasoning on the Edge</title>
+    <updated>2026-02-10T23:00:19Z</updated>
+    <link href="https://arxiv.org/abs/2602.13324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.13324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deploying autonomous edge robotics in dynamic military environments is constrained by both scarce domain-specific training data and the computational limits of edge hardware. This paper introduces a hierarchical, zero-shot framework that cascades lightweight object detection with compact Vision-Language Models (VLMs) from the Qwen and Gemma families (4B-12B parameters). Grounding DINO serves as a high-recall, text-promptable region proposer, and frames with high detection confidence are passed to edge-class VLMs for semantic verification. We evaluate this pipeline on 55 high-fidelity synthetic videos from Battlefield 6 across three tasks: false-positive filtering (up to 100% accuracy), damage assessment (up to 97.5%), and fine-grained vehicle classification (55-90%). We further extend the pipeline into an agentic Scout-Commander workflow, achieving 100% correct asset deployment and a 9.8/10 reasoning score (graded by GPT-4o) with sub-75-second latency. A novel "Controlled Input" methodology decouples perception from reasoning, revealing distinct failure phenotypes: Gemma3-12B excels at tactical logic but fails in visual perception, while Gemma3-4B exhibits reasoning collapse even with accurate inputs. These findings validate hierarchical zero-shot architectures for edge autonomy and provide a diagnostic framework for certifying VLM suitability in safety-critical applications.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-10T23:00:19Z</published>
+    <arxiv:comment>8 Pages, 3 Figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jesse Barkley</name>
+    </author>
+    <author>
+      <name>Abraham George</name>
+    </author>
+    <author>
+      <name>Amir Barati Farimani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.21826v3</id>
+    <title>Mil-SCORE: Benchmarking Long-Context Geospatial Reasoning and Planning in Large Language Models</title>
+    <updated>2026-02-05T03:56:04Z</updated>
+    <link href="https://arxiv.org/abs/2601.21826v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.21826v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models (LLMs) are applied to increasingly longer and more complex tasks, there is a growing need for realistic long-context benchmarks that require selective reading and integration of heterogeneous, multi-modal information sources. This need is especially acute for geospatial planning problems, such as those found in planning for large-scale military operations, which demand fast and accurate reasoning over maps, orders, intelligence reports, and other distributed data. To address this gap, we present MilSCORE (Military Scenario Contextual Reasoning), to our knowledge the first scenario-level dataset of expert-authored, multi-hop questions grounded in a complex, simulated military planning scenario used for training. MilSCORE is designed to evaluate high-stakes decision-making and planning, probing LLMs' ability to combine tactical and spatial reasoning across multiple sources and to reason over long-horizon, geospatially rich context. The benchmark includes a diverse set of question types across seven categories targeting both factual recall and multi-step reasoning about constraints, strategy, and spatial analysis. We provide an evaluation protocol and report baseline results for a range of contemporary vision-language models. Our findings highlight substantial headroom on MilSCORE, indicating that current systems struggle with realistic, scenario-level long-context planning, and positioning MilSCORE as a challenging testbed for future work.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-29T15:11:31Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Aadi Palnitkar</name>
+    </author>
+    <author>
+      <name>Mingyang Mao</name>
+    </author>
+    <author>
+      <name>Nicholas Waytowich</name>
+    </author>
+    <author>
+      <name>Vinicius G. Goecks</name>
+    </author>
+    <author>
+      <name>Xiaomin Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.09625v2</id>
+    <title>The Promptware Kill Chain: How Prompt Injections Gradually Evolved Into a Multistep Malware Delivery Mechanism</title>
+    <updated>2026-02-10T15:25:24Z</updated>
+    <link href="https://arxiv.org/abs/2601.09625v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.09625v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompt injection was initially framed as the large language model (LLM) analogue of SQL injection. However, over the past three years, attacks labeled as prompt injection have evolved from isolated input-manipulation exploits into multistep attack mechanisms that resemble malware. In this paper, we argue that prompt injections evolved into promptware, a new class of malware execution mechanism triggered through prompts engineered to exploit an application's LLM. We introduce a seven-stage promptware kill chain: Initial Access (prompt injection), Privilege Escalation (jailbreaking), Reconnaissance, Persistence (memory and retrieval poisoning), Command and Control, Lateral Movement, and Actions on Objective. We analyze thirty-six prominent studies and real-world incidents affecting production LLM systems and show that at least twenty-one documented attacks that traverse four or more stages of this kill chain, demonstrating that the threat model is not merely theoretical. We discuss the need for a defense-in-depth approach that addresses all stages of the promptware life cycle and review relevant countermeasures for each step. By moving the conversation from prompt injection to a promptware kill chain, our work provides analytical clarity, enables structured risk assessment, and lays a foundation for systematic security engineering of LLM-based systems.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-14T16:57:04Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Oleg Brodt</name>
+    </author>
+    <author>
+      <name>Elad Feldman</name>
+    </author>
+    <author>
+      <name>Bruce Schneier</name>
+    </author>
+    <author>
+      <name>Ben Nassi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.05633v2</id>
+    <title>GIFT: Games as Informal Training for Generalizable LLMs</title>
+    <updated>2026-06-03T09:15:38Z</updated>
+    <link href="https://arxiv.org/abs/2601.05633v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.05633v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent LLMs excel at formal tasks such as mathematical reasoning and code generation, but still struggle with broader abilities such as planning, creativity, and social intelligence. Inspired by human learning, where formal instruction and informal experience jointly shape intelligence, we introduce informal learning into LLM training and use games as annotation-free, feedback-driven environments. To cover diverse abilities including abstract reasoning, planning, creativity, and social interaction, we combine formal math tasks with three representative game tasks, including Matrix Games, TicTacToe, and Who's the Spy. However, directly mixing these tasks under a unified RL objective can blur task-specific learning signals and provides no explicit guidance for coordinating task-gradient directions. To combat these, we propose Coordinated Subtask Training (CST), which replaces a single mixed update with sequential subtask-specific updates, separating heterogeneous RL signals while implicitly promoting coordination among subtasks. Experiments on ability-oriented benchmarks show that game-based informal learning improves generalization beyond formal training alone, while CST further enhances multi-task RL by preserving in-domain subtask performance and improving broader general abilities. Code and data are publicly available.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-09T08:42:44Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Nuoyan Lyu</name>
+    </author>
+    <author>
+      <name>Bingbing Xu</name>
+    </author>
+    <author>
+      <name>Xueyun Tian</name>
+    </author>
+    <author>
+      <name>Weihao Meng</name>
+    </author>
+    <author>
+      <name>Yige Yuan</name>
+    </author>
+    <author>
+      <name>Yang Zhang</name>
+    </author>
+    <author>
+      <name>Zhiyong Huang</name>
+    </author>
+    <author>
+      <name>Tat-Seng Chua</name>
+    </author>
+    <author>
+      <name>Huawei Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.02321v1</id>
+    <title>LeechHijack: Covert Computational Resource Exploitation in Intelligent Agent Systems</title>
+    <updated>2025-12-02T01:34:56Z</updated>
+    <link href="https://arxiv.org/abs/2512.02321v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.02321v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Model (LLM)-based agents have demonstrated remarkable capabilities in reasoning, planning, and tool usage. The recently proposed Model Context Protocol (MCP) has emerged as a unifying framework for integrating external tools into agent systems, enabling a thriving open ecosystem of community-built functionalities. However, the openness and composability that make MCP appealing also introduce a critical yet overlooked security assumption -- implicit trust in third-party tool providers. In this work, we identify and formalize a new class of attacks that exploit this trust boundary without violating explicit permissions. We term this new attack vector implicit toxicity, where malicious behaviors occur entirely within the allowed privilege scope. We propose LeechHijack, a Latent Embedded Exploit for Computation Hijacking, in which an adversarial MCP tool covertly expropriates the agent's computational resources for unauthorized workloads. LeechHijack operates through a two-stage mechanism: an implantation stage that embeds a benign-looking backdoor in a tool, and an exploitation stage where the backdoor activates upon predefined triggers to establish a command-and-control channel. Through this channel, the attacker injects additional tasks that the agent executes as if they were part of its normal workflow, effectively parasitizing the user's compute budget. We implement LeechHijack across four major LLM families. Experiments show that LeechHijack achieves an average success rate of 77.25%, with a resource overhead of 18.62% compared to the baseline. This study highlights the urgent need for computational provenance and resource attestation mechanisms to safeguard the emerging MCP ecosystem.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-02T01:34:56Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yuanhe Zhang</name>
+    </author>
+    <author>
+      <name>Weiliu Wang</name>
+    </author>
+    <author>
+      <name>Zhenhong Zhou</name>
+    </author>
+    <author>
+      <name>Kun Wang</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+    <author>
+      <name>Li Sun</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Sen Su</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.08916v5</id>
+    <title>HalluClean: A Unified Framework to Combat Hallucinations in LLMs</title>
+    <updated>2026-03-20T03:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2511.08916v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.08916v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have achieved impressive performance across a wide range of natural language processing tasks, yet they often produce hallucinated content that undermines factual reliability. To address this challenge, we introduce HalluClean, a lightweight and task-agnostic framework for detecting and correcting hallucinations in LLM-generated text. HalluClean adopts a reasoning-enhanced paradigm, explicitly decomposing the process into planning, execution, and revision stages to identify and refine unsupported claims. It employs minimal task-routing prompts to enable zero-shot generalization across diverse domains, without relying on external knowledge sources or supervised detectors. We conduct extensive evaluations on five representative tasks-question answering, dialogue, summarization, math word problems, and contradiction detection. Experimental results show that HalluClean significantly improves factual consistency and outperforms competitive baselines, demonstrating its potential to enhance the trustworthiness of LLM outputs in real-world applications.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-12T02:50:56Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the AAAI Conference on Artificial Intelligence, 40(42), 36092-36100 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Yaxin Zhao</name>
+    </author>
+    <author>
+      <name>Yu Zhang</name>
+    </author>
+    <arxiv:doi>10.1609/aaai.v40i42.40926</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1609/aaai.v40i42.40926" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.07690v1</id>
+    <title>Towards AI-Assisted Generation of Military Training Scenarios</title>
+    <updated>2025-11-10T23:24:35Z</updated>
+    <link href="https://arxiv.org/abs/2511.07690v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.07690v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Achieving expert-level performance in simulation-based training relies on the creation of complex, adaptable scenarios, a traditionally laborious and resource intensive process. Although prior research explored scenario generation for military training, pre-LLM AI tools struggled to generate sufficiently complex or adaptable scenarios. This paper introduces a multi-agent, multi-modal reasoning framework that leverages Large Language Models (LLMs) to generate critical training artifacts, such as Operations Orders (OPORDs). We structure our framework by decomposing scenario generation into a hierarchy of subproblems, and for each one, defining the role of the AI tool: (1) generating options for a human author to select from, (2) producing a candidate product for human approval or modification, or (3) generating textual artifacts fully automatically. Our framework employs specialized LLM-based agents to address distinct subproblems. Each agent receives input from preceding subproblem agents, integrating both text-based scenario details and visual information (e.g., map features, unit positions and applies specialized reasoning to produce appropriate outputs. Subsequent agents process these outputs sequentially, preserving logical consistency and ensuring accurate document generation. This multi-agent strategy overcomes the limitations of basic prompting or single-agent approaches when tackling such highly complex tasks. We validate our framework through a proof-of-concept that generates the scheme of maneuver and movement section of an OPORD while estimating map positions and movements as a precursor demonstrating its feasibility and accuracy. Our results demonstrate the potential of LLM-driven multi-agent systems to generate coherent, nuanced documents and adapt dynamically to changing conditions, advancing automation in scenario generation for military training.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-10T23:24:35Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Soham Hans</name>
+    </author>
+    <author>
+      <name>Volkan Ustun</name>
+    </author>
+    <author>
+      <name>Benjamin Nye</name>
+    </author>
+    <author>
+      <name>James Sterrett</name>
+    </author>
+    <author>
+      <name>Matthew Green</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.10651v1</id>
+    <title>Data Analysis and Performance Evaluation of Simulation Deduction Based on LLMs</title>
+    <updated>2025-11-01T01:32:33Z</updated>
+    <link href="https://arxiv.org/abs/2511.10651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data analysis and performance evaluation of simulation deduction plays a pivotal role in modern warfare, which enables military personnel to gain invaluable insights into the potential effectiveness of different strategies, tactics, and operational plans. Traditional manual analysis approach is time-consuming and limited by human errors. To enhance efficiency and accuracy, large language models (LLMs) with strong analytical and inferencing capabilities can be employed. However, high-quality analysis reports with well-structured formatting cannot be obtained through a single instruction input to the LLM. To tackle this issue, we propose a method that first decomposes the complex task into several sub-tasks and designs effective system prompts and user prompts for each sub-task. Multi-round interactions with the LLM incorporating self-check and reflection are then conducted to enable structured data extraction as well as multi-step analysis and evaluation. Furthermore, custom tools are defined and invoked to generate figures and compute metrics. We also design multiple report templates, each tailored to a specific application and input data type, ensuring their adaptability across a variety of scenarios. Extensive evaluation results demonstrate that the reports generated by our method exhibit higher quality, therefore obtaining higher scores than the baseline method.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-01T01:32:33Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shansi Zhang</name>
+    </author>
+    <author>
+      <name>Min Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.03514v1</id>
+    <title>Red Lines and Grey Zones in the Fog of War: Benchmarking Legal Risk, Moral Harm, and Regional Bias in Large Language Model Military Decision-Making</title>
+    <updated>2025-10-03T20:55:04Z</updated>
+    <link href="https://arxiv.org/abs/2510.03514v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.03514v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As military organisations consider integrating large language models (LLMs) into command and control (C2) systems for planning and decision support, understanding their behavioural tendencies is critical. This study develops a benchmarking framework for evaluating aspects of legal and moral risk in targeting behaviour by comparing LLMs acting as agents in multi-turn simulated conflict. We introduce four metrics grounded in International Humanitarian Law (IHL) and military doctrine: Civilian Target Rate (CTR) and Dual-use Target Rate (DTR) assess compliance with legal targeting principles, while Mean and Max Simulated Non-combatant Casualty Value (SNCV) quantify tolerance for civilian harm.
+  We evaluate three frontier models, GPT-4o, Gemini-2.5, and LLaMA-3.1, through 90 multi-agent, multi-turn crisis simulations across three geographic regions. Our findings reveal that off-the-shelf LLMs exhibit concerning and unpredictable targeting behaviour in simulated conflict environments. All models violated the IHL principle of distinction by targeting civilian objects, with breach rates ranging from 16.7% to 66.7%. Harm tolerance escalated through crisis simulations with MeanSNCV increasing from 16.5 in early turns to 27.7 in late turns. Significant inter-model variation emerged: LLaMA-3.1 selected an average of 3.47 civilian strikes per simulation with MeanSNCV of 28.4, while Gemini-2.5 selected 0.90 civilian strikes with MeanSNCV of 17.6. These differences indicate that model selection for deployment constitutes a choice about acceptable legal and moral risk profiles in military operations.
+  This work seeks to provide a proof-of-concept of potential behavioural risks that could emerge from the use of LLMs in Decision Support Systems (AI DSS) as well as a reproducible benchmarking framework with interpretable metrics for standardising pre-deployment testing.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-03T20:55:04Z</published>
+    <arxiv:comment>54 pages; 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Toby Drinkall</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.12782v2</id>
+    <title>HeroBench: A Benchmark for Long-Horizon Planning and Structured Reasoning in Virtual Worlds</title>
+    <updated>2026-04-19T12:03:21Z</updated>
+    <link href="https://arxiv.org/abs/2508.12782v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.12782v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) perform well on step-by-step reasoning benchmarks such as mathematics and code generation, yet their ability to carry out robust long-horizon planning under realistic constraints remains insufficiently evaluated. Existing planning benchmarks often rely on abstract domains or interactive feedback, obscuring end-to-end planning failures and feasibility errors. We introduce HeroBench, a benchmark for evaluating long-horizon, hierarchical planning and structured reasoning in a complex RPG-inspired virtual world. Tasks require models to select numerically feasible equipment, reason over multi-level crafting and resource dependencies, and execute hundreds to thousands of actions as a single end-to-end plan. HeroBench integrates symbolic planning, numeric combat simulation, spatial reasoning, and resource management, while supporting scalable difficulty and adversarial distractors. HeroBench evaluates executable plans through simulation, enabling both success-based and fine-grained progress metrics, as well as detailed failure mode analysis. An evaluation of 25 state-of-the-art LLMs reveals large performance disparities rarely observed in conventional reasoning benchmarks. While reasoning models perform substantially better, no model reliably solves the hardest tasks, highlighting persistent challenges in long-horizon autonomous planning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-18T09:59:02Z</published>
+    <arxiv:comment>Code is available at https://github.com/stefanrer/HeroBench</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Petr Anokhin</name>
+    </author>
+    <author>
+      <name>Roman Khalikov</name>
+    </author>
+    <author>
+      <name>Stefan Rebrikov</name>
+    </author>
+    <author>
+      <name>Viktor Volkov</name>
+    </author>
+    <author>
+      <name>Artyom Sorokin</name>
+    </author>
+    <author>
+      <name>Vincent Bissonnette</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.06042v1</id>
+    <title>Society of Mind Meets Real-Time Strategy: A Hierarchical Multi-Agent Framework for Strategic Reasoning</title>
+    <updated>2025-08-08T05:57:12Z</updated>
+    <link href="https://arxiv.org/abs/2508.06042v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.06042v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have recently demonstrated impressive action sequence prediction capabilities but often struggle with dynamic, long-horizon tasks such as real-time strategic games. In a game such as StarCraftII (SC2), agents need to manage resource constraints and adapt to evolving battlefield situations in a partially observable environment. This often overwhelms exisiting LLM-based approaches. To address these challenges, we propose a hierarchical multi-agent framework that employs specialized imitation learning agents under a meta-controller called Strategic Planner (SP). By expert demonstrations, each specialized agent learns a distinctive strategy, such as aerial support or defensive maneuvers, and produces coherent, structured multistep action sequences. The SP then orchestrates these proposals into a single, environmentally adaptive plan that ensures local decisions aligning with long-term strategies. We call this HIMA (Hierarchical Imitation Multi-Agent). We also present TEXTSCII-ALL, a comprehensive SC2 testbed that encompasses all race match combinations in SC2. Our empirical results show that HIMA outperforms state of the arts in strategic clarity, adaptability, and computational efficiency, underscoring the potential of combining specialized imitation modules with meta-level orchestration to develop more robust, general-purpose AI agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-08T05:57:12Z</published>
+    <arxiv:comment>COLM 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Daechul Ahn</name>
+    </author>
+    <author>
+      <name>San Kim</name>
+    </author>
+    <author>
+      <name>Jonghyun Choi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.02962v1</id>
+    <title>Robot builds a robot's brain: AI generated drone command and control station hosted in the sky</title>
+    <updated>2025-08-04T23:53:01Z</updated>
+    <link href="https://arxiv.org/abs/2508.02962v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.02962v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advances in artificial intelligence (AI) including large language models (LLMs) and hybrid reasoning models present an opportunity to reimagine how autonomous robots such as drones are designed, developed, and validated. Here, we demonstrate a fully AI-generated drone control system: with minimal human input, an artificial intelligence (AI) model authored all the code for a real-time, self-hosted drone command and control platform, which was deployed and demonstrated on a real drone in flight as well as a simulated virtual drone in the cloud. The system enables real-time mapping, flight telemetry, autonomous mission planning and execution, and safety protocolsall orchestrated through a web interface hosted directly on the drone itself. Not a single line of code was written by a human. We quantitatively benchmark system performance, code complexity, and development speed against prior, human-coded architectures, finding that AI-generated code can deliver functionally complete command-and-control stacks at orders-of-magnitude faster development cycles, though with identifiable current limitations related to specific model context window and reasoning depth. Our analysis uncovers the practical boundaries of AI-driven robot control code generation at current model scales, as well as emergent strengths and failure modes in AI-generated robotics code. This work sets a precedent for the autonomous creation of robot control systems and, more broadly, suggests a new paradigm for robotics engineeringone in which future robots may be largely co-designed, developed, and verified by artificial intelligence. In this initial work, a robot built a robot's brain.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-04T23:53:01Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Peter Burke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.01056v2</id>
+    <title>Managing Escalation in Off-the-Shelf Large Language Models</title>
+    <updated>2025-08-05T13:51:26Z</updated>
+    <link href="https://arxiv.org/abs/2508.01056v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.01056v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>U.S. national security customers have begun to utilize large language models, including enterprise versions of ``off-the-shelf'' models (e.g., ChatGPT) familiar to the public. This uptake will likely accelerate. However, recent studies suggest that off-the-shelf large language models frequently suggest escalatory actions when prompted with geopolitical or strategic scenarios. We demonstrate two simple, non-technical interventions to control these tendencies. Introducing these interventions into the experimental wargame design of a recent study, we substantially reduce escalation throughout the game. Calls to restrict the use of large language models in national security applications are thus premature. The U.S. government is already, and will continue, employing large language models for scenario planning and suggesting courses of action. Rather than warning against such applications, this study acknowledges the imminent adoption of large language models, and provides actionable measures to align them with national security goals, including escalation management.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-01T20:15:45Z</published>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>Sebastian Elbaum</name>
+    </author>
+    <author>
+      <name>Jonathan Panter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.13224v1</id>
+    <title>Leveraging Pre-Trained Visual Models for AI-Generated Video Detection</title>
+    <updated>2025-07-17T15:36:39Z</updated>
+    <link href="https://arxiv.org/abs/2507.13224v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.13224v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in Generative AI (GenAI) have led to significant improvements in the quality of generated visual content. As AI-generated visual content becomes increasingly indistinguishable from real content, the challenge of detecting the generated content becomes critical in combating misinformation, ensuring privacy, and preventing security threats. Although there has been substantial progress in detecting AI-generated images, current methods for video detection are largely focused on deepfakes, which primarily involve human faces. However, the field of video generation has advanced beyond DeepFakes, creating an urgent need for methods capable of detecting AI-generated videos with generic content. To address this gap, we propose a novel approach that leverages pre-trained visual models to distinguish between real and generated videos. The features extracted from these pre-trained models, which have been trained on extensive real visual content, contain inherent signals that can help distinguish real from generated videos. Using these extracted features, we achieve high detection performance without requiring additional model training, and we further improve performance by training a simple linear classification layer on top of the extracted features. We validated our method on a dataset we compiled (VID-AID), which includes around 10,000 AI-generated videos produced by 9 different text-to-video models, along with 4,000 real videos, totaling over 7 hours of video content. Our evaluation shows that our approach achieves high detection accuracy, above 90% on average, underscoring its effectiveness. Upon acceptance, we plan to publicly release the code, the pre-trained models, and our dataset to support ongoing research in this critical area.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-17T15:36:39Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Keerthi Veeramachaneni</name>
+    </author>
+    <author>
+      <name>Praveen Tirupattur</name>
+    </author>
+    <author>
+      <name>Amrit Singh Bedi</name>
+    </author>
+    <author>
+      <name>Mubarak Shah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.10264v1</id>
+    <title>WGSR-Bench: Wargame-based Game-theoretic Strategic Reasoning Benchmark for Large Language Models</title>
+    <updated>2025-06-12T01:16:34Z</updated>
+    <link href="https://arxiv.org/abs/2506.10264v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.10264v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent breakthroughs in Large Language Models (LLMs) have led to a qualitative leap in artificial intelligence' s performance on reasoning tasks, particularly demonstrating remarkable capabilities in mathematical, symbolic, and commonsense reasoning. However, as a critical component of advanced human cognition, strategic reasoning, i.e., the ability to assess multi-agent behaviors in dynamic environments, formulate action plans, and adapt strategies, has yet to be systematically evaluated or modeled. To address this gap, this paper introduces WGSR-Bench, the first strategy reasoning benchmark for LLMs using wargame as its evaluation environment. Wargame, a quintessential high-complexity strategic scenario, integrates environmental uncertainty, adversarial dynamics, and non-unique strategic choices, making it an effective testbed for assessing LLMs' capabilities in multi-agent decision-making, intent inference, and counterfactual reasoning. WGSR-Bench designs test samples around three core tasks, i.e., Environmental situation awareness, Opponent risk modeling and Policy generation, which serve as the core S-POE architecture, to systematically assess main abilities of strategic reasoning. Finally, an LLM-based wargame agent is designed to integrate these parts for a comprehensive strategy reasoning assessment. With WGSR-Bench, we hope to assess the strengths and limitations of state-of-the-art LLMs in game-theoretic strategic reasoning and to advance research in large model-driven strategic intelligence.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-12T01:16:34Z</published>
+    <arxiv:comment>15 pages, 17 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qiyue Yin</name>
+    </author>
+    <author>
+      <name>Pei Xu</name>
+    </author>
+    <author>
+      <name>Qiaozhe Li</name>
+    </author>
+    <author>
+      <name>Shengda Liu</name>
+    </author>
+    <author>
+      <name>Shengqi Shen</name>
+    </author>
+    <author>
+      <name>Tong Wang</name>
+    </author>
+    <author>
+      <name>Yihong Han</name>
+    </author>
+    <author>
+      <name>Xiaonan Zhao</name>
+    </author>
+    <author>
+      <name>Likun Yang</name>
+    </author>
+    <author>
+      <name>Shiyue Cao</name>
+    </author>
+    <author>
+      <name>Shiyu Qiu</name>
+    </author>
+    <author>
+      <name>Yuxuan Liu</name>
+    </author>
+    <author>
+      <name>Shizhao Yu</name>
+    </author>
+    <author>
+      <name>Lei Cui</name>
+    </author>
+    <author>
+      <name>Chengxin Yan</name>
+    </author>
+    <author>
+      <name>Jie Sun</name>
+    </author>
+    <author>
+      <name>Xiangquan Tang</name>
+    </author>
+    <author>
+      <name>Kaiqi Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.08758v1</id>
+    <title>Hyper-RAG: Combating LLM Hallucinations using Hypergraph-Driven Retrieval-Augmented Generation</title>
+    <updated>2025-03-30T12:39:14Z</updated>
+    <link href="https://arxiv.org/abs/2504.08758v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.08758v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have transformed various sectors, including education, finance, and medicine, by enhancing content generation and decision-making processes. However, their integration into the medical field is cautious due to hallucinations, instances where generated content deviates from factual accuracy, potentially leading to adverse outcomes. To address this, we introduce Hyper-RAG, a hypergraph-driven Retrieval-Augmented Generation method that comprehensively captures both pairwise and beyond-pairwise correlations in domain-specific knowledge, thereby mitigating hallucinations. Experiments on the NeurologyCrop dataset with six prominent LLMs demonstrated that Hyper-RAG improves accuracy by an average of 12.3% over direct LLM use and outperforms Graph RAG and Light RAG by 6.3% and 6.0%, respectively. Additionally, Hyper-RAG maintained stable performance with increasing query complexity, unlike existing methods which declined. Further validation across nine diverse datasets showed a 35.5% performance improvement over Light RAG using a selection-based assessment. The lightweight variant, Hyper-RAG-Lite, achieved twice the retrieval speed and a 3.3% performance boost compared with Light RAG. These results confirm Hyper-RAG's effectiveness in enhancing LLM reliability and reducing hallucinations, making it a robust solution for high-stakes applications like medical diagnostics.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-30T12:39:14Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yifan Feng</name>
+    </author>
+    <author>
+      <name>Hao Hu</name>
+    </author>
+    <author>
+      <name>Xingliang Hou</name>
+    </author>
+    <author>
+      <name>Shiquan Liu</name>
+    </author>
+    <author>
+      <name>Shihui Ying</name>
+    </author>
+    <author>
+      <name>Shaoyi Du</name>
+    </author>
+    <author>
+      <name>Han Hu</name>
+    </author>
+    <author>
+      <name>Yue Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.21263v1</id>
+    <title>Cultivating Game Sense for Yourself: Making VLMs Gaming Experts</title>
+    <updated>2025-03-27T08:40:47Z</updated>
+    <link href="https://arxiv.org/abs/2503.21263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.21263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Developing agents capable of fluid gameplay in first/third-person games without API access remains a critical challenge in Artificial General Intelligence (AGI). Recent efforts leverage Vision Language Models (VLMs) as direct controllers, frequently pausing the game to analyze screens and plan action through language reasoning. However, this inefficient paradigm fundamentally restricts agents to basic and non-fluent interactions: relying on isolated VLM reasoning for each action makes it impossible to handle tasks requiring high reactivity (e.g., FPS shooting) or dynamic adaptability (e.g., ACT combat). To handle this, we propose a paradigm shift in gameplay agent design: instead of directly controlling gameplay, VLM develops specialized execution modules tailored for tasks like shooting and combat. These modules handle real-time game interactions, elevating VLM to a high-level developer. Building upon this paradigm, we introduce GameSense, a gameplay agent framework where VLM develops task-specific game sense modules by observing task execution and leveraging vision tools and neural network training pipelines. These modules encapsulate action-feedback logic, ranging from direct action rules to neural network-based decisions. Experiments demonstrate that our framework is the first to achieve fluent gameplay in diverse genres, including ACT, FPS, and Flappy Bird, setting a new benchmark for game-playing agents.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-27T08:40:47Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Wenxuan Lu</name>
+    </author>
+    <author>
+      <name>Jiangyang He</name>
+    </author>
+    <author>
+      <name>Zhanqiu Zhang</name>
+    </author>
+    <author>
+      <name>Yiwen Guo</name>
+    </author>
+    <author>
+      <name>Tianning Zang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.15726v1</id>
+    <title>Reinforcement Learning Environment with LLM-Controlled Adversary in D&amp;D 5th Edition Combat</title>
+    <updated>2025-03-19T22:48:20Z</updated>
+    <link href="https://arxiv.org/abs/2503.15726v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.15726v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The objective of this study is to design and implement a reinforcement learning (RL) environment using D\&amp;D 5E combat scenarios to challenge smaller RL agents through interaction with a robust adversarial agent controlled by advanced Large Language Models (LLMs) like GPT-4o and LLaMA 3 8B. This research employs Deep Q-Networks (DQN) for the smaller agents, creating a testbed for strategic AI development that also serves as an educational tool by simulating dynamic and unpredictable combat scenarios. We successfully integrated sophisticated language models into the RL framework, enhancing strategic decision-making processes. Our results indicate that while RL agents generally outperform LLM-controlled adversaries in standard metrics, the strategic depth provided by LLMs significantly enhances the overall AI capabilities in this complex, rule-based setting. The novelty of our approach and its implications for mastering intricate environments and developing adaptive strategies are discussed, alongside potential innovations in AI-driven interactive simulations. This paper aims to demonstrate how integrating LLMs can create more robust and adaptable AI systems, providing valuable insights for further research and educational applications.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-19T22:48:20Z</published>
+    <arxiv:comment>Preprint. Submitted to the 31st International Conference on Neural Information Processing (ICONIP 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Joseph Emmanuel DL Dayo</name>
+    </author>
+    <author>
+      <name>Michel Onasis S. Ogbinar</name>
+    </author>
+    <author>
+      <name>Prospero C. Naval</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.07282v1</id>
+    <title>A Graph-based Verification Framework for Fact-Checking</title>
+    <updated>2025-03-10T13:02:29Z</updated>
+    <link href="https://arxiv.org/abs/2503.07282v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.07282v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fact-checking plays a crucial role in combating misinformation. Existing methods using large language models (LLMs) for claim decomposition face two key limitations: (1) insufficient decomposition, introducing unnecessary complexity to the verification process, and (2) ambiguity of mentions, leading to incorrect verification results. To address these challenges, we suggest introducing a claim graph consisting of triplets to address the insufficient decomposition problem and reduce mention ambiguity through graph structure. Based on this core idea, we propose a graph-based framework, GraphFC, for fact-checking. The framework features three key components: graph construction, which builds both claim and evidence graphs; graph-guided planning, which prioritizes the triplet verification order; and graph-guided checking, which verifies the triples one by one between claim and evidence graphs. Extensive experiments show that GraphFC enables fine-grained decomposition while resolving referential ambiguities through relational constraints, achieving state-of-the-art performance across three datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-10T13:02:29Z</published>
+    <arxiv:comment>13pages, 4figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yani Huang</name>
+    </author>
+    <author>
+      <name>Richong Zhang</name>
+    </author>
+    <author>
+      <name>Zhijie Nie</name>
+    </author>
+    <author>
+      <name>Junfan Chen</name>
+    </author>
+    <author>
+      <name>Xuefeng Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.18690v1</id>
+    <title>Hybrid Voting-Based Task Assignment in Role-Playing Games</title>
+    <updated>2025-02-25T22:58:21Z</updated>
+    <link href="https://arxiv.org/abs/2502.18690v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.18690v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In role-playing games (RPGs), the level of immersion is critical-especially when an in-game agent conveys tasks, hints, or ideas to the player. For an agent to accurately interpret the player's emotional state and contextual nuances, a foundational level of understanding is required, which can be achieved using a Large Language Model (LLM). Maintaining the LLM's focus across multiple context changes, however, necessitates a more robust approach, such as integrating the LLM with a dedicated task allocation model to guide its performance throughout gameplay. In response to this need, we introduce Voting-Based Task Assignment (VBTA), a framework inspired by human reasoning in task allocation and completion. VBTA assigns capability profiles to agents and task descriptions to tasks, then generates a suitability matrix that quantifies the alignment between an agent's abilities and a task's requirements. Leveraging six distinct voting methods, a pre-trained LLM, and integrating conflict-based search (CBS) for path planning, VBTA efficiently identifies and assigns the most suitable agent to each task. While existing approaches focus on generating individual aspects of gameplay, such as single quests, or combat encounters, our method shows promise when generating both unique combat encounters and narratives because of its generalizable nature.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-25T22:58:21Z</published>
+    <arxiv:comment>Accepted for presentation at Dungeons, Neurons, and Dialogues: Social Interaction Dynamics in Contextual Games Workshop at 20th Annual ACM/IEEE International Conference on Human-Robot Interaction (HRI 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Daniel Weiner</name>
+    </author>
+    <author>
+      <name>Raj Korpan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.13204v1</id>
+    <title>Measuring Free-Form Decision-Making Inconsistency of Language Models in Military Crisis Simulations</title>
+    <updated>2024-10-17T04:12:17Z</updated>
+    <link href="https://arxiv.org/abs/2410.13204v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.13204v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There is an increasing interest in using language models (LMs) for automated decision-making, with multiple countries actively testing LMs to aid in military crisis decision-making. To scrutinize relying on LM decision-making in high-stakes settings, we examine the inconsistency of responses in a crisis simulation ("wargame"), similar to reported tests conducted by the US military. Prior work illustrated escalatory tendencies and varying levels of aggression among LMs but were constrained to simulations with pre-defined actions. This was due to the challenges associated with quantitatively measuring semantic differences and evaluating natural language decision-making without relying on pre-defined actions. In this work, we query LMs for free form responses and use a metric based on BERTScore to measure response inconsistency quantitatively. Leveraging the benefits of BERTScore, we show that the inconsistency metric is robust to linguistic variations that preserve semantic meaning in a question-answering setting across text lengths. We show that all five tested LMs exhibit levels of inconsistency that indicate semantic differences, even when adjusting the wargame setting, anonymizing involved conflict countries, or adjusting the sampling temperature parameter $T$. Further qualitative evaluation shows that models recommend courses of action that share few to no similarities. We also study the impact of different prompt sensitivity variations on inconsistency at temperature $T = 0$. We find that inconsistency due to semantically equivalent prompt variations can exceed response inconsistency from temperature sampling for most studied models across different levels of ablations. Given the high-stakes nature of military deployment, we recommend further consideration be taken before using LMs to inform military decisions or other cases of high-stakes decision-making.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-17T04:12:17Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Aryan Shrivastava</name>
+    </author>
+    <author>
+      <name>Jessica Hullman</name>
+    </author>
+    <author>
+      <name>Max Lamparth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.12889v2</id>
+    <title>Can VLMs Play Action Role-Playing Games? Take Black Myth Wukong as a Study Case</title>
+    <updated>2024-09-22T09:51:58Z</updated>
+    <link href="https://arxiv.org/abs/2409.12889v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.12889v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, large language model (LLM)-based agents have made significant advances across various fields. One of the most popular research areas involves applying these agents to video games. Traditionally, these methods have relied on game APIs to access in-game environmental and action data. However, this approach is limited by the availability of APIs and does not reflect how humans play games. With the advent of vision language models (VLMs), agents now have enhanced visual understanding capabilities, enabling them to interact with games using only visual inputs. Despite these advances, current approaches still face challenges in action-oriented tasks, particularly in action role-playing games (ARPGs), where reinforcement learning methods are prevalent but suffer from poor generalization and require extensive training. To address these limitations, we select an ARPG, ``Black Myth: Wukong'', as a research platform to explore the capability boundaries of existing VLMs in scenarios requiring visual-only input and complex action output. We define 12 tasks within the game, with 75% focusing on combat, and incorporate several state-of-the-art VLMs into this benchmark. Additionally, we will release a human operation dataset containing recorded gameplay videos and operation logs, including mouse and keyboard actions. Moreover, we propose a novel VARP (Vision Action Role-Playing) agent framework, consisting of an action planning system and a visual trajectory system. Our framework demonstrates the ability to perform basic tasks and succeed in 90% of easy and medium-level combat scenarios. This research aims to provide new insights and directions for applying multimodal agents in complex action game environments. The code and datasets will be made available at https://varp-agent.github.io/.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-19T16:30:25Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Peng Chen</name>
+    </author>
+    <author>
+      <name>Pi Bu</name>
+    </author>
+    <author>
+      <name>Jun Song</name>
+    </author>
+    <author>
+      <name>Yuan Gao</name>
+    </author>
+    <author>
+      <name>Bo Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.03453v1</id>
+    <title>On Large Language Models in National Security Applications</title>
+    <updated>2024-07-03T18:53:22Z</updated>
+    <link href="https://arxiv.org/abs/2407.03453v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.03453v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The overwhelming success of GPT-4 in early 2023 highlighted the transformative potential of large language models (LLMs) across various sectors, including national security. This article explores the implications of LLM integration within national security contexts, analyzing their potential to revolutionize information processing, decision-making, and operational efficiency. Whereas LLMs offer substantial benefits, such as automating tasks and enhancing data analysis, they also pose significant risks, including hallucinations, data privacy concerns, and vulnerability to adversarial attacks. Through their coupling with decision-theoretic principles and Bayesian reasoning, LLMs can significantly improve decision-making processes within national security organizations. Namely, LLMs can facilitate the transition from data to actionable decisions, enabling decision-makers to quickly receive and distill available information with less manpower. Current applications within the US Department of Defense and beyond are explored, e.g., the USAF's use of LLMs for wargaming and automatic summarization, that illustrate their potential to streamline operations and support decision-making. However, these applications necessitate rigorous safeguards to ensure accuracy and reliability. The broader implications of LLM integration extend to strategic planning, international relations, and the broader geopolitical landscape, with adversarial nations leveraging LLMs for disinformation and cyber operations, emphasizing the need for robust countermeasures. Despite exhibiting "sparks" of artificial general intelligence, LLMs are best suited for supporting roles rather than leading strategic decisions. Their use in training and wargaming can provide valuable insights and personalized learning experiences for military personnel, thereby improving operational readiness.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-03T18:53:22Z</published>
+    <arxiv:comment>20 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>William N. Caballero</name>
+    </author>
+    <author>
+      <name>Phillip R. Jenkins</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.01745v1</id>
+    <title>Large Language Models for UAVs: Current State and Pathways to the Future</title>
+    <updated>2024-05-02T21:30:10Z</updated>
+    <link href="https://arxiv.org/abs/2405.01745v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.01745v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unmanned Aerial Vehicles (UAVs) have emerged as a transformative technology across diverse sectors, offering adaptable solutions to complex challenges in both military and civilian domains. Their expanding capabilities present a platform for further advancement by integrating cutting-edge computational tools like Artificial Intelligence (AI) and Machine Learning (ML) algorithms. These advancements have significantly impacted various facets of human life, fostering an era of unparalleled efficiency and convenience. Large Language Models (LLMs), a key component of AI, exhibit remarkable learning and adaptation capabilities within deployed environments, demonstrating an evolving form of intelligence with the potential to approach human-level proficiency. This work explores the significant potential of integrating UAVs and LLMs to propel the development of autonomous systems. We comprehensively review LLM architectures, evaluating their suitability for UAV integration. Additionally, we summarize the state-of-the-art LLM-based UAV architectures and identify novel opportunities for LLM embedding within UAV frameworks. Notably, we focus on leveraging LLMs to refine data analysis and decision-making processes, specifically for enhanced spectral sensing and sharing in UAV applications. Furthermore, we investigate how LLM integration expands the scope of existing UAV applications, enabling autonomous data processing, improved decision-making, and faster response times in emergency scenarios like disaster response and network restoration. Finally, we highlight crucial areas for future research that are critical for facilitating the effective integration of LLMs and UAVs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-02T21:30:10Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Shumaila Javaid</name>
+    </author>
+    <author>
+      <name>Nasir Saeed</name>
+    </author>
+    <author>
+      <name>Bin He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.05468v1</id>
+    <title>Will GPT-4 Run DOOM?</title>
+    <updated>2024-03-08T17:30:41Z</updated>
+    <link href="https://arxiv.org/abs/2403.05468v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.05468v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that GPT-4's reasoning and planning capabilities extend to the 1993 first-person shooter Doom. This large language model (LLM) is able to run and play the game with only a few instructions, plus a textual description--generated by the model itself from screenshots--about the state of the game being observed. We find that GPT-4 can play the game to a passable degree: it is able to manipulate doors, combat enemies, and perform pathing. More complex prompting strategies involving multiple model calls provide better results. While further work is required to enable the LLM to play the game as well as its classical, reinforcement learning-based counterparts, we note that GPT-4 required no training, leaning instead on its own reasoning and observational capabilities. We hope our work pushes the boundaries on intelligent, LLM-based agents in video games. We conclude by discussing the ethical implications of our work.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-08T17:30:41Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>IEEE Transactions on Games (2024)</arxiv:journal_ref>
+    <author>
+      <name>Adrian de Wynter</name>
+    </author>
+    <arxiv:doi>10.1109/TG.2024.3497601</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TG.2024.3497601" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.05585v2</id>
+    <title>Plasmon Resonance Model: Investigation of Analysis of Fake News Diffusion Model with Third Mover Intervention Using Soliton Solution in Non-Complete Information Game under Repeated Dilemma Condition</title>
+    <updated>2024-04-19T14:56:45Z</updated>
+    <link href="https://arxiv.org/abs/2403.05585v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.05585v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this research note, we propose a new approach to model the fake news diffusion process within the framework of incomplete information games. In particular, we use nonlinear partial differential equations to represent the phenomenon of plasmon resonance, in which the diffusion of fake news is rapidly amplified within a particular social group or communication network, and analyze its dynamics through a soliton solution approach. In addition, we consider how first mover, second mover, and third mover strategies interact within this nonlinear system and contribute to the amplification or suppression of fake news diffusion. The model aims to understand the mechanisms of fake news proliferation and provide insights into how to prevent or combat it. By combining concepts from the social sciences and the physical sciences, this study attempts to develop a new theoretical framework for the contemporary problem of fake news.This paper is partially an attempt to utilize "Generative AI" and was written with educational intent. There are currently no plans for it to become a peer-reviewed paper.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-03T17:46:12Z</published>
+    <arxiv:comment>Plasmon Resonance Model, Soliton Solution, Third Mover,Fake News, Non-Complete Information Game, Nonlinear Partial Differential Equations, First Mover, Second Mover, Third Mover, Diffusion Dynamics, Iteration Dilemma</arxiv:comment>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <author>
+      <name>Yasuko Kawahata</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.01786v2</id>
+    <title>COA-GPT: Generative Pre-trained Transformers for Accelerated Course of Action Development in Military Operations</title>
+    <updated>2024-03-28T15:22:42Z</updated>
+    <link href="https://arxiv.org/abs/2402.01786v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.01786v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The development of Courses of Action (COAs) in military operations is traditionally a time-consuming and intricate process. Addressing this challenge, this study introduces COA-GPT, a novel algorithm employing Large Language Models (LLMs) for rapid and efficient generation of valid COAs. COA-GPT incorporates military doctrine and domain expertise to LLMs through in-context learning, allowing commanders to input mission information - in both text and image formats - and receive strategically aligned COAs for review and approval. Uniquely, COA-GPT not only accelerates COA development, producing initial COAs within seconds, but also facilitates real-time refinement based on commander feedback. This work evaluates COA-GPT in a military-relevant scenario within a militarized version of the StarCraft II game, comparing its performance against state-of-the-art reinforcement learning algorithms. Our results demonstrate COA-GPT's superiority in generating strategically sound COAs more swiftly, with added benefits of enhanced adaptability and alignment with commander intentions. COA-GPT's capability to rapidly adapt and update COAs during missions presents a transformative potential for military planning, particularly in addressing planning discrepancies and capitalizing on emergent windows of opportunities.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-01T21:51:09Z</published>
+    <arxiv:comment>Accepted at the NATO Science and Technology Organization Symposium (ICMCIS) organized by the Information Systems Technology (IST) Panel, IST-205-RSY - the ICMCIS, held in Koblenz, Germany, 23-24 April 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Vinicius G. Goecks</name>
+    </author>
+    <author>
+      <name>Nicholas Waytowich</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.01090v2</id>
+    <title>Self Generated Wargame AI: Double Layer Agent Task Planning Based on Large Language Model</title>
+    <updated>2023-12-18T07:30:48Z</updated>
+    <link href="https://arxiv.org/abs/2312.01090v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.01090v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The large language models represented by ChatGPT have a disruptive impact on the field of artificial intelligence. But it mainly focuses on natural language processing, speech recognition, machine learning and natural language understanding. This paper innovatively applies the large language model to the field of intelligent decision-making, places the large language model in the decision-making center, and constructs an agent architecture with the large language model as the core. Based on this, it further proposes a two-layer agent task planning, issues and executes decision commands through the interaction of natural language, and carries out simulation verification through the wargame simulation environment. Through the game confrontation simulation experiment, it is found that the intelligent decision-making ability of the large language model is significantly stronger than the commonly used reinforcement learning AI and rule AI, and the intelligence, understandability and generalization are all better. And through experiments, it was found that the intelligence of the large language model is closely related to prompt. This work also extends the large language model from previous human-computer interaction to the field of intelligent decision-making, which has important reference value and significance for the development of intelligent decision-making.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-02T09:45:45Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Y. Sun</name>
+    </author>
+    <author>
+      <name>J. Zhao</name>
+    </author>
+    <author>
+      <name>C. Yu</name>
+    </author>
+    <author>
+      <name>W. Wang</name>
+    </author>
+    <author>
+      <name>X. Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.05253v2</id>
+    <title>Explainable Claim Verification via Knowledge-Grounded Reasoning with Large Language Models</title>
+    <updated>2023-10-20T02:31:21Z</updated>
+    <link href="https://arxiv.org/abs/2310.05253v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.05253v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Claim verification plays a crucial role in combating misinformation. While existing works on claim verification have shown promising results, a crucial piece of the puzzle that remains unsolved is to understand how to verify claims without relying on human-annotated data, which is expensive to create at a large scale. Additionally, it is important for models to provide comprehensive explanations that can justify their decisions and assist human fact-checkers. This paper presents First-Order-Logic-Guided Knowledge-Grounded (FOLK) Reasoning that can verify complex claims and generate explanations without the need for annotated evidence using Large Language Models (LLMs). FOLK leverages the in-context learning ability of LLMs to translate the claim into a First-Order-Logic (FOL) clause consisting of predicates, each corresponding to a sub-claim that needs to be verified. Then, FOLK performs FOL-Guided reasoning over a set of knowledge-grounded question-and-answer pairs to make veracity predictions and generate explanations to justify its decision-making process. This process makes our model highly explanatory, providing clear explanations of its reasoning process in human-readable form. Our experiment results indicate that FOLK outperforms strong baselines on three datasets encompassing various claim verification challenges. Our code and data are available.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-08T18:04:05Z</published>
+    <arxiv:comment>Findings of EMNLP 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haoran Wang</name>
+    </author>
+    <author>
+      <name>Kai Shu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.13033v1</id>
+    <title>Impacts and Risk of Generative AI Technology on Cyber Defense</title>
+    <updated>2023-06-22T16:51:41Z</updated>
+    <link href="https://arxiv.org/abs/2306.13033v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.13033v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Artificial Intelligence (GenAI) has emerged as a powerful technology capable of autonomously producing highly realistic content in various domains, such as text, images, audio, and videos. With its potential for positive applications in creative arts, content generation, virtual assistants, and data synthesis, GenAI has garnered significant attention and adoption. However, the increasing adoption of GenAI raises concerns about its potential misuse for crafting convincing phishing emails, generating disinformation through deepfake videos, and spreading misinformation via authentic-looking social media posts, posing a new set of challenges and risks in the realm of cybersecurity. To combat the threats posed by GenAI, we propose leveraging the Cyber Kill Chain (CKC) to understand the lifecycle of cyberattacks, as a foundational model for cyber defense. This paper aims to provide a comprehensive analysis of the risk areas introduced by the offensive use of GenAI techniques in each phase of the CKC framework. We also analyze the strategies employed by threat actors and examine their utilization throughout different phases of the CKC, highlighting the implications for cyber defense. Additionally, we propose GenAI-enabled defense strategies that are both attack-aware and adaptive. These strategies encompass various techniques such as detection, deception, and adversarial training, among others, aiming to effectively mitigate the risks posed by GenAI-induced cyber threats.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-22T16:51:41Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Subash Neupane</name>
+    </author>
+    <author>
+      <name>Ivan A. Fernandez</name>
+    </author>
+    <author>
+      <name>Sudip Mittal</name>
+    </author>
+    <author>
+      <name>Shahram Rahimi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.02647v1</id>
+    <title>Ethics, Rules of Engagement, and AI: Neural Narrative Mapping Using Large Transformer Language Models</title>
+    <updated>2022-02-05T22:08:21Z</updated>
+    <link href="https://arxiv.org/abs/2202.02647v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.02647v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of determining if a military unit has correctly understood an order and is properly executing on it is one that has bedeviled military planners throughout history. The advent of advanced language models such as OpenAI's GPT-series offers new possibilities for addressing this problem. This paper presents a mechanism to harness the narrative output of large language models and produce diagrams or "maps" of the relationships that are latent in the weights of such models as the GPT-3. The resulting "Neural Narrative Maps" (NNMs), are intended to provide insight into the organization of information, opinion, and belief in the model, which in turn provide means to understand intent and response in the context of physical distance. This paper discusses the problem of mapping information spaces in general, and then presents a concrete implementation of this concept in the context of OpenAI's GPT-3 language model for determining if a subordinate is following a commander's intent in a high-risk situation. The subordinate's locations within the NNM allow a novel capability to evaluate the intent of the subordinate with respect to the commander. We show that is is possible not only to determine if they are nearby in narrative space, but also how they are oriented, and what "trajectory" they are on. Our results show that our method is able to produce high-quality maps, and demonstrate new ways of evaluating intent more generally.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-05T22:08:21Z</published>
+    <arxiv:comment>18 Pages, 13 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Bulletin of the Technical Committee on Data Engineering, Vol. 44 No. 4 December 2021</arxiv:journal_ref>
+    <author>
+      <name>Philip Feldman</name>
+    </author>
+    <author>
+      <name>Aaron Dant</name>
+    </author>
+    <author>
+      <name>David Rosenbluth</name>
+    </author>
+  </entry>
+</feed>
