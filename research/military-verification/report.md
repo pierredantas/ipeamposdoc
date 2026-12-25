@@ -1,7 +1,6 @@
 # How studies check military plans written by language models: a review of 37 studies
 
-Draft of December 25, 2026. Not frozen. Counts can change with the 17 unread records, the four unclear ones, and
-the full reading of 7 abstract-only studies. Nobody has checked the coding.
+Draft of December 25, 2026. Not frozen. The search for full texts is closed. Nobody has checked the coding.
 
 ## Abstract
 
@@ -69,7 +68,8 @@ during the first batch, and decisions were not logged per model; the second batc
 **Full text.** All 82 included and unclear records went to full-text reading. We obtained and read 53 (14 by direct
 download and 39 downloaded by the first author), including one data sheet. Twelve were coded from the abstract alone
 because the full text was out of reach: journals behind CNKI or a paywall, or a server that cut the transfer short. One of the twelve, M0366, stays unclear because its abstract does not show that a model writes
-a plan. Seventeen unclear records are not read.
+a plan. Seventeen unclear records are not read. We closed the search
+for full texts on December 25, 2026, so 29 of the 82 records have none (`amendments.md`).
 
 **Coding.** For each record we coded whether a model writes a plan, the plan type, and the kind of check on the plan:
 none, simulation, written rule, second model, person, or formal method. Of the 53 records read, 17 were dropped on a
@@ -172,7 +172,8 @@ The 7 studies coded from the abstract alone are the part of the count most expos
   published.
 - Web of Science is not searched. The other five sources and the map are.
 - 7 of 37 studies are coded from the abstract alone and 22 from the abstract and key passages. M0082 is abstract only and
-  not counted, 4 records stay unclear (M0330, M0333, M0351, M0366), and 17 are unread.
+  not counted, 4 records stay unclear (M0330, M0333, M0351, M0366), and 17 are unread. The search for
+  these texts is closed. Without the 7 abstract-only studies, 10 of 30 have no check and the formal count is still 1.
 - The scope ruling came after the checks were coded. Section 3.1 gives the counts with and without it.
 - The targeted search covers two sources and rests on abstracts that name the formal method. A study that uses a formal
   check without saying so in its abstract would be missed.
@@ -181,9 +182,10 @@ The 7 studies coded from the abstract alone are the part of the count most expos
 
 ## 6. Status
 
-The plan is frozen (`plan.md`, December 25, 2026), with one amendment for Web of Science in `amendments.md`. The
-37 studies stay above the 25-study threshold in the plan's stopping rule. Before any submission: human check of a sample,
-full reading of the 7 abstract-only studies and the 4 unclear records, and the 17 missing full texts.
+The plan is frozen (`plan.md`, December 25, 2026), with two amendments in `amendments.md`: Web of Science and the
+missing full texts. The
+37 studies stay above the 25-study threshold in the plan's stopping rule. A human check of a
+sample comes before any submission.
 
 ## Appendix: included studies
 
