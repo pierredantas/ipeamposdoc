@@ -1,55 +1,19 @@
 id,decision,doi,year,title
-M0046,unclear,10.2139/ssrn.5862344,2025,Understanding LLM Limitations in Tactical Mission Planning
-M0047,unclear,10.1109/cvprw63382.2024.00295,2024,"Large Language Models in Wargaming: Methodology, Application, and Robustness"
-M0048,unclear,10.1177/15485129261438519,2026,Effective and responsible use of large language models in strategic wargaming
-M0049,unclear,10.1007/978-981-92-3397-7_26,2026,Research on Methods for Empowering Wargaming System with Large Language Models
-M0050,unclear,10.9717/kmms.2026.29.1.092,2026,Improving LLM-based Wargame Engagement Scenario Generation via DEVS-based Combat Modeling and Simulation
-M0056,unclear,10.1109/milcom67113.2026.11820327,2026,Recursive Vision-Language Models for Military Planning
-M0058,unclear,10.1109/ro-man63969.2025.11217764,2025,Say’n’Fly: An LLM-Modulo Online Planning Framework to Automate UAV Command and Control
-M0062,unclear,10.33778/kcsa.2026.26.4.225,2026,A Red AI vs. Blue AI Wargaming Framework for Cyber Defense Course of Action Decision Support
-M0063,include,10.1016/j.dt.2025.09.004,2025,Command-agent: Reconstructing warfare simulation and command decision-making using large language models
-M0068,unclear,10.1016/j.imavis.2025.105489,2025,Enhancing trust in Large Language Models for streamlined decision-making in military operations
-M0073,unclear,10.65243/s.9.1.2,2025,Integrating Generative AI into Tactical Military Decision-Making
-M0076,include,10.24405/22133,2026,Enhancing military decision-making through simulation-guided post-training of Large Language Models
-M0079,unclear,10.1109/spic68204.2025.11470852,2025,Intelligent Task Planning Method for Drones Based on Multimodal Large Language Models and Open3D Visualization
-M0080,unclear,10.19693/j.issn.1673-3185.04511,2025,Adaptive path planning for unmanned surface vehicle swarms driven by large language models
-M0081,unclear,,2025,"Leveraging AI to Learn, Optimize, and Wargame Strategic Laydown and Dispersal of USN Operating Forces (Continu"
-M0082,include,10.16356/j.1005-2615.2025.06.004,2025,Swarm Cooperation Decision‑Making Based on Large Language Models
-M0083,include,10.1109/ijcnn69854.2026.11729635,2026,Multi-Panzer: a LLM-based Multi-agent System for Tank Detachment Combat Simulation
-M0085,include,10.1109/iccwamtip72078.2026.11769167,2026,Distilling Multi-Step Tactical Plans From Large Language Models For Uav-Swarm Sead
-M0088,unclear,10.5573/ieie.2026.63.11.211,2026,Generation and Validation of Synthetic Military Training Schedules Using Constraint-Based Rescheduling and a L
-M0089,unclear,10.1109/icccs69761.2026.11613233,2026,TextWargame: A Benchmark Evaluating LLMs on Strategic Reasoning
-M0091,unclear,10.5281/zenodo.22993237,2026,Reinterpreting AI-Enabled Wargaming Through Sun Tzu's Tactical Principles: Insights from the U.S. Army Command
-M0093,include,,2025,Development of an ICP-LLM to support the creation of an Intelligence Collection Plan (ICP)
-M0094,unclear,10.1109/icus61736.2024.10839948,2024,Adversarial and Cooperation Tasks in Multi- Agent System with Large Language Models
-M0096,include,10.1109/ijcnn69854.2026.11729138,2026,Naval Missile Strike Layout: A Hybrid LLM Agent Architecture for Naval Firepower Planning
-M0098,include,10.1109/prai70962.2026.11808980,2026,Can Large Language Models Act as Decision Maker in the Fog of War: Using StarCraft II as a Testbed
-M0100,unclear,,2023,"Leverage AI to Learn, Optimize, and Wargame (LAILOW) for Strategic Laydown and Dispersal (SLD) of the Operatin"
-M0101,unclear,10.48448/yyc2-1b30,2026,Evaluating the Efficacy of Small Language Models as Decision Support Tools at the Edge
-M0105,unclear,10.1007/978-3-031-96522-7_1,2025,How Can LLM Improve Efficiency of C4ISR?
-M0111,unclear,10.1109/bigdia60676.2023.10429554,2023,Exploration of the Application of ChatGPT in Command and Control
-M0114,unclear,10.5171/2025.4531325,2026,Voice-Driven C2: A Multilingual Generative AI System for Real-Time Geospatial Interaction in Military Operatio
-M0119,unclear,10.1201/9781003688174-3,2026,Designing of Drone Swarms Using Generative AI
-M0124,include,10.1109/nnice64954.2025.11064723,2025,An Autonomous Decision-Making Method for Unmanned Vehicle Based on the Collaboration of Large Language Model a
-M0126,unclear,10.19693/j.issn.1673-3185.04592,2026,A decision architecture for unmanned surface vehicle swarms using large language models and prompt engineering
-M0127,unclear,10.1109/icpcsn65854.2025.11035657,2025,"Enhancing UAV Path Planning in Dynamic Environments with RRT, BFOA, and Generative AI-based Predictive Models"
-M0130,include,10.1109/lcn65610.2025.11146384,2025,Agentic Generative AI for Automation of Cyber Security Attack Chains in Tactical MANETs
-M0133,include,10.1109/tvt.2026.3718348,2026,LLM-Enhanced Resilient UAV Swarm Operations in Low-Altitude Wireless Networks
-M0135,unclear,10.1109/tii.2026.3706785,2026,A Hierarchical LLM-RL Framework for Natural-Language-Guided Decision Making in MultiUAV Systems
-M0140,unclear,10.1007/978-981-95-8435-2_66,2026,Risk-Aware Order Dispatching–Grabbing Framework for Cross-Domain Swarm Task Allocation
-M0142,include,10.1117/12.3116889,2026,From menus to natural human interaction: integrating generative AI into tactical C2 swarm systems
-M0149,unclear,10.57760/sciencedb.41789,2026,Experimental Results of Task-Level CoA Planning
-M0151,unclear,10.17605/osf.io/s425v,2026,Do small open-weight LLMs apply IHL when advising on strike decisions? A pre-registered factorial benchmark
-M0155,unclear,10.52798/kadis.2026.33.1.3,2026,A Study on Military AI Agent System Design Based on Cognitive Architecture
-M0159,include,10.1109/smc58881.2025.11342652,2025,BT-D2: A Hierarchical Combat Task Decomposition Framework with Dynamic Constraint Injection in Behavior Tree
-M0162,unclear,10.48448/zqwa-dz70,2026,Automation to Address Civil Considerations in the Marine Corps Planning Process
-M0167,unclear,10.19062/2247-3173.2024.25.7,2024,ASPECTS REGARDING ARTIFICIAL INTELLIGENCE USE IN MILITARY AND ENGINEERING SCIENCES AIRCRAFT PROPULSION
-M0186,unclear,10.48448/3xr8-g095,2026,"Decision Engine for Situational Context, Autonomous Replanning, Task Execution & Scheduling"
-M0193,unclear,10.54941/ahfe1005917,2025,AI-Powered Auditory Control and Augmented Reality Interfaces for UAVs - A Contactless Control and Situation Aw
-M0203,include,10.5220/0014612000004067,2026,Tactical Overlay Interpretation: A Pattern-Recognition Study of Compact VLMs
-M0219,unclear,10.48448/thdv-7e24,2026,Precision at Scale for Adversary-Aware Decision Support
-M0220,unclear,10.48448/kncq-9e21,2026,Kennedy PCM: Persistent Geometric Cognition for the Naval Command Center of the Future
-M0226,unclear,10.1109/aice71085.2026.11736930,2026,A Multi-Agent Method for Resource-Scheduling Scheme Generation in Complex Task Scenarios
-M0232,unclear,10.1109/lra.2024.3522779,2024,Iteratively Adding Latent Human Knowledge Within Trajectory Optimization Specifications Improves Learning and 
-M0313,include,10.1016/j.dt.2026.06.004,2026,Progressive knowledge-enhanced instruction generation for tactical UAV swarms
-M0325,unclear,10.1109/ichms65439.2025.11154241,2025,An LLM-Based Agentic Natural Language Dialogue System Approach for Helicopter MUM-T Operations
+"M0049","unclear","10.1007/978-981-92-3397-7_26","2026","Research on Methods for Empowering Wargaming System with Large Language Models"
+"M0050","unclear","10.9717/kmms.2026.29.1.092","2026","Improving LLM-based Wargame Engagement Scenario Generation via DEVS-based Combat Modeling and Simulation"
+"M0062","unclear","10.33778/kcsa.2026.26.4.225","2026","A Red AI vs. Blue AI Wargaming Framework for Cyber Defense Course of Action Decision Support"
+"M0081","unclear","","2025","Leveraging AI to Learn, Optimize, and Wargame Strategic Laydown and Dispersal of USN Operating Forces (Continu"
+"M0088","unclear","10.5573/ieie.2026.63.11.211","2026","Generation and Validation of Synthetic Military Training Schedules Using Constraint-Based Rescheduling and a L"
+"M0100","unclear","","2023","Leverage AI to Learn, Optimize, and Wargame (LAILOW) for Strategic Laydown and Dispersal (SLD) of the Operatin"
+"M0101","unclear","10.48448/yyc2-1b30","2026","Evaluating the Efficacy of Small Language Models as Decision Support Tools at the Edge"
+"M0105","unclear","10.1007/978-3-031-96522-7_1","2025","How Can LLM Improve Efficiency of C4ISR?"
+"M0119","unclear","10.1201/9781003688174-3","2026","Designing of Drone Swarms Using Generative AI"
+"M0126","unclear","10.19693/j.issn.1673-3185.04592","2026","A decision architecture for unmanned surface vehicle swarms using large language models and prompt engineering"
+"M0140","unclear","10.1007/978-981-95-8435-2_66","2026","Risk-Aware Order Dispatching–Grabbing Framework for Cross-Domain Swarm Task Allocation"
+"M0149","unclear","10.57760/sciencedb.41789","2026","Experimental Results of Task-Level CoA Planning"
+"M0151","unclear","10.17605/osf.io/s425v","2026","Do small open-weight LLMs apply IHL when advising on strike decisions? A pre-registered factorial benchmark"
+"M0155","unclear","10.52798/kadis.2026.33.1.3","2026","A Study on Military AI Agent System Design Based on Cognitive Architecture"
+"M0162","unclear","10.48448/zqwa-dz70","2026","Automation to Address Civil Considerations in the Marine Corps Planning Process"
+"M0186","unclear","10.48448/3xr8-g095","2026","Decision Engine for Situational Context, Autonomous Replanning, Task Execution & Scheduling"
+"M0219","unclear","10.48448/thdv-7e24","2026","Precision at Scale for Adversary-Aware Decision Support"
+"M0220","unclear","10.48448/kncq-9e21","2026","Kennedy PCM: Persistent Geometric Cognition for the Naval Command Center of the Future"

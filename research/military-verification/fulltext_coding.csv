@@ -30,3 +30,25 @@ M0313,include,,instruction sequences for tactical UAV swarms,model;rule;simulati
 M0052,include,,course of action from an agent under deceptive intelligence,none,"Attack study: prompt-level doctrinal safeguards fail; cross-channel verification and human escalation are recommended, not tested; borderline scope",abstract and key passages
 M0067,include,,point selection and real-time commands in a tank combat simulation,none,Evaluated in simulation; no check on the output stated; borderline scope (wargame commands),abstract and key passages
 M0082,include,,task allocation and continuous spatial decisions for a swarm (COA-LLM),not read,Full text not obtained (journal site and CNKI blocked automated access); abstract names a perception-decision-execution loop and no check on the plan; kept at abstract level,abstract only
+M0046,include,,operational plan from the Military Decision-Making Process,person,Human review of commercial-model plans is required before use; the paper lists LLM limits,abstract and key passages
+M0047,include,,decisions in a commercial wargame,none,Tests robustness to misleading input; no check on outputs; borderline scope (wargame decisions),abstract and key passages
+M0048,exclude,X5,"wargame texts and components, not plans",,,abstract and key passages
+M0056,exclude,X5,answers to questions about maps,,,abstract and key passages
+M0058,include,,UAV mission plan from commands,rule,Infeasible actions are discarded with domain knowledge; tested in search and rescue scenarios; borderline scope,abstract and key passages
+M0068,exclude,X4,position paper on LLMs in military decisions,,,abstract and key passages
+M0073,include,,course of action for an attack,person,"Author evaluation of the ChatGPT course of action; human oversight recommended, not built in",abstract and key passages
+M0079,include,,UAV mission plan,simulation,Open3D visual simulation closes a decision-execution-verification loop; borderline scope,abstract and key passages
+M0080,exclude,X2,"USV swarm path planning, military operations named only as one use",,,abstract and key passages
+M0089,exclude,X5,benchmark of strategic reasoning,,,abstract and key passages
+M0091,exclude,X4,analysis essay on a wargame experiment,,,abstract and key passages
+M0094,include,,strategic plan for combat UAVs,none,"LLM plans, agents execute; simulations only; no check on the plan",abstract and key passages
+M0111,exclude,X4,overview of ChatGPT uses in command and control,,,abstract and key passages
+M0114,exclude,X5,map queries and routes by voice command,,,abstract and key passages
+M0127,exclude,X1,"path planning with GAN, no language model",,,abstract and key passages
+M0135,include,,high-level commands for multi-UAV missions,none,Reinforcement-learning executors follow the commands; evaluated in simulation; no check on the commands,abstract and key passages
+M0149,exclude,X6,"data sheet of experiment scores, no description",,,spreadsheet only
+M0167,exclude,X4,concept paper on AI and simulation for commanders,,,abstract and key passages
+M0193,exclude,X5,audio control interface for UAVs,,,abstract and key passages
+M0226,include,,resource scheduling scheme in a military testbed,rule;model,Deterministic evaluation returns error codes for iterative correction; four-agent loop; borderline scope,abstract and key passages
+M0232,exclude,X2,"wildfire UAV tasking, no military framing",,,abstract and key passages
+M0325,include,,tasking of uncrewed systems from a helicopter cockpit,person,Pilot stays in the loop; human-in-the-loop experiments in a simulator,abstract and key passages
