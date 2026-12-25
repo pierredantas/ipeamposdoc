@@ -6,3 +6,4 @@ Scopus,2026-12-25,exports/scopus_2026-12-25.csv,143,TITLE-ABS-KEY; CSV export; 8
 Web of Science,,search.md,0,not searched; search page not available to the user; amendment 2026-12-25
 IEEE Xplore,2026-12-25,exports/ieee_2026-12-25.csv,149,All Metadata; year filter did not apply so 14 before 2022 dropped (exports/out_of_window.txt)
 ACM Digital Library,2026-12-25,exports/acm_2026-12-25.bib,123,abstract field; BibTeX; 1 dated 2027
+OpenAlex + arXiv (targeted formal),2026-12-25,exports/formal_openalex_2026-12-25_query.txt,227,LLM AND military/UAV AND formal-method terms; 183 distinct; 180 new; see formal_search.md
