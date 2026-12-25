@@ -8,13 +8,13 @@ nobody has checked the coding. 12 were coded from the full text, 18 from the abs
 | Check on the plan | Studies |
 |---|---|
 | None | 14 |
-| Simulation | 9 |
+| Simulation | 7 |
 | Second model | 10 |
 | Written rule | 13 |
-| Person | 5 |
+| Person | 6 |
 | Formal method | 1 |
 
-A study can use more than one kind: 24 use one or none, 11 use two, 2 use three. The one formal method is a Petri net
+A study can use more than one kind: 27 use one or none, 7 use two, 2 use three, 1 uses four. The one formal method is a Petri net
 (M0312). Of the 16 studies with borderline scope, 7 stay, 6 leave, and 3 wait for a full text (`scope_rulings.csv`). The
 ruling moves the share with no check from 18 of 46 (39%) to 14 of 37 (38%). The 7 abstract-only studies show a check in 4
 and none in 3; abstracts undercount checks, so those 3 may change.
@@ -49,7 +49,7 @@ military, battlefield, wargame, and combat: no match. Its categories against our
 | Theorem proving, static analysis | 0 |
 | Probabilistic monitoring, system guardrails | 0 |
 | Alignment-based enforcement | 0 |
-| Simulation, person (no category in the review) | 9, 5 |
+| Simulation, person (no category in the review) | 7, 6 |
 
 The zeros hold for these 37 studies and five sources, so they are leads. Simulation and a person checking the plan
 are common in the military studies and absent from the review's taxonomy.

@@ -9,3 +9,7 @@ M0076,none,rule,training-time format and feasibility rewards check each generate
 M0083,simulation,none,symbolic planner converts decisions into actions; independent coding found no check,Pierre,2026-12-25
 M0096,model;simulation,rule;model;simulation,constraint-based rejection and self-checks in the text; union with the independent coding,Pierre,2026-12-25
 M0325,person,person;rule,JSON completeness check on the output; union with the independent coding,Pierre,2026-12-25
+M0041,person;simulation,person,"after the commander approves, the simulation only computes metrics (independent recoding)",Pierre,2026-12-25
+M0042,simulation;model,model,the wargame only executes the actions; the tactical agents review the plan (independent recoding),Pierre,2026-12-25
+M0311,simulation;rule,simulation,rule-based rewards exist only in training and act on tool calls (independent recoding),Pierre,2026-12-25
+M0312,formal;simulation,formal;simulation;person;rule,commander must approve; JSON completeness rules apply to the plan (independent recoding),Pierre,2026-12-25

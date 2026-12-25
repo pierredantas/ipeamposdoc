@@ -15,7 +15,7 @@ screened 589 records on title and abstract. Web of Science could not be searched
 the 82 records that passed or stayed unclear, and coded 12 more from the abstract alone.
 
 **Results.** 37 studies write a plan or a command with a model. In 14, nothing checks the plan before use. The others
-check with a written rule (13), a simulation (9), a second model (10), a person (5), or a formal method (1, a Petri
+check with a written rule (13), a simulation (7), a second model (10), a person (6), or a formal method (1, a Petri
 net). No study writes its rules as a temporal-logic formula or a planning-language model, although doctrinal rules and
 simulators already exist in the studies we read. The second search found formal checks on model-written plans for
 uncrewed vehicles, none with a military framing.
@@ -94,14 +94,14 @@ studies that produce a plan. Claude applied the taxonomy to the military studies
 | Check | Studies of 37 |
 |---|---|
 | None | 14 |
-| Simulation | 9 |
+| Simulation | 7 |
 | Second model | 10 |
 | Written rule | 13 |
-| Person | 5 |
+| Person | 6 |
 | Formal method | 1 |
 
-A study can use more than one kind: 24 use one or none, 11 use two, and 2 use three. One study relies on simulation
-alone (M0359), so a simulator usually sits beside a rule, a model, or a person.
+A study can use more than one kind: 27 use one or none, 7 use two, 2 use three, and 1 uses four. Two studies rely on simulation
+alone (M0311 and M0359), so a simulator usually sits beside a rule, a model, or a person.
 
 The scope ruling moves the share with no check from 18 of 46 (39%) to 14 of 37 (38%). Keeping the three crisis-decision
 studies would make it 17 of 40 (43%). In every case the formal count is 1.
@@ -126,8 +126,8 @@ found no check in 12; the 30 studies read beyond the abstract find none in 11 (3
 The review's text contains none of the terms military, battlefield, wargame, or combat, so its 38 studies lie outside
 this domain. Mapped to its categories, the military studies use a model as critic or judge (10), rule-based checks
 before or during execution (13), and model checking once (1). None uses a temporal-logic specification, a planning-language
-validator, theorem proving, static analysis, probabilistic monitoring, or alignment-based enforcement. Simulation (9)
-and a person checking the plan (5) have no category in the review's taxonomy.
+validator, theorem proving, static analysis, probabilistic monitoring, or alignment-based enforcement. Simulation (7)
+and a person checking the plan (6) have no category in the review's taxonomy.
 
 ### 3.4 What the missing checks need
 
@@ -196,8 +196,8 @@ but not counted, because its check is not known.
 |---|---|---|---|---|---|
 | M0011 | IFPV: An Integrated Multi-Agent Framework for Generative Operational Planning and High-Fidelity Plan Verification | 2026 | operational plan: multi-platform tactical action sequences | simulation;rule | full text |
 | M0013 | Policy-Aware Edge LLM-RAG Framework for Internet of Battlefield Things Mission Orchestration | 2026 | mission commands for battlefield IoT and drones | model;rule | full text |
-| M0041 | COA-GPT: Generative Pre-trained Transformers for Accelerated Course of Action Development in Military Operations | 2024 | course of action | person;simulation | full text |
-| M0042 | Self Generated Wargame AI: Double Layer Agent Task Planning Based on Large Language Model | 2023 | task plan and commands in a wargame | simulation;model | full text |
+| M0041 | COA-GPT: Generative Pre-trained Transformers for Accelerated Course of Action Development in Military Operations | 2024 | course of action | person | full text |
+| M0042 | Self Generated Wargame AI: Double Layer Agent Task Planning Based on Large Language Model | 2023 | task plan and commands in a wargame | model | full text |
 | M0046 | Understanding LLM Limitations in Tactical Mission Planning | 2025 | operational plan from the Military Decision-Making Process | none | abstract and key passages |
 | M0047 | Large Language Models in Wargaming: Methodology, Application, and Robustness | 2024 | decisions in a commercial wargame | none | full text |
 | M0052 | Adversarial Information Deception Against LLM-Based Military Command and Control Agents | 2026 | course of action from an agent under deceptive intelligence | none | full text |
@@ -220,8 +220,8 @@ but not counted, because its check is not known.
 | M0159 | BT-D2: A Hierarchical Combat Task Decomposition Framework with Dynamic Constraint Injection in Behavior Tree | 2025 | combat task decomposition | rule | abstract and key passages |
 | M0203 | Tactical Overlay Interpretation: A Pattern-Recognition Study of Compact VLMs | 2026 | course of action drafted from a tactical overlay | none | abstract and key passages |
 | M0226 | A Multi-Agent Method for Resource-Scheduling Scheme Generation in Complex Task Scenarios | 2026 | resource scheduling scheme in a military testbed | rule;model | abstract and key passages |
-| M0311 | A Generative Task Allocation Method for Heterogeneous UAV Swarms Empowered by Heterogeneous Toolchains | 2026 | task allocation for heterogeneous UAV swarms | simulation;rule | full text |
-| M0312 | LLM-Driven Modeling and Decision Support Methods for Cross-Domain Collaborative Mission Systems | 2026 | kill chains and mission system models | formal;simulation | full text |
+| M0311 | A Generative Task Allocation Method for Heterogeneous UAV Swarms Empowered by Heterogeneous Toolchains | 2026 | task allocation for heterogeneous UAV swarms | simulation | full text |
+| M0312 | LLM-Driven Modeling and Decision Support Methods for Cross-Domain Collaborative Mission Systems | 2026 | kill chains and mission system models | formal;simulation;person;rule | full text |
 | M0313 | Progressive knowledge-enhanced instruction generation for tactical UAV swarms | 2026 | instruction sequences for tactical UAV swarms | model;rule;simulation | abstract and key passages |
 | M0325 | An LLM-Based Agentic Natural Language Dialogue System Approach for Helicopter MUM-T Operations | 2025 | tasking of uncrewed systems from a helicopter cockpit | person;rule | abstract and key passages |
 | M0335 | Self generated wargame AI: Double layer agent task planning based on large language model | 2024 | task plan and commands in a wargame | none | abstract only |
