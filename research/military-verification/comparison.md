@@ -1,7 +1,7 @@
 # Military plan checks compared with the map and the agents review
 
 December 25, 2026. Data: `fulltext_coding.csv` (35 included studies read, plus M0082 at abstract level). One AI coder,
-nobody has checked the coding. 21 of the 35 were coded from the abstract and a few key passages, not a full read.
+nobody has checked the coding. 25 of the 35 were coded from the abstract and a few key passages, not a full read.
 
 ## What the 35 studies check
 
@@ -66,5 +66,5 @@ The inputs for the first three exist in military planning work. No study writes 
 
 ## Limits
 
-One coder; 21 studies coded from abstract and key passages; 13 borderline in scope; 17 unclear records and the four
+One coder; 25 studies coded from abstract and key passages; 13 borderline in scope; 17 unclear records and the four
 database exports are still outstanding; the review's taxonomy was applied by Claude, not by its authors.
