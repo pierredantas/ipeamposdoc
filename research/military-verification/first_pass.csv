@@ -1,0 +1,22 @@
+id,task_group,task,output_is_plan_or_command,check_on_output,check_kind,in_scope
+Q4-00292,situation awareness,question answering on the battlefield situation,no,model trained to verify its own reasoning steps,model,yes
+Q4-07604,situation awareness,battlefield question answering on multimodal data,no,none stated beyond retrieval,none,yes
+Q7-01289,situation awareness,question answering on simulation logs,no,none stated beyond graph retrieval,none,yes
+Q4-00623,situation awareness,report on drone activity,no,reflection by the model and rule-based validation with retry,model;rule,unclear
+Q4-02345,planning and command,mission system models and kill chains,yes,Petri net logic check and Monte Carlo evaluation,formal;simulation,yes
+Q4-03401,planning and command,parsing of spoken orders to drone swarms,yes,tactical and topological rules from an instruction graph,rule,yes
+Q4-02150,planning and command,task allocation for drone swarms,yes,simulation used to train the model,none,unclear
+Q7-01343,planning and command,pilot dialogue with uncrewed aircraft,yes,none stated beyond the agent design,none,yes
+Q11-07479,intelligence,analysis across documents,no,enforced human oversight,human,unclear
+Q7-02475,intelligence,event extraction from open sources,no,second agent checks the extraction,model,yes
+Q6-00088,intelligence,event detection in military text,no,none on the output (a classifier filters the input),none,yes
+Q7-02413,intelligence,alignment of imagery and open sources,no,none stated beyond training constraints,none,unclear
+Q7-01151,support,answers on Air Force regulations,no,none in use (experts graded the evaluation),none,yes
+Q7-02949,support,fault diagnosis of an air defense weapon,no,none stated beyond graph retrieval,none,yes
+Q4-05469,support,airworthiness compliance,no,audit of source links and deferral to engineers,rule;human,yes
+Q4-09061,support,defense terminology,no,none stated beyond retrieval,none,yes
+Q4-06793,support,machining for defense manufacturing,no,none stated beyond retrieval,none,unclear
+Q7-01149,medicine,dialogue on battlefield care,no,none on the output (a graph fixes the order of steps),none,yes
+Q5-00776,medicine,clinical conversations,no,none in use (clinicians graded the evaluation),none,yes
+Q5-05631,medicine,summary of medical records,no,physicians review the summaries,human,yes
+Q4-09184,review,survey of uses,no,not applicable,not applicable,background only
