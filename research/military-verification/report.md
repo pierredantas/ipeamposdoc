@@ -8,15 +8,20 @@ arrive. Nobody has checked the coding.
 **Context.** Commanders and planners are starting to use large language models to draft courses of action, task
 allocations, and commands to uncrewed systems. A model can write a plan that reads well and breaks a constraint.
 **Objective.** We ask how published studies check a plan that a model writes before anyone uses it, and which kinds of
-check used for plans in other fields they have not tried. **Method.** We froze a plan, searched arXiv and OpenAlex for
-studies from 2022 to 2026 with no hallucination term, added the military studies of our earlier hallucination map,
-screened 329 records on title and abstract, and read the full text of 52 of the 70 records that passed or stayed
-unclear. **Results.** 35 studies write a plan or a command with a model. In 13, nothing checks the plan before use. The
-others check with a simulation (11), a written rule (11), a second model (7), a person (6), or a formal method (1, a Petri
+check used for plans in other fields they have not tried.
+
+**Method.** We froze a plan and searched arXiv and OpenAlex for studies from 2022 to 2026 with no hallucination term.
+We added the military studies of our earlier hallucination map, screened 329 records on title and abstract, and read the
+full text of 52 of the 70 records that passed or stayed unclear.
+
+**Results.** 35 studies write a plan or a command with a model. In 13, nothing checks the plan before use. The others
+check with a simulation (11), a written rule (11), a second model (7), a person (6), or a formal method (1, a Petri
 net). No study writes its rules as a temporal-logic formula or a planning-language model, although doctrinal rules,
-action preconditions, and simulators already exist in the studies we read. **Conclusions.** Checks that act on the
-plan exist but are ad hoc, and the formal checks that agent-safety work uses are untried for military plans. The counts
-rest on one AI coder, abstracts for 25 of the 35 studies, and two searches of six planned.
+action preconditions, and simulators already exist in the studies we read.
+
+**Conclusions.** Checks that act on the plan exist but are ad hoc, and the formal checks that agent-safety work uses are
+untried for military plans. The counts rest on one AI coder, abstracts for 25 of the 35 studies, and two searches of six
+planned.
 
 ## 1. Question and scope
 
@@ -78,10 +83,10 @@ studies that produce a plan. Claude applied the taxonomy to the military studies
 
 A study can use more than one kind: 22 use one, 12 use two, and 1 uses three. Thirteen studies are borderline in scope
 (wargame decisions, a cyberattack chain, an intelligence plan, scheduling). Eight of the 13 have no check, against 5
-of the 22 core studies. Only one study relies on simulation alone, so a simulator usually sits beside a rule, a model, or
+of the 22 core studies. One study relies on simulation alone, so a simulator usually sits beside a rule, a model, or
 a person.
 
-The checks differ in kind. COA-GPT lets a commander iterate with the model and scores courses of action in a militarized
+COA-GPT lets a commander iterate with the model and scores courses of action in a militarized
 StarCraft II (M0041). IFPV runs each candidate plan against an opponent with a world model and compares the result
 with a rule-based validator (M0011). A second model validates each command of a battlefield orchestration system
 against mission policy and telemetry (M0013). A Petri net checks the logic of a kill-chain model before a Monte Carlo
@@ -112,16 +117,16 @@ and a person checking the plan (6) have no category in the review's taxonomy.
 
 ## 4. Discussion
 
-Three findings carry the report. First, a model's plan often reaches use with no check on it: 13 of 35 studies, and 5 of
+First, a model's plan often reaches use with no check on it: 13 of 35 studies, and 5 of
 22 once borderline cases leave. Second, the checks that exist are tied to one simulator or one rule set, and none is
 reused across studies. Third, the stronger checks of agent-safety work, which prove a property of a plan, do not appear
-at all. The inputs they need are present. Doctrine, preconditions, and simulators exist in the studies we read, and only
-the translation into a checkable form is missing.
+at all. The inputs they need are present: doctrine, preconditions, and simulators exist in the studies we read. What is
+missing is the translation into a form a checker reads.
 
-We expect the third finding to be the most useful and the least certain. It rests on two searches and 35 studies, and
+The third finding is the least certain. It rests on two searches and 35 studies, and
 a formal check could sit in a study whose abstract our strings did not match. We treat the zeros as leads.
 
-The finding on abstracts matters for later work. A count of checks taken from abstracts would have put 55% of studies at
+A count of checks taken from abstracts would have put 55% of studies at
 no check. Reading the full text lowers that to 37%.
 
 ## 5. Limits
