@@ -10,7 +10,7 @@ tex = lambda text: "".join(ESCAPE.get(c, c) for c in text)  # noqa: E731
 
 rows = list(csv.DictReader(open("searches.csv", encoding="utf-8")))
 superseded = {r["rerun_of"] for r in rows if r["rerun_of"]}
-out = ["The database strings appear as run. Each entry gives the query identifier in \\texttt{searches.csv}, the run date, and the hits."]
+out = ["The database strings appear as run. Each entry gives the query identifier in \\texttt{searches.csv}, the run date, and the hits that the database reported; Figure~\\ref{fig:flow} counts the records loaded."]
 for r in rows:
     if r["stream"] == "db" and r["query_id"] not in superseded:
         out.append(f"\\paragraph{{{r['query_id']}, {tex(r['source'])}, {r['run_date']}, {int(r['hits']):,} hits.}} "
