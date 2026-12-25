@@ -27,3 +27,5 @@ M0142,include,,reconnaissance mission for a swarm,person,Operator validates or c
 M0159,include,,combat task decomposition,rule,Doctrinal rules injected; multi-level validation and conflict resolution; behavior tree checks executability,abstract and key passages
 M0203,include,,course of action drafted from a tactical overlay,none,"Rubric and human evaluation after the fact; checklist validation recommended, not tested",abstract and key passages
 M0313,include,,instruction sequences for tactical UAV swarms,model;rule;simulation,Constraint boundary on generation; anomaly-triggered agentic validation; AFSIM simulation,abstract and key passages
+M0052,include,,course of action from an agent under deceptive intelligence,none,"Attack study: prompt-level doctrinal safeguards fail; cross-channel verification and human escalation are recommended, not tested; borderline scope",abstract and key passages
+M0067,include,,point selection and real-time commands in a tank combat simulation,none,Evaluated in simulation; no check on the output stated; borderline scope (wargame commands),abstract and key passages
