@@ -32,3 +32,9 @@ We ran these after reading the labels (`posthoc.py`). They do not replace the re
 
 In this sample, models mostly kept the uncertainty of the source when they repeated a claim. The formal result is
 "continue", but it depends on troop counts and on rejected answers. We do not take it as support for H1.
+
+## Closed on December 25, 2026
+
+Pierre closed the pilot after reading these results. The reversed question (H3) and the check of 100 pairs by a person were
+not done, although the frozen rule said continue. The reason is the post hoc evidence above, so this is a decision made
+after seeing the labels.
