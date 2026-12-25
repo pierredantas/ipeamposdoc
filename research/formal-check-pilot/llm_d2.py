@@ -24,7 +24,8 @@ def build_prompt(scenario, plan):
 
 def ask(prompt):
     """One chat request at temperature 0; returns the reply text."""
-    body = json.dumps({'model': MODEL, 'temperature': 0,
+    body = json.dumps({'model': MODEL, 'temperature': 0, 'max_tokens': 300,
+                       'reasoning_effort': 'none',
                        'messages': [{'role': 'user', 'content': prompt}]}).encode()
     request = urllib.request.Request(URL, data=body, headers={'Content-Type': 'application/json'})
     with urllib.request.urlopen(request, timeout=600) as response:
