@@ -1,7 +1,7 @@
-# Formal checks on model-written operational plans: pilot plan, draft
+# Formal checks on model-written operational plans: pilot plan, version 1
 
-Draft of December 25, 2026. Not frozen. Freezing needs Pierre's approval; after the freeze this file changes only
-through `amendments.md`.
+Written December 25, 2026, before any scenario, plan, or detector exists. Pierre approved the freeze in the chat on
+December 25, 2026. This file does not change after its commit. Every change goes in `amendments.md`.
 
 ## Question
 
@@ -102,8 +102,11 @@ study with real rule sets from public doctrine; a negative one would show where 
 `generate.py` (scenarios and valid plans), `simulator.py` (oracle), `spec_gold.py` (Z3 constraints), `detectors.py`
 (D1 to D3), `inject.py`, `analyze.py`, tests for each, and `results.md`. Nothing is built yet.
 
-## Open decisions for Pierre
+## Decisions fixed at the freeze
 
-1. Plan type: allocation and schedule, as above, or a course of action in a game engine.
-2. Whether the three plan-writing models may include a paid API model.
-3. Whether the gold specification needs a second human check or Pierre's reading is enough.
+Pierre approved the plan as written, so the three choices follow its text:
+
+1. The plan type is the allocation and schedule.
+2. The plan-writing models are one local model and two Claude models in the session; no paid API runs without
+   Pierre's approval, recorded in `amendments.md`.
+3. Pierre reads the gold specification line by line; no second human checks it.
