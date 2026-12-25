@@ -56,8 +56,6 @@ abstract, one pass, screener `claude-sonnet-5-5`. Fourteen IEEE records before 2
 
 Exclusions by first code: X1 2, X2 191, X4 13, X5 12, X6 30. The 30 X6 records are whole conference proceedings
 or workshop entries, which the databases return as one record each; 191 X2 records have no military framing, mostly
-from the loose ACM abstract search. About 25 of the 191 X2 records mention unmanned vehicles or cyber defense but no
-military setting; those are the ones to sample. Four records are dated 2027 (M0360, M0367, M0375, and one more) and were
-screened on content.
+from the loose ACM abstract search. Records dated 2027 (M0141, M0309, M0360, M0367, M0375, M0544) were screened on content. The X2 exclusions that mention unmanned vehicles or cyber defense without a military setting (for example M0381, M0382, M0388, M0452, M0510) are the ones to sample.
 
 Both batches together: 589 records, 32 include, 50 unclear, 507 exclude.
