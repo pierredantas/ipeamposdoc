@@ -135,9 +135,9 @@ and a person checking the plan (7) have no category in the review's taxonomy.
 **The targeted search.** Of the 180 new records, 44 mention a military, uncrewed-vehicle, or mission term and 6 a core military
 word (military, battlefield, wargame, combat, warfare, armed forces, command and control). None of the 6 pairs a military
 setting with a formal check on a plan a model writes. Outside a military framing the search found such checks for
-uncrewed vehicles: natural language translated to signal temporal logic and then to a trajectory, a reachability filter
-that tests a model's temporal-logic formula, model-written PDDL domains for UAV tasks, and natural language translated
-to linear temporal logic and then to a behavior tree. The technique exists for drone commands and has not reached a
+uncrewed vehicles. Four examples: natural language translated to signal temporal logic and then to a trajectory; a
+reachability filter that tests a model's temporal-logic formula; model-written PDDL domains for UAV tasks; and natural
+language translated to linear temporal logic and then to a behavior tree. The technique exists for drone commands and has not reached a
 military framing in our results.
 
 One neighbor is a registered review protocol on agentic AI mission planning in UAV fleets by Ogbonoko, Johnson, and
