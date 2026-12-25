@@ -1,0 +1,15 @@
+id,decision,reason,plan_type,check_kind,note,evidence_read
+M0006,exclude,X5,"mission analysis brief, not a plan",none (judged after the fact by LLM judges validated against experts),,full text
+M0011,include,,operational plan: multi-platform tactical action sequences,simulation;rule,Adversarial simulation with an opponent world model checks each candidate plan; a rule-based validator is the baseline,full text
+M0013,include,,mission commands for battlefield IoT and drones,model;rule,Second model (JudgeLLM) validates each command against policies and telemetry; deterministic safeguards before it,full text
+M0015,exclude,X5,"target verification, not a plan",,,full text
+M0016,exclude,X5,benchmark questions on geospatial reasoning,,,full text
+M0023,include,,actions in a simulated crisis (targeting),none,Evaluation after the fact with legal and moral metrics; borderline scope (wargame decisions),full text
+M0027,include,,recommended actions in a wargame,none,Prompt-side reflection and low temperature; no check on the output; borderline scope,full text
+M0029,exclude,X5,benchmark of strategic reasoning,,,full text
+M0035,include,,free-form decisions in a crisis wargame,none,Measures inconsistency of answers; no check on an output; borderline scope,full text
+M0041,include,,course of action,person;simulation,Commander iterates with the model until a COA is chosen; COAs scored in a militarized StarCraft II,full text
+M0042,include,,task plan and commands in a wargame,simulation;model,Commands run in the wargame environment as verification; agents reflect on memory,full text
+M0057,include,,course-of-action decisions in scenarios,none,"Outputs compared with officers afterward; human oversight is recommended, not tested; borderline scope",full text
+M0311,include,,task allocation for heterogeneous UAV swarms,simulation;rule,Tool calls include a geospatial and risk calculator and a closed-loop simulation evaluation,full text
+M0312,include,,kill chains and mission system models,formal;simulation,Petri net static logic verification and Monte Carlo evaluation,full text
