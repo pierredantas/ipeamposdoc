@@ -7,16 +7,16 @@ nobody has checked the coding. 12 were coded from the full text, 18 from the abs
 
 | Check on the plan | Studies |
 |---|---|
-| None | 13 |
-| Simulation | 10 |
+| None | 14 |
+| Simulation | 9 |
 | Second model | 10 |
-| Written rule | 11 |
+| Written rule | 13 |
 | Person | 5 |
 | Formal method | 1 |
 
-A study can use more than one kind: 25 use one or none, 11 use two, 1 uses three. The one formal method is a Petri net
+A study can use more than one kind: 24 use one or none, 11 use two, 2 use three. The one formal method is a Petri net
 (M0312). Of the 16 studies with borderline scope, 7 stay, 6 leave, and 3 wait for a full text (`scope_rulings.csv`). The
-ruling moves the share with no check from 18 of 46 (39%) to 13 of 37 (35%). The 7 abstract-only studies show a check in 4
+ruling moves the share with no check from 18 of 46 (39%) to 14 of 37 (38%). The 7 abstract-only studies show a check in 4
 and none in 3; abstracts undercount checks, so those 3 may change.
 
 ## The map and the first probe: abstract against full text
@@ -32,7 +32,7 @@ full-text codes here:
 | M0325 | none | person |
 
 Three of four change. The earlier probe table (22 records, abstracts only) had 12 of 22 with no check; the 30 studies
-read beyond the abstract have 10 (33%). Abstracts undercount checks, the same effect as the full-text check in the map's own paper.
+read beyond the abstract have 11 (37%). Abstracts undercount checks, the same effect as the full-text check in the map's own paper.
 
 ## The agents review (arXiv 2608.14590)
 
@@ -42,14 +42,14 @@ military, battlefield, wargame, and combat: no match. Its categories against our
 | Category in the review | Military studies here |
 |---|---|
 | VERIF-LLM (a model critic or judge) | 10 (second model) |
-| ENF-RT and pre-execution rule checks | 11 (written rule) |
+| ENF-RT and pre-execution rule checks | 13 (written rule) |
 | VERIF-MC (model checking) | 1 (Petri net) |
 | Temporal-logic specification (LTL, STL) | 0 |
 | PDDL or HTN plan validation | 0 |
 | Theorem proving, static analysis | 0 |
 | Probabilistic monitoring, system guardrails | 0 |
 | Alignment-based enforcement | 0 |
-| Simulation, person (no category in the review) | 10, 5 |
+| Simulation, person (no category in the review) | 9, 5 |
 
 The zeros hold for these 37 studies and five sources, so they are leads. Simulation and a person checking the plan
 are common in the military studies and absent from the review's taxonomy.

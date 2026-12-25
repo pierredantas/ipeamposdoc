@@ -14,8 +14,8 @@ from 2022 to 2026 with no hallucination term, then ran a second search for forma
 screened 589 records on title and abstract. Web of Science could not be searched. We read the full text or key passages of 53 of
 the 82 records that passed or stayed unclear, and coded 12 more from the abstract alone.
 
-**Results.** 37 studies write a plan or a command with a model. In 13, nothing checks the plan before use. The others
-check with a written rule (11), a simulation (10), a second model (10), a person (5), or a formal method (1, a Petri
+**Results.** 37 studies write a plan or a command with a model. In 14, nothing checks the plan before use. The others
+check with a written rule (13), a simulation (9), a second model (10), a person (5), or a formal method (1, a Petri
 net). No study writes its rules as a temporal-logic formula or a planning-language model, although doctrinal rules and
 simulators already exist in the studies we read. The second search found formal checks on model-written plans for
 uncrewed vehicles, none with a military framing.
@@ -93,18 +93,18 @@ studies that produce a plan. Claude applied the taxonomy to the military studies
 
 | Check | Studies of 37 |
 |---|---|
-| None | 13 |
-| Simulation | 10 |
+| None | 14 |
+| Simulation | 9 |
 | Second model | 10 |
-| Written rule | 11 |
+| Written rule | 13 |
 | Person | 5 |
 | Formal method | 1 |
 
-A study can use more than one kind: 25 use one or none, 11 use two, and 1 uses three. Two studies rely on simulation
-alone (M0083 and M0359), so a simulator usually sits beside a rule, a model, or a person.
+A study can use more than one kind: 24 use one or none, 11 use two, and 2 use three. One study relies on simulation
+alone (M0359), so a simulator usually sits beside a rule, a model, or a person.
 
-The scope ruling moves the share with no check from 18 of 46 (39%) to 13 of 37 (35%). Keeping the three crisis-decision
-studies would make it 16 of 40 (40%). In every case the formal count is 1.
+The scope ruling moves the share with no check from 18 of 46 (39%) to 14 of 37 (38%). Keeping the three crisis-decision
+studies would make it 17 of 40 (43%). In every case the formal count is 1.
 
 COA-GPT lets a commander iterate with the model and scores courses of action in a militarized StarCraft II (M0041).
 IFPV runs each candidate plan against an opponent with a world model and compares the result with a rule-based
@@ -119,14 +119,14 @@ M0385). Abstracts undercount checks, so those 3 are the likeliest to change.
 
 Four military studies of the map produce a plan. Three change code when read in full: M0313 gains a second model and a
 simulation, M0311 gains a simulation and a rule, and M0325 turns out to use a person. An earlier probe of 22 abstracts
-found no check in 12; the 30 studies read beyond the abstract find none in 10 (33%). Abstracts undercount checks.
+found no check in 12; the 30 studies read beyond the abstract find none in 11 (37%). Abstracts undercount checks.
 
 ### 3.3 Against the agents review
 
 The review's text contains none of the terms military, battlefield, wargame, or combat, so its 38 studies lie outside
 this domain. Mapped to its categories, the military studies use a model as critic or judge (10), rule-based checks
-before or during execution (11), and model checking once (1). None uses a temporal-logic specification, a planning-language
-validator, theorem proving, static analysis, probabilistic monitoring, or alignment-based enforcement. Simulation (10)
+before or during execution (13), and model checking once (1). None uses a temporal-logic specification, a planning-language
+validator, theorem proving, static analysis, probabilistic monitoring, or alignment-based enforcement. Simulation (9)
 and a person checking the plan (5) have no category in the review's taxonomy.
 
 ### 3.4 What the missing checks need
@@ -153,7 +153,7 @@ results.
 
 ## 4. Discussion
 
-A model's plan often reaches use with no check on it: 13 of 37 studies. The stronger checks
+A model's plan often reaches use with no check on it: 14 of 37 studies. The stronger checks
 of agent-safety work, which prove a property of a plan, are absent apart from one Petri net. Some inputs they need are
 present: doctrinal rules, a legality mask, and simulators exist in the studies we read. What is missing is the translation into a
 form a checker reads.
@@ -163,7 +163,7 @@ formal check could sit in a study whose abstract our strings did not match. The 
 does not remove it. The same search found formal checks on drone commands outside a military framing, so the gap is
 the move to military plans, not the absence of the method.
 
-An earlier probe of 22 abstracts put 55% of studies at no check. The 30 studies read beyond the abstract put it at 33%.
+An earlier probe of 22 abstracts put 55% of studies at no check. The 30 studies read beyond the abstract put it at 37%.
 The 7 studies coded from the abstract alone are the part of the count most exposed to that undercount.
 
 ## 5. Limits
@@ -173,7 +173,7 @@ The 7 studies coded from the abstract alone are the part of the count most expos
 - Web of Science is not searched. The other five sources and the map are.
 - 7 of 37 studies are coded from the abstract alone, 18 from the abstract and key passages, and 12 from the full text. M0082 is abstract only and
   not counted, 4 records stay unclear (M0330, M0333, M0351, M0366), and 17 are unread. The search for
-  these texts is closed. Without the 7 abstract-only studies, 10 of 30 have no check and the formal count is still 1.
+  these texts is closed. Without the 7 abstract-only studies, 11 of 30 have no check and the formal count is still 1.
 - The scope ruling came after the checks were coded. Section 3.1 gives the counts with and without it.
 - The targeted search covers two sources and rests on abstracts that name the formal method. A study that uses a formal
   check without saying so in its abstract would be missed.
@@ -207,11 +207,11 @@ but not counted, because its check is not known.
 | M0073 | Integrating Generative AI into Tactical Military Decision-Making | 2025 | course of action for an attack | none | abstract and key passages |
 | M0076 | Enhancing military decision-making through simulation-guided post-training of Large Language Models | 2026 | course of action | rule | full text |
 | M0082 | Swarm Cooperation Decision‑Making Based on Large Language Models | 2025 | task allocation and continuous spatial decisions for a swarm (COA-LLM) | not read | abstract only |
-| M0083 | Multi-Panzer: a LLM-based Multi-agent System for Tank Detachment Combat Simulation | 2026 | tactical commands in a combat simulation | simulation | abstract and key passages |
+| M0083 | Multi-Panzer: a LLM-based Multi-agent System for Tank Detachment Combat Simulation | 2026 | tactical commands in a combat simulation | none | abstract and key passages |
 | M0085 | Distilling Multi-Step Tactical Plans From Large Language Models For Uav-Swarm Sead | 2026 | multi-step tactical plan for a UAV swarm | rule;simulation | abstract and key passages |
 | M0093 | Development of an ICP-LLM to support the creation of an Intelligence Collection Plan (ICP) | 2025 | intelligence collection plan | none | abstract and key passages |
 | M0094 | Adversarial and Cooperation Tasks in Multi- Agent System with Large Language Models | 2024 | strategic plan for combat UAVs | none | abstract and key passages |
-| M0096 | Naval Missile Strike Layout: A Hybrid LLM Agent Architecture for Naval Firepower Planning | 2026 | naval firepower plan | model;simulation | abstract and key passages |
+| M0096 | Naval Missile Strike Layout: A Hybrid LLM Agent Architecture for Naval Firepower Planning | 2026 | naval firepower plan | rule;model;simulation | abstract and key passages |
 | M0098 | Can Large Language Models Act as Decision Maker in the Fog of War: Using StarCraft II as a Testbed | 2026 | decisions in a StarCraft II wargame | model | abstract and key passages |
 | M0124 | An Autonomous Decision-Making Method for Unmanned Vehicle Based on the Collaboration of Large Language Model and Dedicated Models | 2025 | decisions for an unmanned vehicle | person | abstract and key passages |
 | M0133 | LLM-Enhanced Resilient UAV Swarm Operations in Low-Altitude Wireless Networks | 2026 | UAV swarm supervision and replanning | person;rule | abstract and key passages |
@@ -223,7 +223,7 @@ but not counted, because its check is not known.
 | M0311 | A Generative Task Allocation Method for Heterogeneous UAV Swarms Empowered by Heterogeneous Toolchains | 2026 | task allocation for heterogeneous UAV swarms | simulation;rule | full text |
 | M0312 | LLM-Driven Modeling and Decision Support Methods for Cross-Domain Collaborative Mission Systems | 2026 | kill chains and mission system models | formal;simulation | full text |
 | M0313 | Progressive knowledge-enhanced instruction generation for tactical UAV swarms | 2026 | instruction sequences for tactical UAV swarms | model;rule;simulation | abstract and key passages |
-| M0325 | An LLM-Based Agentic Natural Language Dialogue System Approach for Helicopter MUM-T Operations | 2025 | tasking of uncrewed systems from a helicopter cockpit | person | abstract and key passages |
+| M0325 | An LLM-Based Agentic Natural Language Dialogue System Approach for Helicopter MUM-T Operations | 2025 | tasking of uncrewed systems from a helicopter cockpit | person;rule | abstract and key passages |
 | M0335 | Self generated wargame AI: Double layer agent task planning based on large language model | 2024 | task plan and commands in a wargame | none | abstract only |
 | M0338 | LLM-Based Prompt for Group Selection in Combat System Unexpected Situation Management | 2024 | replanning group and task allocation after unexpected combat events | none | abstract only |
 | M0348 | Decision Technology Based on Large Language Model for Wargame | 2025 | team-level task plan and individual task decomposition in a wargame | model | abstract only |

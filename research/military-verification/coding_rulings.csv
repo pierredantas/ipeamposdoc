@@ -6,3 +6,6 @@ M0046,person,none,"human review is the intended workflow, not part of the system
 M0063,model;simulation,none,retrieval grounding only; digital twin executes commands without checking them,Pierre,2026-12-25
 M0083,rule;simulation,simulation,symbolic planner converts decisions into actions; no check on them,Pierre,2026-12-25
 M0076,none,rule,training-time format and feasibility rewards check each generated plan; not a check before use,Pierre,2026-12-25
+M0083,simulation,none,symbolic planner converts decisions into actions; independent coding found no check,Pierre,2026-12-25
+M0096,model;simulation,rule;model;simulation,constraint-based rejection and self-checks in the text; union with the independent coding,Pierre,2026-12-25
+M0325,person,person;rule,JSON completeness check on the output; union with the independent coding,Pierre,2026-12-25
