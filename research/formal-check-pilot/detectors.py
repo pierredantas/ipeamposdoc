@@ -4,12 +4,14 @@ Covers the schema, grid bounds, and three rule types (window,
 precedence, budget). The rule types are a proposal until Pierre approves them.
 """
 from simulator import dist
+from spec_gold import check_plan
 
 COVERED = ('window', 'precedence', 'budget')
 ACTING = ('strike', 'unload')
 
 
 def schema_ok(scenario, plan):
+    """Units, hours, and grid bounds match the scenario."""
     units = plan.get('units', {})
     if set(units) != set(scenario['units']):
         return False
@@ -25,6 +27,7 @@ def schema_ok(scenario, plan):
 
 
 def actions(plan):
+    """Yield (hour, action) for every unit action in the plan."""
     for rows in plan['units'].values():
         for row in rows:
             if row.get('action'):
@@ -32,6 +35,7 @@ def actions(plan):
 
 
 def over_budget(scenario, plan):
+    """Total movement exceeds the fuel pool."""
     moved = 0
     for rows in plan['units'].values():
         for prev, cur in zip(rows, rows[1:]):
@@ -40,6 +44,7 @@ def over_budget(scenario, plan):
 
 
 def d1_flags(scenario, plan):
+    """Rule types D1 checks that the plan violates."""
     if not schema_ok(scenario, plan):
         return {'schema'}
     flags = set()
@@ -60,3 +65,8 @@ def d1_flags(scenario, plan):
     if over_budget(scenario, plan):
         flags.add('budget')
     return flags
+
+
+def d3_flags(scenario, plan):
+    """Rule types the gold specification finds violated."""
+    return set(check_plan(scenario, plan))
