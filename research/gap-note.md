@@ -1,39 +1,36 @@
 # Research gap: formal checks on model-written military plans
 
-## The gap
+Revised December 25, 2026, after an audit disproved the first version. The narrowed gap below is provisional.
 
-Language models write operational military plans, such as courses of action, task allocations, and commands to units or uncrewed systems. Those plans often reach use without a formal check. The studies that check them use written rules, simulations, a second model, or a person. None writes its rules as a formal specification. One study applies a formal method to model-written course of action, a Petri-net and temporal-logic check of an LLM-generated plan (M0312). It is the only such study among 46, and it reports no independent validation.
+## What the first version got wrong
 
-Formal checks on LLM plans are an established line of work outside the military setting: robotics and multi-robot task allocation, UAV mission planning, manufacturing, and precision agriculture. They translate model output into LTL, STL, PDDL, or automata and then check it. The method is not new. What the military setting adds is doctrinal rules that must be written as specifications, and that step is untested.
+- It said no study writes military rules as a formal specification. Kekatos et al. do (arXiv 2610.08928): formal monitors block an LLM agent's tool calls in medical-evacuation and logistics scenarios before each call takes effect. Our targeted search retrieved that preprint and the screening missed it, because a filter matched "defense" and not "defence".
+- It used a count of 46 studies from before the scope ruling. The review now includes 38.
+- It described one study (M0312) as using temporal logic. M0312 checks a Petri net; we found no temporal-logic formula in it.
 
-## Open questions
+## What the evidence supports
 
-1. Does a formal check catch errors in model-written military plans that ad hoc checks miss, and how does that compare with the single existing military case (M0312)?
-2. Can a model write the formal specification from the rules stated in plain text?
+- Of 38 studies in which a model writes a military plan or command, 14 (37%) have no check before use. Two apply a formal method: M0312 (Petri net) and M0590 (Kekatos et al.).
+- M0312 checks the structure of the model's own activity sequence for deadlocks and conflicts.
+- M0590 checks single tool calls, with trace memory, against clauses its authors wrote for invented scenarios. It compares them with a per-call guardrail baseline.
+- Formal checks on LLM plans are established outside the military setting.
 
-## Evidence
+## The narrowed gap
 
-- **Military review.** Of 46 studies that have a model write a plan or command, 18 (39%) have no check before use. One study applies a formal method, a Petri net.
-- **Targeted search.** The search added 180 records. Six mention a core military term, and none pairs a military setting with a formal check on a model-written plan that we could confirm from its abstract.
-- **Pilot on synthetic plans.** The formal checker (Z3) flags all 105 injected errors and no valid plan. The ad hoc checker flags 30 of 105, and none of the 75 errors of the rule types it does not cover.
+Neither military formal study has a model write the specification, and neither derives it from published doctrine. We did not record who wrote the written rules in the other 36 studies.
 
-## What remains open
+This is an absence in the work we read, not a shown gap. Turning plain text into formal specifications is widely studied outside the military setting, and we have not yet searched for it with military text.
 
-- Question 2 is untested. The model-written specification (H1) has not run.
-- The pilot uses synthetic scenarios and injected errors. Plans written by models (natural plans) have not been generated, so the pilot says nothing about real model output.
-- The gold specification behind the formal checker has not had a line-by-line review.
-- The targeted search covers two sources and rests mainly on abstracts.
-- A later web search found formal and runtime checks on LLM plans in robotics, UAV, and manufacturing settings, and a 2026 preprint on runtime monitors that check LLM agent actions against formal obligations in defence staff work. Neither has been read in full, and the preprint's identifier is still to be confirmed. Both sit near the gap and must be read before the gap is claimed.
-- The military review has no human check of its coding.
+## Prior result that weakens the first research question
 
-## Closest related work
+"A formal check beats an ad hoc check" is partly shown for single actions by Kekatos et al. A new study would have to add plan-level constraints or doctrine-derived rules.
 
-A registered review protocol (Ogbonoko, Johnson, and Mohaghegh, INPLASY, 2026, DOI 10.37766/inplasy2026.10.0006) asks how formal verification can support model-written mission plans for UAV fleets. Its scope is UAV fleets, not operational military plans. A search did not locate the protocol record, so the citation is unverified and must pass the citation check before it appears in a shareable document.
+## Related review
 
-A 2025 systematic review of agentic AI for UAV mission planning (MDPI, *AI* 7(12), 518) reports that formal planning and verification remain under-explored for that setting. That supports the gap for UAVs, and it is a separate review, not the protocol.
+Ogbonoko, Johnson, and Mohaghegh, "Agentic AI-Based Mission Planning in Unmanned Aerial Vehicle Fleets: A Systematic Review", *AI*, 7(12), 518, 2026, DOI 10.3390/ai7120518. Its protocol is on INPLASY (10.37766/inplasy2026.10.0006). The study table we read lists no military domain; we did not read its middle sections in full.
 
-The robotics and UAV papers that check LLM plans with LTL, STL, or PDDL form the method background. Their snippets have not been checked against the full texts.
+## Limits
 
-## Scope of this note
-
-This note states the gap and what supports it. It does not state results beyond the pilot's synthetic scenarios, and it does not claim that formal checks improve real military planning.
+- One AI coder and no human check.
+- Five of six planned sources; the targeted search used two and was screened once.
+- The pilot uses synthetic plans and invented rules, so it does not test the narrowed gap.
