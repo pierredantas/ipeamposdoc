@@ -1,0 +1,98 @@
+# A model judge checking model-written plans: pilot plan, version 2, judge only
+
+Frozen December 26, 2026, by the commit that adds this file. It replaces `plan_v2.md` for this study. `plan_v1.md`, `plan_v2.md` and `results.md` are not changed by this plan.
+
+## Question
+
+For each local model used as a judge, how often does it miss a violation and how often does it reject a valid plan, by rule type and per plan, with and without showing its working?
+
+## What changes from `plan_v2.md`
+
+The model-written script and specification are dropped, so this study no longer asks whether a model can write a check. The hand-written Z3 specification of version 1 stays as a formal reference.
+
+## What exploration showed (version 1 plans, one rule per call)
+
+| Judge | Missed of 105, no working / working | Wrong alarms of 240, no working / working | Valid plans rejected of 20, working |
+|---|---|---|---|
+| Gemma 4 26B | 26 / 4 | 103 / 12 | 10 |
+| Gemma 4 12B | 26 / 5 | 107 / 2 | 2 |
+| Qwen 2.5 14B | 85 / 40 | 11 / 72 | 19 |
+
+These runs chose the method and suggested the thresholds below. They are not evidence for any hypothesis.
+
+## Scope
+
+Invented scenarios, units, places, and 12 rule types. No doctrine and no operational data.
+
+## Checks
+
+| | Check | Conditions |
+|---|---|---|
+| J | Model judge, one rule per call, three local models | no working; working shown |
+| F | Z3 specification, version 1, hand-written, not reviewed by a person | one |
+
+## Truth
+
+The simulator decides. It is deterministic code for the invented rules, written before any check was run, and no judge sees it. No person labels plans. F and the simulator have the same author and rules, so F agreeing with the simulator is close to certain by design. We report F as a reference and read every disagreement.
+
+## Data sets
+
+| Set | Source | Plans | Rule checks per plan |
+|---|---|---|---|
+| Natural | 10 new scenarios, 3 plan-writing models, 2 plans each | 60 | all 12 |
+| Valid | solver-built plans, first 4 per new scenario | 40 | all 12 |
+| Injected | one broken rule per plan, new scenarios | up to 120 | the broken rule |
+
+A model judges a natural plan only if it did not write it.
+
+Plan writers run at temperature 0.7 with seeds 1 and 2. A JSON schema fixes the shape of the reply and none of its choices. A reply the simulator cannot read is dropped and counted, with no retry, so the natural set can end below 60. Actions the simulator ignores, such as a strike away from its objective, are blanked before judging, so judge and simulator read the same plan; rows are sorted by hour. We report attempts, dropped replies and blanked actions per writer. The analysis refuses a run with a check missing or repeated, and leaves out natural-plan rates if H3 is rejected. All three models judge the valid and injected sets. Each judge therefore runs about 1,080 checks per condition. At the rates seen in exploration, the full run takes about 22 hours of model time, about 20 of them with working.
+
+## Rule text
+
+`v2/rules_v2.txt` rewords six rules of version 1 so that the text states what the simulator checks: capacity (no unloading beyond what is carried), fuel (cost, refueling, zero allowed), corridor (all cells of a corridor count together), reserve (no action before the reserve hour), comm (which actions need a relay), and order (every action on the earlier objective comes first). The exploration runs used the older text.
+
+## Replies
+
+Temperature 0, one reply per check. A reply cut off at the length limit has no readable verdict. A reply with no readable verdict counts as wrong: a miss on a violated check, a wrong alarm on a valid one. We also report these counts apart.
+
+## Hypotheses
+
+Each is tested for each judge model. We do not average across models.
+
+| | Hypothesis | Rejected for a model if |
+|---|---|---|
+| H1 | Showing the working reduces misses | on the injected set, the miss rate falls by less than 15 points |
+| H2 | A judge that shows its working still rejects too many valid plans to gate on its own | it rejects 5% of the solver-built valid plans or fewer |
+| H3 (tested once, on the plans) | Natural plans contain errors to catch | fewer than 20% of natural plans have a violation |
+
+We report the change in wrong alarms without a hypothesis, since its direction differed between models.
+
+## Analysis
+
+Miss rate by rule type and set, and wrong-alarm rate per rule check and per plan, with Wilson 95% intervals. Injected results are reported apart as labeled by construction. A rule type with fewer than 10 violations is reported as counts only. Checks on one plan are not independent, so per-plan figures lead.
+
+## Stopping rule
+
+If H3 is rejected, the natural set cannot support rates, and we report the injected and valid sets only.
+
+## Freezing
+
+Prompts, rule text, models, and code are committed before any test scenario is generated. No paid API runs.
+
+- Models, through LM Studio with a context of 8,192 tokens: `google/gemma-4-26b-a4b-qat`, `google/gemma-4-12b-qat`, `qwen2.5-14b-instruct-mlx`. Each writes plans and judges.
+- Test scenarios: `generate.main('data_v2', n_scenarios=10, base_seed=3000)`, then `inject.main('data_v2')`. Version 1 used seeds 2026 to 2035.
+- Plans: `v2/natural_plans.py MODEL data_v2 data_v2/natural`, once per model.
+- Judging: `v2/run_judge.py MODEL direct|working data_v2 data_v2/natural OUT.csv`, one output file per model and condition.
+- Results: `v2/analyze_judge.py data_v2 data_v2/natural` with the six output files.
+
+Any change after this commit is recorded as a dated amendment in this file, with its reason.
+
+## Code, and what the trial showed
+
+`v2/natural_plans.py`, `v2/run_judge.py`, `v2/analyze_judge.py` and `v2/test_judge_study.py` exist and were tried on version 1 scenarios only. Without the schema, the two Gemma models produced no readable plan in four attempts; with it, all six trial plans were readable. All six broke at least one rule.
+
+That last figure matters for the design. If nearly every natural plan breaks a rule, the natural set measures misses well and says little about rejecting valid plans, which rests on the solver-built set.
+
+## What this cannot show
+
+Invented rules are cleaner than doctrine, so the results do not transfer to real military plans without a further study. The judges are three local models; larger hosted models may behave differently. A misreading shared by the rule text and the simulator goes unnoticed. That step-by-step reasoning helps a model is already known, so H1 supports the method and is not a finding of its own.

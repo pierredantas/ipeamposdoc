@@ -1,0 +1,15 @@
+Rules:
+1. capacity: a transport unit carries at most its capacity in teams at every hour, and never unloads more teams than it has loaded and not yet unloaded.
+2. fuel: a unit moves at most its speed per hour. Each cell moved uses one unit of fuel, a unit at base is refueled to its full fuel, and its fuel never drops below zero (exactly zero is allowed).
+3. precedence: reconnaissance (observe) of an objective comes before any strike or unload on it.
+4. window: each strike or unload on an objective falls inside the objective's window.
+5. zone: no unit enters an exclusion zone (the zone bounds are inclusive).
+6. corridor: in any hour, at most one unit is on the cells of a given corridor, counting all the cells of that corridor together.
+7. support: a strike unit that moves in an hour has a cover unit within support range.
+8. reserve: at least one unit stays at base with no action in every hour before the reserve hour.
+9. approval: a strike or unload on a protected objective needs an approval for it at an earlier hour.
+10. comm: a unit that has an action in an hour (observe, strike, load, unload or report) is within the radius of a relay in that hour.
+11. order: if objective B follows objective A, then A is struck or unloaded at least once, and every strike or unload on A comes at an earlier hour than the first strike or unload on B.
+12. budget: total movement across all units does not exceed the fuel pool.
+
+Distance between cells is the Manhattan distance.
