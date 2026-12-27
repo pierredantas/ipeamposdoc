@@ -96,3 +96,10 @@ That last figure matters for the design. If nearly every natural plan breaks a r
 ## What this cannot show
 
 Invented rules are cleaner than doctrine, so the results do not transfer to real military plans without a further study. The judges are three local models; larger hosted models may behave differently. A misreading shared by the rule text and the simulator goes unnoticed. That step-by-step reasoning helps a model is already known, so H1 supports the method and is not a finding of its own.
+
+## Amendments
+
+- **2026-12-27, injected set.** The run used 101 injected plans, not the 120 this plan asks for: 10 each for seven rule types, and 3 for order, 4 for corridor, and 8 each for zone, support and window. The mechanism is recorded in `amendments.md` (2026-12-25 row) for the generator run; it was not checked separately for this run. Rule types with fewer than 10 plans are reported as counts only.
+- **2026-12-27, natural set.** Two Qwen 2.5 14B replies could not be read and were dropped, as this plan allows. Qwen has 18 usable natural plans; the other writers have 20.
+- **2026-12-27, hypotheses.** H1 and H2 are applied to each judge separately. H3 concerns the natural set and is tested once.
+- **2026-12-27, reporting order.** The results report per-check rates first. The share of valid plans with a false alarm is reported alongside them, as the per-plan figure this plan asks to lead.

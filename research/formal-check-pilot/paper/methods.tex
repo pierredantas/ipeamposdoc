@@ -37,13 +37,14 @@ As a formal reference, we encoded the twelve rules of the earlier text as Z3 con
 
 We report the miss rate on the injected set, the false-alarm rate on the valid and natural sets per check, and the share of valid plans with at least one false alarm. Each rate has a 95\% Wilson interval. Checks on one plan are not independent, so plan-level figures come first. Rule types with fewer than ten violations are reported as counts only.
 
-The study tests three hypotheses, fixed in advance and applied to each judge separately. H1 says that showing the working reduces misses on the injected set by at least 15 percentage points. H2 says that the working judge rejects more than 5\% of the valid plans, so that it cannot be used as a gate on its own. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
+The study tests three hypotheses, fixed in advance. H1 and H2 are applied to each judge separately. H3 describes the natural set, so it is tested once. H1 says that showing the working reduces misses on the injected set by at least 15 percentage points. H2 says that the working judge rejects more than 5\% of the valid plans, so that it cannot be used as a gate on its own. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
 
 \subsection{Deviations from the study plan}
 
-The run departed from the frozen plan in three places. We report each one here so that a reader can check it.
+The run departed from the frozen plan in four places. We report each one here so that a reader can check it.
 \begin{itemize}
-  \item The plan asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, and 3 for order, 4 for corridor, and 8 each for zone, support and window. We did not establish why the shortfall occurred. Order and corridor are reported as counts only.
+  \item The plan asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, and 3 for order, 4 for corridor, and 8 each for zone, support and window. The amendment records the mechanism for the generator run: inject.py builds one plan per rule type per scenario from edits that break only that rule, and some scenarios had no such edit. Order was affected most. We did not check that mechanism separately for the run used here. Rule types with fewer than ten plans (order, corridor, zone, support and window) are reported as counts only, as the plan requires.
   \item The plan described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
   \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The plan allowed this outcome.
+  \item The plan says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
 \end{itemize}
