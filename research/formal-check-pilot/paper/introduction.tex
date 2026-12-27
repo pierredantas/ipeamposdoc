@@ -1,0 +1,13 @@
+\section{Introduction}
+\label{sec:intro}
+
+Language models now draft plans for operational tasks, and a plan that breaks an operational rule can waste resources or put units at risk. A plan must respect limits on capacity, fuel, timing and access, and a model that ignores one of them produces a plan that looks complete and fails in execution. Checking the plan before it is used is therefore a practical need, not a research curiosity.
+
+A common response is to add a checker. The checker may be a second language model that reads the rules and the plan, a formal specification solved by a constraint solver, or a simulator. Each checker makes two kinds of error. It can miss a violation and accept a broken plan, or it can reject a valid plan and waste the effort of the people who review it. Both errors matter, but in the military studies we reviewed, a check on a plan is rarely measured for both error types.
+A provisional review of military studies on plan verification finds that many add no check to a model-written plan, and that few use a formal method (Appendix~\ref{app:studies}). The check readings come from one AI coder, and a human coder agreed with them on 12 of 23 studies (52\%; Cohen's $\kappa$ = 0.29) before the disagreements were settled, so the review's counts are provisional. Whether the checked studies measure what their checks miss or wrongly reject is the open question this paper addresses.
+
+We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each with and without showing its reasoning. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models.
+
+The study reports three findings. Showing the reasoning reduced misses for all three judges, by 13 to 42 percentage points on injected violations. The effect on false alarms depended on the judge: it fell for two models and rose for one. And 57 of 58 natural plans broke at least one rule. The first finding is consistent with earlier work on step-by-step reasoning \cite{wei2022chain}, so the contribution lies in the second and third findings and in the measurement design.
+
+The remainder of the paper is organized as follows. Section~\ref{sec:related} reviews work on plan verification and model judges. Section~\ref{sec:methods} describes the scenarios, data sets, judges and analysis. Section~\ref{sec:results} reports the results, and Section~\ref{sec:discussion} discusses what they do and do not show.

@@ -1,0 +1,50 @@
+\section{Methods}
+\label{sec:methods}
+
+We ask how often a language model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without showing its reasoning. The study is a judge-only pilot. No model writes a checker, and no person labels plans. The study plan was frozen before any test scenario was generated, and its code is committed with it. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
+
+\subsection{Scenarios and rules}
+
+A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A generator draws ten scenarios from a fixed seed and invents all names, units and places. No doctrine or operational data enters the scenarios.
+
+The plan is checked against twelve rule types: capacity, fuel, precedence, window, zone, corridor, support, reserve, approval, comm, order and budget. A deterministic simulator reads a plan and reports which rule types it breaks. The simulator defines the truth for every check. Its rule text is stated in the same words the judges see, and we changed six rule texts from the earlier version so that each text states what the simulator tests. The formal reference described below uses the earlier text.
+
+\subsection{Data sets}
+
+We built three sets, summarized in Table~\ref{tab:sets}.
+
+\begin{itemize}
+  \item \textbf{Valid.} For each scenario, the generator builds a plan that satisfies all twelve rules, then samples further valid plans under the same parameters. We keep the first four plans of each scenario, which gives 40 valid plans. Each plan yields 12 checks, one per rule type, with the truth set to valid.
+  \item \textbf{Injected.} For each scenario and rule type, we edit a valid plan so that exactly one rule is broken. The simulator must report that rule as the only violation, and the edit is kept only if it does. The scenarios produced 101 such plans, out of 120 possible, because some rule types had no admissible edit in some scenarios. Each injected plan yields one check, for the broken rule, with the truth set to violated.
+  \item \textbf{Natural.} Three local models write plans for the ten scenarios, two plans per scenario and model. Each writer receives the scenario and the rule text and must return a JSON plan that follows a fixed schema. Writers sample at temperature 0.7 with seeds 1 and 2. A reply the simulator cannot read is dropped and counted, without a retry. The simulator blanks any action it ignores, such as a strike outside its objective, so that judge and simulator read the same plan. Each plan yields 12 checks, labeled by the simulator. A judge checks only the plans written by the other two models.
+\end{itemize}
+
+\input{tables/data_sets}
+
+\subsection{Judges}
+
+We used three local models served through LM Studio with an 8,192-token context: Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. Each model served as a writer and as a judge. Calls ran at temperature 0 with no separate reasoning budget.
+
+Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once, with a budget of 300 output tokens. In the working condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The verdict is the last JSON value in the reply. A reply cut off at the budget, or without a verdict, is recorded as unreadable and counted as wrong: as a miss on a violated check and as a false alarm on a valid one. We report these counts separately.
+
+Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how many natural plans it did not write: 101 injected, 480 valid, and 456 or 480 natural. A check is recorded with its set, plan, rule, truth, verdict and reply.
+
+\subsection{Reference check}
+
+As a formal reference, we encoded the twelve rules of the earlier text as Z3 constraints. A check is violated when the solver finds the negated constraint satisfiable. We compared the reference with the simulator on all 199 plans of the study (101 injected, 40 valid and 58 natural) and found no disagreement. The reference does not enter the judge results. It checks that the simulator and the earlier rule text agree, and it does not test the judges. Its author also wrote the simulator, so agreement is expected by construction.
+
+\subsection{Analysis}
+
+We report the miss rate on the injected set, the false-alarm rate on the valid and natural sets per check, and the share of valid plans with at least one false alarm. Each rate has a 95\% Wilson interval. Checks on one plan are not independent, so plan-level figures come first. Rule types with fewer than ten violations are reported as counts only.
+
+The study tests three hypotheses, fixed in advance and applied to each judge separately. H1 says that showing the working reduces misses on the injected set by at least 15 percentage points. H2 says that the working judge rejects more than 5\% of the valid plans, so that it cannot be used as a gate on its own. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
+
+\subsection{Deviations from the study plan}
+
+The run departed from the frozen plan in four places. We report each one here so that a reader can check it.
+\begin{itemize}
+  \item The plan expected up to 120 injected plans. The scenarios produced 101, because some rule types had no admissible edit in some scenarios.
+  \item The plan described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
+  \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The plan allowed this outcome.
+  \item The formal reference used the earlier rule text, while the judges used the revised text. The plan did not state this difference.
+\end{itemize}

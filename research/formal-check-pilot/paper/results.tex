@@ -1,0 +1,20 @@
+\section{Results}
+\label{sec:results}
+
+We ran three judges, each in two conditions: without reasoning and with reasoning. Every judge checked the same 101 injected plans and the same 480 valid rule checks. Each judge also checked the natural plans written by the three writers. Table~\ref{tab:main} reports misses and false alarms with 95\% Wilson intervals. The counts are per rule check, not per plan, except the last column of the valid set.
+
+\input{tables/main_results}
+
+The natural plans came from three writers, with 20 plans each. Gemma 12B and Gemma 26B produced 20 usable plans each. Qwen 14B produced 18 usable plans, because two of its replies could not be read by the simulator and were dropped without retry. The simulator also ignored some actions in the natural plans, and it blanked them before judging: one action for Gemma 12B, three for Gemma 26B, and 217 for Qwen 14B. Judge and simulator therefore read the same plan, but the Qwen plans differ more from what the writer produced.
+
+Without reasoning, the judges missed a large share of the injected violations. Gemma 12B missed 16 of 101 (16\%; 95\% CI 10 to 24), Gemma 26B missed 27 of 101 (27\%; 19 to 36), and Qwen 14B missed 83 of 101 (82\%; 74 to 88). With reasoning, the misses fell to 3 of 101 for Gemma 12B (3\%; 1 to 8), 4 of 101 for Gemma 26B (4\%; 2 to 10), and 40 of 101 for Qwen 14B (40\%; 31 to 49).
+
+The false alarms followed a different pattern. Without reasoning, Gemma 12B flagged 228 of 480 valid checks (48\%) and Gemma 26B flagged 177 of 480 (37\%). Qwen 14B flagged 14 of 480 (3\%). With reasoning, Gemma 12B flagged 4 of 480 (1\%), Gemma 26B flagged 15 of 480 (3\%), and Qwen 14B flagged 142 of 480 (30\%). Reasoning therefore reduced misses for all three judges but increased false alarms for Qwen 14B.
+
+On the natural plans, the judges without reasoning missed 32 of 180 checks for Gemma 12B (18\%), 45 of 194 for Gemma 26B (23\%), and 94 of 112 for Qwen 14B (84\%). With reasoning, the misses were 3 of 180 (2\%), 2 of 194 (1\%), and 49 of 112 (44\%). Among all 58 natural plans, 57 contain at least one violation of the rules (98\%; 95\% CI 91 to 100).
+
+We tested three hypotheses with the thresholds fixed in advance. H1 predicted that reasoning reduces misses on injected plans by at least 15 percentage points. The drop was 13 points for Gemma 12B, so H1 is rejected for that judge. The drops were 23 points for Gemma 26B and 42 points for Qwen 14B, so H1 is not rejected for those two. H2 predicted that the reasoning judge rejects more than 5\% of valid plans. The reasoning judges rejected 4 of 40 valid plans for Gemma 12B (10\%), 11 of 40 for Gemma 26B (28\%), and 40 of 40 for Qwen 14B. H2 is not rejected for any judge. H3 predicted that at least 20\% of natural plans contain a violation. With 57 of 58 plans affected, H3 is not rejected.
+
+The misses by rule type are descriptive only, because each rule has about ten injected cases. Without reasoning, Gemma 12B missed 6 of 10 budget violations. In the natural set, Qwen 14B with reasoning missed 19 of 27 fuel violations and 10 of 32 precedence violations. We do not read these cells as evidence about individual rules.
+
+Replies that could not be parsed count as wrong. Gemma 12B without reasoning produced 28 such replies across the three sets, and Gemma 26B without reasoning produced 9. The other judge conditions produced 10 or fewer.

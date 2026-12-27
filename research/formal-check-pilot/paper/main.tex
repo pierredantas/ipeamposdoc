@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{amsmath}
+\usepackage{hyperref}
+
+\title{Measuring model judges on rule checks of model-written plans: a judge-only pilot}
+\author{Pierre Dantas}
+\date{Draft, December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Language models are starting to draft operational plans, and a plan that breaks a rule can waste resources or endanger units. A common safeguard is a judge, which is a model or a check that reads the plan and decides whether each rule holds. Judges can make two errors: they miss violations, or they reject valid plans. In the military studies we reviewed, a check on a plan is rarely measured for both error types. We measure both errors in a judge-only pilot with invented scenarios, twelve rule types, and a deterministic simulator as ground truth, so no person labels a plan. Three local models judge plans with and without showing their reasoning, on plans with one injected violation, on valid plans, and on plans written by three models. Showing the reasoning reduced misses for all three judges, by 13 to 42 percentage points on injected violations. Its effect on false alarms differed: it fell for two models and rose for one. Of 58 plans written by the models, 57 break at least one rule. Judges therefore need both error rates reported, and the reasoning setting should be chosen per model. The results describe these judges on invented rules and do not transfer to operational planning without a further study.
+\end{abstract}
+
+\input{introduction}
+
+\input{related}
+
+\input{methods}
+
+\input{results}
+
+\input{discussion}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\appendix
+\input{appendix}
+
+\end{document}
