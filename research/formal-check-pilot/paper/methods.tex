@@ -41,10 +41,9 @@ The study tests three hypotheses, fixed in advance and applied to each judge sep
 
 \subsection{Deviations from the study plan}
 
-The run departed from the frozen plan in four places. We report each one here so that a reader can check it.
+The run departed from the frozen plan in three places. We report each one here so that a reader can check it.
 \begin{itemize}
-  \item The plan expected up to 120 injected plans. The scenarios produced 101, because some rule types had no admissible edit in some scenarios.
+  \item The plan asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, and 3 for order, 4 for corridor, and 8 each for zone, support and window. We did not establish why the shortfall occurred. Order and corridor are reported as counts only.
   \item The plan described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
   \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The plan allowed this outcome.
-  \item The formal reference used the earlier rule text, while the judges used the revised text. The plan did not state this difference.
 \end{itemize}
