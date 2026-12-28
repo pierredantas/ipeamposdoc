@@ -6,7 +6,32 @@ Language models now draft plans for operational tasks \cite{warbench2026}, and a
 A common response is to add a checker. The checker may be a second language model that reads the rules and the plan \cite{zheng2023judging,gu2026survey}, a plan validator that checks each plan against the domain and the goal \cite{howey2004val}, or a simulator. Each checker makes two kinds of error. It can miss a violation and accept a broken plan, or it can reject a valid plan and waste the effort of the people who review it. Both errors matter, but in the 23 military studies the author coded, no check is measured for both error types.
 A provisional review of military studies on plan verification finds that many add no check to a model-written plan (Appendix~\ref{app:studies}). The check readings come from one AI coder, and a human coder agreed with them on 12 of 23 studies (52\%; Cohen's $\kappa$ = 0.29) before the disagreements were settled, so the review's counts are provisional. Whether the checked studies measure what their checks miss or wrongly reject is the open question this paper addresses.
 
-We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each with and without showing its reasoning. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models.
+We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each with and without showing its reasoning. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models. Figure~\ref{fig:design} shows the design.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=9mm and 12mm,
+  box/.style={draw, rounded corners, align=center, minimum height=10mm, minimum width=26mm, font=\small},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (w) {Plan writer\\(injected or model)};
+\node[box, right=of w] (p) {Plan};
+\node[box, right=of p] (j) {Judge\\(direct or working)};
+\node[box, right=of j] (v) {Verdict\\(violated or not)};
+\node[box, below=of p] (s) {Simulator\\(ground truth)};
+\node[box, below=of v] (c) {Compare verdict\\with truth};
+\node[box, below=of c] (o) {Miss or false alarm};
+\draw[arr] (w) -- (p);
+\draw[arr] (p) -- (j);
+\draw[arr] (j) -- (v);
+\draw[arr] (p) -- (s);
+\draw[arr] (s) -- (c);
+\draw[arr] (v) -- (c);
+\draw[arr] (c) -- (o);
+\end{tikzpicture}
+\caption{Design of the judge-only pilot. A plan writer produces a plan, and the judge returns a verdict. The simulator gives the true status of the same plan, and the comparison records a miss or a false alarm.}
+\label{fig:design}
+\end{figure}
+
 
 The study reports three findings. Showing the reasoning reduced misses for all three judges, by 13 to 42 percentage points on injected violations. The effect on false alarms depended on the judge: it fell for two models and rose for one. And 57 of 58 natural plans broke at least one rule. The first finding is consistent with earlier work on step-by-step reasoning \cite{wei2022chain}, so the contribution lies in the second and third findings and in the measurement design.
 
