@@ -27,8 +27,9 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \draw[arr] (s) -- (c);
 \draw[arr] (v) -- (c);
 \draw[arr] (c) -- (o);
+\node[draw, dashed, rounded corners, inner sep=6pt, fit=(c) (o), label={[font=\small]below:Gap: both error types measured}] {};
 \end{tikzpicture}
-\caption{Design of the judge-only pilot. A plan writer produces a plan, and the judge returns a verdict. The simulator gives the true status of the same plan, and the comparison records a miss or a false alarm.}
+\caption{Design of the judge-only pilot. A plan writer produces a plan, and the judge returns a verdict. The simulator gives the true status of the same plan, and the comparison records a miss or a false alarm. The dashed box marks the gap this paper addresses: in the 23 coded studies, no check is measured for both error types.}
 \label{fig:design}
 \end{figure}
 
