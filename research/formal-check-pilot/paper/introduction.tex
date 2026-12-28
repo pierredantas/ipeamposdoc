@@ -14,6 +14,7 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
   box/.style={draw, rounded corners, align=center, minimum height=11mm, text width=24mm, font=\small},
   ours/.style={box, very thick, fill=black!10},
   arr/.style={-{Stealth[length=2mm]}, thick},
+  fb/.style={-{Stealth[length=2mm]}, thick, dashed},
   lab/.style={font=\footnotesize, fill=white, inner sep=1pt}]
 \node[box] (task) at (0,0) {Task and rules};
 \node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
@@ -30,9 +31,12 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \draw[arr] (ck.south) -- (cmp.north);
 \draw[arr] (sim) -- (cmp);
 \draw[arr] (cmp) -- (out);
+\draw[fb] (3.6,-2.65) -- node[lab, left, pos=0.5] {violated rules} (3.6,-0.55);
+\draw[fb] (out.north) -- (12.6,-1.8) -- (9.9,-1.8) -- (9.9,-0.3) -- (9.6,-0.3);
+\node[lab] at (11.25,-1.8) {sets checker setting};
 \node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution. Gap: both error types measured}] {};
 \end{tikzpicture}
-\caption{How a model-written plan is proposed, checked and used. A planner model proposes a plan from a task and its rules. A checker, here a model judge, accepts the plan or sends it back. Accepted plans are used by units. The study covers only the checker: a simulator gives the ground truth for each plan, and the comparison counts misses and false alarms. Plain boxes follow common practice; shaded boxes are our contribution. The dashed box marks our contribution and the gap: in the 23 coded studies, no check is measured for both error types.}
+\caption{How a model-written plan is proposed, checked and used. A planner model proposes a plan from a task and its rules. A checker, here a model judge, accepts the plan or sends it back. Accepted plans are used by units. The study covers only the checker: a simulator gives the ground truth for each plan, and the comparison counts misses and false alarms. Plain boxes follow common practice; shaded boxes are our contribution. Dashed arrows are the proposed feedback: the simulator returns violated rules to the planner, and the measured rates choose the checker setting. The judge-only pilot does not test them; the closed-loop study planned in the judge-only amendment does. The dashed box marks our contribution and the gap: in the 23 coded studies, no check is measured for both error types.}
 \label{fig:design}
 \end{figure}
 
