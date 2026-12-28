@@ -13,8 +13,11 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \begin{tikzpicture}[
   box/.style={draw, rounded corners, align=center, minimum height=11mm, text width=24mm, font=\small},
   ours/.style={box, very thick, fill=black!10},
+  pbox/.style={box, dashed},
   arr/.style={-{Stealth[length=2mm]}, thick},
+  fb/.style={-{Stealth[length=2mm]}, thick, dashed},
   lab/.style={font=\footnotesize, fill=white, inner sep=1pt}]
+\node[font=\small\bfseries, anchor=west] at (-1.4,1.9) {(a) Measurement study};
 \node[box] (task) at (0,0) {Task and rules};
 \node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
 \node[box] (ck) at (8.4,0) {Checker: judge\\reads plan and rules};
@@ -31,8 +34,17 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \draw[arr] (sim) -- (cmp);
 \draw[arr] (cmp) -- (out);
 \node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution. Gap: both error types measured}] {};
+\node[font=\small\bfseries, anchor=west] at (-1.4,-6.0) {(b) Proposed feedforward (not tested here)};
+\node[ours] (rate) at (0,-7.9) {Measured miss and\\false-alarm rates};
+\node[pbox] (set) at (4.2,-7.9) {Choose checker setting\\by error cost};
+\node[pbox] (run) at (8.4,-7.9) {Checker runs with\\the chosen setting};
+\node[ours] (vio) at (0,-10.4) {Simulator's\\violated rules};
+\node[pbox] (rev) at (4.2,-10.4) {Planner revises\\the plan};
+\draw[fb] (rate) -- (set);
+\draw[fb] (set) -- (run);
+\draw[fb] (vio) -- (rev);
 \end{tikzpicture}
-\caption{How a model-written plan is proposed, checked and used. A planner model proposes a plan from a task and its rules. A checker, here a model judge, accepts the plan or sends it back. Accepted plans are used by units. The study covers only the checker: a simulator gives the ground truth for each plan, and the comparison counts misses and false alarms. Plain boxes follow common practice; shaded boxes are our contribution. The dashed box marks our contribution and the gap: in the 23 coded studies, no check is measured for both error types.}
+\caption{How the measurement could feed back into the system. Panel (a) is the study: a planner proposes a plan, a checker accepts it or sends it back, and the comparison counts misses and false alarms. Panel (b) is the proposed feedforward, which this paper does not test: the measured rates choose the checker setting, and violated rules return to the planner. Plain boxes follow common practice; shaded boxes are our contribution; dashed boxes and arrows are proposed.}
 \label{fig:design}
 \end{figure}
 
