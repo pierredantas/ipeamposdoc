@@ -24,8 +24,8 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \node[ours] (out) at (8.4,-5.6) {Miss (violated)\\False alarm (valid)};
 \draw[arr] (task) -- (pl);
 \draw[arr] (pl) -- (ck);
-\draw[arr] (ck) -- (use);
-\draw[arr] (ck.north) -- ++(0,1.1) -| (pl.north);
+\draw[arr] (ck) -- node[lab, above] {accepted} (use);
+\draw[arr] (ck.north) -- ++(0,1.1) -| node[lab, above, pos=0.25] {rejected, sent back} (pl.north);
 \draw[arr] (pl.south) -- (sim.north);
 \draw[arr] (ck.south) -- (cmp.north);
 \draw[arr] (sim) -- (cmp);
