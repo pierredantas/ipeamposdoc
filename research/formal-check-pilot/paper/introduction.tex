@@ -10,29 +10,31 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[node distance=9mm and 12mm,
-  box/.style={draw, rounded corners, align=center, minimum height=10mm, minimum width=26mm, font=\small},
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, minimum height=11mm, text width=28mm, font=\small},
   ours/.style={box, very thick, fill=black!10},
-  arr/.style={-{Stealth[length=2mm]}, thick}]
-\node[box] (w) {Plan writer\\(injected or model)};
-\node[box, right=of w] (p) {Plan};
-\node[box, right=of p] (j) {Judge\\(direct or working)};
-\node[box, right=of j] (v) {Verdict\\(violated or not)};
-\node[ours, below=of p] (s) {Simulator\\(ground truth)};
-\node[ours, below=of v] (c) {Compare verdict\\with truth};
-\node[ours, below=of c] (o) {Miss or false alarm};
-\draw[arr] (w) -- (p);
-\draw[arr] (p) -- (j);
-\draw[arr] (j) -- (v);
-\draw[arr] (p) -- (s);
-\draw[arr] (s) -- (c);
-\draw[arr] (v) -- (c);
-\draw[arr] (c) -- (o);
-\node[draw, dashed, rounded corners, inner sep=6pt, fit=(c) (o), label={[font=\small]below:Gap: both error types measured}] {};
-\node[box, below=24mm of w] (lg1) {Common practice};
-\node[ours, below=7mm of lg1] (lg2) {Our contribution};
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  lab/.style={font=\footnotesize, fill=white, inner sep=1pt}]
+\node[box] (task) at (0,0) {Task and rules};
+\node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
+\node[box] (ck) at (8.4,0) {Checker: judge\\reads plan and rules};
+\node[box] (use) at (12.6,0) {Plan used\\by units};
+\node[ours] (sim) at (4.2,-3.2) {Simulator\\(ground truth)};
+\node[ours] (cmp) at (8.4,-3.2) {Compare verdict\\with truth};
+\node[ours] (out) at (8.4,-5.6) {Miss (violated)\\False alarm (valid)};
+\draw[arr] (task) -- (pl);
+\draw[arr] (pl) -- (ck);
+\draw[arr] (ck) -- node[lab, above] {accepted} (use);
+\draw[arr] (ck.north) -- ++(0,1.1) -| node[lab, above, pos=0.25] {rejected, sent back} (pl.north);
+\draw[arr] (pl.south) -- (sim.north);
+\draw[arr] (ck.south) -- (cmp.north);
+\draw[arr] (sim) -- (cmp);
+\draw[arr] (cmp) -- (out);
+\node[draw, dashed, rounded corners, inner sep=6pt, fit=(cmp) (out), label={[font=\small]below:Gap: both error types measured}] {};
+\node[box, minimum width=28mm] (lg1) at (0,-3.2) {Common practice};
+\node[ours, minimum width=28mm] (lg2) at (0,-5.6) {Our contribution};
 \end{tikzpicture}
-\caption{Design of the judge-only pilot. Plain boxes follow common practice: a model writes a plan, and a model judge reads it. Shaded boxes are our contribution: a simulator gives the ground truth for every plan, and the comparison counts misses and false alarms. The dashed box marks the gap this paper addresses: in the 23 coded studies, no check is measured for both error types.}
+\caption{How a model-written plan is proposed, checked and used. A planner model proposes a plan from a task and its rules. A checker, here a model judge, accepts the plan or sends it back. Accepted plans are used by units. The study covers only the checker: a simulator gives the ground truth for each plan, and the comparison counts misses and false alarms. Plain boxes follow common practice; shaded boxes are our contribution. The dashed box marks the gap: in the 23 coded studies, no check is measured for both error types.}
 \label{fig:design}
 \end{figure}
 
