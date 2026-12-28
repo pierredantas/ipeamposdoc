@@ -65,3 +65,24 @@ M0385 & Order-Based, LLM-Augmented Kill-Chain for Time-Sensitive Target Engageme
 M0366 & Research on Construction and Application Technology of Intelligent Command Models for Joint Operations & Zhang et al. & Computer Science (Jisuanji Kexue) 53(9) & 2026 & 10.11896/jsjkx.260100046 & not read \\
 \bottomrule
 \end{longtable}
+
+\begin{table}[t]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{95\% Wilson intervals (in percent) for every share in Table~\ref{tab:main}. Each interval uses the count and the denominator in the row label. The intervals treat every check as independent, although the 12 checks of one plan are correlated, so they are probably too narrow.}
+\label{tab:intervals}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Measure & no reasoning & reasoning & no reasoning & reasoning & no reasoning & reasoning \\
+\midrule
+Injected: missed (of 101) & [10, 24] & [1, 8] & [19, 36] & [2, 10] & [74, 88] & [31, 49] \\
+Valid: flagged (of 480) & [43, 52] & [0, 2] & [33, 41] & [2, 5] & [2, 5] & [26, 34] \\
+Valid: plans rejected (of 40) & [91, 100] & [4, 23] & [91, 100] & [16, 43] & [18, 45] & [91, 100] \\
+Natural: missed (of 180 to 194) & [13, 24] & [1, 5] & [18, 30] & [0, 4] & [76, 90] & [35, 53] \\
+Natural: flagged (of 262 to 368) & [31, 43] & [5, 11] & [25, 36] & [3, 9] & [2, 6] & [16, 25] \\
+\bottomrule
+\end{tabular}
+\end{table}
