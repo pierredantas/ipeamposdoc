@@ -12,14 +12,15 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \centering
 \begin{tikzpicture}[node distance=9mm and 12mm,
   box/.style={draw, rounded corners, align=center, minimum height=10mm, minimum width=26mm, font=\small},
+  ours/.style={box, very thick, fill=black!10},
   arr/.style={-{Stealth[length=2mm]}, thick}]
 \node[box] (w) {Plan writer\\(injected or model)};
 \node[box, right=of w] (p) {Plan};
 \node[box, right=of p] (j) {Judge\\(direct or working)};
 \node[box, right=of j] (v) {Verdict\\(violated or not)};
-\node[box, below=of p] (s) {Simulator\\(ground truth)};
-\node[box, below=of v] (c) {Compare verdict\\with truth};
-\node[box, below=of c] (o) {Miss or false alarm};
+\node[ours, below=of p] (s) {Simulator\\(ground truth)};
+\node[ours, below=of v] (c) {Compare verdict\\with truth};
+\node[ours, below=of c] (o) {Miss or false alarm};
 \draw[arr] (w) -- (p);
 \draw[arr] (p) -- (j);
 \draw[arr] (j) -- (v);
@@ -28,8 +29,10 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \draw[arr] (v) -- (c);
 \draw[arr] (c) -- (o);
 \node[draw, dashed, rounded corners, inner sep=6pt, fit=(c) (o), label={[font=\small]below:Gap: both error types measured}] {};
+\node[box, below=24mm of w] (lg1) {Common practice};
+\node[ours, below=7mm of lg1] (lg2) {Our contribution};
 \end{tikzpicture}
-\caption{Design of the judge-only pilot. A plan writer produces a plan, and the judge returns a verdict. The simulator gives the true status of the same plan, and the comparison records a miss or a false alarm. The dashed box marks the gap this paper addresses: in the 23 coded studies, no check is measured for both error types.}
+\caption{Design of the judge-only pilot. Plain boxes follow common practice: a model writes a plan, and a model judge reads it. Shaded boxes are our contribution: a simulator gives the ground truth for every plan, and the comparison counts misses and false alarms. The dashed box marks the gap this paper addresses: in the 23 coded studies, no check is measured for both error types.}
 \label{fig:design}
 \end{figure}
 
