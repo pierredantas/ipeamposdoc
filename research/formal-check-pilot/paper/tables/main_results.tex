@@ -1,6 +1,7 @@
 \begin{table}[t]
 \centering
-\small
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{2pt}
 \caption{Misses and false alarms by judge and condition. Injected: 101 violated checks. Valid: 480 checks on 40 valid plans. Natural: missed out of violated checks (180, 194 or 112), flagged out of valid checks (276, 262 or 368), on 58 plans. Brackets give 95\% Wilson intervals.}
 \label{tab:main}
 \begin{tabular}{llrrrrr}
@@ -9,12 +10,12 @@
 \cmidrule(lr){3-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
 Judge & Condition & Missed & Flagged & Plans rejected & Missed & Flagged \\
 \midrule
-Gemma 12B  & no reasoning & 16 (16\%) [10, 24] & 228 (48\%) [43, 52] & 40 of 40 & 32 of 180 (18\%) [13, 24] & 102 of 276 (37\%) [31, 43] \\
-Gemma 12B  & reasoning    & 3 (3\%) [1, 8]     & 4 (1\%) [0, 2]      & 4 of 40  & 3 of 180 (2\%) [1, 5]     & 21 of 276 (8\%) [5, 11] \\
-Gemma 26B  & no reasoning & 27 (27\%) [19, 36] & 177 (37\%) [33, 41] & 40 of 40 & 45 of 194 (23\%) [18, 30] & 80 of 262 (31\%) [25, 36] \\
-Gemma 26B  & reasoning    & 4 (4\%) [2, 10]    & 15 (3\%) [2, 5]     & 11 of 40 & 2 of 194 (1\%) [0, 4]     & 15 of 262 (6\%) [3, 9] \\
-Qwen 14B   & no reasoning & 83 (82\%) [74, 88] & 14 (3\%) [2, 5]     & 12 of 40 & 94 of 112 (84\%) [76, 90] & 12 of 368 (3\%) [2, 6] \\
-Qwen 14B   & reasoning    & 40 (40\%) [31, 49] & 142 (30\%) [26, 34] & 40 of 40 & 49 of 112 (44\%) [35, 53] & 74 of 368 (20\%) [16, 25] \\
+Gemma 12B  & no reasoning & 16 (16\%) [10, 24] & 228 (48\%) [43, 52] & 40/40 & 32/180 (18\%) [13, 24] & 102/276 (37\%) [31, 43] \\
+Gemma 12B  & reasoning    & 3 (3\%) [1, 8]     & 4 (1\%) [0, 2]      & 4/40  & 3/180 (2\%) [1, 5]     & 21/276 (8\%) [5, 11] \\
+Gemma 26B  & no reasoning & 27 (27\%) [19, 36] & 177 (37\%) [33, 41] & 40/40 & 45/194 (23\%) [18, 30] & 80/262 (31\%) [25, 36] \\
+Gemma 26B  & reasoning    & 4 (4\%) [2, 10]    & 15 (3\%) [2, 5]     & 11/40 & 2/194 (1\%) [0, 4]     & 15/262 (6\%) [3, 9] \\
+Qwen 14B   & no reasoning & 83 (82\%) [74, 88] & 14 (3\%) [2, 5]     & 12/40 & 94/112 (84\%) [76, 90] & 12/368 (3\%) [2, 6] \\
+Qwen 14B   & reasoning    & 40 (40\%) [31, 49] & 142 (30\%) [26, 34] & 40/40 & 49/112 (44\%) [35, 53] & 74/368 (20\%) [16, 25] \\
 \bottomrule
 \end{tabular}
 \end{table}
