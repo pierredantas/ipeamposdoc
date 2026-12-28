@@ -31,8 +31,6 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \draw[arr] (sim) -- (cmp);
 \draw[arr] (cmp) -- (out);
 \node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution. Gap: both error types measured}] {};
-\node[box, minimum width=28mm] (lg1) at (0,-3.2) {Common practice};
-\node[ours, minimum width=28mm] (lg2) at (0,-5.6) {Our contribution};
 \end{tikzpicture}
 \caption{How a model-written plan is proposed, checked and used. A planner model proposes a plan from a task and its rules. A checker, here a model judge, accepts the plan or sends it back. Accepted plans are used by units. The study covers only the checker: a simulator gives the ground truth for each plan, and the comparison counts misses and false alarms. Plain boxes follow common practice; shaded boxes are our contribution. The dashed box marks our contribution and the gap: in the 23 coded studies, no check is measured for both error types.}
 \label{fig:design}
