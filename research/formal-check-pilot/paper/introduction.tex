@@ -19,17 +19,17 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
 \node[box] (ck) at (8.4,0) {Checker: judge\\reads plan and rules};
 \node[box] (use) at (13.2,0) {Plan used\\by units};
-\node[ours] (sim) at (6.3,-3.2) {Simulator\\(ground truth)};
-\node[ours] (cmp) at (6.3,-5.6) {Compare verdict\\with truth};
-\node[ours] (out) at (6.3,-8.0) {Miss (violated)\\False alarm (valid)};
+\node[ours] (sim) at (4.2,-3.2) {Simulator\\(ground truth)};
+\node[ours] (cmp) at (8.4,-3.2) {Compare verdict\\with truth};
+\node[ours] (out) at (12.6,-3.2) {Miss (violated)\\False alarm (valid)};
 \draw[arr] (task) -- (pl);
 \draw[arr] (pl) -- (ck);
 \draw[arr] (ck) -- node[lab, above] {accepted} (use);
 \draw[arr] (ck.north) -- ++(0,1.1) -| node[lab, above, pos=0.25] {rejected, sent back} (pl.north);
-\draw[arr] (pl.south) |- (sim.west);
-\draw[arr] (ck.south) |- (cmp.east);
-\draw[arr] (sim.south) -- (cmp.north);
-\draw[arr] (cmp.south) -- (out.north);
+\draw[arr] (pl.south) -- (sim.north);
+\draw[arr] (ck.south) -- (cmp.north);
+\draw[arr] (sim) -- (cmp);
+\draw[arr] (cmp) -- (out);
 \node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution. Gap: both error types measured}] {};
 \end{tikzpicture}
 \caption{How a model-written plan is proposed, checked and used. A planner model proposes a plan from a task and its rules. A checker, here a model judge, accepts the plan or sends it back. Accepted plans are used by units. The study covers only the checker: a simulator gives the ground truth for each plan, and the comparison counts misses and false alarms. Plain boxes follow common practice; shaded boxes are our contribution. The dashed box marks our contribution and the gap: in the 23 coded studies, no check is measured for both error types.}
