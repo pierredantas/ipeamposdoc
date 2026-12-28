@@ -3,7 +3,7 @@
 \fontsize{8}{9.5}\selectfont
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.1}
-\caption{Misses and false alarms by judge and condition. Each cell gives a count and its share of the denominator in the row label. Cell colour follows the percentage: green near 0\% and red near 100\%, so green marks the better results. Every share lies inside its 95\% Wilson interval, which Table~\ref{tab:intervals} in the appendix gives. Injected: one violated check per plan, 101 checks. Valid: 40 valid plans, 12 checks each, 480 checks. Natural: 58 plans written by the models, 12 checks each for the judges that read them. Lower values are better in every row; a judge that rejects every valid plan is not useful even if it misses nothing.}
+\caption{Misses and false alarms by judge and condition. Each cell gives a count and its share of the denominator in the row label. Cell shade follows the percentage: light near 0\% and dark near 100\%, so light cells mark the better results. Every share lies inside its 95\% Wilson interval, which Table~\ref{tab:intervals} in the appendix gives. Injected: one violated check per plan, 101 checks. Valid: 40 valid plans, 12 checks each, 480 checks. Natural: 58 plans written by the models, 12 checks each for the judges that read them. Lower values are better in every row; a judge that rejects every valid plan is not useful even if it misses nothing.}
 \label{tab:main}
 \begin{tabular}{lcccccc}
 \toprule
@@ -11,11 +11,11 @@
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
 Measure & no reasoning & reasoning & no reasoning & reasoning & no reasoning & reasoning \\
 \midrule
-Injected: missed (of 101) & \cellcolor{red!16!green!50}\shortstack{16 (16\%)} & \cellcolor{red!3!green!50}\shortstack{3 (3\%)} & \cellcolor{red!27!green!50}\shortstack{27 (27\%)} & \cellcolor{red!4!green!50}\shortstack{4 (4\%)} & \cellcolor{red!82!green!50}\shortstack{83 (82\%)} & \cellcolor{red!40!green!50}\shortstack{40 (40\%)} \\[5pt]
-Valid: flagged (of 480) & \cellcolor{red!48!green!50}\shortstack{228 (48\%)} & \cellcolor{red!1!green!50}\shortstack{4 (1\%)} & \cellcolor{red!37!green!50}\shortstack{177 (37\%)} & \cellcolor{red!3!green!50}\shortstack{15 (3\%)} & \cellcolor{red!3!green!50}\shortstack{14 (3\%)} & \cellcolor{red!30!green!50}\shortstack{142 (30\%)} \\[5pt]
-Valid: plans rejected (of 40) & \cellcolor{red!100!green!50}\shortstack{40 (100\%)} & \cellcolor{red!10!green!50}\shortstack{4 (10\%)} & \cellcolor{red!100!green!50}\shortstack{40 (100\%)} & \cellcolor{red!28!green!50}\shortstack{11 (28\%)} & \cellcolor{red!30!green!50}\shortstack{12 (30\%)} & \cellcolor{red!100!green!50}\shortstack{40 (100\%)} \\[5pt]
-Natural: missed (of 180 to 194) & \cellcolor{red!18!green!50}\shortstack{32 (18\%)} & \cellcolor{red!2!green!50}\shortstack{3 (2\%)} & \cellcolor{red!23!green!50}\shortstack{45 (23\%)} & \cellcolor{red!1!green!50}\shortstack{2 (1\%)} & \cellcolor{red!84!green!50}\shortstack{94 (84\%)} & \cellcolor{red!44!green!50}\shortstack{49 (44\%)} \\[5pt]
-Natural: flagged (of 262 to 368) & \cellcolor{red!37!green!50}\shortstack{102 (37\%)} & \cellcolor{red!8!green!50}\shortstack{21 (8\%)} & \cellcolor{red!31!green!50}\shortstack{80 (31\%)} & \cellcolor{red!6!green!50}\shortstack{15 (6\%)} & \cellcolor{red!3!green!50}\shortstack{12 (3\%)} & \cellcolor{red!20!green!50}\shortstack{74 (20\%)} \\
+Injected: missed (of 101) & \cellcolor{black!8}\shortstack{16 (16\%)} & \cellcolor{black!2}\shortstack{3 (3\%)} & \cellcolor{black!14}\shortstack{27 (27\%)} & \cellcolor{black!2}\shortstack{4 (4\%)} & \cellcolor{black!41}\shortstack{83 (82\%)} & \cellcolor{black!20}\shortstack{40 (40\%)} \\[5pt]
+Valid: flagged (of 480) & \cellcolor{black!24}\shortstack{228 (48\%)} & \cellcolor{black!0}\shortstack{4 (1\%)} & \cellcolor{black!18}\shortstack{177 (37\%)} & \cellcolor{black!2}\shortstack{15 (3\%)} & \cellcolor{black!2}\shortstack{14 (3\%)} & \cellcolor{black!15}\shortstack{142 (30\%)} \\[5pt]
+Valid: plans rejected (of 40) & \cellcolor{black!50}\shortstack{40 (100\%)} & \cellcolor{black!5}\shortstack{4 (10\%)} & \cellcolor{black!50}\shortstack{40 (100\%)} & \cellcolor{black!14}\shortstack{11 (28\%)} & \cellcolor{black!15}\shortstack{12 (30\%)} & \cellcolor{black!50}\shortstack{40 (100\%)} \\[5pt]
+Natural: missed (of 180 to 194) & \cellcolor{black!9}\shortstack{32 (18\%)} & \cellcolor{black!1}\shortstack{3 (2\%)} & \cellcolor{black!12}\shortstack{45 (23\%)} & \cellcolor{black!0}\shortstack{2 (1\%)} & \cellcolor{black!42}\shortstack{94 (84\%)} & \cellcolor{black!22}\shortstack{49 (44\%)} \\[5pt]
+Natural: flagged (of 262 to 368) & \cellcolor{black!18}\shortstack{102 (37\%)} & \cellcolor{black!4}\shortstack{21 (8\%)} & \cellcolor{black!16}\shortstack{80 (31\%)} & \cellcolor{black!3}\shortstack{15 (6\%)} & \cellcolor{black!2}\shortstack{12 (3\%)} & \cellcolor{black!10}\shortstack{74 (20\%)} \\
 \bottomrule
 \end{tabular}
 \end{table}
