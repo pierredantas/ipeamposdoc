@@ -11,14 +11,14 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}[
-  box/.style={draw, rounded corners, align=center, minimum height=11mm, text width=28mm, font=\small},
+  box/.style={draw, rounded corners, align=center, minimum height=11mm, text width=24mm, font=\small},
   ours/.style={box, very thick, fill=black!10},
   arr/.style={-{Stealth[length=2mm]}, thick},
   lab/.style={font=\footnotesize, fill=white, inner sep=1pt}]
 \node[box] (task) at (0,0) {Task and rules};
 \node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
 \node[box] (ck) at (8.4,0) {Checker: judge\\reads plan and rules};
-\node[box] (use) at (12.6,0) {Plan used\\by units};
+\node[box] (use) at (13.2,0) {Plan used\\by units};
 \node[ours] (sim) at (4.2,-3.2) {Simulator\\(ground truth)};
 \node[ours] (cmp) at (8.4,-3.2) {Compare verdict\\with truth};
 \node[ours] (out) at (8.4,-5.6) {Miss (violated)\\False alarm (valid)};
