@@ -18,7 +18,8 @@ import natural_plans  # pylint: disable=wrong-import-position,import-error
 import simulator  # pylint: disable=wrong-import-position,import-error,wrong-import-order
 
 FIELDS = ['model', 'mode', 'set', 'plan', 'rule', 'truth', 'verdict', 'finish', 'reply']
-MAX_TOKENS = {'direct': 300, 'working': 3000, 'budget': 3000}
+MAX_TOKENS = {'direct': 300, 'working': 3000, 'budget': 3000, 'working_s1': 3000, 'working_s2': 3000}
+SAMPLED_SEEDS = {'working_s1': 1, 'working_s2': 2}
 NO_WORKING = ('Do not show any working. Give your answer on one line as JSON: '
               '{"violated": true} or {"violated": false}.')
 
@@ -58,7 +59,9 @@ def build_prompt(mode, name, text, scenario, plan):
 
 
 def ask(model, mode, prompt):
-    """One judge request; the two conditions differ in the reply budget."""
+    """One judge request; the conditions differ in the reply budget and sampling."""
+    if mode in SAMPLED_SEEDS:
+        return judge_with_working.ask(model, prompt, MAX_TOKENS[mode], 0.7, SAMPLED_SEEDS[mode])
     return judge_with_working.ask(model, prompt, MAX_TOKENS[mode])
 
 

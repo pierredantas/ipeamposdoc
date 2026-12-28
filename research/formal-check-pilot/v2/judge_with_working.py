@@ -21,11 +21,14 @@ WORK = ('Check the plan hour by hour and show the arithmetic briefly. '
         '{"violated": true} or {"violated": false}.')
 
 
-def ask(model, prompt, max_tokens=3000):
-    """One request at temperature 0."""
-    body = json.dumps({'model': model, 'temperature': 0, 'max_tokens': max_tokens,
-                       'reasoning_effort': 'none',
-                       'messages': [{'role': 'user', 'content': prompt}]}).encode()
+def ask(model, prompt, max_tokens=3000, temperature=0, seed=None):
+    """One request; temperature 0 unless a sampled repeat asks otherwise."""
+    body = {'model': model, 'temperature': temperature, 'max_tokens': max_tokens,
+            'reasoning_effort': 'none',
+            'messages': [{'role': 'user', 'content': prompt}]}
+    if seed is not None:
+        body['seed'] = seed
+    body = json.dumps(body).encode()
     request = urllib.request.Request(base.llm_d2.URL, data=body,
                                      headers={'Content-Type': 'application/json'})
     with urllib.request.urlopen(request, timeout=900) as response:
