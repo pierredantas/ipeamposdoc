@@ -18,7 +18,9 @@ import natural_plans  # pylint: disable=wrong-import-position,import-error
 import simulator  # pylint: disable=wrong-import-position,import-error,wrong-import-order
 
 FIELDS = ['model', 'mode', 'set', 'plan', 'rule', 'truth', 'verdict', 'finish', 'reply']
-MAX_TOKENS = {'direct': 300, 'working': 3000}
+MAX_TOKENS = {'direct': 300, 'working': 3000, 'budget': 3000}
+NO_WORKING = ('Do not show any working. Give your answer on one line as JSON: '
+              '{"violated": true} or {"violated": false}.')
 
 
 def rules():
@@ -50,6 +52,8 @@ def build_prompt(mode, name, text, scenario, plan):
                                   plan=json.dumps(seen))
     if mode == 'direct':
         return prompt
+    if mode == 'budget':
+        return prompt.replace(judge_with_working.ASK, NO_WORKING)
     return prompt.replace(judge_with_working.ASK, judge_with_working.WORK)
 
 

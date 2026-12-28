@@ -22,7 +22,7 @@ The Qwen 14B natural plans are weaker than the others. Two of its 20 replies cou
 
 Three local models are a small sample of judges. Larger hosted models may behave differently, and we did not test them. The paper's claim is limited to these three judges and this rule set.
 
-Finally, the drop in misses under reasoning is the expected result for step-by-step checking, so it adds the least new evidence. The separation of the two error types and the disagreement in false-alarm direction across models are the findings that this study adds.
+Finally, the budget control shows that the drop in misses comes from the step-by-step checking, not from the larger budget. The separation of the two error types and the disagreement in false-alarm direction across models are the findings that this study adds.
 
 \paragraph{Implications and next steps.}
 Three steps would strengthen the study. First, a human baseline on a subset of the plans would show whether the judges are as good as a person on the same checks, which a reviewer will ask. Second, rule sets written from real doctrine, with the same measurement design, would test whether the pattern holds outside invented scenarios. Third, repeated runs and a wider set of model families would show how stable the reasoning effect is. For practice, the study supports one recommendation: any model judge in a planning pipeline should be tested for both error types on the rules it will actually check, and the choice to show reasoning should be made per model.
