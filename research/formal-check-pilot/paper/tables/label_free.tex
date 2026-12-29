@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{True and label-free error rates, in percent, on the 581 injected and valid checks. Each estimate uses the other judges of the same condition. Majority: the other two judges stand in for the truth. DS: Dawid-Skene. Exploratory: the analysis was not in the frozen plan.}
+\label{tab:labelfree}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Misses} & \multicolumn{3}{c}{False alarms} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Judge, condition & true & majority & DS & true & majority & DS \\
+\midrule
+Gemma 12B, working & 3.0 & 13.2 & 12.4 & 0.8 & 0.3 & 0.0 \\
+Gemma 26B, working & 4.0 & 4.8 & 3.9 & 3.1 & 1.5 & 0.0 \\
+Qwen 14B, working & 39.6 & 42.9 & 41.3 & 29.6 & 29.0 & 29.0 \\
+\midrule
+Gemma 12B, direct & 15.8 & 4.3 & 2.8 & 47.5 & 32.4 & 24.1 \\
+Gemma 26B, direct & 26.7 & 18.5 & 16.3 & 36.9 & 15.4 & 14.4 \\
+Qwen 14B, direct & 82.2 & 89.6 & 89.0 & 2.9 & 1.7 & 1.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

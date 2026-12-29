@@ -21,6 +21,9 @@ None of the four judges should be the only check before a plan is used. Gemma 12
 
 The natural plans show that the three local writers produce plans that break rules: 57 of 58 break at least one. The valid set is built by a seeded generator and checked by the simulator, so its plans are cleaner than real planning output. A judge may reject more real plans than these rates suggest, but we have not measured that.
 
+\paragraph{Why a known truth is needed.}
+On these checks, agreement among judges did not give reliable error rates (Section~\ref{sec:labelfree}). The two Gemma judges shared mistakes: answering directly, both flagged the same 139 valid checks, against 84 expected if they erred independently. This agrees with the finding that correlated errors make a consensus overstate its evidence \cite{hossain2026agreement}. A team should therefore measure a judge on checks with a known answer before relying on it. This result does not refute the estimator we borrowed. Its authors assume that most judges are right on most items, and their simulation used at least five judges per item \cite{zhang2026trust}. Our panels had three or four independent judges, one task and 10 scenarios.
+
 \paragraph{Limits.}
 The study has several limits, and a reader should weigh each one.
 

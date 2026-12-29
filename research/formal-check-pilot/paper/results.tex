@@ -43,6 +43,17 @@ Table~\ref{tab:hosted} compares the two local Gemma judges with the hosted judge
 
 Both false alarms of the hosted judge fall on the zone rule. In each, it counted a cell that a unit crosses between two hourly positions as entering the zone. The simulator looks only at hourly positions, and the rule text does not say which reading holds. These two errors may therefore reflect our rule text more than the judge.
 
+\subsection{Error rates without labels}
+\label{sec:labelfree}
+
+A team without a simulator cannot count misses and false alarms. We asked whether agreement among the judges could replace the truth. It did not reach our pass mark on any panel, with either estimator. Table~\ref{tab:labelfree} shows the two panels of three local judges.
+
+\input{tables/label_free}
+
+With working shown, the majority estimator gave Gemma 12B a miss rate of 13.2\% against a true 3.0\%, and so ranked Gemma 26B first. Of the 9 misses it charged to Gemma 12B, 7 were valid checks that both other judges had flagged. It also had no label for 177 of the 581 checks, on which those two judges disagreed. In the direct condition the two Gemma judges share a habit of flagging valid checks. The estimator then reported their false-alarm rates as 32.4\% and 15.4\%, against true rates of 47.5\% and 36.9\%.
+
+Other panels failed too. The budget-control panel showed the same pattern as the direct one. Adding the hosted judge to the working panel brought every Dawid-Skene estimate within 5 points, but it ranked Gemma 12B first on misses, while the hosted judge had none on the checks it answered. None of the 27 panels that take one condition per local model passed. Across their 162 estimates, the median absolute error was 5.3 points for the majority estimator and 6.4 for Dawid-Skene, and the largest were 55.9 and 46.4 points. A panel of all nine local configurations, in which each model appears three times, did worse still: it put the miss rate of Gemma 12B with working at 38.7\% (Dawid-Skene, 68.7\%).
+
 \subsection{Errors by rule type}
 
 Errors concentrate in a few rules (Table~\ref{tab:rules}). All 4 false alarms of the working Gemma 12B fall on the corridor rule. The working Qwen 14B flagged 27 of 40 valid plans on precedence and 27 of 40 on support, and it missed 9 of 10 capacity violations. Each rule has at most ten injected cases, so these counts point to rules worth testing and do not rank them.
