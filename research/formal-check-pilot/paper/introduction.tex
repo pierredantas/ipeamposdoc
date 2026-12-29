@@ -6,7 +6,11 @@ Language models now draft plans for operational tasks \cite{warbench2026}, and a
 A common response is to add a checker. The checker may be a second language model that reads the rules and the plan \cite{zheng2023judging,gu2026survey}, a plan validator that checks each plan against the domain and the goal \cite{howey2004val}, or a simulator. Each checker makes two kinds of error. It can miss a violation and accept a broken plan, or it can reject a valid plan and waste the effort of the people who review it. Both errors matter, but in the 23 military studies the author coded, no check is measured for both error types.
 In a provisional review of 46 military studies, an AI coder found a check step in 14, an indirect or scoring-only check in 18, and none in 14 (Appendix~\ref{app:studies}). The author agreed with the AI coder on 12 of 23 studies (52\%; Cohen's $\kappa$ = 0.29) before the disagreements were settled, so these counts are provisional. Whether the checked studies measure what their checks miss or wrongly reject is the open question this paper addresses.
 
-We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each answering directly and after showing its working. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models. Figure~\ref{fig:design} shows the design.
+A defense system that handles sensitive plans may have no connection to a hosted model, and then its judge must run on local hardware; one study in the review targets such edge devices (M0013 in Appendix~\ref{app:studies}). The people who build that system need to know what they give up. We therefore ask: what does a judge that runs locally lose against a strong hosted judge?
+
+A simulator could check the rules we use, so a model judge is not needed for them. We use codable rules on purpose. Real rules often arrive as prose that nobody has coded, which is where a model judge would be used, and codable rules are the ones for which every judge error can be counted. They stand in for the others, and the results should be read with that limit.
+
+We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each answering directly and after showing its working, and one hosted model judges the injected and valid checks. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models. Figure~\ref{fig:design} shows the design.
 
 \begin{figure}[t]
 \centering
@@ -39,12 +43,13 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \end{figure}
 
 
-The paper makes four contributions.
+The paper makes five contributions.
 \begin{enumerate}
   \item \textbf{A measurement design with known truth.} A simulator labels every check, so misses and false alarms can be counted without human labels (Section~\ref{sec:methods}).
   \item \textbf{Both error rates for three local judges.} Showing the working reduced misses for all three, by 13 to 42 percentage points on injected violations, and a budget control shows that the checking causes the drop. False alarms fell for two judges and rose for one, which extends what a miss rate or an accuracy figure shows about step-by-step reasoning \cite{wei2022chain} (Section~\ref{sec:results}).
   \item \textbf{The effect on whole plans.} The working judges rejected between 4 and 40 of 40 valid plans, so a small per-check false-alarm rate can still block many good plans.
   \item \textbf{A test of judge combinations.} Pairs and a majority of the three judges trade one error for the other and do not remove the trade-off.
+  \item \textbf{A local and hosted comparison.} The hosted judge gave 2 wrong verdicts on the 532 checks it answered, but its provider's safety filter blocked 49 of 581 checks. With blocked checks counted as wrong, the best local judge did better on misses, false alarms and plans rejected.
 \end{enumerate}
 
 Section~\ref{sec:related} reviews work on plan verification and model judges. Section~\ref{sec:methods} describes the scenarios, data sets, judges and analysis. Section~\ref{sec:results} reports the results, and Section~\ref{sec:discussion} discusses what they mean for a planning pipeline, their limits, and future work.

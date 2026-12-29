@@ -108,11 +108,27 @@ def report_checks(data):
         print(f'{rule:<11}', ' | '.join(cells))
 
 
+def report_hosted():
+    """The hosted judge, with blocked checks counted as wrong and then left out."""
+    csv.field_size_limit(10**7)
+    with open(os.path.join(ROOT, 'logs_v2/opus_working.csv'), newline='') as handle:
+        rows = {(r['set'], os.path.basename(r['plan']), r['rule']): r for r in csv.DictReader(handle)}
+    blocked = [k for k, r in rows.items() if r['finish'] == 'refused']
+    answered = {k: flagged(r) for k, r in rows.items() if k not in blocked}
+    print(f'\nHOSTED judge: blocked {interval(len(blocked), len(rows))}')
+    print('blocked as wrong:', score({k: flagged(r) for k, r in rows.items()}))
+    print('answered only   :', score(answered))
+    for judge in JUDGES:
+        local = load(judge, 'working')
+        print(f'{judge:<16}:', score({k: flagged(local[k]) for k in answered}))
+
+
 def main():
     """Print every added analysis."""
     data = {(j, c): load(j, c) for j in JUDGES for c in CONDITIONS}
     report_plans(data)
     report_checks(data)
+    report_hosted()
 
 
 if __name__ == '__main__':

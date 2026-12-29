@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Local and hosted judges with working, on the 101 injected checks and the 40 valid plans. Blocked checks are those the hosted provider's safety filter stopped. Answered only drops them from the denominator, which is then 89 injected and 443 valid checks. A plan with blocked checks and no flag counts as not rejected in that column.}
+\label{tab:hosted}
+\begin{tabular}{lrrrr}
+\toprule
+ & & & \multicolumn{2}{c}{Opus 5.6 (hosted)} \\
+\cmidrule(lr){4-5}
+Measure & Gemma 12B & Gemma 26B & blocked as wrong & answered only \\
+\midrule
+Injected missed & 3/101 & 4/101 & 12/101 & 0/89 \\
+Valid flagged & 4/480 & 15/480 & 39/480 & 2/443 \\
+Valid plans rejected & 4/40 & 11/40 & 31/40 & 2/40 \\
+Checks not answered & 0/581 & 0/581 & 49/581 & not applicable \\
+\bottomrule
+\end{tabular}
+\end{table}

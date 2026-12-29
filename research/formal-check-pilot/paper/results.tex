@@ -1,7 +1,7 @@
 \section{Results}
 \label{sec:results}
 
-We ran three judges, each in two conditions: direct and working. Every judge checked the same 101 injected plans and the same 480 valid rule checks, plus the natural plans of the other two writers. Table~\ref{tab:main} reports misses and false alarms; Table~\ref{tab:intervals} in the appendix gives their 95\% Wilson intervals. The counts are per rule check except where a row says plans.
+We ran three local judges, each in two conditions: direct and working. Every judge checked the same 101 injected plans and the same 480 valid rule checks, plus the natural plans of the other two writers. Table~\ref{tab:main} reports misses and false alarms; Table~\ref{tab:intervals} in the appendix gives their 95\% Wilson intervals. The counts are per rule check except where a row says plans.
 
 \input{tables/main_results}
 
@@ -34,6 +34,14 @@ A pipeline acts on plans, not on single checks. We therefore asked what a gate d
 Table~\ref{tab:combine} combines the working verdicts of the three judges. Flagging when either Gemma judge flags removed all misses on the 101 injected plans (95\% CI 0 to 4\%), and it rejected 11 valid plans, as Gemma 26B does alone. Requiring both Gemma judges to flag kept rejections at 4, as Gemma 12B does alone, and raised misses from 3 to 7. A majority of the three judges missed 2 violations and rejected 8 valid plans. Only one combination rejected 5\% of valid plans or fewer, the one that requires both Gemma 12B and Qwen 14B to flag, and it missed 42 of 101 violations. No combination we tried removes the trade-off.
 
 \input{tables/combinations}
+
+\subsection{Local and hosted judges}
+
+Table~\ref{tab:hosted} compares the two local Gemma judges with the hosted judge. On the 532 checks it answered, the hosted judge missed none of 89 violations (95\% CI 0 to 4\%) and flagged 2 of 443 valid checks. It did not answer the other 49 of 581 (8\%; 6 to 11), all stopped by the provider's safety filter. The blocked checks included 12 of the 101 violated ones and 37 of the 480 valid ones, and 20 of the 49 were on the window rule. With blocked checks counted as wrong, the hosted judge missed 12 violations and rejected 31 of 40 valid plans, more than either Gemma judge. On those same 532 checks, Gemma 12B missed 3 of 89 violations, flagged 4 of 443 valid checks and rejected 4 of 40 valid plans, against 0, 2 and 2 for the hosted judge. The samples are too small to separate the two, and the filter, not the study, chose the checks.
+
+\input{tables/hosted}
+
+Both false alarms of the hosted judge fall on the zone rule. In each, it counted a cell that a unit crosses between two hourly positions as entering the zone. The simulator looks only at hourly positions, and the rule text does not say which reading holds. These two errors may therefore reflect our rule text more than the judge.
 
 \subsection{Errors by rule type}
 

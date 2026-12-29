@@ -5,15 +5,19 @@ The main result is that the two error types move separately. A judge that misses
 
 The judges also differ in direction. Showing the working reduced false alarms for both Gemma judges and raised them for Qwen 14B, so an average across models would hide the effect. Whether the direction also depends on the rule set is untested.
 
+\paragraph{What a local judge loses.}
+On the checks the hosted judge answered, it made fewer errors than any local judge did on the same checks, by margins too small to separate it from Gemma 12B. In use, a pipeline also has to decide what to do with the checks it did not answer. If a blocked check holds the plan, 31 of 40 valid plans stop, and if it lets the plan pass, violations can pass with it. On this rule set, then, the best local judge gives up little or nothing measurable in accuracy and answers every check. The filter's behavior belongs to one provider at one time and may change, and an agreement for defense use may set it differently. We measured neither.
+
 \paragraph{What this means for a planning pipeline.}
-Four practices follow from these results, for judges like the ones we tested.
+Five practices follow from these results, for judges like the ones we tested.
 \begin{itemize}
   \item \textbf{Report misses and false alarms together, per check and per plan.} A false-alarm rate of 3\% per check became 11 of 40 valid plans rejected for Gemma 26B.
   \item \textbf{Test each rule the judge will check.} Errors concentrated in a few rules, and the rules differed by judge.
   \item \textbf{Do not expect a second judge to remove the trade-off.} The combinations we tried moved errors from one type to the other.
+  \item \textbf{Count refusals as a third outcome.} A judge that will not answer needs a fallback, such as a second judge or a person, chosen before use.
   \item \textbf{Size the test to the claim.} No misses in 101 cases still leaves a 95\% interval that reaches 4\%.
 \end{itemize}
-None of the three judges should be the only check before a plan is used. Gemma 12B with working, which had the fewest errors of both kinds, still rejected 10\% of valid plans and missed 3\% of injected violations.
+None of the four judges should be the only check before a plan is used. Gemma 12B with working, which had the fewest errors of both kinds among the local judges, still rejected 10\% of valid plans and missed 3\% of injected violations.
 
 The natural plans show that the three local writers produce plans that break rules: 57 of 58 break at least one. The valid set is built by a seeded generator and checked by the simulator, so its plans are cleaner than real planning output. A judge may reject more real plans than these rates suggest, but we have not measured that.
 
@@ -28,7 +32,7 @@ We ran each judge once per condition, at temperature 0. Sampled repeats on a sub
 
 The Qwen 14B natural plans are weaker than the others. Two of its 20 replies could not be read and were dropped, and the simulator blanked 217 actions it ignored. The judges therefore saw plans that differ from what Qwen wrote, and the Qwen natural rows carry that difference. Rates for Qwen on the natural set should be read with this in mind. The blanking does not change the truth. Each of the 18 Qwen plans has a violation both as written and after blanking, and blanking changes no violated rule. Without Qwen, 39 of 40 Gemma plans have a violation, so the 57 of 58 figure does not depend on Qwen. What the blanking does change is the text the judges read, so the Qwen judge rates on raw plans remain untested.
 
-Three local models are a small sample of judges. Larger hosted models may behave differently, and this study does not report them. The plans also contain no text meant to sway a judge; attacks of that kind have made a model monitor accept malicious code \cite{terekhov2026adaptive}, and we have not measured them here. The paper's claim is limited to these three judges and this rule set.
+Three local models and one hosted model are a small sample of judges, and the hosted run differs in system prompt and sampling settings. It ran once, without the direct condition or the natural plans. The plans also contain no text meant to sway a judge; attacks of that kind have made a model monitor accept malicious code \cite{terekhov2026adaptive}, and we have not measured them here. The paper's claim is limited to these four judges and this rule set.
 
 \paragraph{Future work.}
 Feedback is the next step. A pipeline could return a rejected plan to its planner with the flagged rules, but that loop is only as good as the judge: a false alarm asks the planner to repair a plan that is sound. The error rates measured here are what such a study needs before it can attribute a repair, or a failure to repair, to the planner. Compiling rules into executable checks \cite{zhou2026formaljudge,lee2025veriplan} is a second direction, with the judge's two error rates as the baseline to beat. A human baseline on a subset of the plans, rule sets drawn from doctrine, and a wider set of model families would show how far the pattern holds.

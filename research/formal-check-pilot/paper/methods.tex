@@ -29,6 +29,10 @@ Each judge receives one check at a time. The prompt holds the rule name and text
 
 Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how many natural plans it did not write: 101 injected, 480 valid, and 456 or 480 natural. A check is recorded with its set, plan, rule, truth, verdict and reply.
 
+\subsection{Hosted judge}
+
+After the local results were known, we added \texttt{claude-opus-5-6} as a fourth judge, in the working condition only, on the 101 injected and 480 valid checks. We wrote and committed the plan for this run before its first call. The judge received the same prompt text as the local judges. We reached it through the Claude Code command line with no tools and a one-line system prompt that asks it to check plans against rules. Temperature and reply budget cannot be set there, so the two differ from the local setting. A check that the provider's safety filter stopped was recorded as blocked and was not retried, reworded or sent to another model. We report it as wrong, as for other unreadable replies, and we also report the rates on answered checks alone. An exploratory pilot had already shown this model 12 of the injected plans.
+
 \subsection{Reference check}
 
 As a formal reference, we encoded the twelve rules of the earlier text as Z3 constraints. A check is violated when the solver finds the negated constraint satisfiable. We compared the reference with the simulator on all 199 plans of the study (101 injected, 40 valid and 58 natural) and found no disagreement. The reference does not enter the judge results. It checks that the simulator and the earlier rule text agree, and it does not test the judges. Its author also wrote the simulator, so agreement is expected by construction.
