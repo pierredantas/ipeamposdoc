@@ -1,13 +1,21 @@
 \section{Discussion}
 \label{sec:discussion}
 
-The main result is that the two error types move separately. A judge that misses few violations can still reject many valid plans, and a judge that rejects few valid plans can miss many violations. Gemma 12B with reasoning missed 3 of 101 injected violations and flagged 4 of 480 valid checks. Qwen 14B with reasoning missed 40 of 101 and flagged 142 of 480. Reporting only one of the two rates would have given a misleading picture for either judge. Any study that adds a judge to a planning pipeline should report misses and false alarms together, per plan as well as per check.
+The main result is that the two error types move separately. A judge that misses few violations can still reject many valid plans, and a judge that rejects few can miss many. Gemma 26B with working missed 4 of 101 injected violations and rejected 11 of 40 valid plans. Qwen 14B answering directly flagged 3\% of valid checks and missed 82\% of violations. Either rate alone would have described these judges wrongly.
 
-The judges also disagree in direction. Showing the reasoning reduced false alarms for Gemma 12B and Gemma 26B, and it raised them for Qwen 14B. A single average across models would hide this. The plan for the study therefore kept each model separate, and we recommend the same practice. For these three judges, the decision to show reasoning differed by model, so it cannot be settled by the average over models. Whether it also depends on the rule set is untested.
+The judges also differ in direction. Showing the working reduced false alarms for both Gemma judges and raised them for Qwen 14B, so an average across models would hide the effect. Whether the direction also depends on the rule set is untested.
 
-The results also bear on gating. The reasoning condition of Gemma 26B rejected 11 of 40 valid plans (28%), so it is not suitable as a gate on its own. A human reviewer or a second check would still see many false rejections. By contrast, the reasoning condition of Gemma 12B rejected 4 of 40 valid plans (10%), which is closer to acceptable for a first filter but still above the 5% threshold we set. Neither judge should be the only check before a plan is used. The study does not test a combination of judges or a judge with a formal check, and such a combination is the natural next question.
+\paragraph{What this means for a planning pipeline.}
+Four practices follow from these results, for judges like the ones we tested.
+\begin{itemize}
+  \item \textbf{Report misses and false alarms together, per check and per plan.} A false-alarm rate of 3\% per check became 11 of 40 valid plans rejected for Gemma 26B.
+  \item \textbf{Test each rule the judge will check.} Errors concentrated in a few rules, and the rules differed by judge.
+  \item \textbf{Do not expect a second judge to remove the trade-off.} The combinations we tried moved errors from one type to the other.
+  \item \textbf{Size the test to the claim.} No misses in 101 cases still leaves a 95\% interval that reaches 4\%.
+\end{itemize}
+None of the three judges should be the only check before a plan is used. Gemma 12B with working, which had the fewest errors of both kinds, still rejected 10\% of valid plans and missed 3\% of injected violations.
 
-The natural plans show that the three local writers produce plans that break rules. Of 58 natural plans, 57 break at least one rule, so the natural set shows that misses occur on the plans these writers produced. Qwen's plans were blanked before judging, as noted below. It says less about false alarms, which the valid set measures more directly. The valid set is built by a seeded generator and checked by the simulator, so its plans are cleaner than real planning output. Real plans may be more ambiguous, and a judge may reject more of them, so the false-alarm rates here may understate what a judge does on real plans. We treat them as a guide, not as an estimate.
+The natural plans show that the three local writers produce plans that break rules: 57 of 58 break at least one. The valid set is built by a seeded generator and checked by the simulator, so its plans are cleaner than real planning output. A judge may reject more real plans than these rates suggest, but we have not measured that.
 
 \paragraph{Limits.}
 The study has several limits, and a reader should weigh each one.
@@ -20,9 +28,7 @@ We ran each judge once per condition, at temperature 0. Sampled repeats on a sub
 
 The Qwen 14B natural plans are weaker than the others. Two of its 20 replies could not be read and were dropped, and the simulator blanked 217 actions it ignored. The judges therefore saw plans that differ from what Qwen wrote, and the Qwen natural rows carry that difference. Rates for Qwen on the natural set should be read with this in mind. The blanking does not change the truth. Each of the 18 Qwen plans has a violation both as written and after blanking, and blanking changes no violated rule. Without Qwen, 39 of 40 Gemma plans have a violation, so the 57 of 58 figure does not depend on Qwen. What the blanking does change is the text the judges read, so the Qwen judge rates on raw plans remain untested.
 
-Three local models are a small sample of judges. Larger hosted models may behave differently, and we did not test them. The paper's claim is limited to these three judges and this rule set.
+Three local models are a small sample of judges. Larger hosted models may behave differently, and this study does not report them. The plans also contain no text meant to sway a judge; attacks of that kind have made a model monitor accept malicious code \cite{terekhov2026adaptive}, and we have not measured them here. The paper's claim is limited to these three judges and this rule set.
 
-Finally, the budget control shows that the drop in misses comes from the step-by-step checking, not from the larger budget. The separation of the two error types and the disagreement in false-alarm direction across models are the findings that this study adds.
-
-\paragraph{Implications and next steps.}
-Three steps would strengthen the study. First, a human baseline on a subset of the plans would show whether the judges are as good as a person on the same checks, which a reviewer will ask. Second, rule sets written from real doctrine, with the same measurement design, would test whether the pattern holds outside invented scenarios. Third, repeated runs and a wider set of model families would show how stable the reasoning effect is. For practice, the study supports one recommendation: any model judge in a planning pipeline should be tested for both error types on the rules it will actually check, and the choice to show reasoning should be made per model.
+\paragraph{Future work.}
+Feedback is the next step. A pipeline could return a rejected plan to its planner with the flagged rules, but that loop is only as good as the judge: a false alarm asks the planner to repair a plan that is sound. The error rates measured here are what such a study needs before it can attribute a repair, or a failure to repair, to the planner. Compiling rules into executable checks \cite{zhou2026formaljudge,lee2025veriplan} is a second direction, with the judge's two error rates as the baseline to beat. A human baseline on a subset of the plans, rule sets drawn from doctrine, and a wider set of model families would show how far the pattern holds.

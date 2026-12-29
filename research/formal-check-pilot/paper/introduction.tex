@@ -4,9 +4,9 @@
 Language models now draft plans for operational tasks \cite{warbench2026}, and a plan that breaks an operational rule can waste resources or put units at risk. A plan must respect limits on capacity, fuel, timing and access, and a model that ignores one of them produces a plan that looks complete and fails in execution. Checking the plan before it is used is therefore a practical need, not a research curiosity.
 
 A common response is to add a checker. The checker may be a second language model that reads the rules and the plan \cite{zheng2023judging,gu2026survey}, a plan validator that checks each plan against the domain and the goal \cite{howey2004val}, or a simulator. Each checker makes two kinds of error. It can miss a violation and accept a broken plan, or it can reject a valid plan and waste the effort of the people who review it. Both errors matter, but in the 23 military studies the author coded, no check is measured for both error types.
-A provisional review of military studies on plan verification finds that many add no check to a model-written plan (Appendix~\ref{app:studies}). The check readings come from one AI coder, and a human coder agreed with them on 12 of 23 studies (52\%; Cohen's $\kappa$ = 0.29) before the disagreements were settled, so the review's counts are provisional. Whether the checked studies measure what their checks miss or wrongly reject is the open question this paper addresses.
+In a provisional review of 46 military studies, an AI coder found a check step in 14, an indirect or scoring-only check in 18, and none in 14 (Appendix~\ref{app:studies}). The author agreed with the AI coder on 12 of 23 studies (52\%; Cohen's $\kappa$ = 0.29) before the disagreements were settled, so these counts are provisional. Whether the checked studies measure what their checks miss or wrongly reject is the open question this paper addresses.
 
-We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each with and without showing its reasoning. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models. Figure~\ref{fig:design} shows the design.
+We study this gap with a judge-only pilot. The scenarios, units and places are invented, and they contain no doctrine or operational data. The plans follow twelve rule types. A deterministic simulator defines the truth for every check, so no person labels a plan. Three local language models serve as judges, each answering directly and after showing its working. We measure misses on plans with one injected violation, false alarms on valid plans, and the same two rates on plans written by three models. Figure~\ref{fig:design} shows the design.
 
 \begin{figure}[t]
 \centering
@@ -17,7 +17,6 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
   arr/.style={-{Stealth[length=2mm]}, thick},
   fb/.style={-{Stealth[length=2mm]}, thick, dashed},
   lab/.style={font=\footnotesize, fill=white, inner sep=1pt}]
-\node[font=\small\bfseries, anchor=west] at (-1.4,1.9) {(a) Measurement study};
 \node[box] (task) at (0,0) {Task and rules};
 \node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
 \node[box] (ck) at (8.4,0) {Checker: judge\\reads plan and rules};
@@ -34,21 +33,18 @@ We study this gap with a judge-only pilot. The scenarios, units and places are i
 \draw[arr] (sim) -- (cmp);
 \draw[arr] (cmp) -- (out);
 \node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution. Gap: both error types measured}] {};
-\node[font=\small\bfseries, anchor=west] at (-1.4,-6.0) {(b) Proposed feedforward (not tested here)};
-\node[ours] (rate) at (0,-7.9) {Measured miss and\\false-alarm rates};
-\node[pbox] (set) at (4.2,-7.9) {Choose checker setting\\by error cost};
-\node[pbox] (run) at (8.4,-7.9) {Checker runs with\\the chosen setting};
-\node[ours] (vio) at (0,-10.4) {Simulator's\\violated rules};
-\node[pbox] (rev) at (4.2,-10.4) {Planner revises\\the plan};
-\draw[fb] (rate) -- (set);
-\draw[fb] (set) -- (run);
-\draw[fb] (vio) -- (rev);
 \end{tikzpicture}
-\caption{How the measurement could feed back into the system. Panel (a) is the study: a planner proposes a plan, a checker accepts it or sends it back, and the comparison counts misses and false alarms. Panel (b) is the proposed feedforward, which this paper does not test: the measured rates choose the checker setting, and violated rules return to the planner. Plain boxes follow common practice; shaded boxes are our contribution; dashed boxes and arrows are proposed.}
+\caption{Study design. A planner proposes a plan and a judge checks it rule by rule. A simulator gives the truth for the same plan, and comparing the two counts misses and false alarms. Shaded boxes mark what this study adds. The study does not test the return of a rejected plan to the planner.}
 \label{fig:design}
 \end{figure}
 
 
-The study reports three findings. Showing the reasoning reduced misses for all three judges, by 13 to 42 percentage points on injected violations. The effect on false alarms depended on the judge: it fell for two models and rose for one. And 57 of 58 natural plans broke at least one rule. The first finding is consistent with earlier work on step-by-step reasoning \cite{wei2022chain}, so the contribution lies in the second and third findings and in the measurement design.
+The paper makes four contributions.
+\begin{enumerate}
+  \item \textbf{A measurement design with known truth.} A simulator labels every check, so misses and false alarms can be counted without human labels (Section~\ref{sec:methods}).
+  \item \textbf{Both error rates for three local judges.} Showing the working reduced misses for all three, by 13 to 42 percentage points on injected violations, and a budget control shows that the checking causes the drop. False alarms fell for two judges and rose for one, which extends what a miss rate or an accuracy figure shows about step-by-step reasoning \cite{wei2022chain} (Section~\ref{sec:results}).
+  \item \textbf{The effect on whole plans.} The working judges rejected between 4 and 40 of 40 valid plans, so a small per-check false-alarm rate can still block many good plans.
+  \item \textbf{A test of judge combinations.} Pairs and a majority of the three judges trade one error for the other and do not remove the trade-off.
+\end{enumerate}
 
-The remainder of the paper is organized as follows. Section~\ref{sec:related} reviews work on plan verification and model judges. Section~\ref{sec:methods} describes the scenarios, data sets, judges and analysis. Section~\ref{sec:results} reports the results, and Section~\ref{sec:discussion} discusses what they do and do not show.
+Section~\ref{sec:related} reviews work on plan verification and model judges. Section~\ref{sec:methods} describes the scenarios, data sets, judges and analysis. Section~\ref{sec:results} reports the results, and Section~\ref{sec:discussion} discusses what they mean for a planning pipeline, their limits, and future work.

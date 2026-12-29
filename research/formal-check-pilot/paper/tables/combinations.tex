@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Working judges alone and combined, on the 101 injected checks and the 40 valid plans (480 checks). Exploratory: the combinations were not in the frozen plan.}
+\label{tab:combine}
+\begin{tabular}{lrrr}
+\toprule
+Flag a rule when & Missed (of 101) & Valid flagged (of 480) & Valid plans rejected (of 40) \\
+\midrule
+Gemma 12B flags & 3 & 4 & 4 \\
+Gemma 26B flags & 4 & 15 & 11 \\
+Qwen 14B flags & 40 & 142 & 40 \\
+\midrule
+12B or 26B flags & 0 & 15 & 11 \\
+12B and 26B flag & 7 & 4 & 4 \\
+12B or Qwen flags & 1 & 146 & 40 \\
+12B and Qwen flag & 42 & 0 & 0 \\
+26B or Qwen flags & 1 & 150 & 40 \\
+26B and Qwen flag & 43 & 7 & 7 \\
+\midrule
+At least two of three flag & 2 & 11 & 8 \\
+\bottomrule
+\end{tabular}
+\end{table}

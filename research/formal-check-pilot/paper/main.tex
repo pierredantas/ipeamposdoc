@@ -7,8 +7,10 @@
 \usetikzlibrary{arrows.meta,positioning,fit}
 \usepackage{booktabs}
 \usepackage{longtable}
+\usepackage{array}
 \usepackage{amsmath}
 \usepackage{hyperref}
+\def\UrlBreaks{\do\/\do\.\do\-\do\_\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9}
 
 \title{Measuring model judges on rule checks of model-written plans: a judge-only pilot}
 \author{Pierre Dantas}
@@ -18,15 +20,15 @@
 \maketitle
 
 \begin{abstract}
-\noindent\textbf{Context.} Language models are starting to draft operational plans, and a plan that breaks a rule can waste resources or endanger units. A common safeguard is a judge that decides whether each rule holds. A judge can miss a violation, or it can reject a valid plan.
+\noindent\textbf{Context.} Language models are starting to draft operational plans, and a plan that breaks a rule can waste resources or endanger units. A common safeguard is a model judge that decides whether each rule holds. A judge can miss a violation, or it can reject a valid plan.
 
-\noindent\textbf{Objective.} We measure both errors for model judges that check model-written military plans, and we test whether the effect of showing the working comes from the checking or from the larger output budget.
+\noindent\textbf{Objective.} We measure both errors for model judges that check model-written plans in an invented military setting. We also test whether showing the working helps because of the checking or because of the larger output budget.
 
-\noindent\textbf{Method.} This judge-only pilot uses invented scenarios, twelve rule types, and a deterministic simulator as ground truth, so no person labels a plan. Three local models judge plans in a direct condition and in a working condition that checks the plan step by step. A budget control keeps the working budget and answer format without the checking. Sampled repeats of the working condition (temperature 0.7, seeds 1 and 2) run on a subset of 108 checks.
+\noindent\textbf{Method.} This judge-only pilot uses invented scenarios, twelve rule types, and a deterministic simulator as ground truth, so no person labels a plan. Three local models judge each rule in a direct condition and in a working condition that checks the plan step by step. A budget control keeps the working budget and answer format without the checking, and sampled repeats run on 108 checks. After the preregistered tests, we analyze the saved verdicts at plan level and in combinations of judges.
 
-\noindent\textbf{Results.} Showing the working reduced misses on injected violations for all three judges, by 13 to 42 percentage points. The budget control left misses close to the direct condition. The effect on false alarms differed by model: it fell for two judges and rose for one. Of 58 plans written by the models, 57 break at least one rule. Sampled repeats agreed with the original working run on 95 to 99\% of checks for the Gemma judges and on 65 to 69\% for Qwen.
+\noindent\textbf{Results.} Showing the working reduced misses on injected violations for all three judges, by 13 to 42 percentage points, and the budget control did not. False alarms fell for two judges and rose for one. The working judges still rejected 4, 11 and 40 of 40 valid plans. No combination of the three rejected 5\% of valid plans or fewer while missing fewer than 42\% of violations. Of 58 plans written by the models, 57 break at least one rule.
 
-\noindent\textbf{Conclusions.} Judges need both error rates reported. For these three judges on this rule set, the working setting should be chosen per model. The results describe these judges on invented rules and do not transfer to operational planning without a further study. In the 23 military studies the author coded, no check is measured for both error types.
+\noindent\textbf{Conclusions.} A miss rate reported alone can favor a judge that rejects good plans. A judge should be tested for both errors, per rule and per plan, on the rules it will check. The results describe three local judges on invented rules and do not transfer to operational planning without a further study.
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
 \end{abstract}

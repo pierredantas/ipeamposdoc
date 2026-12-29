@@ -1,7 +1,7 @@
 \section{Methods}
 \label{sec:methods}
 
-We ask how often a language model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without showing its reasoning. The study is a judge-only pilot. No model writes a checker, and no person labels plans. The study plan was frozen before any test scenario was generated, and its code is committed with it. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
+We ask how often a language model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without showing its working. The study is a judge-only pilot. No model writes a checker, and no person labels plans. The study plan was frozen before any test scenario was generated, and its code is committed with it. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
 
 \subsection{Scenarios and rules}
 
@@ -38,6 +38,16 @@ As a formal reference, we encoded the twelve rules of the earlier text as Z3 con
 We report the miss rate on the injected set, the false-alarm rate on the valid and natural sets per check, and the share of valid plans with at least one false alarm. Each rate has a 95\% Wilson interval. Checks on one plan are not independent, so plan-level figures come first. Rule types with fewer than ten violations are reported as counts only.
 
 The study tests three hypotheses, fixed in advance. H1 and H2 are applied to each judge separately. H3 describes the natural set, so it is tested once. H1 says that showing the working reduces misses on the injected set by at least 15 percentage points. H2 says that the working judge rejects more than 5\% of the valid plans, so that it cannot be used as a gate on its own. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
+
+\subsection{Analyses added after the run}
+
+The following analyses were not in the frozen plan. We added them after seeing the preregistered results, we report them as exploratory, and they use only the saved verdicts.
+\begin{itemize}
+  \item \textbf{Paired test.} Both conditions judged the same injected checks, so we compare them with an exact McNemar test.
+  \item \textbf{Plan gate.} A gate accepts a plan only when the judge flags none of its twelve rules. On natural plans we count the broken plans the gate accepts, and the broken plans where no flag falls on a broken rule. Injected plans have one check each, so the gate is not defined for them.
+  \item \textbf{Combinations.} For the injected and valid checks, which all three judges answered, we combine working verdicts: flag when either judge of a pair flags, when both flag, or when at least two of the three flag.
+  \item \textbf{Rule types.} We count errors per rule type.
+\end{itemize}
 
 \subsection{Deviations from the study plan}
 
