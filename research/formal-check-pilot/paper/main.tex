@@ -9,29 +9,33 @@
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{amsmath}
+\usepackage[superscript,nomove]{cite}
 \usepackage{hyperref}
 \def\UrlBreaks{\do\/\do\.\do\-\do\_\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9}
 
 \title{Measuring model judges on rule checks of model-written plans: an exploratory study}
-\author{Pierre Dantas}
-\date{Draft, December 2026}
+\author{Pierre Dantas\\[4pt]
+\small [TO CONFIRM: department, institution, city, country]\\
+\small Corresponding author: [TO CONFIRM: email and postal address]\\
+\small ORCID: [TO CONFIRM]}
+\date{}
 
 \begin{document}
 \maketitle
+\thispagestyle{empty}
+\clearpage
 
 \begin{abstract}
-\noindent\textbf{Context.} Language models are starting to draft operational plans, and a plan that breaks a rule can waste resources or endanger units. A common safeguard is a model judge that decides whether each rule holds. A judge can miss a violation, or it can reject a valid plan.
+\noindent\textbf{Purpose.} We measure how often model judges miss rule violations in plans and reject valid plans, and what a locally run judge loses against a hosted one.
 
-\noindent\textbf{Objective.} We ask what a judge that must run locally loses against a strong hosted judge when both check model-written plans in an invented military setting. We measure both errors, and we test whether showing the working helps because of the checking or because of the larger output budget.
+\noindent\textbf{Methods.} In an exploratory pilot with 10 invented scenarios and twelve rule types, a deterministic simulator set the truth. Three local models judged each rule, directly and after showing their working, and one hosted model judged with working.
 
-\noindent\textbf{Method.} This exploratory, judge-only pilot uses invented scenarios, twelve rule types, and a deterministic simulator as ground truth, so no person labels a plan. Three local models judge each rule in a direct condition and in a working condition that checks the plan step by step. A budget control keeps the working budget and answer format without the checking, and sampled repeats run on 108 checks. After the preregistered tests, we analyze the saved verdicts at plan level and in combinations of judges, and we add one hosted judge under a plan written before its run.
+\noindent\textbf{Results.} Showing the working reduced misses on injected violations for the three local judges by 13 to 42 percentage points, and a budget control did not. False alarms fell for two judges and rose for one. The working local judges still rejected 4, 11 and 40 of 40 valid plans. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Of 58 model-written plans, 57 broke a rule. Agreement among judges could not replace the simulator.
 
-\noindent\textbf{Results.} Showing the working reduced misses on injected violations for all three local judges, by 13 to 42 percentage points, and the budget control did not. False alarms fell for two judges and rose for one. The working judges still rejected 4, 11 and 40 of 40 valid plans. No combination of the three local judges rejected 5\% of valid plans or fewer while missing fewer than 42\% of violations. Of 58 plans written by the models, 57 break at least one rule. The hosted judge gave 2 wrong verdicts on the 532 checks it answered, but a safety filter blocked 49 of 581 checks. An exploratory test could not replace the simulator with agreement among judges: none of 27 panels of three local judges estimated every error rate within 5 points and also ranked the best judge first.
-
-\noindent\textbf{Conclusions.} In this exploratory study, a miss rate reported alone would have favored judges that rejected good plans. The results suggest testing a judge for both errors, per rule and per plan, on the rules it will check, and reporting refusals as a third outcome. They describe four judges on 10 invented scenarios, are not estimates for other rules or settings, and need a larger study before anyone applies them to operational planning.
+\noindent\textbf{Conclusions.} A miss rate alone would have favored judges that rejected good plans. Judges should be tested for both errors on the rules they will check, with refusals counted. These results cover one invented domain and need a larger study before operational use.
+\end{abstract}
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
-\end{abstract}
 
 \input{introduction}
 
@@ -43,7 +47,30 @@
 
 \input{discussion}
 
-\bibliographystyle{plain}
+\section*{Statements and Declarations}
+
+\subsection*{Ethical considerations}
+Not applicable. The study involved no human participants, human data or human tissue.
+
+\subsection*{Consent to participate}
+Not applicable.
+
+\subsection*{Consent for publication}
+Not applicable.
+
+\subsection*{Declaration of conflicting interest}
+[TO CONFIRM] The author declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
+
+\subsection*{Funding statement}
+[TO CONFIRM: funder and grant number, or a statement that the author received no financial support.]
+
+\subsection*{Data availability}
+[TO CONFIRM: repository link for the scenarios, plans, code and judge replies, or the reason they cannot be shared.]
+
+\subsection*{Use of generative AI tools}
+[TO CONFIRM: disclosure required by the publisher's policy, naming each tool and its use. The language models under test are described in Section~\ref{sec:methods}.]
+
+\bibliographystyle{vancouver}
 \bibliography{references}
 
 \appendix
