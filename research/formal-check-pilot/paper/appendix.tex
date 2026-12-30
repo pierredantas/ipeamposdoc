@@ -90,6 +90,27 @@ Natural: flagged (of 276, 262, 368) & [31, 43] & [5, 11] & [25, 36] & [3, 9] & [
 
 \begin{table}[t]
 \centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{95\% percentile intervals (in percent) for the shares of Table~\ref{tab:main}, from 10,000 resamples of the 10 scenarios. A share of 100\% gives [100, 100] because every resample repeats it; that does not mean the rate is known exactly. With only 10 scenarios these intervals are themselves rough. Exploratory: the analysis was not in the frozen plan.}
+\label{tab:boot}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Measure & direct & working & direct & working & direct & working \\
+\midrule
+Injected: missed (of 101) & [10, 24] & [0, 8] & [21, 33] & [1, 7] & [78, 86] & [31, 49] \\
+Valid: flagged (of 480) & [45, 51] & [0, 2] & [28, 46] & [1, 6] & [1, 6] & [25, 35] \\
+Valid: plans rejected (of 40) & [100, 100] & [0, 30] & [100, 100] & [10, 50] & [8, 57] & [100, 100] \\
+Natural: missed (of 180, 194, 112) & [12, 24] & [0, 4] & [19, 28] & [0, 2] & [77, 89] & [33, 56] \\
+Natural: flagged (of 276, 262, 368) & [29, 45] & [4, 11] & [25, 36] & [2, 10] & [2, 5] & [17, 24] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
 \small
 \caption{Errors of the working judges by rule type. Missed: injected violations missed, over injected cases. Flagged: valid plans flagged on that rule, of 40.}
 \label{tab:rules}
