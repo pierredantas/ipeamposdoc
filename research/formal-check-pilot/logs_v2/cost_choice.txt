@@ -1,0 +1,21 @@
+Per-plan rates by setting (injected n, valid n)
+setting                   miss   reject
+Gemma 12B direct         15.8%   100.0%   n=101,40
+Gemma 12B working         3.0%    10.0%   n=101,40
+Gemma 12B budget         10.9%   100.0%   n=101,40
+Gemma 26B direct         26.7%   100.0%   n=101,40
+Gemma 26B working         4.0%    27.5%   n=101,40
+Gemma 26B budget         29.7%   100.0%   n=101,40
+Qwen 14B direct          82.2%    30.0%   n=101,40
+Qwen 14B working         39.6%   100.0%   n=101,40
+Qwen 14B budget          77.2%    47.5%   n=101,40
+
+Cheapest setting by cost ratio (miss cost relative to a rejected valid plan)
+ ratio  cheapest setting            cost
+  0.25  Gemma 12B working          0.107
+   0.5  Gemma 12B working          0.115
+     1  Gemma 12B working          0.130
+     2  Gemma 12B working          0.159
+     4  Gemma 12B working          0.219
+     8  Gemma 12B working          0.338
+    16  Gemma 12B working          0.575

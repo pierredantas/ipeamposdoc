@@ -1,0 +1,56 @@
+PLAN GATE: accept a plan only if no rule is flagged
+12B  direct  injected  broken accepted 16/101 (16%; 10 to 24)  no broken rule flagged 16/101 (16%; 10 to 24)
+12B  direct  natural   broken accepted 0/37 (0%; 0 to 9)  no broken rule flagged 0/37 (0%; 0 to 9)  valid rejected 1/1
+12B  working injected  broken accepted 3/101 (3%; 1 to 8)  no broken rule flagged 3/101 (3%; 1 to 8)
+12B  working natural   broken accepted 0/37 (0%; 0 to 9)  no broken rule flagged 0/37 (0%; 0 to 9)  valid rejected 1/1
+26B  direct  injected  broken accepted 27/101 (27%; 19 to 36)  no broken rule flagged 27/101 (27%; 19 to 36)
+26B  direct  natural   broken accepted 1/38 (3%; 0 to 13)  no broken rule flagged 1/38 (3%; 0 to 13)
+26B  working injected  broken accepted 4/101 (4%; 2 to 10)  no broken rule flagged 4/101 (4%; 2 to 10)
+26B  working natural   broken accepted 0/38 (0%; 0 to 9)  no broken rule flagged 0/38 (0%; 0 to 9)
+Qwen direct  injected  broken accepted 83/101 (82%; 74 to 88)  no broken rule flagged 83/101 (82%; 74 to 88)
+Qwen direct  natural   broken accepted 14/39 (36%; 23 to 52)  no broken rule flagged 21/39 (54%; 39 to 68)  valid rejected 0/1
+Qwen working injected  broken accepted 40/101 (40%; 31 to 49)  no broken rule flagged 40/101 (40%; 31 to 49)
+Qwen working natural   broken accepted 1/39 (3%; 0 to 13)  no broken rule flagged 9/39 (23%; 13 to 38)  valid rejected 0/1
+
+PAIRED TEST, injected: caught by one condition only
+12B   working only 16, direct only 3, p = 0.0044
+26B   working only 25, direct only 2, p = 5.6e-06
+Qwen  working only 46, direct only 3, p = 7e-11
+
+UNREADABLE replies by set
+('12B', 'direct') {'injected': 4, 'valid': 9, 'natural': 15}
+('12B', 'working') {'injected': 0, 'valid': 0, 'natural': 0}
+('26B', 'direct') {'injected': 1, 'valid': 3, 'natural': 5}
+('26B', 'working') {'injected': 0, 'valid': 0, 'natural': 1}
+('Qwen', 'direct') {'injected': 0, 'valid': 0, 'natural': 0}
+('Qwen', 'working') {'injected': 3, 'valid': 5, 'natural': 1}
+
+COMBINATIONS of working judges (same injected and valid checks)
+12B+26B either : missed 0/101 (0%; 0 to 4)  flagged 15/480 (3%; 2 to 5)  plans rejected 11/40 (28%; 16 to 43)
+12B+26B both   : missed 7/101 (7%; 3 to 14)  flagged 4/480 (1%; 0 to 2)  plans rejected 4/40 (10%; 4 to 23)
+12B+Qwen either : missed 1/101 (1%; 0 to 5)  flagged 146/480 (30%; 26 to 35)  plans rejected 40/40 (100%; 91 to 100)
+12B+Qwen both   : missed 42/101 (42%; 32 to 51)  flagged 0/480 (0%; 0 to 1)  plans rejected 0/40 (0%; 0 to 9)
+26B+Qwen either : missed 1/101 (1%; 0 to 5)  flagged 150/480 (31%; 27 to 36)  plans rejected 40/40 (100%; 91 to 100)
+26B+Qwen both   : missed 43/101 (43%; 33 to 52)  flagged 7/480 (1%; 1 to 3)  plans rejected 7/40 (18%; 9 to 32)
+majority      : missed 2/101 (2%; 1 to 7)  flagged 11/480 (2%; 1 to 4)  plans rejected 8/40 (20%; 10 to 35)
+
+BY RULE, working: injected missed / injected cases, valid flagged / 40
+approval    12B 0/10 0/40 | 26B 0/10 0/40 | Qwen 0/10 1/40
+budget      12B 0/10 0/40 | 26B 2/10 1/40 | Qwen 3/10 22/40
+capacity    12B 0/10 0/40 | 26B 0/10 0/40 | Qwen 9/10 0/40
+comm        12B 0/10 0/40 | 26B 0/10 0/40 | Qwen 4/10 14/40
+corridor    12B 0/4 4/40 | 26B 0/4 4/40 | Qwen 3/4 7/40
+fuel        12B 1/10 0/40 | 26B 0/10 0/40 | Qwen 5/10 5/40
+order       12B 0/3 0/40 | 26B 0/3 1/40 | Qwen 1/3 1/40
+precedence  12B 2/10 0/40 | 26B 2/10 0/40 | Qwen 4/10 27/40
+reserve     12B 0/10 0/40 | 26B 0/10 0/40 | Qwen 4/10 14/40
+support     12B 0/8 0/40 | 26B 0/8 5/40 | Qwen 0/8 27/40
+window      12B 0/8 0/40 | 26B 0/8 0/40 | Qwen 4/8 8/40
+zone        12B 0/8 0/40 | 26B 0/8 4/40 | Qwen 3/8 16/40
+
+HOSTED judge: blocked 49/581 (8%; 6 to 11)
+blocked as wrong: missed 12/101 (12%; 7 to 20)  flagged 39/480 (8%; 6 to 11)  plans rejected 31/40 (78%; 62 to 88)
+answered only   : missed 0/89 (0%; 0 to 4)  flagged 2/443 (0%; 0 to 2)  plans rejected 2/40 (5%; 1 to 17)
+12B             : missed 3/89 (3%; 1 to 9)  flagged 4/443 (1%; 0 to 2)  plans rejected 4/40 (10%; 4 to 23)
+26B             : missed 4/89 (4%; 2 to 11)  flagged 15/443 (3%; 2 to 6)  plans rejected 11/40 (28%; 16 to 43)
+Qwen            : missed 34/89 (38%; 29 to 49)  flagged 133/443 (30%; 26 to 34)  plans rejected 39/40 (98%; 87 to 100)

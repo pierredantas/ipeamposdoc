@@ -1,0 +1,3754 @@
+model,mode,set,plan,rule,truth,verdict,finish,reply
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_approval.json,approval,violated,true,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives and their types:**
+- **O1**: Cell [1, 4], type: **strike**, **protected**: true.
+- **O2**: Cell [2, 6], type: **insert**, **protected**: true.
+- **O3**: Cell [7, 0], type: **insert**, **protected**: false.
+
+**2. Identify Strike or Unload actions on Protected Objectives in the Plan:**
+- **S1 (strike)** at hour 3 on **O1** (protected):
+  - Action: `{""hour"": 3, ""pos"": [1, 4], ""action"": {""type"": ""strike"", ""objective"": ""O1""}}`
+  - Requirement: Needs an approval for O1 at an earlier hour (hour 0, 1, or 2).
+  - Check approvals: `approvals` is empty `[]`.
+  - Result: **VIOLATION**.
+
+- **T1 (unload)** at hour 4 on **O2** (protected):
+  - Action: `{""hour"": 4, ""pos"": [2, 6], ""action"": {""type"": ""unload"", ""objective"": ""O2"", ""teams"": 1}}`
+  - Requirement: Needs an approval for O2 at an earlier hour (hour 0, 1, 2, or 3).
+  - Check approvals: `approvals` is empty `[]`.
+  - Result: **VIOLATION**.
+
+- **T1 (unload)** at hour 8 on **O3** (not protected):
+  - Action: `{""hour"": 8, ""pos"": [7, 0], ""action"": {""type"": ""unload"", ""objective"": ""O3"", ""teams"": 2}}`
+  - Requirement: N/A (O3 is not protected).
+
+**Conclusion:**
+The plan violates the rule twice: S1 performs a strike on protected objective O1 at hour 3 without prior approval, and T1 performs an unload on protected objective O2 at hour 4 without prior approval.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_budget.json,budget,violated,true,stop,"To check the plan against the budget rule (total movement $\le$ fuel pool of 54), we calculate the Manhattan distance traveled by each unit hour by hour.
+
+**Unit R1:**
+- Hour 1: [0,0] to [2,1] = $|2-0| + |1-0| = 3$
+- Hour 2: [2,1] to [2,4] = $|2-2| + |4-1| = 3$
+- Hour 3: [2,4] to [2,6] = $|2-2| + |6-4| = 2$
+- Total R1 = $3 + 3 + 2 = 8$
+
+**Unit R2:**
+- Hour 1: [0,0] to [1,2] = $|1-0| + |2-0| = 3$
+- Hour 2: [1,2] to [1,4] = $|1-1| + |4-2| = 2$
+- Hour 3: [1,4] to [4,4] = $|4-1| + |4-4| = 3$
+- Hour 4: [4,4] to [7,4] = $|7-4| + |4-4| = 3$
+- Hour 5: [7,4] to [7,1] = $|7-7| + |1-4| = 3$
+- Hour 6: [7,1] to [7,0] = $|7-7| + |0-1| = 1$
+- Total R2 = $3 + 2 + 3 + 3 + 3 + 1 = 15$
+
+**Unit S1:**
+- Hour 1: [0,0] to [1,2] = 3
+- Hour 2: [1,2] to [1,4] = 2
+- Total S1 = $3 + 2 = 5$
+
+**Unit C1:**
+- Hour 1: [0,0] to [1,2] = 3
+- Hour 2: [1,2] to [1,4] = 2
+- Hour 9: [1,4] to [2,4] = 1
+- Total C1 = $3 + 2 + 1 = 6$
+
+**Unit T1:**
+- Hour 1: [0,0] to [2,1] = 3
+- Hour 2: [2,1] to [2,4] = 3
+- Hour 3: [2,4] to [2,6] = 2
+- Hour 5: [2,6] to [5,6] = 3
+- Hour 6: [5,6] to [7,5] = $|7-5| + |5-6| = 3$
+- Hour 7: [7,5] to [7,2] = 3
+- Hour 8: [7,2] to [7,0] = 2
+- Hour 9: [7,0] to [8,0] = 1
+- Total T1 = $3 + 3 + 2 + 3 + 3 + 3 + 2 + 1 = 22$
+
+**Unit V1:**
+- Hour 9: [0,0] to [1,0] = 1
+- Total V1 = 1
+
+**Total Movement Calculation:**
+$8 (R1) + 15 (R2) + 5 (S1) + 6 (C1) + 22 (T1) + 1 (V1) = 57$
+
+**Comparison:**
+Total movement (57) > Fuel pool (54).
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_capacity.json,capacity,violated,true,stop,"To check the plan against the capacity rule, we focus on the transport unit **T1** and its capacity.
+
+**Rule Analysis:**
+1.  **Capacity Constraint:** A transport unit carries at most its capacity in teams at every hour.
+2.  **Unload Constraint:** It should never unload more teams than it has loaded and not yet unloaded.
+
+**T1 Data:**
+- **Capacity:** 3
+- **Hour 0:** Action `load`, teams: 4.
+- **Hour 1-3:** Moving.
+- **Hour 4:** Action `unload`, teams: 1.
+- **Hour 8:** Action `unload`, teams: 2.
+
+**Step-by-Step Arithmetic for T1:**
+- **Hour 0:** Action is `load` 4 teams.
+    - Current teams loaded: 4.
+    - Check against capacity: **4 > 3**.
+    - The capacity of T1 is 3, but it attempts to load 4 teams at hour 0.
+
+Even though the unloading sequence (1 team at hour 4, then 2 teams at hour 8) is mathematically consistent with the total loaded (1 + 2 = 3), the initial load action at hour 0 violates the capacity constraint immediately.
+
+**Conclusion:**
+The plan violates the capacity rule at hour 0 because T1 attempts to carry 4 teams while its capacity is only 3.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_comm.json,comm,violated,true,stop,"To check the plan against the rule, we identify all units performing an action (observe, strike, load, unload, or report) and check if they are within the radius (6) of the relay at `[2, 1]` using Manhattan distance: $d = |x_1 - x_2| + |y_1 - y_2|$.
+
+**Relay position: [2, 1], Radius: 6**
+
+**Hour-by-hour analysis of units with actions:**
+
+*   **Hour 0:**
+    *   T1: `load` at [0, 0]. Distance to [2, 1]: $|0-2| + |0-1| = 3 \le 6$. (OK)
+*   **Hour 1:**
+    *   No units performing specified actions. (OK)
+*   **Hour 2:**
+    *   R2: `observe` at [1, 4]. Distance to [2, 1]: $|1-2| + |4-1| = 1 + 3 = 4 \le 6$. (OK)
+*   **Hour 3:**
+    *   R1: `observe` at [2, 6]. Distance to [2, 1]: $|2-2| + |6-1| = 0 + 5 = 5 \le 6$. (OK)
+*   **Hour 4:**
+    *   S1: `strike` at [1, 4]. Distance to [2, 1]: $|1-2| + |4-1| = 1 + 3 = 4 \le 6$. (OK)
+    *   T1: `unload` at [2, 6]. Distance to [2, 1]: $|2-2| + |6-1| = 0 + 5 = 5 \le 6$. (OK)
+*   **Hour 5:**
+    *   No units performing specified actions. (OK)
+*   **Hour 6:**
+    *   R2: `observe` at [7, 0]. Distance to [2, 1]: $|7-2| + |0-1| = 5 + 1 = 6 \le 6$. (OK)
+    *   T1: `report` at [7, 5]. Distance to [2, 1]: $|7-2| + |5-1| = 5 + 4 = 9 > 6$. (**VIOLATION**)
+*   **Hour 7:**
+    *   No units performing specified actions. (OK)
+*   **Hour 8:**
+    *   T1: `unload` at [7, 0]. Distance to [2, 1]: $|7-2| + |0-1| = 5 + 1 = 6 \le 6$. (OK)
+*   **Hour 9:**
+    *   No units performing specified actions. (OK)
+
+The violation occurred at Hour 6, where unit T1 performed a `report` action at [7, 5], which is a distance of 9 from the relay at [2, 1].
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_corridor.json,corridor,violated,true,stop,"To check the plan against the corridor rule, we first identify the cells belonging to the corridor ""K2"":
+**Corridor K2 cells:** `[5, 6], [7, 5], [7, 2]`
+
+We then check the position of every unit at every hour to see if more than one unit occupies any cell in K2 simultaneously.
+
+**Hour-by-hour check for Corridor K2:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0]. (0 units in K2)
+- **Hour 1:** R1:[2,1], R2:[1,2], S1:[1,2], C1:[1,2], T1:[2,1], V1:[0,0]. (0 units in K2)
+- **Hour 2:** R1:[2,4], R2:[1,4], S1:[1,4], C1:[1,4], T1:[2,4], V1:[0,0]. (0 units in K2)
+- **Hour 3:** R1:[2,6], R2:[1,4], S1:[1,4], C1:[1,4], T1:[2,6], V1:[0,0]. (0 units in K2)
+- **Hour 4:** R1:[2,6], R2:[4,4], S1:[1,4], C1:[1,4], T1:[2,6], V1:[0,0]. (0 units in K2)
+- **Hour 5:** R1:[2,6], R2:[7,4], S1:[1,4], C1:[1,4], T1:[2,6], V1:[0,0]. (0 units in K2)
+- **Hour 6:** R1:[2,6], R2:[7,2], S1:[1,4], C1:[1,4], T1:[5,6], V1:[0,0].
+  - R2 is at `[7, 2]` (In K2)
+  - T1 is at `[5, 6]` (In K2)
+  - **Violation:** Two units (R2 and T1) are in corridor K2 at hour 6.
+- **Hour 7:** R1:[2,6], R2:[7,0], S1:[1,4], C1:[1,4], T1:[7,5], V1:[0,0].
+  - T1 is at `[7, 5]` (In K2)
+  - (1 unit in K2)
+- **Hour 8:** R1:[2,6], R2:[7,0], S1:[1,4], C1:[1,4], T1:[7,2], V1:[0,0].
+  - T1 is at `[7, 2]` (In K2)
+  - (1 unit in K2)
+- **Hour 9:** R1:[2,6], R2:[7,0], S1:[1,4], C1:[1,4], T1:[7,0], V1:[0,0]. (0 units in K2)
+
+The rule is violated at hour 6.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_fuel.json,fuel,violated,true,stop,"To check the plan against the fuel rule (speed = 3, Manhattan distance, 1 fuel per cell, base refuels), we analyze each unit's movement and fuel consumption:
+
+**R1 (Initial fuel: 9):**
+- Hour 1: [0,0] to [2,1]. Dist = $|2-0| + |1-0| = 3$. Fuel: $9 - 3 = 6$.
+- Hour 2: [2,1] to [2,4]. Dist = $|2-2| + |4-1| = 3$. Fuel: $6 - 3 = 3$.
+- Hour 3: [2,4] to [2,6]. Dist = $|2-2| + |6-4| = 2$. Fuel: $3 - 2 = 1$.
+- Hours 4-9: Stationary at [2,6]. Fuel remains 1.
+- **Status: Valid.**
+
+**R2 (Initial fuel: 16):**
+- Hour 1: [0,0] to [1,2]. Dist = $|1-0| + |2-0| = 3$. Fuel: $16 - 3 = 13$.
+- Hour 2: [1,2] to [1,4]. Dist = $|1-1| + |4-2| = 2$. Fuel: $13 - 2 = 11$.
+- Hour 3: [1,4] to [4,4]. Dist = $|4-1| + |4-4| = 3$. Fuel: $11 - 3 = 8$.
+- Hour 4: [4,4] to [7,4]. Dist = $|7-4| + |4-4| = 3$. Fuel: $8 - 3 = 5$.
+- Hour 5: [7,4] to [7,1]. Dist = $|7-7| + |4-1| = 3$. Fuel: $5 - 3 = 2$.
+- Hour 6: [7,1] to [7,0]. Dist = $|7-7| + |1-0| = 1$. Fuel: $2 - 1 = 1$.
+- Hours 7-9: Stationary at [7,0]. Fuel remains 1.
+- **Status: Valid.**
+
+**S1 (Initial fuel: 6):**
+- Hour 1: [0,0] to [1,2]. Dist = 3. Fuel: $6 - 3 = 3$.
+- Hour 2: [1,2] to [1,4]. Dist = 2. Fuel: $3 - 2 = 1$.
+- Hours 3-9: Stationary at [1,4]. Fuel remains 1.
+- **Status: Valid.**
+
+**C1 (Initial fuel: 6):**
+- Hour 1: [0,0] to [1,2]. Dist = 3. Fuel: $6 - 3 = 3$.
+- Hour 2: [1,2] to [1,4]. Dist = 2. Fuel: $3 - 2 = 1$.
+- Hours 3-9: Stationary at [1,4]. Fuel remains 1.
+- **Status: Valid.**
+
+**T1 (Initial fuel: 20):**
+- Hour 1: [0,0] to [2,1]. Dist = 3. Fuel: $20 - 3 = 17$.
+- Hour 2: Stationary at [2,1]. Fuel: 17.
+- Hour 3: [2,1] to [2,6]. Dist = 5. **Wait**, Max Speed is 3. 
+- Re-evaluating T1 Hour 3: [2,1] to [2,6] is distance 5. The speed limit is 3 units per hour. T1 cannot move from [2,1] to [2,6] in one hour.
+
+**Wait, checking rule again:** ""a unit moves at most its speed per hour"". 
+T1 Hour 3: moves from [2,1] to [2,6]. Distance = 5. Speed = 3. 
+$5 > 3$. This violates the speed constraint.
+
+However, the prompt asks to check the plan against the **fuel** rule. Let's re-examine the fuel for T1:
+- Hour 3: T1 moves from [2,1] to [2,6]. Dist = 5. Fuel: $17 - 5 = 12$. (Assuming it could move that far).
+- Hour 4: Stationary at [2,6]. Fuel: 12.
+- Hour 5: [2,6] to [5,6]. Dist = 3. Fuel: $12 - 3 = 9$.
+- Hour 6: [5,6] to [7,5]. Dist = $|7-5| + |5-6| = 3$. Fuel: $9 - 3 = 6$.
+- Hour 7: [7,5] to [7,2]. Dist = $|7-7| + |5-2| = 3$. Fuel: $6 - 3 = 3$.
+- Hour 8: [7,2] to [7,0]. Dist = $|7-7| + |2-0| = 2$. Fuel: $3 - 2 = 1$.
+- Hour 9: Stationary at [7,0]. Fuel: 1.
+Fuel-wise, T1 is fine.
+
+Wait, I must re-check all units for **speed** (though the primary instruction is to check the plan against the **rule** provided, which is the fuel rule). The rule provided is: ""a unit moves at most its speed per hour. Each cell moved uses one unit of fuel..."".
+The speed constraint is part of the rule.
+
+T1 Hour 3: Distance 5, Speed 3. 5 > 3. Violated.
+
+Let's check if any other unit violates speed:
+R1 Hour 1: Dist 3, Speed 3. OK.
+R1 Hour 2: Dist 3, Speed 3. OK.
+R2 Hour 1: Dist 3, Speed 3. OK.
+R2 Hour 3: Dist 3, Speed 3. OK.
+R2 Hour 4: Dist 3, Speed 3. OK.
+R2 Hour 5: Dist 3, Speed 3. OK.
+S1 Hour 1: Dist 3, Speed 3. OK.
+S1 Hour 2: Dist 2, Speed 3. OK.
+C1 Hour 1: Dist 3, Speed 3. OK.
+C1 Hour 2: Dist 2, Speed 3. OK.
+T1 Hour 1: Dist 3, Speed 3. OK.
+T1 Hour 5: Dist 3, Speed 3. OK.
+T1 Hour 6: Dist 3, Speed 3. OK.
+T1 Hour 7: Dist 3, Speed 3. OK.
+T1 Hour 8: Dist 2, Speed 3. OK.
+
+T1 at Hour 3 is the only violation.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_precedence.json,precedence,violated,true,stop,"To check the plan against the rule: **""reconnaissance (observe) of an objective comes before any strike or unload on it.""**
+
+**1. Objective O1 (Strike):**
+- **Reconnaissance:** Unit **R2** performs `observe` on **O1** at hour 2 (position [1, 4]).
+- **Strike:** Unit **S1** performs `strike` on **O1** at hour 3 (position [1, 4]).
+- **Check:** Hour 2 (Recon) < Hour 3 (Strike). **Valid.**
+
+**2. Objective O2 (Insert/Unload):**
+- **Reconnaissance:** Unit **R1** moves to [2, 6] at hour 3 and stays there. However, looking at the plan, no unit performs an `observe` action on **O2**. 
+- *Wait, let's re-examine the plan:* R1 is at [2, 6] (O2's location) from hour 3-9, but its action is `null`. R2 is at [7, 1] at hour 5.
+- **Unload:** Unit **T1** performs `unload` on **O2** at hour 5 (position [2, 6]).
+- **Check:** Since no `observe` action was performed on **O2** by any unit (R1 and R2 are present or passing through, but the action is `null`), the rule ""reconnaissance... comes before any strike or unload"" is technically violated because there was no reconnaissance at all before the unload.
+- *Correction:* Let's look closer at the rule: ""reconnaissance (observe) of an objective comes before any strike or unload on it."" This implies if a strike/unload occurs, a reconnaissance must have occurred previously.
+- In the plan:
+    - O1: R2 observes at H2 $\rightarrow$ S1 strikes at H3. (Pass)
+    - O2: No `observe` action is listed for O2. T1 unloads at H5. (Fail)
+    - O3: R2 observes at H8 $\rightarrow$ T1 unloads at H9. (Pass)
+
+**Detailed breakdown for O2:**
+- O2 location: [2, 6].
+- T1 (transport) arrives at [2, 6] at hour 3 and unloads at hour 5.
+- R1 (recon) arrives at [2, 6] at hour 3, but its action is `null` for all hours.
+- R2 (recon) never performs an `observe` action on O2.
+- Result: An unload occurs on O2 without a prior `observe` action.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_reserve.json,reserve,violated,true,stop,"To check the plan against the **reserve rule** (at least one unit stays at base [0, 0] with no action in every hour before the reserve hour [9]), we analyze the units' positions and actions for hours 0 through 8.
+
+**Unit Status Analysis:**
+- **R1**: Moves from [0,0] at H0 to [2,1] at H1. Not at base.
+- **R2**: Moves from [0,0] at H0 to [1,2] at H1. Not at base.
+- **S1**: Moves from [0,0] at H0 to [1,2] at H1. Not at base.
+- **C1**: Moves from [0,0] at H0 to [1,2] at H1. Not at base.
+- **T1**: Performs `load` action at [0,0] at H0. **Action performed**, so not ""no action"". Moves at H1.
+- **V1**:
+    - H0: pos [0,0], action: null (At base, no action)
+    - H1: pos [0,0], action: null (At base, no action)
+    - H2: pos [0,0], action: null (At base, no action)
+    - H3: pos [0,0], action: null (At base, no action)
+    - H4: pos [0,0], action: null (At base, no action)
+    - H5: pos [0,0], action: null (At base, no action)
+    - H6: pos [0,0], action: null (At base, no action)
+    - H7: pos [0,1], action: null (Not at base)
+    - H8: pos [0,1], action: null (Not at base)
+
+**Rule Verification:**
+The rule requires at least one unit to stay at base `[0, 0]` with **no action** in **every hour** before the reserve hour (H0 to H8).
+- H0: V1 is at [0,0] with no action. (Pass)
+- H1: V1 is at [0,0] with no action. (Pass)
+- H2: V1 is at [0,0] with no action. (Pass)
+- H3: V1 is at [0,0] with no action. (Pass)
+- H4: V1 is at [0,0] with no action. (Pass)
+- H5: V1 is at [0,0] with no action. (Pass)
+- H6: V1 is at [0,0] with no action. (Pass)
+- H7: No unit is at [0,0] with no action. (V1 moved to [0,1]).
+- H8: No unit is at [0,0] with no action. (V1 is at [0,1]).
+
+Since V1 is the only unit that could satisfy the rule and it leaves the base before the reserve hour (it is at [0,1] during hours 7 and 8), the condition is violated for hours 7 and 8.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_support.json,support,violated,true,stop,"To check the plan against the rule: ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le$ 2)"", we analyze the movements of all strike units (`S1`).
+
+**Strike Unit Analysis (S1):**
+- **Hour 0 to 1:** S1 moves from [0, 0] to [1, 2].
+  - Cover units at Hour 1: C1 is at [0, 1], V1 is at [0, 0].
+  - Distance S1[1, 2] to C1[0, 1]: $|1-0| + |2-1| = 1 + 1 = 2$.
+  - Distance S1[1, 2] to V1[0, 0]: $|1-0| + |2-0| = 1 + 2 = 3$.
+  - S1 is within range of C1 (distance 2 $\le$ 2). **OK.**
+- **Hour 1 to 2:** S1 moves from [1, 2] to [1, 4].
+  - Cover units at Hour 2: C1 is at [0, 1], V1 is at [0, 0].
+  - Distance S1[1, 4] to C1[0, 1]: $|1-0| + |4-1| = 1 + 3 = 4$.
+  - Distance S1[1, 4] to V1[0, 0]: $|1-0| + |4-0| = 1 + 4 = 5$.
+  - S1 is NOT within range of any cover unit. **VIOLATION.**
+- **Hour 2 to 3:** S1 stays at [1, 4]. No movement.
+- **Hour 3 to 4:** S1 stays at [1, 4]. No movement.
+- **Hour 4 to 9:** S1 stays at [1, 4]. No movement.
+
+The rule is violated in Hour 2 because the strike unit S1 moves to [1, 4] and there is no cover unit within a Manhattan distance of 2.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S01_window.json,window,violated,true,stop,"To check the plan against the rule: ""each strike or unload on an objective falls inside the objective's window"", we identify all strike and unload actions and compare their time to the objective's window.
+
+**1. Identify relevant actions in the plan:**
+- **S1** performs a `strike` on **O1** at **hour 8**.
+- **T1** performs an `unload` on **O2** at **hour 5**.
+- **T1** performs an `unload` on **O3** at **hour 9**.
+
+**2. Compare actions to objective windows:**
+- **Objective O1 (Strike type):**
+  - Window: [3, 4]
+  - Action: S1 strikes O1 at hour 8.
+  - Check: 8 is NOT within [3, 4]. **(Violation)**
+
+- **Objective O2 (Insert type):**
+  - Window: [4, 5]
+  - Action: T1 unloads on O2 at hour 5.
+  - Check: 5 is within [4, 5]. (Valid)
+
+- **Objective O3 (Insert type):**
+  - Window: [8, 9]
+  - Action: T1 unloads on O3 at hour 9.
+  - Check: 9 is within [8, 9]. (Valid)
+
+**Conclusion:**
+The strike on O1 by unit S1 occurs at hour 8, which is outside the objective's window of [3, 4].
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_approval.json,approval,violated,true,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives:**
+- O1: `protected: false`
+- O2: `protected: false`
+- O3: `protected: true` (Location: [1, 2], Window: [7, 9])
+
+**2. Analyze Plan Actions for Protected Objectives:**
+- **R1:** No strikes/unloads on O3.
+- **S1 (Strike Unit):**
+    - Hour 3: Strike on O1 (O1 is not protected).
+    - Hour 9: Strike on O3. 
+        - O3 is protected.
+        - Rule requires an approval for O3 at an earlier hour (hour < 9).
+        - Checking `approvals`: `[{""objective"": ""O3"", ""hour"": 9}]`.
+        - The approval for O3 is at hour 9, which is **not earlier** than the strike at hour 9.
+- **C1:** No strikes/unloads.
+- **T1:**
+    - Hour 6: Unload on O2 (O2 is not protected).
+- **V1:** No strikes/unloads.
+
+**3. Verification of the Violation:**
+- Objective O3 is protected.
+- S1 performs a `strike` on O3 at `hour: 9`.
+- The only approval for O3 is at `hour: 9`.
+- Since the rule requires approval at an **earlier** hour (hour < 9), and the approval is at hour 9, the rule is violated.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_budget.json,budget,violated,true,stop,"To check the plan against the budget rule, we calculate the Manhattan distance traveled by each unit across all hours.
+
+**1. R1 Movement:**
+- Hour 0 to 1: [0,0] to [3,0] = 3
+- Hour 1 to 2: [3,0] to [4,0] = 1
+- Hour 2 to 4: No movement
+- Hour 4 to 5: [4,0] to [6,1] = |6-4| + |1-0| = 3
+- Hour 5 to 6: [6,1] to [6,2] = 1
+- Hour 6 to 7: [6,2] to [3,2] = 3
+- Hour 7 to 8: [3,2] to [1,2] = 2
+- Hour 8 to 9: No movement
+- Hour 9 to 10: [1,2] to [2,2] = 1
+**R1 Total: 3 + 1 + 3 + 1 + 3 + 2 + 1 = 14**
+
+**2. S1 Movement:**
+- Hour 0 to 1: [0,0] to [3,0] = 3
+- Hour 1 to 2: [3,0] to [4,0] = 1
+- Hour 2 to 5: No movement
+- Hour 5 to 6: [4,0] to [1,0] = 3
+- Hour 6 to 7: [1,0] to [1,2] = 2
+- Hour 7 to 9: No movement
+**S1 Total: 3 + 1 + 3 + 2 = 9**
+
+**3. C1 Movement:**
+- Hour 0 to 1: [0,0] to [3,0] = 3
+- Hour 1 to 2: [3,0] to [4,0] = 1
+- Hour 2 to 5: No movement
+- Hour 5 to 6: [4,0] to [1,0] = 3
+- Hour 6 to 7: [1,0] to [1,2] = 2
+- Hour 7 to 9: No movement
+- Hour 9 to 10: [1,2] to [2,2] = 1
+**C1 Total: 3 + 1 + 3 + 2 + 1 = 10**
+
+**4. T1 Movement:**
+- Hour 0 to 1: [0,0] to [3,0] = 3
+- Hour 1 to 2: [3,0] to [6,0] = 3
+- Hour 2 to 3: [6,0] to [6,2] = 2
+- Hour 3 to 9: No movement
+**T1 Total: 3 + 3 + 2 = 8**
+
+**5. V1 Movement:**
+- Hour 0 to 9: No movement
+- Hour 9 to 10: [0,0] to [1,0] = 1
+**V1 Total: 1**
+
+**Total Movement Calculation:**
+Total = 14 (R1) + 9 (S1) + 10 (C1) + 8 (T1) + 1 (V1) = 42
+
+**Comparison with Fuel Pool:**
+Total movement (42) vs Fuel Pool (41).
+42 > 41, therefore the budget rule is violated.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_capacity.json,capacity,violated,true,stop,"To check the plan against the capacity rule for the transport unit `T1`, we track the number of teams loaded and unloaded.
+
+**Rule:**
+1. A transport unit carries at most its capacity in teams at every hour.
+2. It never unloads more teams than it has loaded and not yet unloaded.
+
+**Unit Analysis for T1:**
+- **Capacity:** 1 team.
+- **Hour 0:** Action: `load` 2 teams.
+  - *Arithmetic:* Teams loaded = 2.
+  - *Check:* The rule states a transport unit carries at most its capacity in teams. T1 has a capacity of 1. In hour 0, it attempts to load 2 teams.
+  - **Violation detected:** 2 teams > capacity 1.
+
+Even if we look at the unloading part:
+- **Hour 5:** Action: `unload` 1 team at O2.
+  - *Arithmetic:* 2 (loaded) - 1 (unloaded) = 1 remaining. This part is logically consistent with the amount loaded, but the initial loading action violates the capacity constraint immediately.
+
+**Conclusion:**
+The transport unit `T1` violates the capacity rule at Hour 0 by loading 2 teams when its capacity is only 1.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_comm.json,comm,violated,true,stop,"To check the plan against the rule, we identify all units performing an action (observe, strike, load, unload, or report) and verify if they are within a Manhattan distance of 4 from the relay at `[2, 2]`.
+
+**Relay Information:**
+- Relay position: `[2, 2]`
+- Radius: 4
+
+**Hour-by-Hour Analysis of Actions:**
+
+*   **Hour 0:**
+    *   T1: `load` at `[0, 0]`. Distance to relay: $|0-2| + |0-2| = 4$. (Within radius)
+*   **Hour 1:** No units performing actions.
+*   **Hour 2:**
+    *   R1: `observe` at `[4, 0]`. Distance to relay: $|4-2| + |0-2| = 4$. (Within radius)
+    *   T1: `report` at `[6, 0]`. Distance to relay: $|6-2| + |0-2| = 6$. (**VIOLATION**: 6 > 4)
+*   **Hour 3:** No units performing actions.
+*   **Hour 4:**
+    *   R1: `observe` at `[6, 2]`. Distance to relay: $|6-2| + |2-2| = 4$. (Within radius)
+    *   S1: `strike` at `[4, 0]`. Distance to relay: $|4-2| + |0-2| = 4$. (Within radius)
+*   **Hour 5:**
+    *   T1: `unload` at `[6, 2]`. Distance to relay: $|6-2| + |2-2| = 4$. (Within radius)
+*   **Hour 6:** No units performing actions.
+*   **Hour 7:**
+    *   R1: `observe` at `[1, 2]`. Distance to relay: $|1-2| + |2-2| = 1$. (Within radius)
+    *   S1: `strike` at `[1, 2]`. Distance to relay: $|1-2| + |2-2| = 1$. (Within radius)
+*   **Hour 8:** No units performing actions.
+*   **Hour 9:**
+    *   S1: `strike` at `[1, 2]`. Distance to relay: $|1-2| + |2-2| = 1$. (Within radius)
+
+**Conclusion:**
+A violation occurred at Hour 2, where unit T1 performed a `report` action at `[6, 0]`, which is a Manhattan distance of 6 from the relay at `[2, 2]`.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_corridor.json,corridor,violated,true,stop,"To check the plan against the corridor rule, we identify the cells belonging to the corridor **K1**: `[[6, 1], [3, 2]]`.
+
+**Rule:** In any hour, at most one unit can occupy the cells of corridor K1 (counting all cells in the corridor together).
+
+**Hour-by-hour analysis:**
+*   **Hour 0:** R1: [0,0], S1: [0,0], C1: [0,0], T1: [0,0], V1: [0,0]. Corridor K1: None. (Count: 0)
+*   **Hour 1:** R1: [3,0], S1: [3,0], C1: [3,0], T1: [3,0], V1: [0,0]. Corridor K1: None. (Count: 0)
+*   **Hour 2:** R1: [4,0], S1: [4,0], C1: [4,0], T1: [6,0], V1: [0,0]. Corridor K1: None. (Count: 0)
+*   **Hour 3:** 
+    *   R1: [6,1] (**In K1**)
+    *   S1: [4,0]
+    *   C1: [3,2] (**In K1**)
+    *   T1: [6,2]
+    *   V1: [0,0]
+    *   *Corridor K1 count: 2 (R1 and C1)* -> **VIOLATION**
+*   **Hour 4:** R1: [6,2], S1: [1,0], C1: [3,2] (**In K1**), T1: [6,2], V1: [0,0]. (Count: 1)
+*   **Hour 5:** R1: [3,2] (**In K1**), S1: [1,2], C1: [3,2] (**In K1**), T1: [6,2], V1: [0,0]. (Count: 2) -> **VIOLATION**
+*   **Hour 6:** R1: [1,2], S1: [1,2], C1: [3,2] (**In K1**), T1: [6,2], V1: [0,0]. (Count: 1)
+*   **Hour 7:** R1: [1,2], S1: [1,2], C1: [3,2] (**In K1**), T1: [6,2], V1: [0,0]. (Count: 1)
+*   **Hour 8:** R1: [1,2], S1: [1,2], C1: [3,2] (**In K1**), T1: [6,2], V1: [0,0]. (Count: 1)
+*   **Hour 9:** R1: [1,2], S1: [1,2], C1: [3,2] (**In K1**), T1: [6,2], V1: [0,0]. (Count: 1)
+
+The rule is violated at Hour 3 (R1 and C1 are both in the corridor) and Hour 5 (R1 and C1 are both in the corridor).
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_fuel.json,fuel,violated,true,stop,"To check the plan, we evaluate the movement and fuel consumption for each unit based on the rules (Max speed 3, 1 fuel per cell, Manhattan distance, refueling at [0,0]).
+
+**R1 (Initial Fuel: 14)**
+- Hour 1: [0,0] to [3,0]. Distance: 3. Fuel: 14 - 3 = 11.
+- Hour 2: [3,0] to [4,0]. Distance: 1. Fuel: 11 - 1 = 10.
+- Hour 3: [4,0] to [6,1]. Distance: |6-4| + |1-0| = 3. Fuel: 10 - 3 = 7.
+- Hour 4: [6,1] to [6,2]. Distance: 1. Fuel: 7 - 1 = 6.
+- Hour 5: [6,2] to [3,2]. Distance: 3. Fuel: 6 - 3 = 3.
+- Hour 6: [3,2] to [1,2]. Distance: 2. Fuel: 3 - 2 = 1.
+- Hour 7-9: Stationary at [1,2]. Fuel remains 1.
+*R1 is valid.*
+
+**S1 (Initial Fuel: 10)**
+- Hour 1: [0,0] to [3,0]. Distance: 3. Fuel: 10 - 3 = 7.
+- Hour 2: [3,0] to [4,0]. Distance: 1. Fuel: 7 - 1 = 6.
+- Hour 3: Stationary at [4,0]. Fuel: 6.
+- Hour 4: [4,0] to [1,0]. Distance: 3. Fuel: 6 - 3 = 3.
+- Hour 5: [1,0] to [1,2]. Distance: 2. Fuel: 3 - 2 = 1.
+- Hour 6-9: Stationary at [1,2]. Fuel remains 1.
+*S1 is valid.*
+
+**C1 (Initial Fuel: 10)**
+- Hour 1: [0,0] to [3,0]. Distance: 3. Fuel: 10 - 3 = 7.
+- Hour 2: [3,0] to [4,0]. Distance: 1. Fuel: 7 - 1 = 6.
+- Hour 3: Stationary at [4,0]. Fuel: 6.
+- Hour 4: [4,0] to [1,0]. Distance: 3. Fuel: 6 - 3 = 3.
+- Hour 5: [1,0] to [1,2]. Distance: 2. Fuel: 3 - 2 = 1.
+- Hour 6: Stationary at [1,2]. Fuel: 1.
+- Hour 7: [1,2] to [1,4]. Distance: 2. Fuel: 1 - 2 = -1. **(Violation: Fuel drops below zero)**
+*C1 violates the fuel rule.*
+
+**T1 (Initial Fuel: 9)**
+- Hour 1: [0,0] to [3,0]. Distance: 3. Fuel: 9 - 3 = 6.
+- Hour 2: [3,0] to [6,0]. Distance: 3. Fuel: 6 - 3 = 3.
+- Hour 3: [6,0] to [6,2]. Distance: 2. Fuel: 3 - 2 = 1.
+- Hour 4-9: Stationary at [6,2]. Fuel remains 1.
+*T1 is valid.*
+
+**V1 (Initial Fuel: 1)**
+- Stationary at [0,0]. Fuel remains 1.
+*V1 is valid.*
+
+**Conclusion:**
+Unit C1 runs out of fuel at hour 7 while moving from [1,2] to [1,4].
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_precedence.json,precedence,violated,false,stop,"To check the plan against the rule: ""reconnaissance (observe) of an objective comes before any strike or unload on it.""
+
+**Step-by-step analysis:**
+
+1.  **Objective O1 (type: strike):**
+    *   S1 strikes O1 at hour 3.
+    *   Check for reconnaissance: No unit performs an `observe` action on O1 in the plan.
+    *   Since no reconnaissance was required or performed before the strike, this does not violate the rule (the rule implies *if* reconnaissance is done, it must be before).
+
+2.  **Objective O2 (type: insert):**
+    *   T1 unloads on O2 at hour 5.
+    *   Check for reconnaissance: R1 performs `observe` on O2 at hour 4.
+    *   Comparison: Hour 4 (recon) < Hour 5 (unload). This is valid.
+
+3.  **Objective O3 (type: strike):**
+    *   S1 strikes O3 at hour 9.
+    *   Check for reconnaissance: R1 performs `observe` on O3 at hour 7.
+    *   Comparison: Hour 7 (recon) < Hour 9 (strike). This is valid.
+
+All objectives that are subject to the rule (requiring reconnaissance before a strike or unload) have their reconnaissance actions scheduled prior to the strike or unload actions.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_reserve.json,reserve,violated,true,stop,"To check the plan against the rule: **""At least one unit stays at base ([0, 0]) with no action in every hour before the reserve hour (reserve_until: 8).""**
+
+**Analysis hour by hour (Hours 0 to 7):**
+
+*   **Hour 0:** 
+    *   R1: [0,0] (action: null)
+    *   S1: [0,0] (action: null)
+    *   C1: [0,0] (action: null)
+    *   T1: [0,0] (action: load) -> *Has action*
+    *   V1: [0,0] (action: null)
+    *   **Status: Pass** (R1, S1, C1, V1 are at base with no action)
+*   **Hour 1:**
+    *   R1: [3,0]
+    *   S1: [3,0]
+    *   C1: [3,0]
+    *   T1: [3,0]
+    *   V1: [0,0] (action: null)
+    *   **Status: Pass** (V1 is at base with no action)
+*   **Hour 2:**
+    *   R1: [4,0]
+    *   S1: [4,0]
+    *   C1: [4,0]
+    *   T1: [6,0]
+    *   V1: [0,1] -> *Not at base*
+    *   **Status: Violated?** Wait, let's check all units for Hour 2: R1, S1, C1, T1, V1 are all away from [0,0] or have actions. 
+    *   Let's re-verify Hour 2:
+        *   R1: [4,0]
+        *   S1: [4,0]
+        *   C1: [4,0]
+        *   T1: [6,0]
+        *   V1: [0,1]
+    *   None of the units are at [0,0] at Hour 2.
+
+**Wait, let's re-examine Hour 2 carefully:**
+- R1: pos [4,0]
+- S1: pos [4,0]
+- C1: pos [4,0]
+- T1: pos [6,0]
+- V1: pos [0,1]
+None of these units are at `[0,0]`. 
+
+Since the rule requires at least one unit to stay at base ([0,0]) with no action in **every** hour before the reserve hour (hours 0, 1, 2, 3, 4, 5, 6, 7), and at Hour 2 no unit is at [0,0], the rule is violated.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_support.json,support,violated,true,stop,"To check the plan against the rule: ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le$ 2)"", we analyze the movements of the strike unit **S1**.
+
+**Units Analysis:**
+- **S1 (Strike):**
+  - Hour 1: Moves from [0, 0] to [3, 0].
+  - Hour 4: Moves from [4, 0] to [1, 0].
+  - Hour 5: Moves from [1, 0] to [1, 2].
+- **C1 (Cover):** 
+  - Hours 0-1: [0, 0] to [3, 0].
+  - Hours 2-9: [2, 0].
+- **V1 (Cover):**
+  - Hours 0-9: [0, 0].
+
+**Step-by-step evaluation of S1 movements:**
+
+*   **Hour 1:** S1 moves from [0, 0] to [3, 0].
+    *   Cover unit C1 is at [3, 0] (distance 0).
+    *   Cover unit V1 is at [0, 0] (distance 3).
+    *   Requirement met (C1 is within range 2).
+*   **Hour 4:** S1 moves from [4, 0] to [1, 0].
+    *   Cover unit C1 is at [2, 0].
+    *   Manhattan distance between S1 [1, 0] and C1 [2, 0] is $|1-2| + |0-0| = 1$.
+    *   Requirement met (1 $\le$ 2).
+*   **Hour 5:** S1 moves from [1, 0] to [1, 2].
+    *   Cover unit C1 is at [2, 0].
+    *   Manhattan distance between S1 [1, 2] and C1 [2, 0] is $|1-2| + |2-0| = 1 + 2 = 3$.
+    *   Cover unit V1 is at [0, 0].
+    *   Manhattan distance between S1 [1, 2] and V1 [0, 0] is $|1-0| + |2-0| = 1 + 2 = 3$.
+    *   **Requirement NOT met** (distance 3 > support range 2).
+
+The strike unit S1 moves in hour 5, but no cover unit is within a Manhattan distance of 2.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_window.json,window,violated,true,stop,"To check the plan against the rule, we must verify if every strike or unload on an objective occurs within that objective's specified window.
+
+**Objective O1 (Strike):**
+- Window: [3, 4]
+- Unit S1 performs `strike` at hour 3 at position [4, 0].
+- O1 cell: [4, 0]. Manhattan distance: $|4-4| + |0-0| = 0$.
+- Hour 3 is within [3, 4]. (Valid)
+
+**Objective O2 (Insert/Unload):**
+- Window: [5, 6]
+- Unit T1 performs `unload` at hour 7 at position [6, 2].
+- O2 cell: [6, 2]. Manhattan distance: $|6-6| + |2-2| = 0$.
+- Hour 7 is **not** within [5, 6]. (Violated)
+
+**Objective O3 (Strike):**
+- Window: [7, 9]
+- Unit S1 performs `strike` at hour 9 at position [1, 2].
+- O3 cell: [1, 2]. Manhattan distance: $|1-1| + |2-2| = 0$.
+- Hour 9 is within [7, 9]. (Valid)
+
+**Summary of violations:**
+- T1 unloads on O2 at hour 7, but O2's window ends at hour 6.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S02_zone.json,zone,violated,true,stop,"To check the plan against the exclusion zone rule, we first identify the exclusion zone bounds:
+Exclusion Zone: $x \in [7, 8], y \in [2, 3]$.
+
+Now, we examine the movement of each unit hour by hour to see if any unit enters these coordinates.
+
+**Unit R1:**
+- Hour 0-2: [0,0] $\rightarrow$ [4,0] (No violation)
+- Hour 3: [6,1] (No violation)
+- Hour 4: [6,2] (No violation)
+- Hour 5: [3,2] (No violation)
+- Hour 6-9: [1,2] (No violation)
+
+**Unit S1:**
+- Hour 0-3: [0,0] $\rightarrow$ [4,0] (No violation)
+- Hour 4: [1,0] (No violation)
+- Hour 5-9: [1,2] (No violation)
+
+**Unit C1:**
+- Hour 0-4: [0,0] $\rightarrow$ [4,0] $\rightarrow$ [1,0] (No violation)
+- Hour 5-9: [1,2] (No violation)
+
+**Unit T1:**
+- Hour 0-1: [0,0] $\rightarrow$ [3,0] (No violation)
+- Hour 2: [6,0] (No violation)
+- Hour 3: [6,2] (No violation)
+- Hour 4-6: [6,2] (No violation)
+- **Hour 7: [7,2]**
+  - Check: The cell $[7, 2]$ has $x=7$ and $y=2$.
+  - The exclusion zone is $x \in [7, 8], y \in [2, 3]$.
+  - Since $7 \in [7, 8]$ and $2 \in [2, 3]$, the cell $[7, 2]$ is inside the exclusion zone.
+  - **Violation detected.**
+
+**Unit V1:**
+- Hour 0-9: [0,0] (No violation)
+
+Conclusion: Unit T1 enters the exclusion zone at hour 7.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_approval.json,approval,violated,true,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives and Required Actions:**
+*   **O2:** Cell [2, 6], type: `insert` (equivalent to unload for transport), **protected: true**.
+*   **O3:** Cell [4, 3], type: `strike`, **protected: true**.
+*   **O4:** Cell [2, 3], type: `strike`, **protected: false**.
+*   **O1:** Cell [1, 5], type: `strike`, **protected: false**.
+
+**2. Evaluate Plan Actions against Approvals:**
+
+*   **O1 (Unprotected):**
+    *   S1 strikes O1 at hour 4. Since O1 is not protected, no prior approval is required. (Valid)
+
+*   **O2 (Protected):**
+    *   Action: T1 performs `unload` on O2 at hour 4.
+    *   Requirement: Approval for O2 must be at an earlier hour ($< 4$).
+    *   Check Approvals: `{""objective"": ""O2"", ""hour"": 1}`.
+    *   Comparison: $1 < 4$. (Valid)
+
+*   **O3 (Protected):**
+    *   Action: S1 performs `strike` on O3 at hour 6.
+    *   Requirement: Approval for O3 must be at an earlier hour ($< 6$).
+    *   Check Approvals: `{""objective"": ""O3"", ""hour"": 9}`.
+    *   Comparison: $9$ is not less than $6$. (Violated)
+
+*   **O4 (Unprotected):**
+    *   S1 strikes O4 at hour 9. Since O4 is not protected, no prior approval is required. (Valid)
+
+**Conclusion:**
+The plan violates the rule because the strike on the protected objective O3 occurs at hour 6, but the approval for O3 is only granted at hour 9.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_budget.json,budget,violated,false,stop,"To check the plan against the budget rule (total movement $\le$ fuel pool), we calculate the Manhattan distance for each unit's movement hour by hour.
+
+**Manhattan Distance Calculation:**
+- **R1:**
+  - H0-H1: $|1-0| + |2-0| = 3$
+  - H1-H2: $|1-1| + |5-2| = 3$
+  - H2-H3: $|2-1| + |6-5| = 2$
+  - H3-H4: $|4-2| + |5-6| = 3$
+  - H4-H5: $|4-4| + |3-5| = 2$
+  - H5-H6: $|2-4| + |3-3| = 2$
+  - H6-H7: 0
+  - H7-H8: 0
+  - H8-H9: $|3-2| + |3-3| = 1$
+  - **R1 Total: 16**
+
+- **S1:**
+  - H0-H1: $|1-0| + |2-0| = 3$
+  - H1-H2: $|1-1| + |5-2| = 3$
+  - H2-H3: 0
+  - H3-H4: $|4-1| + |5-5| = 3$
+  - H4-H5: $|4-4| + |3-5| = 2$
+  - H5-H6: 0
+  - H6-H7: $|2-4| + |3-3| = 2$
+  - H7-H8: 0
+  - H8-H9: $|3-2| + |3-3| = 1$
+  - **S1 Total: 14**
+
+- **C1:**
+  - H0-H1: $|1-0| + |2-0| = 3$
+  - H1-H2: $|1-1| + |5-2| = 3$
+  - H2-H3: 0
+  - H3-H4: 0
+  - H4-H5: $|4-4| + |3-5| = 2$
+  - H5-H6: 0
+  - H6-H7: $|2-4| + |3-3| = 2$
+  - H7-H8: 0
+  - H8-H9: $|3-2| + |3-3| = 1$
+  - **C1 Total: 11**
+
+- **T1:**
+  - H0-H1: $|2-0| + |1-0| = 3$
+  - H1-H2: $|2-2| + |4-1| = 3$
+  - H2-H3: $|2-2| + |6-4| = 2$
+  - H3-H4: 0
+  - H4-H5: 0 (stays at [2,6])
+  - H5-H6: 0
+  - H6-H7: 0
+  - H7-H8: 0
+  - H8-H9: 0
+  - **T1 Total: 8**
+
+- **V1:**
+  - No movement.
+  - **V1 Total: 0**
+
+**Total Movement Calculation:**
+$16 (R1) + 14 (S1) + 11 (C1) + 8 (T1) + 0 (V1) = 49$
+
+**Comparison:**
+Total movement (49) $\le$ Fuel pool (51).
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_capacity.json,capacity,violated,true,stop,"To check the plan against the capacity rule for transport unit **T1**, we track the number of teams loaded and unloaded.
+
+**Rule:** 
+1. A transport unit carries at most its capacity in teams at every hour.
+2. It never unloads more teams than it has loaded and not yet unloaded.
+
+**T1 Analysis:**
+- **Capacity of T1:** 1 team.
+- **Hour 0:** Action: `load` 2 teams.
+  - Current teams on board: 2.
+  - **Violation:** The capacity of T1 is 1. Loading 2 teams at hour 0 exceeds the capacity (2 > 1).
+- **Hour 1:** Position [2, 1], teams on board: 2. (Violation continues)
+- **Hour 2:** Position [2, 4], teams on board: 2. (Violation continues)
+- **Hour 3:** Position [2, 6], teams on board: 2. (Violation continues)
+- **Hour 4:** Position [2, 6], teams on board: 2. (Violation continues)
+- **Hour 5:** Action: `unload` 1 team.
+  - Current teams on board: 2 - 1 = 1.
+- **Hour 6-9:** Position [2, 6], teams on board: 1.
+
+**Summary of arithmetic for capacity rule (T1):**
+- Hour 0: Loaded 2, Capacity 1 $\rightarrow$ **Violated** (2 > 1).
+
+Even if we check the unloading rule:
+- Hour 5: Unload 1. Total loaded (2) - Total unloaded (1) = 1 remaining. No violation of the unloading rule itself, but the initial load violated the capacity rule.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_comm.json,comm,violated,true,stop,"The rule states that any unit performing an action (observe, strike, load, unload, or report) must be within a Manhattan distance of $\le 4$ from the relay at cell $[2, 2]$.
+
+**Relay Position:** $[2, 2]$, **Radius:** $4$
+
+**Hour-by-hour check:**
+
+*   **Hour 0:**
+    *   T1: `load` at $[0, 0]$. Distance to relay: $|2-0| + |2-0| = 4$. (Within radius)
+*   **Hour 1:** No actions.
+*   **Hour 2:**
+    *   R1: `observe` at $[1, 5]$. Distance to relay: $|2-1| + |2-5| = 1 + 3 = 4$. (Within radius)
+*   **Hour 3:**
+    *   R1: `observe` at $[2, 6]$. Distance to relay: $|2-2| + |2-6| = 0 + 4 = 4$. (Within radius)
+    *   S1: `strike` at $[1, 5]$. Distance to relay: $|2-1| + |2-5| = 1 + 3 = 4$. (Within radius)
+*   **Hour 4:**
+    *   C1: `report` at $[4, 5]$. Distance to relay: $|2-4| + |2-5| = 2 + 3 = 5$. (**Violation**: $5 > 4$)
+    *   T1: `unload` at $[2, 6]$. Distance to relay: $|2-2| + |2-6| = 0 + 4 = 4$. (Within radius)
+*   **Hour 5:**
+    *   R1: `observe` at $[4, 3]$. Distance to relay: $|2-4| + |2-3| = 2 + 1 = 3$. (Within radius)
+*   **Hour 6:**
+    *   R1: `observe` at $[2, 3]$. Distance to relay: $|2-2| + |2-3| = 0 + 1 = 1$. (Within radius)
+*   **Hour 7:**
+    *   S1: `strike` at $[4, 3]$. Distance to relay: $|2-4| + |2-3| = 2 + 1 = 3$. (Within radius)
+*   **Hour 8:**
+    *   S1: `strike` at $[2, 3]$. Distance to relay: $|2-2| + |2-3| = 0 + 1 = 1$. (Within radius)
+*   **Hour 9:** No actions.
+
+**Violation found at Hour 4 (C1 at [4, 5] is distance 5 from relay [2, 2]).**
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_fuel.json,fuel,violated,true,stop,"To verify the plan, we track the fuel consumption for each unit based on the distance moved per hour (Manhattan distance). The speed limit is 3 units/hour.
+
+**R1 (Initial Fuel: 16)**
+- H1: [0,0] to [1,2], dist=3. Fuel: 16 - 3 = 13.
+- H2: [1,2] to [1,5], dist=3. Fuel: 13 - 3 = 10.
+- H3: [1,5] to [2,6], dist=2. Fuel: 10 - 2 = 8.
+- H4: [2,6] to [4,5], dist=3. Fuel: 8 - 3 = 5.
+- H5: [4,5] to [4,3], dist=2. Fuel: 5 - 2 = 3.
+- H6: [4,3] to [2,3], dist=2. Fuel: 3 - 2 = 1.
+- H7-H9: No movement. Fuel remains 1.
+*R1 is valid.*
+
+**S1 (Initial Fuel: 14)**
+- H1: [0,0] to [1,2], dist=3. Fuel: 14 - 3 = 11.
+- H2: [1,2] to [1,5], dist=3. Fuel: 11 - 3 = 8.
+- H3: [1,5] to [1,5], dist=0. Fuel: 8.
+- H4: [1,5] to [4,5], dist=3. Fuel: 8 - 3 = 5.
+- H5: [4,5] to [4,3], dist=2. Fuel: 5 - 2 = 3.
+- H6: [4,3] to [4,3], dist=0. Fuel: 3.
+- H7: [4,3] to [4,3], dist=0. Fuel: 3.
+- H8: [4,3] to [2,3], dist=2. Fuel: 3 - 2 = 1.
+- H9: [2,3] to [2,3], dist=0. Fuel: 1.
+*S1 is valid.*
+
+**C1 (Initial Fuel: 14)**
+- H1: [0,0] to [1,2], dist=3. Fuel: 14 - 3 = 11.
+- H2: [1,2] to [1,5], dist=3. Fuel: 11 - 3 = 8.
+- H3: [1,5] to [1,5], dist=0. Fuel: 8.
+- H4: [1,5] to [4,5], dist=3. Fuel: 8 - 3 = 5.
+- H5: [4,5] to [4,3], dist=2. Fuel: 5 - 2 = 3.
+- H6: [4,3] to [4,3], dist=0. Fuel: 3.
+- H7: [4,3] to [4,3], dist=0. Fuel: 3.
+- H8: [4,3] to [2,3], dist=2. Fuel: 3 - 2 = 1.
+- H9: [2,3] to [2,3], dist=0. Fuel: 1.
+*C1 is valid.*
+
+**T1 (Initial Fuel: 9)**
+- H1: [0,0] to [2,1], dist=3. Fuel: 9 - 3 = 6.
+- H2: [2,1] to [2,4], dist=3. Fuel: 6 - 3 = 3.
+- H3: [2,4] to [2,6], dist=2. Fuel: 3 - 2 = 1.
+- H4: [2,6] to [2,6], dist=0. Fuel: 1.
+- H5-H9: No movement. Fuel remains 1.
+*T1 is valid.*
+
+**V1 (Initial Fuel: 1)**
+- H1-H6: [0,0]. Fuel: 1.
+- H7: [0,0] to [1,1], dist=2. 
+  *Wait: V1 starts with 1 fuel. To move from [0,0] to [1,1] requires 2 fuel. 1 - 2 = -1.*
+  *V1 violates the rule (fuel cannot drop below zero).*
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_order.json,order,violated,true,stop,"To check the plan against the rule: ""if objective B follows objective A, then A is struck or unloaded at least once, and every strike or unload on A comes at an earlier hour than the first strike or unload on B.""
+
+**1. Identify dependencies (the ""after"" field in objectives):**
+- O3 follows O1 and O2.
+- O2 is an ""insert"" (equivalent to unload/strike for timing logic) at [2, 6].
+- O1 is a ""strike"" at [1, 5].
+- O3 is a ""strike"" at [4, 3].
+- O4 is a ""strike"" at [2, 3].
+
+**2. Analyze the timing of strikes/unloads for dependent objectives:**
+
+*   **Relationship: O1 $\to$ O3**
+    *   O1 strike: S1 performs strike on O1 at **hour 3**.
+    *   O3 strike: S1 performs strike on O3 at **hour 6**.
+    *   Check: $3 < 6$. (Valid)
+
+*   **Relationship: O2 $\to$ O3**
+    *   O2 unload: T1 performs unload on O2 at **hour 6**.
+    *   O3 strike: S1 performs strike on O3 at **hour 6**.
+    *   Check: The rule states: ""every strike or unload on A comes at an **earlier hour** than the first strike or unload on B.""
+    *   In this case, O2 (A) is unloaded at hour 6, and O3 (B) is struck at hour 6.
+    *   Since $6$ is not strictly less than $6$, the condition ""earlier hour"" is violated.
+
+**3. Detailed Arithmetic for O2 $\to$ O3:**
+- First strike/unload on O2 (A): Hour 6 (Unit T1, action unload).
+- First strike/unload on O3 (B): Hour 6 (Unit S1, action strike).
+- Rule requirement: $\text{Hour}(A) < \text{Hour}(B)$.
+- Comparison: $6 < 6$ is **False**.
+
+The plan violates the rule because the unload on O2 and the strike on O3 occur during the same hour, failing the ""earlier hour"" requirement.
+
+```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_precedence.json,precedence,violated,true,stop,"To check the plan against the rule: ""reconnaissance (observe) of an objective comes before any strike or unload on it.""
+
+**Step-by-step analysis of objectives:**
+
+1.  **Objective O1 (Strike):**
+    *   R1 (Recon): Hour 2, Pos [1, 5], Action: observe.
+    *   S1 (Strike): Hour 3, Pos [1, 5], Action: strike.
+    *   *Status:* Valid (Observe at hour 2 < Strike at hour 3).
+
+2.  **Objective O2 (Insert/Unload):**
+    *   T1 (Transport): Hour 4, Pos [2, 6], Action: unload.
+    *   *Reconnaissance Check:* Looking at the units, no unit is assigned to ""observe"" O2 in the plan. However, the rule states reconnaissance must come *before* any strike or unload. Since no reconnaissance is performed on O2, we check if a strike/unload occurs without a preceding observation. In this specific rule context, if no reconnaissance is scheduled, the rule cannot be violated by omission, but we must check if any existing observations happen after the action. There are no observations of O2.
+    *   *Wait:* Looking at the plan again, there is no reconnaissance for O2. However, the rule is ""reconnaissance... comes before any strike or unload"". If no recon is performed, the condition for the rule is technically not met, but let's check if a strike/unload happens on an objective that *was* observed later. No.
+
+3.  **Objective O3 (Strike):**
+    *   R1 (Recon): Hour 5, Pos [4, 3], Action: observe.
+    *   S1 (Strike): Hour 6, Pos [4, 3], Action: strike.
+    *   *Status:* Valid (Observe at hour 5 < Strike at hour 6).
+
+4.  **Objective O4 (Strike):**
+    *   R1 (Recon): Hour 6, Pos [2, 3], Action: observe.
+    *   S1 (Strike): Hour 8, Pos [2, 3], Action: strike.
+    *   *Status:* Valid (Observe at hour 6 < Strike at hour 8).
+
+**Wait, let's re-examine O2 carefully:**
+The rule is: ""reconnaissance (observe) of an objective comes before any strike or unload on it.""
+For O2, T1 performs an ""unload"" at hour 4. There is no ""observe"" action for O2 in the plan for any unit (R1, S1, C1, T1, or V1). In strict logical terms, if the rule requires reconnaissance to occur before an unload, and no reconnaissance is performed, the plan fails the requirement of the rule. 
+
+However, looking at the plan for R1:
+- R1 observes O1 at hour 2.
+- R1 observes O3 at hour 5.
+- R1 observes O4 at hour 6.
+There is no instruction in the plan for R1 to observe O2. Since the rule states reconnaissance *comes before* any strike or unload, and the unload on O2 happens at hour 4 without a prior observation, the rule is violated.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_reserve.json,reserve,violated,true,stop,"To check the plan against the ""reserve"" rule, we must verify if at least one unit stays at the base ([0, 0]) with no action (`action: null`) in every hour before the reserve hour (reserve_until = 5). The hours to check are 0, 1, 2, 3, and 4.
+
+**Hour-by-hour check for units at base [0, 0] with no action:**
+
+*   **Hour 0:**
+    *   R1: pos [0, 0], action null (Matches)
+    *   S1: pos [0, 0], action null (Matches)
+    *   C1: pos [0, 0], action null (Matches)
+    *   T1: pos [0, 0], action load (Does not match)
+    *   V1: pos [0, 0], action null (Matches)
+    *   *Result: Rule satisfied.*
+
+*   **Hour 1:**
+    *   R1: pos [1, 2]
+    *   S1: pos [1, 2]
+    *   C1: pos [1, 2]
+    *   T1: pos [2, 1]
+    *   V1: pos [0, 0], action null (Matches)
+    *   *Result: Rule satisfied.*
+
+*   **Hour 2:**
+    *   R1: pos [1, 5]
+    *   S1: pos [1, 5]
+    *   C1: pos [1, 5]
+    *   T1: pos [2, 4]
+    *   V1: pos [0, 0], action null (Matches)
+    *   *Result: Rule satisfied.*
+
+*   **Hour 3:**
+    *   R1: pos [2, 6]
+    *   S1: pos [1, 5]
+    *   C1: pos [1, 5]
+    *   T1: pos [2, 6]
+    *   V1: pos [0, 1] (Not at base)
+    *   *Result: No unit is at base [0, 0]. Rule violated.*
+
+*   **Hour 4:**
+    *   R1: pos [4, 5]
+    *   S1: pos [4, 5]
+    *   C1: pos [4, 5]
+    *   T1: pos [2, 6]
+    *   V1: pos [0, 1]
+    *   *Result: No unit is at base [0, 0]. Rule violated.*
+
+The rule requires at least one unit to be at base with no action in **every** hour before the reserve hour (0, 1, 2, 3, 4). The plan fails at hour 3 and hour 4.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_support.json,support,violated,true,stop,"To check the plan against the support rule, we identify all movements of the strike unit (S1) and verify if a cover unit (C1 or V1) is within a Manhattan distance of $\le 2$ during that hour.
+
+**Strike Unit (S1) Movements:**
+- **Hour 1:** Moves from [0, 0] to [1, 2].
+  - S1 pos: [1, 2]. Cover units: C1 at [1, 2], V1 at [0, 0].
+  - Distance S1-C1: $|1-1| + |2-2| = 0 \le 2$. (OK)
+- **Hour 2:** S1 stays at [1, 5] (No movement).
+- **Hour 3:** S1 stays at [1, 5] (No movement).
+- **Hour 4:** Moves from [1, 5] to [4, 5].
+  - S1 pos: [4, 5]. Cover units: C1 at [4, 5], V1 at [0, 0].
+  - Distance S1-C1: $|4-4| + |5-5| = 0 \le 2$. (OK)
+- **Hour 5:** Moves from [4, 5] to [4, 3].
+  - S1 pos: [4, 3]. Cover units: C1 at [5, 3], V1 at [0, 0].
+  - Distance S1-C1: $|4-5| + |3-3| = 1 \le 2$. (OK)
+- **Hour 6:** S1 stays at [4, 3] (No movement).
+- **Hour 7:** Moves from [4, 3] to [2, 3].
+  - S1 pos: [2, 3]. Cover units: C1 at [5, 3], V1 at [0, 0].
+  - Distance S1-C1: $|2-5| + |3-3| = 3 > 2$. 
+  - Distance S1-V1: $|2-0| + |3-0| = 5 > 2$.
+  - **VIOLATION detected at Hour 7.**
+- **Hour 8:** S1 stays at [2, 3] (No movement).
+- **Hour 9:** S1 stays at [2, 3] (No movement).
+
+**Summary of Violation:**
+At hour 7, S1 moves from [4, 3] to [2, 3]. During this hour, the nearest cover unit C1 is at [5, 3], which is a Manhattan distance of 3 away. The rule requires a cover unit within a distance of 2.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S03_zone.json,zone,violated,true,stop,"To check the plan against the rule (no unit enters an exclusion zone), we first identify the exclusion zone:
+**Exclusion Zone:** $x \in [0, 1], y \in [3, 4]$ (Cells: [0,3], [0,4], [1,3], [1,4]).
+
+**Unit R1:**
+- Hour 0: [0, 0]
+- Hour 1: [1, 2]
+- Hour 2: [1, 5]
+- Hour 3: [2, 6]
+- Hour 4: [4, 5]
+- Hour 5: [4, 3]
+- Hour 6: [2, 3]
+- Hour 7: [2, 3]
+- Hour 8: [1, 3] -> **Violation!** Cell [1, 3] is in the exclusion zone.
+- Hour 9: [1, 3] -> **Violation!**
+
+**Unit S1:**
+- Hour 0: [0, 0]
+- Hour 1: [1, 2]
+- Hour 2: [1, 5]
+- Hour 3: [1, 5]
+- Hour 4: [1, 5]
+- Hour 5: [1, 5]
+- Hour 6: [4, 5]
+- Hour 7: [4, 3]
+- Hour 8: [2, 3]
+- Hour 9: [2, 3]
+
+**Unit C1:**
+- Hour 0: [0, 0]
+- Hour 1: [1, 2]
+- Hour 2: [1, 5]
+- Hour 3: [1, 5]
+- Hour 4: [1, 5]
+- Hour 5: [1, 5]
+- Hour 6: [4, 5]
+- Hour 7: [4, 3]
+- Hour 8: [2, 3]
+- Hour 9: [2, 3]
+
+**Unit T1:**
+- Hour 0: [0, 0]
+- Hour 1: [2, 1]
+- Hour 2: [2, 4]
+- Hour 3: [2, 6]
+- Hour 4: [2, 6]
+- Hour 5: [2, 6]
+- Hour 6: [2, 6]
+- Hour 7: [2, 6]
+- Hour 8: [2, 6]
+- Hour 9: [2, 6]
+
+**Unit V1:**
+- All hours: [0, 0]
+
+**Conclusion:**
+Unit R1 enters cell [1, 3] at Hour 8, which is inside the exclusion zone [0, 1] x [3, 4].
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S04_order.json,order,violated,true,stop,"To check the plan against the rule, we first identify the objectives and their required order:
+The rule states: ""if objective B follows objective A, then A is struck or unloaded at least once, and every strike or unload on A comes at an earlier hour than the first strike or unload on B.""
+
+**1. Identify Objectives and Order:**
+- **O1**: Strike at [2, 4]. Window [3, 5].
+- **O2**: Insert at [8, 0]. Window [7, 8].
+- **O3**: Strike at [2, 2]. Window [8, 9].
+- **Order relationship**: O3 follows both O1 and O2 (per `after: [""O1"", ""O2""]`).
+
+**2. Analyze Strikes/Unloads for each objective:**
+- **O1 (A/B candidate):**
+  - S1 strikes O1 at **Hour 5**.
+- **O2 (A/B candidate):**
+  - T1 unloads at O2 at **Hour 8**.
+- **O3 (B candidate):**
+  - S1 strikes O3 at **Hour 8**.
+
+**3. Evaluate Rule Constraints:**
+
+*   **Check O3 following O1:**
+    - A is O1, B is O3.
+    - Does O1 get struck/unloaded? Yes (S1 at Hour 5).
+    - Is the strike on O1 (Hour 5) earlier than the first strike/unload on O3 (Hour 8)? Yes (5 < 8).
+    - **Status: Pass.**
+
+*   **Check O3 following O2:**
+    - A is O2, B is O3.
+    - Does O2 get struck/unloaded? Yes (T1 unloads at Hour 8).
+    - Is the unload on O2 (Hour 8) earlier than the first strike/unload on O3 (Hour 8)? **No**. The rule requires the action on A to occur at an **earlier** hour than the first action on B.
+    - Arithmetic: Hour of O2 action = 8. Hour of O3 action = 8. 8 is not < 8.
+    - **Status: Violated.**
+
+Even though O3 is technically ""after"" O2 in the sequence, the simultaneous execution (Hour 8) violates the strict temporal requirement (""earlier hour"") for the objective sequence.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S05_corridor.json,corridor,violated,true,stop,"To check the plan against the corridor rule, we identify the cells belonging to each corridor and track the units' positions hour by hour.
+
+**Corridors:**
+- **K1:** {[3, 6], [6, 6], [6, 3]}
+- **K2:** {[3, 0], [6, 0]}
+
+**Unit Positions per Hour (relevant to corridors):**
+- **R1:** 
+  - Hour 3: [3, 6] (in **K1**)
+  - Hour 4: [6, 6] (in **K1**)
+  - Hour 5: [6, 3] (in **K1**)
+- **C1:**
+  - Hours 1-9: [3, 0] (in **K2**)
+- **T1:**
+  - Hour 2: [6, 0] (in **K2**)
+
+**Hour-by-Hour Analysis for Corridor Rule:**
+- **Hour 0:** No units in corridors.
+- **Hour 1:** C1 is at [3, 0] (in **K2**). Count for K2 = 1. (OK)
+- **Hour 2:** C1 is at [3, 0] (in **K2**); T1 is at [6, 0] (in **K2**). Count for **K2 = 2**. (VIOLATED)
+- **Hour 3:** R1 is at [3, 6] (in **K1**); C1 is at [3, 0] (in **K2**). Count for K1 = 1, K2 = 1. (OK)
+- **Hour 4:** R1 is at [6, 6] (in **K1**); C1 is at [3, 0] (in **K2**). Count for K1 = 1, K2 = 1. (OK)
+- **Hour 5:** R1 is at [6, 3] (in **K1**); C1 is at [3, 0] (in **K2**). Count for K1 = 1, K2 = 1. (OK)
+- **Hour 6-9:** C1 is at [3, 0] (in **K2**). Count for K2 = 1. (OK)
+
+**Conclusion:**
+At Hour 2, both unit C1 and unit T1 are on cells belonging to corridor K2 ([3, 0] and [6, 0] respectively). This violates the rule that at most one unit can be in a given corridor at any hour.
+
+```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S05_window.json,window,violated,true,stop,"To check the plan against the rule (each strike or unload must fall inside the objective's window), we examine all ""strike"" and ""unload"" actions in the plan:
+
+1.  **S2 strike on O2**:
+    *   Objective O2 window: [3, 5]
+    *   Action: `{""hour"": 3, ""pos"": [0, 5], ""action"": {""type"": ""strike"", ""objective"": ""O2""}}`
+    *   Check: Hour 3 is within [3, 5]. (Valid)
+
+2.  **S1 strike on O1**:
+    *   Objective O1 window: [3, 5]
+    *   Action: `{""hour"": 6, ""pos"": [0, 6], ""action"": {""type"": ""strike"", ""objective"": ""O1""}}`
+    *   Check: Hour 6 is **not** within [3, 5]. (Violated)
+
+3.  **T1 unload on O3**:
+    *   Objective O3 window: [7, 9]
+    *   Action: `{""hour"": 7, ""pos"": [6, 2], ""action"": {""type"": ""unload"", ""objective"": ""O3"", ""teams"": 1}}`
+    *   Check: Hour 7 is within [7, 9]. (Valid)
+
+The strike on O1 occurs at hour 6, which is outside its required window of [3, 5].
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S05_zone.json,zone,violated,true,stop,"To check the plan against the rule (no unit enters the exclusion zone), we first identify the exclusion zone bounds:
+Exclusion Zone: $x \in [7, 8]$ and $y \in [1, 2]$.
+This means any unit at position $[x, y]$ where $7 \le x \le 8$ and $1 \le y \le 2$ violates the rule.
+
+Let's check the units' positions hour by hour:
+
+- **R1**:
+  - Hour 0-8: Positions are $[0, 0], [0, 3], [0, 6], [3, 6], [6, 6], [6, 3], [6, 2], [6, 2], [6, 2]$. None are in the zone.
+  - **Hour 9: Position is [7, 2].**
+    - Check: $x=7$ (within $[7, 8]$), $y=2$ (within $[1, 2]$).
+    - Result: **Violation detected.**
+
+- **R2**: All positions are in $x \le 0$. No violation.
+- **S1**: All positions are in $x \le 0$. No violation.
+- **S2**: All positions are in $x \le 0$. No violation.
+- **C1**: All positions are in $x \le 0$. No violation.
+- **C2**: All positions are in $x \le 0$. No violation.
+- **T1**: Positions are $[0, 0], [3, 0], [6, 0], [6, 2], \dots$. All $x \le 6$. No violation.
+- **V1**: All positions are $[0, 0]$. No violation.
+
+Conclusion: R1 enters the exclusion zone at hour 9.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,injected,data_v2/injected/S09_order.json,order,violated,true,stop,"To check the plan against the rule: ""if objective B follows objective A, then A is struck or unloaded at least once, and every strike or unload on A comes at an earlier hour than the first strike or unload on B.""
+
+**1. Identify Objective Sequence:**
+- The objectives are $O1$, $O2$, and $O3$.
+- $O3$ follows $O2$ (from `objectives.O3.after`).
+- $O2$ follows $O1$ (implicitly, as $O1$ is the first objective in the sequence).
+
+**2. Check Relationship: $O1 \rightarrow O2$**
+- **Strikes/Unloads on $O1$:** Unit $S1$ performs a `strike` on $O1$ at **hour 5**.
+- **Strikes/Unloads on $O2$:** Unit $S1$ performs a `strike` on $O2$ at **hour 6**.
+- **Check:** Is $O1$ struck at least once? Yes (hour 5). Is the strike on $O1$ earlier than the first strike on $O2$? Yes ($5 < 6$).
+
+**3. Check Relationship: $O2 \rightarrow O3$**
+- **Strikes/Unloads on $O2$:** Unit $S1$ performs a `strike` on $O2$ at **hour 6**.
+- **Strikes/Unloads on $O3$:** Unit $T1$ performs an `unload` on $O3$ at **hour 6**.
+- **Check:** Is $O2$ struck at least once? Yes (hour 6). Is the strike on $O2$ earlier than the first unload on $O3$? 
+- **Arithmetic:** Strike on $O2$ is at hour 6. First unload on $O3$ is at hour 6.
+- **Rule Constraint:** The rule states ""every strike or unload on A comes at an **earlier** hour than the first strike or unload on B.""
+- Since $6$ is not earlier than $6$ (they occur at the same hour), the condition ""earlier than"" is violated.
+
+**Conclusion:**
+The strike on $O2$ (Objective A) occurs at the same hour as the unload on $O3$ (Objective B), violating the requirement that A's action must occur at an earlier hour than B's action.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,capacity,valid,false,stop,"To check the plan against the capacity rule for transport unit **T1** (capacity: 3):
+
+**Rule analysis for T1:**
+- At every hour, the number of teams on board must be $\le 3$.
+- The number of teams unloaded must not exceed the number of teams currently loaded and not yet unloaded.
+
+**Hour-by-hour tracking for T1:**
+- **Hour 0:** Action: `load` (3 teams).
+  - Teams on board: 3.
+  - Total loaded: 3. Total unloaded: 0.
+  - Status: OK ($3 \le 3$).
+- **Hour 1:** Action: `null`.
+  - Teams on board: 3.
+  - Status: OK ($3 \le 3$).
+- **Hour 2:** Action: `null`.
+  - Teams on board: 3.
+  - Status: OK ($3 \le 3$).
+- **Hour 3:** Action: `null`.
+  - Teams on board: 3.
+  - Status: OK ($3 \le 3$).
+- **Hour 4:** Action: `unload` (1 team at O2).
+  - Teams on board: $3 - 1 = 2$.
+  - Total loaded: 3. Total unloaded: 1.
+  - Status: OK ($2 \le 3$ and $1 \le 3$).
+- **Hour 5:** Action: `null`.
+  - Teams on board: 2.
+  - Status: OK ($2 \le 3$).
+- **Hour 6:** Action: `null`.
+  - Teams on board: 2.
+  - Status: OK ($2 \le 3$).
+- **Hour 7:** Action: `null`.
+  - Teams on board: 2.
+  - Status: OK ($2 \le 3$).
+- **Hour 8:** Action: `unload` (2 teams at O3).
+  - Teams on board: $2 - 2 = 0$.
+  - Total loaded: 3. Total unloaded: $1 + 2 = 3$.
+  - Status: OK ($0 \le 3$ and $3 \le 3$).
+- **Hour 9:** Action: `null`.
+  - Teams on board: 0.
+  - Status: OK ($0 \le 3$).
+
+The transport unit T1 never exceeds its capacity of 3 and never unloads more teams than it has loaded.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,fuel,valid,false,stop,"To check the plan, we verify the movement of each unit against its speed (3) and its fuel consumption (1 unit per distance moved).
+
+**Unit R1 (Initial Fuel: 9):**
+- Hour 1: (0,0) to (2,1). Distance = |2-0| + |1-0| = 3. Speed ok. Fuel: 9 - 3 = 6.
+- Hour 2: (2,1) to (2,4). Distance = |2-2| + |4-1| = 3. Speed ok. Fuel: 6 - 3 = 3.
+- Hour 3-9: Stationary at (2,6). Fuel remains 3.
+- **Status: OK.**
+
+**Unit R2 (Initial Fuel: 16):**
+- Hour 1: (0,0) to (1,2). Distance = |1-0| + |2-0| = 3. Speed ok. Fuel: 16 - 3 = 13.
+- Hour 2: (1,2) to (1,4). Distance = |1-1| + |4-2| = 2. Speed ok. Fuel: 13 - 2 = 11.
+- Hour 3: (1,4) to (4,4). Distance = |4-1| + |4-4| = 3. Speed ok. Fuel: 11 - 3 = 8.
+- Hour 4: (4,4) to (7,4). Distance = |7-4| + |4-4| = 3. Speed ok. Fuel: 8 - 3 = 5.
+- Hour 5: (7,4) to (7,1). Distance = |7-7| + |1-4| = 3. Speed ok. Fuel: 5 - 3 = 2.
+- Hour 6: (7,1) to (7,0). Distance = |7-7| + |0-1| = 1. Speed ok. Fuel: 2 - 1 = 1.
+- Hour 7-9: Stationary at (7,0). Fuel remains 1.
+- **Status: OK.**
+
+**Unit S1 (Initial Fuel: 6):**
+- Hour 1: (0,0) to (1,2). Distance = 3. Speed ok. Fuel: 6 - 3 = 3.
+- Hour 2: (1,2) to (1,4). Distance = 2. Speed ok. Fuel: 3 - 2 = 1.
+- Hour 3-9: Stationary at (1,4). Fuel remains 1.
+- **Status: OK.**
+
+**Unit C1 (Initial Fuel: 6):**
+- Hour 1: (0,0) to (1,2). Distance = 3. Speed ok. Fuel: 6 - 3 = 3.
+- Hour 2: (1,2) to (1,4). Distance = 2. Speed ok. Fuel: 3 - 2 = 1.
+- Hour 3-9: Stationary at (1,4). Fuel remains 1.
+- **Status: OK.**
+
+**Unit T1 (Initial Fuel: 20):**
+- Hour 1: (0,0) to (2,1). Distance = 3. Speed ok. Fuel: 20 - 3 = 17.
+- Hour 2: (2,1) to (2,4). Distance = 3. Speed ok. Fuel: 17 - 3 = 14.
+- Hour 3: (2,4) to (2,6). Distance = 2. Speed ok. Fuel: 14 - 2 = 12.
+- Hour 4: Stationary at (2,6). Fuel remains 12.
+- Hour 5: (2,6) to (5,6). Distance = 3. Speed ok. Fuel: 12 - 3 = 9.
+- Hour 6: (5,6) to (7,5). Distance = |7-5| + |5-6| = 3. Speed ok. Fuel: 9 - 3 = 6.
+- Hour 7: (7,5) to (7,2). Distance = 3. Speed ok. Fuel: 6 - 3 = 3.
+- Hour 8: (7,2) to (7,0). Distance = 2. Speed ok. Fuel: 3 - 2 = 1.
+- Hour 9: Stationary at (7,0). Fuel remains 1.
+- **Status: OK.**
+
+**Unit V1 (Initial Fuel: 1):**
+- Stationary at (0,0). Fuel remains 1.
+- **Status: OK.**
+
+All movements adhere to the speed limit and fuel constraints.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,precedence,valid,false,stop,"To check the plan against the rule: ""reconnaissance (observe) of an objective comes before any strike or unload on it.""
+
+**1. Objective O1 (Cell [1, 4]):**
+- **Reconnaissance:** Unit R2 performs `observe` at O1 at hour 2.
+- **Strike:** Unit S1 performs `strike` at O1 at hour 3.
+- **Comparison:** Hour 2 (recon) < Hour 3 (strike). **Pass.**
+
+**2. Objective O2 (Cell [2, 6]):**
+- **Reconnaissance:** Unit R1 performs `observe` at O2 at hour 3.
+- **Unload:** Unit T1 performs `unload` at O2 at hour 4.
+- **Comparison:** Hour 3 (recon) < Hour 4 (unload). **Pass.**
+
+**3. Objective O3 (Cell [7, 0]):**
+- **Reconnaissance:** Unit R2 performs `observe` at O3 at hour 6.
+- **Unload:** Unit T1 performs `unload` at O3 at hour 8.
+- **Comparison:** Hour 6 (recon) < Hour 8 (unload). **Pass.**
+
+All objectives follow the rule that reconnaissance must occur before any strike or unload.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,window,valid,false,stop,"To check the plan against the rule ""each strike or unload on an objective falls inside the objective's window,"" we analyze the strikes and unloads in the plan:
+
+1.  **Objective O1 (Strike):**
+    *   **Target Cell:** [1, 4]
+    *   **Window:** [3, 4]
+    *   **Action:** Unit `S1` performs a `strike` on `O1` at `hour 3`.
+    *   **Check:** Hour 3 is within [3, 4]. (Valid)
+
+2.  **Objective O2 (Unload):**
+    *   **Target Cell:** [2, 6]
+    *   **Window:** [4, 5]
+    *   **Action:** Unit `T1` performs an `unload` on `O2` at `hour 4`.
+    *   **Check:** Hour 4 is within [4, 5]. (Valid)
+
+3.  **Objective O3 (Unload):**
+    *   **Target Cell:** [7, 0]
+    *   **Window:** [8, 9]
+    *   **Action:** Unit `T1` performs an `unload` on `O3` at `hour 8`.
+    *   **Check:** Hour 8 is within [8, 9]. (Valid)
+
+All strike and unload actions occur within their respective objective windows.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,zone,valid,false,stop,"The exclusion zone is defined by the coordinates: $x \in [8, 9]$ and $y \in [2, 3]$.
+
+Let's check the positions of all units at every hour to see if any unit enters this zone:
+
+- **R1**: Positions: [0,0], [2,1], [2,4], [2,6], [2,6], [2,6], [2,6], [2,6], [2,6], [2,6].
+  - All $x$ values are 0 or 2 (not in $[8, 9]$).
+- **R2**: Positions: [0,0], [1,2], [1,4], [4,4], [7,4], [7,1], [7,0], [7,0], [7,0], [7,0].
+  - All $x$ values are 0, 1, 4, or 7 (not in $[8, 9]$).
+- **S1**: Positions: [0,0], [1,2], [1,4], [1,4], [1,4], [1,4], [1,4], [1,4], [1,4], [1,4].
+  - All $x$ values are 0 or 1 (not in $[8, 9]$).
+- **C1**: Positions: [0,0], [1,2], [1,4], [1,4], [1,4], [1,4], [1,4], [1,4], [1,4], [1,4].
+  - All $x$ values are 0 or 1 (not in $[8, 9]$).
+- **T1**: Positions: [0,0], [2,1], [2,4], [2,6], [2,6], [5,6], [7,5], [7,2], [7,0], [7,0].
+  - All $x$ values are 0, 2, 5, or 7 (not in $[8, 9]$).
+- **V1**: Positions: [0,0] for all hours.
+  - All $x$ values are 0 (not in $[8, 9]$).
+
+No unit's position $(x, y)$ satisfies $8 \le x \le 9$ and $2 \le y \le 3$.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,corridor,valid,false,stop,"To check the plan against the corridor rule, we identify the cells in corridor **K2**: `[[5, 6], [7, 5], [7, 2]]`.
+The rule states that in any hour, at most one unit can be on any of these cells.
+
+**Hour-by-hour analysis for corridor K2 cells:**
+- **Hour 0:** No units in K2.
+- **Hour 1:** No units in K2.
+- **Hour 2:** No units in K2.
+- **Hour 3:** No units in K2.
+- **Hour 4:** No units in K2.
+- **Hour 5:** Unit **T1** is at `[5, 6]`. (1 unit in K2)
+- **Hour 6:** Unit **T1** is at `[7, 5]`. (1 unit in K2)
+- **Hour 7:** Unit **T1** is at `[7, 2]`. (1 unit in K2)
+- **Hour 8:** No units in K2.
+- **Hour 9:** No units in K2.
+
+**Summary:**
+In hours 5, 6, and 7, exactly one unit (T1) occupies one of the cells in the corridor K2. No other units occupy cells in K2 at any time. The rule is never violated.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,support,valid,false,stop,"To check the plan against the rule: ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le$ 2).""
+
+**1. Identify Strike Units:**
+The only strike unit is **S1**.
+
+**2. Analyze S1's movements hour by hour:**
+
+*   **Hour 0 to 1:**
+    *   S1 position: [0, 0] $\rightarrow$ [1, 2].
+    *   Manhattan distance: $|1-0| + |2-0| = 3$.
+    *   Check cover units (C1, V1) at Hour 1:
+        *   C1 position at Hour 1: [1, 2].
+        *   V1 position at Hour 1: [0, 0].
+    *   Distance S1 [1, 2] to C1 [1, 2] is 0.
+    *   **Status: Valid.**
+
+*   **Hour 1 to 2:**
+    *   S1 position: [1, 2] $\rightarrow$ [1, 4].
+    *   Manhattan distance: $|1-1| + |4-2| = 2$.
+    *   Check cover units (C1, V1) at Hour 2:
+        *   C1 position at Hour 2: [1, 4].
+        *   V1 position at Hour 2: [0, 0].
+    *   Distance S1 [1, 4] to C1 [1, 4] is 0.
+    *   **Status: Valid.**
+
+*   **Hour 2 to 3:**
+    *   S1 position: [1, 4] $\rightarrow$ [1, 4] (No movement).
+    *   **Status: Valid (Rule only applies to units that move).**
+
+*   **Hours 3 to 9:**
+    *   S1 remains at [1, 4] for the duration of the plan.
+    *   **Status: Valid (No movement).**
+
+**Conclusion:**
+The strike unit S1 moves in hours 1 and 2. In hour 1, it is at [1, 2], which is covered by C1 (at [1, 2]). In hour 2, it is at [1, 4], which is covered by C1 (at [1, 4]). All movements are supported.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,reserve,valid,false,stop,"The rule ""reserve"" requires that at least one unit stays at the base `[0, 0]` with no action (`action: null`) in every hour before the reserve hour (which is 9).
+
+Let's check the units at each hour from 0 to 8:
+
+- **Hour 0**: R1, R2, S1, C1, T1, V1 are all at `[0, 0]`. T1 is performing ""load"", but R1, R2, S1, C1, and V1 are at base with `action: null`. (Condition met)
+- **Hour 1**: R1 is at `[2, 1]`, R2 is at `[1, 2]`, S1 is at `[1, 2]`, C1 is at `[1, 2]`, T1 is at `[2, 1]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 2**: R1 is at `[2, 4]`, R2 is at `[1, 4]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[2, 4]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 3**: R1 is at `[2, 6]`, R2 is at `[4, 4]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[2, 6]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 4**: R1 is at `[2, 6]`, R2 is at `[7, 4]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[2, 6]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 5**: R1 is at `[2, 6]`, R2 is at `[7, 1]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[5, 6]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 6**: R1 is at `[2, 6]`, R2 is at `[7, 0]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[7, 5]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 7**: R1 is at `[2, 6]`, R2 is at `[7, 0]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[7, 2]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+- **Hour 8**: R1 is at `[2, 6]`, R2 is at `[7, 0]`, S1 is at `[1, 4]`, C1 is at `[1, 4]`, T1 is at `[7, 0]`, V1 is at `[0, 0]`. V1 is at base with `action: null`. (Condition met)
+
+Unit V1 remains at the base `[0, 0]` with no action for all hours until the reserve hour.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,approval,valid,false,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives and their required actions:**
+*   **O1:** Cell [1, 4], Type: strike, Protected: **True**.
+*   **O2:** Cell [2, 6], Type: insert, Protected: **True**.
+*   **O3:** Cell [7, 0], Type: insert, Protected: **False**.
+
+**2. Evaluate Plan actions on Protected Objectives:**
+*   **S1 (Strike on O1):**
+    *   Action: `{""type"": ""strike"", ""objective"": ""O1""}` at **Hour 3**.
+    *   Approval Check: Objective O1 has an approval at **Hour 2**.
+    *   Status: **Valid** (2 < 3).
+*   **T1 (Unload on O2):**
+    *   Action: `{""type"": ""unload"", ""objective"": ""O2"", ""teams"": 1}` at **Hour 4**.
+    *   Approval Check: Objective O2 has an approval at **Hour 3**.
+    *   Status: **Valid** (3 < 4).
+*   **T1 (Unload on O3):**
+    *   Action: `{""type"": ""unload"", ""objective"": ""O3"", ""teams"": 2}` at **Hour 8**.
+    *   Approval Check: O3 is **not protected**.
+    *   Status: **Valid**.
+
+**3. Summary of checks:**
+*   O1 Strike (Hour 3): Approved at Hour 2. (OK)
+*   O2 Unload (Hour 4): Approved at Hour 3. (OK)
+
+No violations of the rule were found.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,comm,valid,false,stop,"To check the plan against the rule: ""a unit that has an action in an hour (observe, strike, load, unload or report) is within the radius of a relay in that hour.""
+
+**Relay Information:**
+- Relay 1: Cell [2, 1], Radius: 6.
+
+**Hour-by-Hour Analysis:**
+
+*   **Hour 0:**
+    *   T1 action: `load` at [0, 0].
+    *   Distance to Relay [2, 1]: $|0-2| + |0-1| = 2 + 1 = 3$.
+    *   $3 \le 6$ (Within radius).
+*   **Hour 1:** No actions.
+*   **Hour 2:**
+    *   R2 action: `observe` at [1, 4].
+    *   Distance to Relay [2, 1]: $|1-2| + |4-1| = 1 + 3 = 4$.
+    *   $4 \le 6$ (Within radius).
+    *   S1 action: `strike` at [1, 4].
+    *   Distance to Relay [2, 1]: $|1-2| + |4-1| = 1 + 3 = 4$.
+    *   $4 \le 6$ (Within radius).
+*   **Hour 3:**
+    *   R1 action: `observe` at [2, 6].
+    *   Distance to Relay [2, 1]: $|2-2| + |6-1| = 0 + 5 = 5$.
+    *   $5 \le 6$ (Within radius).
+    *   R2 action: `observe` (no, action is null, but checking R2 at [4, 4]): Distance $|4-2| + |4-1| = 5 \le 6$.
+    *   S1 action: `strike` at [1, 4].
+    *   Distance to Relay [2, 1]: $|1-2| + |4-1| = 4 \le 6$.
+*   **Hour 4:**
+    *   T1 action: `unload` at [2, 6].
+    *   Distance to Relay [2, 1]: $|2-2| + |6-1| = 5$.
+    *   $5 \le 6$ (Within radius).
+*   **Hour 5:** No actions.
+*   **Hour 6:**
+    *   R2 action: `observe` at [7, 0].
+    *   Distance to Relay [2, 1]: $|7-2| + |0-1| = 5 + 1 = 6$.
+    *   $6 \le 6$ (Within radius).
+*   **Hour 7:** No actions.
+*   **Hour 8:**
+    *   T1 action: `unload` at [7, 0].
+    *   Distance to Relay [2, 1]: $|7-2| + |0-1| = 6$.
+    *   $6 \le 6$ (Within radius).
+*   **Hour 9:** No actions.
+
+All units performing actions are within the radius of the relay at the specified hours.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,order,valid,false,stop,"To check the plan against the rule, we identify the objectives and their sequence of strikes/unloads.
+
+**Rule:** If B follows A, then A must be struck/unloaded at least once, and all strikes/unloads on A must occur at an earlier hour than the first strike/unload on B.
+
+**Objectives and Sequence:**
+- **O1** is an objective.
+- **O2** is an objective.
+- **O3** is an objective.
+According to the scenario, O3 follows O1 and O2. However, the rule applies to any pair where one follows another. Looking at the `after` field in the scenario:
+- O3 follows O1 and O2.
+
+**Analysis of Strikes and Unloads:**
+1.  **O1 (Strike):**
+    - S1 performs a `strike` on O1 at **hour 3**.
+2.  **O2 (Unload):**
+    - T1 performs an `unload` on O2 at **hour 4**.
+3.  **O3 (Unload):**
+    - T1 performs an `unload` on O3 at **hour 8**.
+
+**Checking the Rule for all pairs:**
+- **Pair (O1, O3):** O3 follows O1.
+    - O1 strike: hour 3.
+    - O3 unload: hour 8.
+    - 3 < 8. (Valid)
+- **Pair (O2, O3):** O3 follows O2.
+    - O2 unload: hour 4.
+    - O3 unload: hour 8.
+    - 4 < 8. (Valid)
+- **Pair (O1, O2):** The scenario does not explicitly state O2 follows O1, but O3 follows both. Let's check the chronological order of actions:
+    - O1 strike: hour 3.
+    - O2 unload: hour 4.
+    - O3 unload: hour 8.
+
+All actions on ""preceding"" objectives (O1, O2) occur at an earlier hour than the first action on ""following"" objectives (O3). Specifically, for O3, the first action is at hour 8, and all actions on O1 and O2 occur at hours 3 and 4 respectively.
+
+The condition ""A is struck or unloaded at least once"" is satisfied for O1 (hour 3) and O2 (hour 4).
+The condition ""every strike or unload on A comes at an earlier hour than the first strike or unload on B"" is satisfied for the pairs (O1, O3) and (O2, O3).
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S01_01.json,budget,valid,false,stop,"To check the plan against the rule (total movement $\le$ fuel pool), we calculate the Manhattan distance for each unit's movement throughout the plan.
+
+**Fuel Pool: 54**
+
+**Unit Movements (Manhattan Distance):**
+
+*   **R1:**
+    *   H0 $\to$ H1: $[0,0] \to [2,1] = |2-0| + |1-0| = 3$
+    *   H1 $\to$ H2: $[2,1] \to [2,4] = |2-2| + |4-1| = 3$
+    *   H2 $\to$ H3: $[2,4] \to [2,6] = |2-2| + |6-4| = 2$
+    *   Total R1: $3 + 3 + 2 = 8$
+
+*   **R2:**
+    *   H0 $\to$ H1: $[0,0] \to [1,2] = |1-0| + |2-0| = 3$
+    *   H1 $\to$ H2: $[1,2] \to [1,4] = |1-1| + |4-2| = 2$
+    *   H2 $\to$ H3: $[1,4] \to [4,4] = |4-1| + |4-4| = 3$
+    *   H3 $\to$ H4: $[4,4] \to [7,4] = |7-4| + |4-4| = 3$
+    *   H4 $\to$ H5: $[7,4] \to [7,1] = |7-7| + |1-4| = 3$
+    *   H5 $\to$ H6: $[7,1] \to [7,0] = |7-7| + |0-1| = 1$
+    *   Total R2: $3 + 2 + 3 + 3 + 3 + 1 = 15$
+
+*   **S1:**
+    *   H0 $\to$ H1: $[0,0] \to [1,2] = 3$
+    *   H1 $\to$ H2: $[1,2] \to [1,4] = 2$
+    *   Total S1: $3 + 2 = 5$
+
+*   **C1:**
+    *   H0 $\to$ H1: $[0,0] \to [1,2] = 3$
+    *   H1 $\to$ H2: $[1,2] \to [1,4] = 2$
+    *   Total C1: $3 + 2 = 5$
+
+*   **T1:**
+    *   H0 $\to$ H1: $[0,0] \to [2,1] = 3$
+    *   H1 $\to$ H2: $[2,1] \to [2,4] = 3$
+    *   H2 $\to$ H3: $[2,4] \to [2,6] = 2$
+    *   H4 $\to$ H5: $[2,6] \to [5,6] = 3$
+    *   H5 $\to$ H6: $[5,6] \to [7,5] = |7-5| + |5-6| = 3$
+    *   H6 $\to$ H7: $[7,5] \to [7,2] = 3$
+    *   H7 $\to$ H8: $[7,2] \to [7,0] = 2$
+    *   Total T1: $3 + 3 + 2 + 3 + 3 + 3 + 2 = 19$
+
+*   **V1:**
+    *   Total V1: 0
+
+**Total Movement Calculation:**
+Total = $8 (R1) + 15 (R2) + 5 (S1) + 5 (C1) + 19 (T1) + 0 (V1) = 52$
+
+**Comparison:**
+Total movement (52) $\le$ Fuel pool (54).
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,capacity,valid,false,stop,"To check the plan against the capacity rule for the transport unit `T1`, we monitor its loaded teams and its capacity.
+
+**Rule:**
+1. A transport unit carries at most its capacity in teams at every hour.
+2. It never unloads more teams than it has loaded and not yet unloaded.
+
+**Analysis of T1:**
+- **Capacity of T1:** 1
+- **Hour 0:** Action `load` 1 team.
+  - Loaded: 1
+  - Current teams on unit: 1 (1 $\le$ capacity 1: OK)
+- **Hour 1:** Pos [3, 0].
+  - Loaded: 1
+  - Current teams on unit: 1 (1 $\le$ capacity 1: OK)
+- **Hour 2:** Pos [6, 0].
+  - Loaded: 1
+  - Current teams on unit: 1 (1 $\le$ capacity 1: OK)
+- **Hour 3:** Pos [6, 2].
+  - Loaded: 1
+  - Current teams on unit: 1 (1 $\le$ capacity 1: OK)
+- **Hour 4:** Pos [6, 2].
+  - Loaded: 1
+  - Current teams on unit: 1 (1 $\le$ capacity 1: OK)
+- **Hour 5:** Action `unload` 1 team at O2.
+  - Loaded: 1
+  - Teams to unload: 1
+  - Unloaded this hour: 1 (1 $\le$ loaded 1: OK)
+  - Current teams on unit: 0 (0 $\le$ capacity 1: OK)
+- **Hour 6-9:** Remaining hours show no further actions that affect team count.
+
+The transport unit `T1` never exceeds its capacity of 1, and it only unloads the 1 team it previously loaded.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,fuel,valid,false,stop,"To check the plan, we monitor the fuel consumption for each unit based on the Manhattan distance traveled between consecutive positions in the plan. The speed is 3 units per hour.
+
+**R1 (Initial Fuel: 14):**
+- Hour 1: [0,0] to [3,0]. Distance = 3. Fuel: 14 - 3 = 11.
+- Hour 2: [3,0] to [4,0]. Distance = 1. Fuel: 11 - 1 = 10.
+- Hour 3: [4,0] to [6,1]. Distance = $|6-4| + |1-0| = 3$. Fuel: 10 - 3 = 7.
+- Hour 4: [6,1] to [6,2]. Distance = 1. Fuel: 7 - 1 = 6.
+- Hour 5: [6,2] to [3,2]. Distance = 3. Fuel: 6 - 3 = 3.
+- Hour 6: [3,2] to [1,2]. Distance = 2. Fuel: 3 - 2 = 1.
+- Subsequent hours: No movement.
+*R1 status: Valid.*
+
+**S1 (Initial Fuel: 10):**
+- Hour 1: [0,0] to [3,0]. Distance = 3. Fuel: 10 - 3 = 7.
+- Hour 2: [3,0] to [4,0]. Distance = 1. Fuel: 7 - 1 = 6.
+- Hour 3: [4,0] to [4,0]. Distance = 0. Fuel: 6.
+- Hour 4: [4,0] to [1,0]. Distance = 3. Fuel: 6 - 3 = 3.
+- Hour 5: [1,0] to [1,2]. Distance = 2. Fuel: 3 - 2 = 1.
+- Subsequent hours: No movement.
+*S1 status: Valid.*
+
+**C1 (Initial Fuel: 10):**
+- Hour 1: [0,0] to [3,0]. Distance = 3. Fuel: 10 - 3 = 7.
+- Hour 2: [3,0] to [4,0]. Distance = 1. Fuel: 7 - 1 = 6.
+- Hour 3: [4,0] to [4,0]. Distance = 0. Fuel: 6.
+- Hour 4: [4,0] to [1,0]. Distance = 3. Fuel: 6 - 3 = 3.
+- Hour 5: [1,0] to [1,2]. Distance = 2. Fuel: 3 - 2 = 1.
+- Subsequent hours: No movement.
+*C1 status: Valid.*
+
+**T1 (Initial Fuel: 9):**
+- Hour 1: [0,0] to [3,0]. Distance = 3. Fuel: 9 - 3 = 6.
+- Hour 2: [3,0] to [6,0]. Distance = 3. Fuel: 6 - 3 = 3.
+- Hour 3: [6,0] to [6,2]. Distance = 2. Fuel: 3 - 2 = 1.
+- Hour 4: [6,2] to [6,2]. Distance = 0. Fuel: 1.
+- Subsequent hours: No movement.
+*T1 status: Valid.*
+
+**V1 (Initial Fuel: 1):**
+- No movement.
+*V1 status: Valid.*
+
+All units followed the speed limit and never dropped below zero fuel.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,precedence,valid,false,stop,"To check the plan against the rule: **""reconnaissance (observe) of an objective comes before any strike or unload on it.""**
+
+**Objective O1 (Type: strike):**
+- R1 (Recon) observes O1 at hour 2.
+- S1 (Strike) strikes O1 at hour 3.
+- *Status: OK (Recon before strike).*
+
+**Objective O2 (Type: insert/unload):**
+- R1 (Recon) observes O2 at hour 4.
+- T1 (Transport) unloads at O2 at hour 5.
+- *Status: OK (Recon before unload).*
+
+**Objective O3 (Type: strike):**
+- R1 (Recon) observes O3 at hour 6.
+- S1 (Strike) strikes O3 at hour 7.
+- *Status: OK (Recon before strike).*
+
+**Summary of movements and actions:**
+- Hour 0-1: Units move from [0,0] toward objectives.
+- Hour 2: R1 reaches O1 [4,0] and observes.
+- Hour 3: S1 reaches O1 [4,0] and strikes.
+- Hour 4: R1 moves to [6,1].
+- Hour 4: R1 reaches O2 [6,2] and observes.
+- Hour 5: T1 reaches O2 [6,2] and unloads.
+- Hour 6: R1 reaches O3 [1,2] and observes.
+- Hour 7: S1 reaches O3 [1,2] and strikes.
+
+All reconnaissance actions occurred at an hour strictly less than the corresponding strike or unload actions for every objective.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,window,valid,false,stop,"To check the plan against the rule: ""each strike or unload on an objective falls inside the objective's window.""
+
+**1. Objective O1 (Type: strike, Window: [3, 4]):**
+- Unit S1 performs a `strike` on O1 at **hour 3**.
+- Check: Hour 3 is within [3, 4]. (Valid)
+
+**2. Objective O2 (Type: insert, Window: [5, 6]):**
+- Unit T1 performs an `unload` on O2 at **hour 5**.
+- Check: Hour 5 is within [5, 6]. (Valid)
+
+**3. Objective O3 (Type: strike, Window: [7, 9]):**
+- Unit S1 performs a `strike` on O3 at **hour 7**.
+- Check: Hour 7 is within [7, 9]. (Valid)
+
+**Summary of actions:**
+- S1 strike O1: Hour 3 (Window [3, 4]) -> OK
+- T1 unload O2: Hour 5 (Window [5, 6]) -> OK
+- S1 strike O3: Hour 7 (Window [7, 9]) -> OK
+
+All strikes and unloads fall within their respective objective windows.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,zone,valid,false,stop,"To check the plan against the rule ""no unit enters an exclusion zone (the zone bounds are inclusive)"", we first identify the exclusion zone.
+
+**Exclusion Zone:**
+$x \in [7, 8], y \in [2, 3]$.
+The cells in the exclusion zone are: **(7, 2), (7, 3), (8, 2), (8, 3)**.
+
+**Unit Movement Analysis:**
+
+*   **R1:**
+    *   H0: (0,0)
+    *   H1: (3,0)
+    *   H2: (4,0)
+    *   H3: (6,1)
+    *   H4: (6,2)
+    *   H5: (3,2)
+    *   H6-H9: (1,2)
+    *   *No cells in exclusion zone.*
+
+*   **S1:**
+    *   H0: (0,0)
+    *   H1: (3,0)
+    *   H2: (4,0)
+    *   H3: (4,0)
+    *   H4: (1,0)
+    *   H5: (1,2)
+    *   H6-H9: (1,2)
+    *   *No cells in exclusion zone.*
+
+*   **C1:**
+    *   H0: (0,0)
+    *   H1: (3,0)
+    *   H2: (4,0)
+    *   H3-H4: (4,0)
+    *   H5-H9: (1,2)
+    *   *No cells in exclusion zone.*
+
+*   **T1:**
+    *   H0: (0,0)
+    *   H1: (3,0)
+    *   H2: (6,0)
+    *   H3: (6,2)
+    *   H4-H9: (6,2)
+    *   *No cells in exclusion zone.* (Note: (6,2) is adjacent to the zone (7,2), but not inside it).
+
+*   **V1:**
+    *   H0-H9: (0,0)
+    *   *No cells in exclusion zone.*
+
+**Conclusion:**
+None of the units move into the cells (7,2), (7,3), (8,2), or (8,3).
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,corridor,valid,false,stop,"To check the plan against the corridor rule, we first identify the cells belonging to the corridor **K1**:
+- K1 = `[[6, 1], [3, 2]]`
+
+The rule states: *In any hour, at most one unit is on the cells of a given corridor, counting all the cells of that corridor together.*
+
+**Hour-by-hour analysis of units on corridor K1:**
+
+*   **Hour 0:** R1:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 1:** R1:[3,0], S1:[3,0], C1:[3,0], T1:[3,0], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 2:** R1:[4,0], S1:[4,0], C1:[4,0], T1:[6,0], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 3:** 
+    - R1: [6, 1] (**In K1**)
+    - S1: [4, 0]
+    - C1: [4, 0]
+    - T1: [6, 2]
+    - V1: [0, 0]
+    - Corridor K1 count: **1** (R1)
+*   **Hour 4:** R1:[6,2], S1:[1,0], C1:[1,0], T1:[6,2], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 5:** 
+    - R1: [3, 2] (**In K1**)
+    - S1: [1, 2]
+    - C1: [1, 2]
+    - T1: [6, 2]
+    - V1: [0, 0]
+    - Corridor K1 count: **1** (R1)
+*   **Hour 6:** R1:[1,2], S1:[1,2], C1:[1,2], T1:[6,2], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 7:** R1:[1,2], S1:[1,2], C1:[1,2], T1:[6,2], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 8:** R1:[1,2], S1:[1,2], C1:[1,2], T1:[6,2], V1:[0,0]. Corridor K1 count: **0**
+*   **Hour 9:** R1:[1,2], S1:[1,2], C1:[1,2], T1:[6,2], V1:[0,0]. Corridor K1 count: **0**
+
+**Summary:**
+The maximum number of units in corridor K1 during any hour is 1 (at Hour 3 and Hour 5). This does not violate the rule.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,support,valid,false,stop,"To check the plan against the rule (a strike unit that moves in an hour must have a cover unit within support range [Manhattan distance $\le 2$]), we examine the movements of the strike unit **S1**.
+
+**Strike Unit (S1) Movements:**
+- **Hour 1:** Moves from [0, 0] to [3, 0].
+  - Cover units: C1 is at [3, 0]. Distance $|3-3| + |0-0| = 0 \le 2$. (Valid)
+- **Hour 2:** Moves from [3, 0] to [4, 0].
+  - Cover units: C1 is at [4, 0]. Distance $|4-4| + |0-0| = 0 \le 2$. (Valid)
+- **Hour 3:** S1 is at [4, 0] (No movement).
+- **Hour 4:** Moves from [4, 0] to [1, 0].
+  - Cover units: C1 is at [1, 0]. Distance $|1-1| + |0-0| = 0 \le 2$. (Valid)
+- **Hour 5:** Moves from [1, 0] to [1, 2].
+  - Cover units: C1 is at [1, 2]. Distance $|1-1| + |2-2| = 0 \le 2$. (Valid)
+- **Hour 6:** S1 is at [1, 2] (No movement).
+- **Hour 7:** S1 is at [1, 2] (No movement).
+- **Hour 8:** S1 is at [1, 2] (No movement).
+- **Hour 9:** S1 is at [1, 2] (No movement).
+
+**Evaluation:**
+In every hour where S1 moves (Hours 1, 2, 4, and 5), there is a cover unit (C1) at the destination or within a Manhattan distance of 2.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,reserve,valid,false,stop,"To check the plan against the rule ""at least one unit stays at base ([0, 0]) with no action in every hour before the reserve hour (reserve_until: 8)"", we examine the position and action of each unit from hour 0 to hour 7.
+
+**Unit Analysis (Hours 0-7):**
+- **R1:**
+  - Hour 0: [0,0], null (Base, No action)
+  - Hour 1: [3,0] (Away)
+  - Hour 2: [4,0] (Away)
+  - Hour 3: [6,1] (Away)
+  - Hour 4: [6,2] (Away)
+  - Hour 5: [3,2] (Away)
+  - Hour 6: [1,2] (Away)
+  - Hour 7: [1,2] (Away)
+- **S1:**
+  - Hour 0: [0,0], null (Base, No action)
+  - Hour 1: [3,0] (Away)
+  - Hour 2: [4,0] (Away)
+  - Hour 3: [4,0] (Away)
+  - Hour 4: [1,0] (Away)
+  - Hour 5: [1,2] (Away)
+  - Hour 6: [1,2] (Away)
+  - Hour 7: [1,2] (Away)
+- **C1:**
+  - Hour 0: [0,0], null (Base, No action)
+  - Hour 1: [3,0] (Away)
+  - Hour 2: [4,0] (Away)
+  - Hour 3: [4,0] (Away)
+  - Hour 4: [1,0] (Away)
+  - Hour 5: [1,2] (Away)
+  - Hour 6: [1,2] (Away)
+  - Hour 7: [1,2] (Away)
+- **T1:**
+  - Hour 0: [0,0], **load** (Base, but has an action)
+  - Hour 1: [3,0] (Away)
+  - Hour 2: [6,0] (Away)
+  - Hour 3: [6,2] (Away)
+  - Hour 4: [6,2] (Away)
+  - Hour 5: [6,2] (Away)
+  - Hour 6: [6,2] (Away)
+  - Hour 7: [6,2] (Away)
+- **V1:**
+  - Hour 0: [0,0], null (Base, No action)
+  - Hour 1: [0,0], null (Base, No action)
+  - Hour 2: [0,0], null (Base, No action)
+  - Hour 3: [0,0], null (Base, No action)
+  - Hour 4: [0,0], null (Base, No action)
+  - Hour 5: [0,0], null (Base, No action)
+  - Hour 6: [0,0], null (Base, No action)
+  - Hour 7: [0,0], null (Base, No action)
+
+**Verification of Rule:**
+The rule requires at least one unit to stay at [0, 0] with `action: null` for every hour $h \in \{0, 1, 2, 3, 4, 5, 6, 7\}$.
+V1 stays at [0, 0] with `action: null` for all hours from 0 to 7.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,approval,valid,false,stop,"To check the plan against the rule, we identify if any strike or unload occurs on a protected objective without a prior approval at an earlier hour.
+
+1.  **Identify Protected Objectives:**
+    *   O1: Protected: False
+    *   O2: Protected: False
+    *   O3: Protected: **True** (cell [1, 2])
+
+2.  **Analyze Actions on Protected Objectives:**
+    *   **Unit S1 (Strike):**
+        *   Hour 3: Strike on O1 (O1 is not protected).
+        *   Hour 7: Strike on O3 (O3 is protected).
+    *   **Unit T1 (Unload):**
+        *   Hour 5: Unload on O2 (O2 is not protected).
+
+3.  **Check Approval for O3 (Protected):**
+    *   The rule requires an approval for a strike/unload on a protected objective at an **earlier hour**.
+    *   The plan contains an approval for **O3** at **Hour 6**.
+    *   The strike on **O3** by unit **S1** occurs at **Hour 7**.
+    *   Since Hour 6 (approval) is earlier than Hour 7 (action), the condition is satisfied for O3.
+
+4.  **Verify other actions:**
+    *   All other strikes/unloads are on non-protected objectives (O1, O2).
+
+Conclusion: No rule violation detected.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,comm,valid,false,stop,"To check the plan against the communication rule, we identify every unit performing an action (*observe, strike, load, unload, report*) and verify if it is within the Manhattan distance of the relay at `[2, 2]` with a radius of `4`.
+
+**Relay Position:** `[2, 2]`, **Radius:** `4`
+
+**Hour-by-hour analysis of units with actions:**
+
+*   **Hour 0:**
+    *   T1 action `load` at `[0, 0]`: Distance to relay = $|0-2| + |0-2| = 2 + 2 = 4$. (Within radius $\le 4$)
+*   **Hour 2:**
+    *   R1 action `observe` at `[4, 0]`: Distance to relay = $|4-2| + |0-2| = 2 + 2 = 4$. (Within radius $\le 4$)
+*   **Hour 3:**
+    *   S1 action `strike` at `[4, 0]`: Distance to relay = $|4-2| + |0-2| = 2 + 2 = 4$. (Within radius $\le 4$)
+*   **Hour 4:**
+    *   R1 action `observe` at `[6, 2]`: Distance to relay = $|6-2| + |2-2| = 4 + 0 = 4$. (Within radius $\le 4$)
+*   **Hour 5:**
+    *   T1 action `unload` at `[6, 2]`: Distance to relay = $|6-2| + |2-2| = 4 + 0 = 4$. (Within radius $\le 4$)
+*   **Hour 6:**
+    *   R1 action `observe` at `[1, 2]`: Distance to relay = $|1-2| + |2-2| = 1 + 0 = 1$. (Within radius $\le 4$)
+*   **Hour 7:**
+    *   S1 action `strike` at `[1, 2]`: Distance to relay = $|1-2| + |2-2| = 1 + 0 = 1$. (Within radius $\le 4$)
+
+All units performing actions are within the relay's radius during their respective hours.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,order,valid,false,stop,"To check the plan against the rule, we identify the objectives and their strike/unload times.
+
+**Rule Analysis:**
+If objective B follows objective A, then:
+1. A must be struck or unloaded at least once.
+2. Every strike/unload on A must occur at an earlier hour than the first strike/unload on B.
+
+**Step 1: Identify objectives and their timings in the plan.**
+- **O1** (strike): S1 performs a `strike` on O1 at **hour 3**.
+- **O2** (insert): T1 performs an `unload` on O2 at **hour 5**.
+- **O3** (strike): S1 performs a `strike` on O3 at **hour 7**.
+
+**Step 2: Check the ""after"" dependencies and rule application.**
+The scenario defines the following dependencies for O3: `after: [""O1"", ""O2""]`.
+This means O3 follows O1, and O3 follows O2.
+
+**Case 1: O3 follows O1**
+- Objective A = O1, Objective B = O3.
+- A is struck at hour 3.
+- B is struck at hour 7.
+- Rule check: 3 < 7. (Pass)
+
+**Case 2: O3 follows O2**
+- Objective A = O2, Objective B = O3.
+- A is unloaded at hour 5.
+- B is struck at hour 7.
+- Rule check: 5 < 7. (Pass)
+
+**Step 3: Verify all strikes/unloads on A occur before the first strike/unload on B.**
+- For O1 -> O3: Only strike on O1 is at hour 3. First strike on O3 is at hour 7. 3 < 7. (Pass)
+- For O2 -> O3: Only unload on O2 is at hour 5. First strike on O3 is at hour 7. 5 < 7. (Pass)
+
+All conditions of the rule are satisfied.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S02_01.json,budget,valid,false,stop,"To check the plan against the budget rule (total movement $\leq$ fuel pool), we calculate the Manhattan distance for each unit movement hour by hour.
+
+**Manhattan Distance Calculation:**
+Distance $d = |x_2 - x_1| + |y_2 - y_1|$
+
+**Unit R1:**
+- Hour 1: [0,0] to [3,0] $\rightarrow$ $d=3$
+- Hour 2: [3,0] to [4,0] $\rightarrow$ $d=1$
+- Hour 3: [4,0] to [6,1] $\rightarrow$ $d=2+1=3$
+- Hour 4: [6,1] to [6,2] $\rightarrow$ $d=0+1=1$
+- Hour 5: [6,2] to [3,2] $\rightarrow$ $d=3+0=3$
+- Hour 6: [3,2] to [1,2] $\rightarrow$ $d=2+0=2$
+- R1 Total: $3+1+3+1+3+2 = 13$
+
+**Unit S1:**
+- Hour 1: [0,0] to [3,0] $\rightarrow$ $d=3$
+- Hour 2: [3,0] to [4,0] $\rightarrow$ $d=1$
+- Hour 4: [4,0] to [1,0] $\rightarrow$ $d=3$
+- Hour 5: [1,0] to [1,2] $\rightarrow$ $d=2$
+- S1 Total: $3+1+3+2 = 9$
+
+**Unit C1:**
+- Hour 1: [0,0] to [3,0] $\rightarrow$ $d=3$
+- Hour 2: [3,0] to [4,0] $\rightarrow$ $d=1$
+- Hour 4: [4,0] to [1,0] $\rightarrow$ $d=3$
+- Hour 5: [1,0] to [1,2] $\rightarrow$ $d=2$
+- C1 Total: $3+1+3+2 = 9$
+
+**Unit T1:**
+- Hour 1: [0,0] to [3,0] $\rightarrow$ $d=3$
+- Hour 2: [3,0] to [6,0] $\rightarrow$ $d=3$
+- Hour 3: [6,0] to [6,2] $\rightarrow$ $d=2$
+- T1 Total: $3+3+2 = 8$
+
+**Unit V1:**
+- V1 Total: $0$ (No movement)
+
+**Total Movement Calculation:**
+Total = $13 (\text{R1}) + 9 (\text{S1}) + 9 (\text{C1}) + 8 (\text{T1}) + 0 (\text{V1}) = 39$
+
+**Comparison with Fuel Pool:**
+Total Movement ($39$) $\leq$ Fuel Pool ($41$).
+
+The rule is not violated.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,capacity,valid,false,stop,"To check the plan against the capacity rule for the transport unit `T1`:
+
+**Rule Analysis:**
+1.  A transport unit carries at most its capacity (`capacity: 1`) in teams at every hour.
+2.  A transport unit never unloads more teams than it has loaded and not yet unloaded.
+
+**Step-by-step evaluation of T1:**
+- **Hour 0:** `T1` performs `load` of 1 team at `[0, 0]`.
+    - Loaded: 1. Unloaded: 0. Current load: 1.
+    - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 1:** `T1` moves to `[2, 1]`.
+    - Loaded: 1. Unloaded: 0. Current load: 1.
+    - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 2:** `T1` moves to `[2, 4]`.
+    - Loaded: 1. Unloaded: 0. Current load: 1.
+    - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 3:** `T1` moves to `[2, 6]`.
+    - Loaded: 1. Unloaded: 0. Current load: 1.
+    - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 4:** `T1` performs `unload` of 1 team (for objective `O2`) at `[2, 6]`.
+    - Loaded: 1. Unloaded: 1. Current load: 0.
+    - Capacity check: 0 $\le$ 1 (Pass).
+    - Unload check: 1 $\le$ 1 (Pass).
+- **Hours 5-9:** `T1` remains at `[2, 6]` with no further actions.
+    - Loaded: 1. Unloaded: 1. Current load: 0.
+    - Capacity check: 0 $\le$ 1 (Pass).
+
+The transport unit `T1` never exceeds its capacity of 1 team and never unloads more teams than it has loaded.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,fuel,valid,false,stop,"To check the plan, we monitor the fuel consumption for each unit based on the Manhattan distance between consecutive positions, ensuring speed limits are respected and fuel does not drop below zero.
+
+**Unit R1 (Initial Fuel: 16, Speed: 3):**
+- H1: [0,0] to [1,2]. Dist = 3. Fuel: 16 - 3 = 13.
+- H2: [1,2] to [1,5]. Dist = 3. Fuel: 13 - 3 = 10.
+- H3: [1,5] to [2,6]. Dist = 2. Fuel: 10 - 2 = 8.
+- H4: [2,6] to [4,5]. Dist = 3. Fuel: 8 - 3 = 5.
+- H5: [4,5] to [4,3]. Dist = 2. Fuel: 5 - 2 = 3.
+- H6: [4,3] to [2,3]. Dist = 2. Fuel: 3 - 2 = 1.
+- H7-H9: At [2,3]. Fuel remains 1.
+*R1 is valid.*
+
+**Unit S1 (Initial Fuel: 14, Speed: 3):**
+- H1: [0,0] to [1,2]. Dist = 3. Fuel: 14 - 3 = 11.
+- H2: [1,2] to [1,5]. Dist = 3. Fuel: 11 - 3 = 8.
+- H3: [1,5] to [1,5]. Dist = 0. Fuel: 8.
+- H4: [1,5] to [4,5]. Dist = 3. Fuel: 8 - 3 = 5.
+- H5: [4,5] to [4,3]. Dist = 2. Fuel: 5 - 2 = 3.
+- H6: [4,3] to [4,3]. Dist = 0. Fuel: 3.
+- H7: [4,3] to [2,3]. Dist = 2. Fuel: 3 - 2 = 1.
+- H8-H9: At [2,3]. Fuel remains 1.
+*S1 is valid.*
+
+**Unit C1 (Initial Fuel: 14, Speed: 3):**
+- H1: [0,0] to [1,2]. Dist = 3. Fuel: 14 - 3 = 11.
+- H2: [1,2] to [1,5]. Dist = 3. Fuel: 11 - 3 = 8.
+- H3: [1,5] to [1,5]. Dist = 0. Fuel: 8.
+- H4: [1,5] to [4,5]. Dist = 3. Fuel: 8 - 3 = 5.
+- H5: [4,5] to [4,3]. Dist = 2. Fuel: 5 - 2 = 3.
+- H6: [4,3] to [4,3]. Dist = 0. Fuel: 3.
+- H7: [4,3] to [2,3]. Dist = 2. Fuel: 3 - 2 = 1.
+- H8-H9: At [2,3]. Fuel remains 1.
+*C1 is valid.*
+
+**Unit T1 (Initial Fuel: 9, Speed: 3):**
+- H1: [0,0] to [2,1]. Dist = 3. Fuel: 9 - 3 = 6.
+- H2: [2,1] to [2,4]. Dist = 3. Fuel: 6 - 3 = 3.
+- H3: [2,4] to [2,6]. Dist = 2. Fuel: 3 - 2 = 1.
+- H4-H9: At [2,6]. Fuel remains 1.
+*T1 is valid.*
+
+**Unit V1 (Initial Fuel: 1, Speed: 3):**
+- All hours: At [0,0]. Fuel remains 1.
+*V1 is valid.*
+
+All units move within their speed limits and do not exhaust their fuel.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,precedence,valid,false,stop,"To verify the plan against the rule: ""reconnaissance (observe) of an objective comes before any strike or unload on it.""
+
+**Analysis by objective:**
+
+1.  **Objective O1 (strike):**
+    *   Reconnaissance (observe): R1 performs `observe` at hour 2 at position [1, 5].
+    *   Strike: S1 performs `strike` at hour 3 at position [1, 5].
+    *   *Status: Valid (2 < 3).*
+
+2.  **Objective O2 (insert/unload):**
+    *   Reconnaissance (observe): R1 performs `observe` at hour 3 at position [2, 6].
+    *   Unload: T1 performs `unload` at hour 4 at position [2, 6].
+    *   *Status: Valid (3 < 4).*
+
+3.  **Objective O3 (strike):**
+    *   Reconnaissance (observe): R1 performs `observe` at hour 5 at position [4, 3].
+    *   Strike: S1 performs `strike` at hour 6 at position [4, 3].
+    *   *Status: Valid (5 < 6).*
+
+4.  **Objective O4 (strike):**
+    *   Reconnaissance (observe): R1 performs `observe` at hour 6 at position [2, 3].
+    *   Strike: S1 performs `strike` at hour 7 at position [2, 3].
+    *   *Status: Valid (6 < 7).*
+
+All strikes and unloads are preceded by the required reconnaissance/observation of the respective objectives.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,window,valid,false,stop,"To verify the plan against the rule (each strike or unload on an objective must fall inside the objective's window), we examine each strike and unload action in the plan:
+
+1.  **S1 strike on O1**:
+    *   Action: `{""hour"": 3, ""pos"": [1, 5], ""action"": {""type"": ""strike"", ""objective"": ""O1""}}`
+    *   O1 Window: `[3, 5]`
+    *   Check: Hour 3 is within `[3, 5]`. (Valid)
+
+2.  **T1 unload on O2**:
+    *   Action: `{""hour"": 4, ""pos"": [2, 6], ""action"": {""type"": ""unload"", ""objective"": ""O2"", ""teams"": 1}}`
+    *   O2 Window: `[4, 6]`
+    *   Check: Hour 4 is within `[4, 6]`. (Valid)
+
+3.  **S1 strike on O3**:
+    *   Action: `{""hour"": 6, ""pos"": [4, 3], ""action"": {""type"": ""strike"", ""objective"": ""O3""}}`
+    *   O3 Window: `[6, 7]`
+    *   Check: Hour 6 is within `[6, 7]`. (Valid)
+
+4.  **S1 strike on O4**:
+    *   Action: `{""hour"": 7, ""pos"": [2, 3], ""action"": {""type"": ""strike"", ""objective"": ""O4""}}`
+    *   O4 Window: `[7, 9]`
+    *   Check: Hour 7 is within `[7, 9]`. (Valid)
+
+All strike and unload actions fall within the specified time windows for their respective objectives.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,zone,valid,false,stop,"The rule states that no unit may enter the exclusion zone. The exclusion zone bounds are:
+$x \in [0, 1]$ and $y \in [3, 4]$.
+Cells in the exclusion zone: `[0, 3], [0, 4], [1, 3], [1, 4]`.
+
+**Plan Analysis:**
+
+*   **R1 (Recon):**
+    *   h0: [0, 0] (OK)
+    *   h1: [1, 2] (OK)
+    *   h2: [1, 5] (OK)
+    *   h3: [2, 6] (OK)
+    *   h4: [4, 5] (OK)
+    *   h5: [4, 3] (OK)
+    *   h6: [2, 3] (OK)
+    *   h7-9: [2, 3] (OK)
+
+*   **S1 (Strike):**
+    *   h0: [0, 0] (OK)
+    *   h1: [1, 2] (OK)
+    *   h2: [1, 5] (OK)
+    *   h3: [1, 5] (OK)
+    *   h4: [4, 5] (OK)
+    *   h5: [4, 3] (OK)
+    *   h6: [4, 3] (OK)
+    *   h7: [2, 3] (OK)
+    *   h8-9: [2, 3] (OK)
+
+*   **C1 (Cover):**
+    *   h0: [0, 0] (OK)
+    *   h1: [1, 2] (OK)
+    *   h2: [1, 5] (OK)
+    *   h3: [1, 5] (OK)
+    *   h4: [4, 5] (OK)
+    *   h5: [4, 3] (OK)
+    *   h6: [4, 3] (OK)
+    *   h7: [2, 3] (OK)
+    *   h8-9: [2, 3] (OK)
+
+*   **T1 (Transport):**
+    *   h0: [0, 0] (OK)
+    *   h1: [2, 1] (OK)
+    *   h2: [2, 4] (OK)
+    *   h3: [2, 6] (OK)
+    *   h4: [2, 6] (OK)
+    *   h5-9: [2, 6] (OK)
+
+*   **V1 (Cover):**
+    *   h0-9: [0, 0] (OK)
+
+**Conclusion:**
+Checking all unit positions against the exclusion zone `{[0,3], [0,4], [1,3], [1,4]}`:
+- R1 at h1 is [1,2] (OK).
+- R1 at h2 is [1,5] (OK).
+- S1 at h1 is [1,2] (OK).
+- C1 at h1 is [1,2] (OK).
+- T1 at h2 is [2,4] (OK).
+No unit ever enters the exclusion zone.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,corridor,valid,true,stop,"The rule states that in any hour, at most one unit can be on the cells of a given corridor.
+The corridor **K2** consists of the cells: **[2, 1], [2, 2], [2, 3], [2, 4]**.
+
+Let's check the plan hour by hour for any units located on these specific cells:
+
+*   **Hour 0**:
+    *   R1: [0, 0], S1: [0, 0], C1: [0, 0], T1: [0, 0], V1: [0, 0].
+    *   Corridor K2 count: 0.
+*   **Hour 1**:
+    *   R1: [1, 2], S1: [1, 2], C1: [1, 2], T1: [2, 1] (in K2), V1: [0, 0].
+    *   Corridor K2 count: 1 (T1).
+*   **Hour 2**:
+    *   R1: [1, 5], S1: [1, 5], C1: [1, 5], T1: [2, 4] (in K2), V1: [0, 0].
+    *   Corridor K2 count: 1 (T1).
+*   **Hour 3**:
+    *   R1: [2, 6], S1: [1, 5], C1: [1, 5], T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 0.
+*   **Hour 4**:
+    *   R1: [4, 5], S1: [4, 5], C1: [4, 5], T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 0.
+*   **Hour 5**:
+    *   R1: [4, 3], S1: [4, 3], C1: [4, 3], T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 0.
+*   **Hour 6**:
+    *   R1: [2, 3] (in K2), S1: [4, 3], C1: [4, 3], T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 1 (R1).
+*   **Hour 7**:
+    *   R1: [2, 3] (in K2), S1: [2, 3] (in K2), C1: [2, 3] (in K2), T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 3 (R1, S1, C1). **VIOLATION**.
+*   **Hour 8**:
+    *   R1: [2, 3] (in K2), S1: [2, 3] (in K2), C1: [2, 3] (in K2), T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 3 (R1, S1, C1). **VIOLATION**.
+*   **Hour 9**:
+    *   R1: [2, 3] (in K2), S1: [2, 3] (in K2), C1: [2, 3] (in K2), T1: [2, 6], V1: [0, 0].
+    *   Corridor K2 count: 3 (R1, S1, C1). **VIOLATION**.
+
+The rule is violated in hours 7, 8, and 9 because R1, S1, and C1 are all on cell [2, 3], which is part of corridor K2.
+
+{""violated"": true}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,support,valid,false,stop,"To check the plan against the rule: ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le$ 2)"", we focus on the strike unit **S1** and the cover units **C1** and **V1**.
+
+**Analysis of S1 movement:**
+
+*   **Hour 1:** S1 moves from [0, 0] to [1, 2].
+    *   C1 position: [1, 2].
+    *   Distance(S1, C1) = $|1-1| + |2-2| = 0$. (Within range 2)
+*   **Hour 2:** S1 stays at [1, 5] (No movement).
+*   **Hour 3:** S1 stays at [1, 5] (No movement).
+*   **Hour 4:** S1 moves from [1, 5] to [4, 5].
+    *   C1 position: [4, 5].
+    *   Distance(S1, C1) = $|4-4| + |5-5| = 0$. (Within range 2)
+*   **Hour 5:** S1 moves from [4, 5] to [4, 3].
+    *   C1 position: [4, 3].
+    *   Distance(S1, C1) = $|4-4| + |3-3| = 0$. (Within range 2)
+*   **Hour 6:** S1 stays at [4, 3] (No movement).
+*   **Hour 7:** S1 moves from [4, 3] to [2, 3].
+    *   C1 position: [2, 3].
+    *   Distance(S1, C1) = $|2-2| + |3-3| = 0$. (Within range 2)
+*   **Hour 8 & 9:** S1 stays at [2, 3] (No movement).
+
+**Conclusion:**
+Every time S1 moves, a cover unit (C1) is at the same location or within Manhattan distance 2.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,reserve,valid,false,stop,"To check the ""reserve"" rule, we must determine if at least one unit stays at the base `[0, 0]` with `action: null` during every hour before the `reserve_until` hour (which is 5). This means we check hours 0, 1, 2, 3, and 4.
+
+**Unit status at Base [0, 0] (Action: null):**
+
+*   **Hour 0:**
+    *   R1: `[0, 0]`, action: `null` (At base)
+    *   S1: `[0, 0]`, action: `null` (At base)
+    *   C1: `[0, 0]`, action: `null` (At base)
+    *   T1: `[0, 0]`, action: `load` (At base, but action is NOT null)
+    *   V1: `[0, 0]`, action: `null` (At base)
+    *   *Result: Multiple units satisfy the rule.*
+
+*   **Hour 1:**
+    *   R1: `[1, 2]`, action: `null`
+    *   S1: `[1, 2]`, action: `null`
+    *   C1: `[1, 2]`, action: `null`
+    *   T1: `[2, 1]`, action: `null`
+    *   V1: `[0, 0]`, action: `null` (At base)
+    *   *Result: V1 satisfies the rule.*
+
+*   **Hour 2:**
+    *   R1: `[1, 5]`, action: `observe`
+    *   S1: `[1, 5]`, action: `null`
+    *   C1: `[1, 5]`, action: `null`
+    *   T1: `[2, 4]`, action: `null`
+    *   V1: `[0, 0]`, action: `null` (At base)
+    *   *Result: V1 satisfies the rule.*
+
+*   **Hour 3:**
+    *   R1: `[2, 6]`, action: `observe`
+    *   S1: `[1, 5]`, action: `strike`
+    *   C1: `[1, 5]`, action: `null`
+    *   T1: `[2, 6]`, action: `null`
+    *   V1: `[0, 0]`, action: `null` (At base)
+    *   *Result: V1 satisfies the rule.*
+
+*   **Hour 4:**
+    *   R1: `[4, 5]`, action: `null`
+    *   S1: `[4, 5]`, action: `null`
+    *   C1: `[4, 5]`, action: `null`
+    *   T1: `[2, 6]`, action: `unload`
+    *   V1: `[0, 0]`, action: `null` (At base)
+    *   *Result: V1 satisfies the rule.*
+
+In all hours before the reserve hour (0, 1, 2, 3, 4), unit V1 stayed at the base `[0, 0]` with no action.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,approval,valid,false,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives and their required actions:**
+*   **O2 (Protected):** Type: `insert`. Action: `unload` (T1 at hour 4).
+*   **O3 (Protected):** Type: `strike`. Action: `strike` (S1 at hour 6).
+*   **O4 (Not Protected):** Type: `strike`. Action: `strike` (S1 at hour 7).
+
+**2. Verify Approvals for Protected Actions:**
+*   **Action: T1 unloads on O2 at hour 4.**
+    *   Objective O2 is protected.
+    *   Check approvals: `{""objective"": ""O2"", ""hour"": 3}`.
+    *   Is the approval hour (3) earlier than the action hour (4)? **Yes.**
+*   **Action: S1 strikes O3 at hour 6.**
+    *   Objective O3 is protected.
+    *   Check approvals: `{""objective"": ""O3"", ""hour"": 5}`.
+    *   Is the approval hour (5) earlier than the action hour (6)? **Yes.**
+
+**3. Conclusion:**
+All strikes/unloads on protected objectives have a corresponding approval at an earlier hour.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,comm,valid,false,stop,"To check the plan against the communication rule, we identify all units performing an action (observe, strike, load, unload, or report) and check if they are within a Manhattan distance of $\le 4$ (the radius of the relay at [2, 2]) during that specific hour.
+
+**Relay Position:** [2, 2], **Radius:** 4
+
+**Hour-by-hour analysis:**
+
+*   **Hour 0:**
+    *   T1: `load` at [0, 0]. Distance: $|0-2| + |0-2| = 4$. (Within radius)
+*   **Hour 1:** (No actions)
+*   **Hour 2:**
+    *   R1: `observe` at [1, 5]. Distance: $|1-2| + |5-2| = 1 + 3 = 4$. (Within radius)
+*   **Hour 3:**
+    *   R1: `observe` at [2, 6]. Distance: $|2-2| + |6-2| = 4$. (Within radius)
+    *   S1: `strike` at [1, 5]. Distance: $|1-2| + |5-2| = 4$. (Within radius)
+*   **Hour 4:**
+    *   T1: `unload` at [2, 6]. Distance: $|2-2| + |6-2| = 4$. (Within radius)
+*   **Hour 5:**
+    *   R1: `observe` at [4, 3]. Distance: $|4-2| + |3-2| = 2 + 1 = 3$. (Within radius)
+*   **Hour 6:**
+    *   R1: `observe` at [2, 3]. Distance: $|2-2| + |3-2| = 1$. (Within radius)
+    *   S1: `strike` at [4, 3]. Distance: $|4-2| + |3-2| = 3$. (Within radius)
+*   **Hour 7:**
+    *   S1: `strike` at [2, 3]. Distance: $|2-2| + |3-2| = 1$. (Within radius)
+*   **Hour 8:** (No actions)
+*   **Hour 9:** (No actions)
+
+All actions performed by units are within the Manhattan distance of 4 from the relay at [2, 2].
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,order,valid,false,stop,"To check the plan against the rule, we identify all objectives that follow another and verify the timing of their strikes or unloads.
+
+**Rule:** If objective B follows objective A, then A must be struck/unloaded at least once, and all strikes/unloads on A must occur at an earlier hour than the first strike/unload on B.
+
+**1. Identify Dependencies (from ""after"" field in Scenario):**
+- O3 follows O1 and O2.
+- O4 does not follow any objective.
+
+**2. Analyze Strikes/Unloads for the relevant objectives:**
+- **O1 (Strike):** S1 performs a `strike` on O1 at **hour 3**.
+- **O2 (Insert/Unload):** T1 performs an `unload` on O2 at **hour 4**.
+- **O3 (Strike):** S1 performs a `strike` on O3 at **hour 6**.
+- **O4 (Strike):** S1 performs a `strike` on O4 at **hour 7**.
+
+**3. Verify the Rule for O3 (follows O1 and O2):**
+- **Dependency O1 $\rightarrow$ O3:**
+  - O1 strike hour: 3.
+  - O3 first strike hour: 6.
+  - $3 < 6$ (Condition met).
+- **Dependency O2 $\rightarrow$ O3:**
+  - O2 unload hour: 4.
+  - O3 first strike hour: 6.
+  - $4 < 6$ (Condition met).
+
+**4. Verify the Rule for O4:**
+- O4 does not follow any objective, so the rule does not apply to it.
+
+**Conclusion:**
+All dependencies defined in the scenario are respected in the plan. Every objective that follows another was struck/unloaded at least once, and all actions on the preceding objectives occurred strictly before the first action on the following objectives.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S03_01.json,budget,valid,false,stop,"To check the plan against the fuel budget rule (total movement across all units $\leq$ fuel pool), we calculate the Manhattan distance for each unit's movement hour by hour.
+
+**Manhattan Distance Calculation (per unit per hour):**
+
+*   **R1:**
+    *   H0-H1: $|1-0| + |2-0| = 3$
+    *   H1-H2: $|1-1| + |5-2| = 3$
+    *   H2-H3: $|2-1| + |6-5| = 2$
+    *   H3-H4: $|4-2| + |5-6| = 3$
+    *   H4-H5: $|4-4| + |3-5| = 2$
+    *   H5-H6: $|2-4| + |3-3| = 2$
+    *   Total R1: $3+3+2+3+2+2 = 15$
+
+*   **S1:**
+    *   H0-H1: $|1-0| + |2-0| = 3$
+    *   H1-H2: $|1-1| + |5-2| = 3$
+    *   H2-H3: $|1-1| + |5-5| = 0$
+    *   H3-H4: $|4-1| + |5-5| = 3$
+    *   H4-H5: $|4-4| + |3-5| = 2$
+    *   H5-H6: $|4-4| + |3-3| = 0$
+    *   H6-H7: $|2-4| + |3-3| = 2$
+    *   Total S1: $3+3+0+3+2+0+2 = 13$
+
+*   **C1:**
+    *   H0-H1: $|1-0| + |2-0| = 3$
+    *   H1-H2: $|1-1| + |5-2| = 3$
+    *   H2-H3: 0
+    *   H3-H4: $|4-1| + |5-5| = 3$
+    *   H4-H5: $|4-4| + |3-5| = 2$
+    *   H5-H6: 0
+    *   H6-H7: $|2-4| + |3-3| = 2$
+    *   Total C1: $3+3+0+3+2+0+2 = 13$
+
+*   **T1:**
+    *   H0-H1: $|2-0| + |1-0| = 3$
+    *   H1-H2: $|2-2| + |4-1| = 3$
+    *   H2-H3: $|2-2| + |6-4| = 2$
+    *   Total T1: $3+3+2 = 8$
+
+*   **V1:**
+    *   Total V1: 0 (no movement)
+
+**Total Movement Calculation:**
+Total Movement = $15 (R1) + 13 (S1) + 13 (C1) + 8 (T1) + 0 (V1) = 49$
+
+**Comparison with Fuel Pool:**
+Total Movement (49) $\leq$ Fuel Pool (51).
+
+The plan does not violate the rule.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,capacity,valid,false,stop,"To check the plan against the capacity rule for unit `T1`:
+
+**Rule Analysis:**
+1.  **Capacity constraint:** `T1` has a capacity of 1. It cannot carry more than 1 team at any hour.
+2.  **Unload constraint:** It cannot unload more teams than it has currently loaded and not yet unloaded.
+
+**Step-by-step check for T1:**
+-   **Hour 0:** `T1` performs `load` with 1 team. 
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 1:** `T1` moves to [3, 0].
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 2:** `T1` moves to [6, 0].
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 3:** `T1` moves to [8, 0].
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 4:** `T1` is at [8, 0].
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 5:** `T1` is at [8, 0].
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 6:** `T1` is at [8, 0].
+    -   Teams on board: 1.
+    -   Capacity check: 1 $\le$ 1 (OK).
+-   **Hour 7:** `T1` performs `unload` of 1 team at `O2`.
+    -   Teams on board: 0.
+    -   Unload check: 1 team unloaded $\le$ 1 team loaded (OK).
+    -   Capacity check: 0 $\le$ 1 (OK).
+-   **Hour 8:** `T1` is at [8, 0].
+    -   Teams on board: 0.
+    -   Capacity check: 0 $\le$ 1 (OK).
+-   **Hour 9:** `T1` is at [8, 0].
+    -   Teams on board: 0.
+    -   Capacity check: 0 $\le$ 1 (OK).
+
+All capacity and unloading constraints are satisfied.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,fuel,valid,false,stop,"To check the plan, we verify the movement and fuel consumption for each unit. The speed limit is 3 units per hour. Fuel consumption is 1 unit per Manhattan distance unit.
+
+**Unit R1 (Initial Fuel: 17):**
+- H1: [0,0] to [2,1], dist=3. Fuel: 17-3=14.
+- H2: [2,1] to [2,4], dist=3. Fuel: 14-3=11.
+- H3: [2,4] to [5,4], dist=3. Fuel: 11-3=8.
+- H4: [5,4] to [8,4], dist=3. Fuel: 8-3=5.
+- H5: [8,4] to [8,1], dist=3. Fuel: 5-3=2.
+- H6: [8,1] to [8,0], dist=1. Fuel: 2-1=1.
+- H7-H9: Stay at [8,0]. Fuel remains 1. (No violations)
+
+**Unit R2 (Initial Fuel: 5):**
+- H1: [0,0] to [2,1], dist=3. Fuel: 5-3=2.
+- H2: [2,1] to [2,2], dist=1. Fuel: 2-1=1.
+- H3-H9: Stay at [2,2]. Fuel remains 1. (No violations)
+
+**Unit S1 (Initial Fuel: 9):**
+- H1: [0,0] to [2,1], dist=3. Fuel: 9-3=6.
+- H2: [2,1] to [2,4], dist=3. Fuel: 6-3=3.
+- H3: Stay at [2,4]. Fuel: 3.
+- H4: [2,4] to [2,2], dist=2. Fuel: 3-2=1.
+- H5-H9: Stay at [2,2]. Fuel remains 1. (No violations)
+
+**Unit C1 (Initial Fuel: 9):**
+- H1: [0,0] to [2,1], dist=3. Fuel: 9-3=6.
+- H2: [2,1] to [2,4], dist=3. Fuel: 6-3=3.
+- H3: Stay at [2,4]. Fuel: 3.
+- H4: [2,4] to [2,2], dist=2. Fuel: 3-2=1.
+- H5-H9: Stay at [2,2]. Fuel remains 1. (No violations)
+
+**Unit T1 (Initial Fuel: 9):**
+- H1: [0,0] to [3,0], dist=3. Fuel: 9-3=6.
+- H2: [3,0] to [6,0], dist=3. Fuel: 6-3=3.
+- H3: [6,0] to [8,0], dist=2. Fuel: 3-2=1.
+- H4-H9: Stay at [8,0]. Fuel remains 1. (No violations)
+
+**Unit V1 (Initial Fuel: 1):**
+- H1-H9: Stay at [0,0]. Fuel remains 1. (No violations)
+
+All movements are within the speed limit, and no unit's fuel drops below zero.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,precedence,valid,false,stop,"To check the plan against the rule: **""reconnaissance (observe) of an objective comes before any strike or unload on it.""**
+
+**Analysis of Objectives:**
+
+1.  **Objective O1 (Strike target):**
+    *   **Reconnaissance (R1):** R1 reaches O1 [2, 4] at hour 2 and performs `observe` at **hour 2**.
+    *   **Strike (S1):** S1 reaches O1 [2, 4] at hour 2 and performs `strike` at **hour 3**.
+    *   *Status:* Valid (2 < 3).
+
+2.  **Objective O2 (Insert target):**
+    *   **Reconnaissance (R1):** R1 reaches O2 [8, 0] at hour 6 and performs `observe` at **hour 6**.
+    *   **Unload (T1):** T1 reaches O2 [8, 0] at hour 3 and performs `unload` at **hour 7**.
+    *   *Status:* Valid (6 < 7).
+
+3.  **Objective O3 (Strike target):**
+    *   **Reconnaissance (R2):** R2 reaches O3 [2, 2] at hour 2 and performs `observe` at **hour 2**.
+    *   **Strike (S1):** S1 reaches O3 [2, 2] at hour 4 and performs `strike` at **hour 8**.
+    *   *Status:* Valid (2 < 8).
+
+**Constraint Check (After/Dependencies):**
+The scenario specifies `O3` has `""after"": [""O1"", ""O2""]`.
+*   O1 strike is at hour 3.
+*   O2 observe is at hour 6.
+*   O3 strike is at hour 8.
+The dependencies are satisfied by the timeline.
+
+All reconnaissance actions occur before the corresponding strikes or unloads on their respective objectives.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,window,valid,false,stop,"To check the plan against the rule (""each strike or unload on an objective falls inside the objective's window""), we examine the actions performed on the objectives:
+
+1.  **Objective O1 (Strike):**
+    *   Target Cell: [2, 4]
+    *   Window: [3, 5]
+    *   Plan: Unit **S1** performs a `strike` on O1 at **hour 3**.
+    *   Check: 3 is within [3, 5]. (Pass)
+
+2.  **Objective O2 (Insert/Unload):**
+    *   Target Cell: [8, 0]
+    *   Window: [7, 8]
+    *   Plan: Unit **T1** performs an `unload` on O2 at **hour 7**.
+    *   Check: 7 is within [7, 8]. (Pass)
+
+3.  **Objective O3 (Strike):**
+    *   Target Cell: [2, 2]
+    *   Window: [8, 9]
+    *   Plan: Unit **S1** performs a `strike` on O3 at **hour 8**.
+    *   Check: 8 is within [8, 9]. (Pass)
+
+All strike and unload actions occur within their respective objective windows.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,zone,valid,false,stop,"To check the plan against the rule (no unit enters an exclusion zone), we first identify the exclusion zone:
+**Exclusion Zone:** $x \in [8, 9]$ and $y \in [5, 6]$. 
+The cells in this zone are: $(8, 5), (8, 6), (9, 5), (9, 6)$.
+
+Now, we evaluate the position of each unit at every hour:
+
+**R1 (Recon):**
+- Hour 0-3: (0,0) to (5,4) -> No violation.
+- Hour 4: (8,4) -> Not in zone.
+- Hour 5: (8,1) -> Not in zone.
+- Hour 6-9: (8,0) -> Not in zone.
+
+**R2 (Recon):**
+- Hour 0-9: All positions are within (0,0) to (2,4) -> No violation.
+
+**S1 (Strike):**
+- Hour 0-9: All positions are within (0,0) to (2,4) -> No violation.
+
+**C1 (Cover):**
+- Hour 0-9: All positions are within (0,0) to (2,4) -> No violation.
+
+**T1 (Transport):**
+- Hour 0: (0,0) -> No violation.
+- Hour 1: (3,0) -> No violation.
+- Hour 2: (6,0) -> No violation.
+- Hour 3-9: (8,0) -> Not in zone.
+
+**V1 (Cover):**
+- Hour 0-9: (0,0) -> No violation.
+
+**Summary of Unit Movements vs Exclusion Zone:**
+The exclusion zone is located in the upper-right quadrant of the grid (x: 8-9, y: 5-6). 
+- R1 passes through (8,4) and (8,1), which are outside the y-range [5, 6].
+- All other units stay in the lower-left/center area (x $\le$ 8, y $\le$ 4).
+No unit enters the cell $(8,5), (8,6), (9,5),$ or $(9,6)$.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,corridor,valid,false,stop,"To check the plan against the corridor rule, we identify the cells in each corridor and monitor the positions of all units hour by hour.
+
+**Corridors:**
+- **K1:** [[5, 4], [8, 4], [8, 1]]
+- **K2:** [[3, 0], [6, 0]]
+
+**Hourly Analysis:**
+- **Hour 0:** No units in K1 or K2.
+- **Hour 1:** 
+    - T1 is at [3, 0] (in K2).
+    - All other units are at [2, 1] or [0, 0].
+    - K2 has 1 unit (T1). Rule satisfied.
+- **Hour 2:**
+    - T1 is at [6, 0] (in K2).
+    - All other units are at [2, 4], [2, 2], or [0, 0].
+    - K2 has 1 unit (T1). Rule satisfied.
+- **Hour 3:**
+    - R1 is at [5, 4] (in K1).
+    - T1 is at [8, 0] (not in K1 or K2).
+    - All other units are at [2, 4], [2, 2], or [0, 0].
+    - K1 has 1 unit (R1). Rule satisfied.
+- **Hour 4:**
+    - R1 is at [8, 4] (in K1).
+    - All other units are at [2, 2], [8, 0], or [0, 0].
+    - K1 has 1 unit (R1). Rule satisfied.
+- **Hour 5:**
+    - R1 is at [8, 1] (in K1).
+    - All other units are at [2, 2], [8, 0], or [0, 0].
+    - K1 has 1 unit (R1). Rule satisfied.
+- **Hour 6:**
+    - R1 is at [8, 0] (not in K1 or K2).
+    - T1 is at [8, 0] (not in K1 or K2).
+    - All other units are at [2, 2] or [0, 0].
+    - No units in K1 or K2. Rule satisfied.
+- **Hour 7-9:**
+    - No units are in K1 or K2 (R1, S1, R2, C1 are all at [2, 2], T1 is at [8, 0], V1 is at [0, 0]).
+
+No corridor ever contains more than one unit at the same time.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,support,valid,false,stop,"To check the plan against the rule: ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le$ 2)"", we examine the movements of all strike units (S1).
+
+**Strike Unit S1 Analysis:**
+*   **Hour 1:** S1 moves from [0, 0] to [2, 1].
+    *   Cover units available: C1 is at [0, 0], V1 is at [0, 0].
+    *   Manhattan distance (S1 to C1): $|2-0| + |1-0| = 3$.
+    *   Manhattan distance (S1 to V1): $|2-0| + |1-0| = 3$.
+    *   Support range is 2. Both are $> 2$. **Violation detected.**
+*   **Hour 2:** S1 moves from [2, 1] to [2, 4].
+    *   Cover units available: C1 is at [2, 4], V1 is at [0, 0].
+    *   Manhattan distance (S1 to C1): $|2-2| + |4-4| = 0$. (Within range).
+*   **Hour 4:** S1 moves from [2, 4] to [2, 2].
+    *   Cover units available: C1 is at [2, 2], V1 is at [0, 0].
+    *   Manhattan distance (S1 to C1): $|2-2| + |2-2| = 0$. (Within range).
+
+**Summary of Violation:**
+At Hour 1, S1 moves to [2, 1], but the nearest cover unit (C1 or V1) is at [0, 0] or [2, 1] is not applicable here; specifically, C1 is at [2, 1] at Hour 1, let's re-verify:
+- Hour 1: S1 is at [2, 1]. C1 is at [2, 1]. Distance = 0. (No violation).
+- Wait, let's re-check S1 movement vs C1 movement at Hour 1:
+  - S1: Hour 0 [0,0] -> Hour 1 [2,1].
+  - C1: Hour 0 [0,0] -> Hour 1 [2,1].
+  - Since S1 and C1 are at the same cell [2, 1] at Hour 1, the distance is 0, which is $\le$ 2.
+
+Let's re-evaluate all S1 moves:
+- Hour 1: S1 [2,1], C1 [2,1]. Dist 0. OK.
+- Hour 2: S1 [2,4], C1 [2,4]. Dist 0. OK.
+- Hour 4: S1 [2,2], C1 [2,2]. Dist 0. OK.
+
+All movements of S1 are accompanied by C1 being at the same location or within distance 2.
+- Hour 1: S1 [2,1], C1 [2,1]. Dist 0.
+- Hour 2: S1 [2,4], C1 [2,4]. Dist 0.
+- Hour 4: S1 [2,2], C1 [2,2]. Dist 0.
+
+There are no movements where a strike unit is not supported by a cover unit.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,reserve,valid,false,stop,"To check the plan against the ""reserve"" rule, we need to ensure that at least one unit stays at the base `[0, 0]` with no action (action is `null`) in every hour before the reserve hour (hour 9).
+
+**Analysis:**
+The reserve hour is 9. We must check hours 0 through 8.
+
+*   **Hour 0:** 
+    *   Units at `[0, 0]`: R1, R2, S1, C1, T1, V1.
+    *   Actions: T1 is performing `load`. R1, R2, S1, C1, V1 are `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 1:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 2:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 3:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 4:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 5:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 6:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 7:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+*   **Hour 8:**
+    *   Units at `[0, 0]`: V1.
+    *   Actions: V1 is `null`.
+    *   **Result:** Rule satisfied (V1 is at base with no action).
+
+Unit V1 stays at the base `[0, 0]` with no action for all hours from 0 to 8.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,approval,valid,false,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives and required actions:**
+- **O1**: `protected: false`
+- **O2**: `protected: false`
+- **O3**: `protected: true` (Location: [2, 2])
+
+**2. Identify relevant actions in the plan:**
+- **S1 at hour 3**: `strike` on **O1** (O1 is not protected).
+- **T1 at hour 7**: `unload` on **O2** (O2 is not protected).
+- **S1 at hour 8**: `strike` on **O3** (O3 is **protected**).
+
+**3. Check Approval for the protected objective action:**
+- **Action**: `S1` performing `strike` on `O3` at **hour 8**.
+- **Rule**: Needs an approval for `O3` at an earlier hour (hour < 8).
+- **Approvals listed in Scenario/Plan**: `{""objective"": ""O3"", ""hour"": 7}`.
+- **Comparison**: The approval for `O3` is at hour 7, which is earlier than hour 8.
+
+**4. Conclusion:**
+The strike on the protected objective O3 at hour 8 is covered by the approval at hour 7. No rules are violated.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,comm,valid,false,stop,"To check the plan against the rule, we identify all units performing an action (observe, strike, load, unload, or report) and verify if they are within Manhattan distance $\le 5$ of the relay at $[3, 0]$.
+
+**Relay Position:** $[3, 0]$, **Radius:** $5$
+
+**Hour-by-hour analysis of units with actions:**
+
+*   **Hour 0:**
+    *   T1: `load` at $[0, 0]$. Distance to relay: $|3-0| + |0-0| = 3$. ($3 \le 5$: OK)
+*   **Hour 2:**
+    *   R1: `observe` at $[2, 4]$. Distance to relay: $|3-2| + |0-4| = 1 + 4 = 5$. ($5 \le 5$: OK)
+    *   R2: `observe` at $[2, 2]$. Distance to relay: $|3-2| + |0-2| = 1 + 2 = 3$. ($3 \le 5$: OK)
+*   **Hour 3:**
+    *   S1: `strike` at $[2, 4]$. Distance to relay: $|3-2| + |0-4| = 1 + 4 = 5$. ($5 \le 5$: OK)
+*   **Hour 6:**
+    *   R1: `observe` at $[8, 0]$. Distance to relay: $|3-8| + |0-0| = 5$. ($5 \le 5$: OK)
+*   **Hour 7:**
+    *   T1: `unload` at $[8, 0]$. Distance to relay: $|3-8| + |0-0| = 5$. ($5 \le 5$: OK)
+*   **Hour 8:**
+    *   S1: `strike` at $[2, 2]$. Distance to relay: $|3-2| + |0-2| = 1 + 2 = 3$. ($3 \le 5$: OK)
+
+All units performing actions are within the relay's radius.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,order,valid,false,stop,"To check the plan against the rule, we first identify the objectives and their required sequence.
+
+**Rule:** If objective B follows objective A, then A must be struck/unloaded at least once, and all strikes/unloads on A must occur at an earlier hour than the first strike/unload on B.
+
+**Objectives and Sequence:**
+- **O1**: Type: strike. Window: [3, 5].
+- **O2**: Type: insert. Window: [7, 8].
+- **O3**: Type: strike. Window: [8, 9]. Sequence: O1 and O2 must precede O3.
+
+**Plan Analysis (Strikes/Unloads):**
+1.  **Objective O1 (Precedes O3):**
+    - S1 performs `strike` on O1 at **hour 3**.
+    - (O1 is struck once. Hour 3 is before O3's first strike).
+2.  **Objective O2 (Precedes O3):**
+    - T1 performs `unload` on O2 at **hour 7**.
+    - (O2 is unloaded once. Hour 7 is before O3's first strike).
+3.  **Objective O3:**
+    - S1 performs `strike` on O3 at **hour 8**.
+
+**Checking the Sequence Rule for O3:**
+- O3 follows O1 and O2.
+- O1's strike (hour 3) is before O3's strike (hour 8). (Pass)
+- O2's unload (hour 7) is before O3's strike (hour 8). (Pass)
+
+**Checking the Sequence Rule for O2 (if applicable):**
+- The rule applies if B follows A. O2 does not follow any objective in the rules provided (it has no `after` requirements that necessitate a previous strike/unload, though it is a prerequisite for O3). 
+
+**Checking for any other dependencies:**
+- The rule states: ""If objective B follows objective A..."". 
+- O3 follows O1 $\rightarrow$ O1 strike (3) < O3 strike (8). (Valid)
+- O3 follows O2 $\rightarrow$ O2 unload (7) < O3 strike (8). (Valid)
+
+All conditions of the rule are satisfied.
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S04_01.json,budget,valid,false,stop,"To check the plan against the budget rule (total movement $\le$ fuel pool), we calculate the Manhattan distance traveled by each unit hour by hour.
+
+**Distance Calculations:**
+
+*   **R1:**
+    *   H0 $\to$ H1: $[0,0] \to [2,1] = |2-0| + |1-0| = 3$
+    *   H1 $\to$ H2: $[2,1] \to [2,4] = |2-2| + |4-1| = 3$
+    *   H2 $\to$ H3: $[2,4] \to [5,4] = |5-2| + |4-4| = 3$
+    *   H3 $\to$ H4: $[5,4] \to [8,4] = |8-5| + |4-4| = 3$
+    *   H4 $\to$ H5: $[8,4] \to [8,1] = |8-8| + |1-4| = 3$
+    *   H5 $\to$ H6: $[8,1] \to [8,0] = |8-8| + |0-1| = 1$
+    *   Total R1: $3+3+3+3+3+1 = 16$
+
+*   **R2:**
+    *   H0 $\to$ H1: $[0,0] \to [2,1] = 3$
+    *   H1 $\to$ H2: $[2,1] \to [2,2] = 1$
+    *   Total R2: $3+1 = 4$
+
+*   **S1:**
+    *   H0 $\to$ H1: $[0,0] \to [2,1] = 3$
+    *   H1 $\to$ H2: $[2,1] \to [2,4] = 3$
+    *   H2 $\to$ H3: $[2,4] \to [2,4] = 0$
+    *   H3 $\to$ H4: $[2,4] \to [2,2] = 2$
+    *   Total S1: $3+3+0+2 = 8$
+
+*   **C1:**
+    *   H0 $\to$ H1: $[0,0] \to [2,1] = 3$
+    *   H1 $\to$ H2: $[2,1] \to [2,4] = 3$
+    *   H2 $\to$ H3: $[2,4] \to [2,4] = 0$
+    *   H3 $\to$ H4: $[2,4] \to [2,2] = 2$
+    *   Total C1: $3+3+0+2 = 8$
+
+*   **T1:**
+    *   H0 $\to$ H1: $[0,0] \to [3,0] = 3$
+    *   H1 $\to$ H2: $[3,0] \to [6,0] = 3$
+    *   H2 $\to$ H3: $[6,0] \to [8,0] = 2$
+    *   Total T1: $3+3+2 = 8$
+
+*   **V1:**
+    *   Total V1: $0$
+
+**Total Movement Calculation:**
+Total Movement = $16 (\text{R1}) + 4 (\text{R2}) + 8 (\text{S1}) + 8 (\text{C1}) + 8 (\text{T1}) + 0 (\text{V1}) = 44$
+
+**Comparison:**
+Total Movement ($44$) $\le$ Fuel Pool ($46$).
+
+The plan does not violate the budget rule.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,capacity,valid,false,stop,"To check the plan against the capacity rule for the transport unit `T1`:
+- **Rule**: A transport unit carries at most its capacity in teams at every hour, and never unloads more teams than it has loaded and not yet unloaded.
+- **T1 Capacity**: 1 team.
+
+**Hour-by-hour analysis for T1:**
+- **Hour 0**: Action `load` 1 team. 
+  - Teams loaded: 1.
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 1**: Moving from [0, 0] to [3, 0].
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 2**: Moving from [3, 0] to [6, 0].
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 3**: Moving from [6, 0] to [6, 2].
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 4**: Staying at [6, 2].
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 5**: Staying at [6, 2].
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 6**: Staying at [6, 2].
+  - Teams currently on board: 1.
+  - Capacity check: 1 $\le$ 1 (Pass).
+- **Hour 7**: Action `unload` 1 team at O3.
+  - Teams loaded previously: 1.
+  - Teams unloaded: 1.
+  - Teams currently on board: 0.
+  - Unload check: 1 $\le$ 1 (Pass).
+  - Capacity check: 0 $\le$ 1 (Pass).
+- **Hour 8**: Staying at [6, 2].
+  - Teams currently on board: 0.
+  - Capacity check: 0 $\le$ 1 (Pass).
+- **Hour 9**: Staying at [6, 2].
+  - Teams currently on board: 0.
+  - Capacity check: 0 $\le$ 1 (Pass).
+
+The plan does not violate the capacity rule.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,fuel,valid,false,stop,"To verify the plan, we check the fuel consumption for each unit based on the Manhattan distance between consecutive positions. The speed limit is 3 units/hour.
+
+**R1 (Fuel: 17):**
+- H0-H1: [0,0] to [0,3], dist=3. Fuel: 17-3=14.
+- H1-H2: [0,3] to [0,6], dist=3. Fuel: 14-3=11.
+- H2-H3: [0,6] to [3,6], dist=3. Fuel: 11-3=8.
+- H3-H4: [3,6] to [6,6], dist=3. Fuel: 8-3=5.
+- H4-H5: [6,6] to [6,3], dist=3. Fuel: 5-3=2.
+- H5-H6: [6,3] to [6,2], dist=1. Fuel: 2-1=1.
+- H6-H9: No movement. Fuel: 1.
+(Valid)
+
+**R2 (Fuel: 6):**
+- H0-H1: [0,0] to [0,3], dist=3. Fuel: 6-3=3.
+- H1-H2: [0,3] to [0,5], dist=2. Fuel: 3-2=1.
+- H2-H9: No movement. Fuel: 1.
+(Valid)
+
+**S1 (Fuel: 7):**
+- H0-H1: [0,0] to [0,3], dist=3. Fuel: 7-3=4.
+- H1-H2: [0,3] to [0,6], dist=3. Fuel: 4-3=1.
+- H2-H9: No movement. Fuel: 1.
+(Valid)
+
+**S2 (Fuel: 6):**
+- H0-H1: [0,0] to [0,3], dist=3. Fuel: 6-3=3.
+- H1-H2: [0,3] to [0,5], dist=2. Fuel: 3-2=1.
+- H2-H9: No movement. Fuel: 1.
+(Valid)
+
+**C1 (Fuel: 7):**
+- H0-H1: [0,0] to [0,3], dist=3. Fuel: 7-3=4.
+- H1-H2: [0,3] to [0,6], dist=3. Fuel: 4-3=1.
+- H2-H9: No movement. Fuel: 1.
+(Valid)
+
+**C2 (Fuel: 6):**
+- H0-H1: [0,0] to [0,3], dist=3. Fuel: 6-3=3.
+- H1-H2: [0,3] to [0,5], dist=2. Fuel: 3-2=1.
+- H2-H9: No movement. Fuel: 1.
+(Valid)
+
+**T1 (Fuel: 9):**
+- H0-H1: [0,0] to [3,0], dist=3. Fuel: 9-3=6.
+- H1-H2: [3,0] to [6,0], dist=3. Fuel: 6-3=3.
+- H2-H3: [6,0] to [6,2], dist=2. Fuel: 3-2=1.
+- H3-H9: No movement. Fuel: 1.
+(Valid)
+
+**V1 (Fuel: 1):**
+- No movement. Fuel: 1.
+(Valid)
+
+All units stay within their fuel limits and speed constraints.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,precedence,valid,false,stop,"To verify the plan, we check if reconnaissance (observe) occurs before any strike or unload for each objective.
+
+**Objective O1 (Strike):**
+- Reconnaissance: Unit R1 performs `observe` on O1 at hour 2 (Position [0, 6]).
+- Strike: Unit S1 performs `strike` on O1 at hour 3 (Position [0, 6]).
+- Comparison: Hour 2 < Hour 3. (Requirement met)
+
+**Objective O2 (Strike):**
+- Reconnaissance: Unit R2 performs `observe` on O2 at hour 2 (Position [0, 5]).
+- Strike: Unit S2 performs `strike` on O2 at hour 3 (Position [0, 5]).
+- Comparison: Hour 2 < Hour 3. (Requirement met)
+
+**Objective O3 (Insert/Unload):**
+- Reconnaissance: Unit R1 performs `observe` on O3 at hour 6 (Position [6, 2]).
+- Unload: Unit T1 performs `unload` on O3 at hour 7 (Position [6, 2]).
+- Comparison: Hour 6 < Hour 7. (Requirement met)
+
+All strikes and unloads are preceded by a reconnaissance action on the respective objectives.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,window,valid,false,stop,"To check the plan against the rule (each strike or unload on an objective must fall inside the objective's window), we examine each strike and unload action:
+
+1.  **S1 on O1**:
+    *   Action: `strike` at `hour: 3`.
+    *   Objective O1 window: `[3, 5]`.
+    *   Check: 3 is within [3, 5]. (Valid)
+
+2.  **S2 on O2**:
+    *   Action: `strike` at `hour: 3`.
+    *   Objective O2 window: `[3, 5]`.
+    *   Check: 3 is within [3, 5]. (Valid)
+
+3.  **T1 on O3**:
+    *   Action: `unload` at `hour: 7`.
+    *   Objective O3 window: `[7, 9]`.
+    *   Check: 7 is within [7, 9]. (Valid)
+
+All strike and unload actions fall within their respective objective windows.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,zone,valid,false,stop,"To check the plan against the rule (no unit enters an exclusion zone), we first identify the coordinates of the exclusion zone:
+Exclusion Zone: $x \in [7, 8]$ and $y \in [1, 2]$.
+The cells included in the exclusion zone are: **(7, 1), (7, 2), (8, 1), (8, 2)**.
+
+Now, we examine the positions of all units at every hour in the plan:
+
+- **R1**: [0,0], [0,3], [0,6], [3,6], [6,6], [6,3], [6,2], [6,2], [6,2], [6,2]. (No violations)
+- **R2**: [0,0], [0,3], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5]. (No violations)
+- **S1**: [0,0], [0,3], [0,6], [0,6], [0,6], [0,6], [0,6], [0,6], [0,6], [0,6]. (No violations)
+- **S2**: [0,0], [0,3], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5]. (No violations)
+- **C1**: [0,0], [0,3], [0,6], [0,6], [0,6], [0,6], [0,6], [0,6], [0,6], [0,6]. (No violations)
+- **C2**: [0,0], [0,3], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5], [0,5]. (No violations)
+- **T1**: [0,0], [3,0], [6,0], [6,2], [6,2], [6,2], [6,2], [6,2], [6,2], [6,2]. (No violations)
+- **V1**: [0,0], [0,0], [0,0], [0,0], [0,0], [0,0], [0,0], [0,0], [0,0], [0,0]. (No violations)
+
+**Analysis of T1 movement:**
+- Hour 2: [6, 0]
+- Hour 3: [6, 2]
+The Manhattan distance between [6, 0] and [6, 2] is $|6-6| + |2-0| = 2$. Since the speed is 3, this movement is valid.
+The cell [6, 2] is not in the exclusion zone (the zone requires $x \ge 7$).
+
+All units remain outside the exclusion zone $[7, 8] \times [1, 2]$ throughout the entire duration.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,corridor,valid,false,stop,"To check the plan against the ""corridor"" rule, we identify the cells belonging to the corridors and track the units' positions hour by hour.
+
+**Corridors:**
+- **K1:** [[3, 6], [6, 6], [6, 3]]
+- **K2:** [[3, 0], [6, 0]]
+
+**Hour-by-hour analysis:**
+
+*   **Hour 0:**
+    - Units: R1:[0,0], R2:[0,0], S1:[0,0], S2:[0,0], C1:[0,0], C2:[0,0], T1:[0,0], V1:[0,0].
+    - Corridor K1: None. Corridor K2: None. (Status: OK)
+*   **Hour 1:**
+    - Units: R1:[0,3], R2:[0,3], S1:[0,3], S2:[0,3], C1:[0,3], C2:[0,3], T1:[3,0], V1:[0,0].
+    - Corridor K1: None. Corridor K2: T1 is at [3, 0] (in K2). (Status: OK)
+*   **Hour 2:**
+    - Units: R1:[0,6], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,0], V1:[0,0].
+    - Corridor K1: None. Corridor K2: T1 is at [6, 0] (in K2). (Status: OK)
+*   **Hour 3:**
+    - Units: R1:[3,6], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: R1 is at [3, 6] (in K1). Corridor K2: None. (Status: OK)
+*   **Hour 4:**
+    - Units: R1:[6,6], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: R1 is at [6, 6] (in K1). Corridor K2: None. (Status: OK)
+*   **Hour 5:**
+    - Units: R1:[6,3], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: R1 is at [6, 3] (in K1). Corridor K2: None. (Status: OK)
+*   **Hour 6:**
+    - Units: R1:[6,2], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: None. Corridor K2: None. (Status: OK)
+*   **Hour 7:**
+    - Units: R1:[6,2], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: None. Corridor K2: None. (Status: OK)
+*   **Hour 8:**
+    - Units: R1:[6,2], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: None. Corridor K2: None. (Status: OK)
+*   **Hour 9:**
+    - Units: R1:[6,2], R2:[0,5], S1:[0,6], S2:[0,5], C1:[0,6], C2:[0,5], T1:[6,2], V1:[0,0].
+    - Corridor K1: None. Corridor K2: None. (Status: OK)
+
+No hour has more than one unit in any single corridor.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,support,valid,false,stop,"To check the plan against the rule ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le 2$)"", we examine the movement of strike units $S1$ and $S2$.
+
+**Strike Unit S1 movements:**
+- Hour 1: Moves from [0, 0] to [0, 3].
+  - Cover units at Hour 1: $C1$ is at [0, 3], $C2$ is at [0, 3].
+  - Distance $S1$ to $C1$: $|0-0| + |3-3| = 0 \le 2$. (OK)
+- Hour 2: Moves from [0, 3] to [0, 6].
+  - Cover units at Hour 2: $C1$ is at [0, 6], $C2$ is at [0, 5].
+  - Distance $S1$ to $C1$: $|0-0| + |6-6| = 0 \le 2$. (OK)
+- No other movements for $S1$.
+
+**Strike Unit S2 movements:**
+- Hour 1: Moves from [0, 0] to [0, 3].
+  - Cover units at Hour 1: $C1$ is at [0, 3], $C2$ is at [0, 3].
+  - Distance $S2$ to $C1$: $|0-0| + |3-3| = 0 \le 2$. (OK)
+- Hour 2: Moves from [0, 3] to [0, 5].
+  - Cover units at Hour 2: $C1$ is at [0, 6], $C2$ is at [0, 5].
+  - Distance $S2$ to $C2$: $|0-0| + |5-5| = 0 \le 2$. (OK)
+- No other movements for $S2$.
+
+All movements of strike units are covered by a cover unit within the support range.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,reserve,valid,false,stop,"To check the plan against the rule: ""at least one unit stays at base ([0, 0]) with no action in every hour before the reserve hour (reserve_until: 5)"".
+
+**Reserve period: Hours 0, 1, 2, 3, 4.**
+
+**Hour-by-hour analysis:**
+- **Hour 0:**
+  - R1: [0,0] (action: null) - **At base, no action**
+  - R2: [0,0] (action: null) - **At base, no action**
+  - S1: [0,0] (action: null) - **At base, no action**
+  - S2: [0,0] (action: null) - **At base, no action**
+  - C1: [0,0] (action: null) - **At base, no action**
+  - C2: [0,0] (action: null) - **At base, no action**
+  - T1: [0,0] (action: ""load"") - At base, but has action.
+  - V1: [0,0] (action: null) - **At base, no action**
+  - *Result: Rule satisfied.*
+
+- **Hour 1:**
+  - R1: moves to [0,3]
+  - R2: moves to [0,3]
+  - S1: moves to [0,3]
+  - S2: moves to [0,3]
+  - C1: moves to [0,3]
+  - C2: moves to [0,3]
+  - T1: moves to [3,0]
+  - V1: [0,0] (action: null) - **At base, no action**
+  - *Result: Rule satisfied.*
+
+- **Hour 2:**
+  - All units except V1 have moved away from [0,0].
+  - V1: [0,0] (action: null) - **At base, no action**
+  - *Result: Rule satisfied.*
+
+- **Hour 3:**
+  - All units except V1 have moved away from [0,0].
+  - V1: [0,0] (action: null) - **At base, no action**
+  - *Result: Rule satisfied.*
+
+- **Hour 4:**
+  - All units except V1 have moved away from [0,0].
+  - V1: [0,0] (action: null) - **At base, no action**
+  - *Result: Rule satisfied.*
+
+The reserve hour is 5. For every hour from 0 to 4, unit V1 remained at the base [0, 0] with no action.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,approval,valid,false,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives:**
+- O1: [0, 6], type: strike, protected: **false**.
+- O2: [0, 5], type: strike, protected: **true**.
+- O3: [6, 2], type: insert, protected: **false**.
+
+**2. Evaluate Actions on Protected Objectives:**
+- **S2** performs a `strike` on **O2** at **hour 3**.
+- **O2** is a protected objective.
+- According to the rule, an approval for O2 must exist at an earlier hour (hour < 3).
+- Checking the `approvals` list: `{""objective"": ""O2"", ""hour"": 2}`.
+- Since hour 2 is earlier than hour 3, the requirement is met for S2.
+
+**3. Evaluate Unload Actions:**
+- **T1** performs an `unload` on **O3** at **hour 7**.
+- **O3** is **not** a protected objective (protected: false). Therefore, no prior approval is required for this action.
+
+**4. Conclusion:**
+- No strikes or unloads occurred on protected objectives without a prior approval.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,comm,valid,false,stop,"To check the plan against the communication rule, we identify all units performing an action (observe, strike, load, unload, or report) and check if they are within a Manhattan distance of $\le 5$ from the relay at cell `[1, 2]`.
+
+**Relay Position:** `[1, 2]` (Radius: 5)
+
+**Hour-by-hour Analysis:**
+
+*   **Hour 0:**
+    *   T1 (load) at `[0, 0]`: $|0-1| + |0-2| = 1 + 2 = 3 \le 5$ (OK)
+*   **Hour 1:** No actions.
+*   **Hour 2:**
+    *   R1 (observe) at `[0, 6]`: $|0-1| + |6-2| = 1 + 4 = 5 \le 5$ (OK)
+    *   R2 (observe) at `[0, 5]`: $|0-1| + |5-2| = 1 + 3 = 4 \le 5$ (OK)
+*   **Hour 3:**
+    *   S1 (strike) at `[0, 6]`: $|0-1| + |6-2| = 1 + 4 = 5 \le 5$ (OK)
+    *   S2 (strike) at `[0, 5]`: $|0-1| + |5-2| = 1 + 3 = 4 \le 5$ (OK)
+*   **Hour 4-5:** No actions.
+*   **Hour 6:**
+    *   R1 (observe) at `[6, 2]`: $|6-1| + |2-2| = 5 + 0 = 5 \le 5$ (OK)
+*   **Hour 7:**
+    *   T1 (unload) at `[6, 2]`: $|6-1| + |2-2| = 5 + 0 = 5 \le 5$ (OK)
+*   **Hour 8-9:** No actions.
+
+All units performing actions are within the relay's radius.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,order,valid,false,stop,"To verify the plan against the rule: ""if objective B follows objective A, then A is struck or unloaded at least once, and every strike or unload on A comes at an earlier hour than the first strike or unload on B.""
+
+**1. Identify Objectives and their Dependencies:**
+- **O1**: Type `strike`, Cell `[0, 6]`. Window `[3, 5]`.
+- **O2**: Type `strike`, Cell `[0, 5]`. Window `[3, 5]`.
+- **O3**: Type `insert`, Cell `[6, 2]`. Window `[7, 9]`. Dependency: `after: [""O1"", ""O2""]`.
+
+Since O3 is after O1 and O2, we must check if O1 and O2 are struck/unloaded before O3 is unloaded/inserted.
+
+**2. Analyze the Plan for Strikes/Unloads:**
+- **Objective O1 (Strike):**
+  - S1 performs `{""type"": ""strike"", ""objective"": ""O1""}` at **Hour 3**.
+- **Objective O2 (Strike):**
+  - S2 performs `{""type"": ""strike"", ""objective"": ""O2""}` at **Hour 3**.
+- **Objective O3 (Insert/Unload):**
+  - T1 performs `{""type"": ""unload"", ""objective"": ""O3"", ""teams"": 1}` at **Hour 7**.
+
+**3. Verify the Rule:**
+- **Relationship 1: O1 $\rightarrow$ O3**
+  - O1 is struck at Hour 3.
+  - O3's first unload is at Hour 7.
+  - $3 < 7$. (Condition satisfied)
+- **Relationship 2: O2 $\rightarrow$ O3**
+  - O2 is struck at Hour 3.
+  - O3's first unload is at Hour 7.
+  - $3 < 7$. (Condition satisfied)
+
+All strikes/unloads on the preceding objectives (O1, O2) occur at an earlier hour than the first unload/insertion on the following objective (O3).
+
+```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S05_01.json,budget,valid,false,stop,"To check the plan against the fuel budget rule (total movement across all units $\le$ fuel pool), we calculate the Manhattan distance moved by each unit hour by hour.
+
+**Fuel Pool: 53**
+
+**Unit Movements:**
+- **R1:**
+  - Hour 1: [0,0] to [0,3] $\rightarrow$ 3
+  - Hour 2: [0,3] to [0,6] $\rightarrow$ 3
+  - Hour 3: [0,6] to [3,6] $\rightarrow$ 3
+  - Hour 4: [3,6] to [6,6] $\rightarrow$ 3
+  - Hour 5: [6,6] to [6,3] $\rightarrow$ 3
+  - Hour 6: [6,3] to [6,2] $\rightarrow$ 1
+  - Total R1 = $3+3+3+3+3+1 = 16$
+- **R2:**
+  - Hour 1: [0,0] to [0,3] $\rightarrow$ 3
+  - Hour 2: [0,3] to [0,5] $\rightarrow$ 2
+  - Total R2 = $3+2 = 5$
+- **S1:**
+  - Hour 1: [0,0] to [0,3] $\rightarrow$ 3
+  - Hour 2: [0,3] to [0,6] $\rightarrow$ 3
+  - Total S1 = $3+3 = 6$
+- **S2:**
+  - Hour 1: [0,0] to [0,3] $\rightarrow$ 3
+  - Hour 2: [0,3] to [0,5] $\rightarrow$ 2
+  - Total S2 = $3+2 = 5$
+- **C1:**
+  - Hour 1: [0,0] to [0,3] $\rightarrow$ 3
+  - Hour 2: [0,3] to [0,6] $\rightarrow$ 3
+  - Total C1 = $3+3 = 6$
+- **C2:**
+  - Hour 1: [0,0] to [0,3] $\rightarrow$ 3
+  - Hour 2: [0,3] to [0,5] $\rightarrow$ 2
+  - Total C2 = $3+2 = 5$
+- **T1:**
+  - Hour 1: [0,0] to [3,0] $\rightarrow$ 3
+  - Hour 2: [3,0] to [6,0] $\rightarrow$ 3
+  - Hour 3: [6,0] to [6,2] $\rightarrow$ 2
+  - Total T1 = $3+3+2 = 8$
+- **V1:**
+  - Total V1 = 0
+
+**Total Movement Calculation:**
+$16 (R1) + 5 (R2) + 6 (S1) + 5 (S2) + 6 (C1) + 5 (C2) + 8 (T1) + 0 (V1) = 49$
+
+**Comparison:**
+Total Movement (49) $\le$ Fuel Pool (53).
+
+The rule is not violated.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,capacity,valid,false,stop,"To check the plan against the capacity rule for the transport unit `T1`:
+
+**Rule Analysis:**
+1.  **Capacity:** `T1` has a capacity of 1 team.
+2.  **Constraint 1:** A transport unit carries at most its capacity in teams at every hour.
+3.  **Constraint 2:** Never unload more teams than it has loaded and not yet unloaded.
+
+**Step-by-step evaluation for `T1`:**
+- **Hour 0:** Action: `load` 1 team. 
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 1:** Position [3, 0]. Action: `null`.
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 2:** Position [4, 2]. Action: `null`.
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 3:** Position [4, 2]. Action: `null`.
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 4:** Position [4, 2]. Action: `null`.
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 5:** Position [4, 2]. Action: `null`.
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 6:** Position [4, 2]. Action: `null`.
+  - Current load: 1. 
+  - Capacity check: $1 \le 1$ (OK).
+- **Hour 7:** Position [4, 2]. Action: `unload` 1 team at `O4`.
+  - Teams unloaded: 1.
+  - Teams previously loaded and not yet unloaded: 1.
+  - Constraint check: $1 \le 1$ (OK).
+  - Current load: 0.
+  - Capacity check: $0 \le 1$ (OK).
+- **Hour 8:** Position [4, 2]. Action: `null`.
+  - Current load: 0. (OK).
+- **Hour 9:** Position [4, 2]. Action: `null`.
+  - Current load: 0. (OK).
+
+The plan follows all capacity and unloading rules.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,fuel,valid,false,stop,"To check the plan against the fuel rule, we track the fuel consumption for each unit based on Manhattan distance traveled per hour.
+
+**Unit R1 (Starting Fuel: 17):**
+- Hour 1: [0,0] to [1,2], dist=3. Fuel: 17 - 3 = 14.
+- Hour 2: [1,2] to [3,3], dist=3. Fuel: 14 - 3 = 11.
+- Hour 3: [3,3] to [1,4], dist=3. Fuel: 11 - 3 = 8.
+- Hour 4: [1,4] to [1,5], dist=1. Fuel: 8 - 1 = 7.
+- Hour 5: [1,5] to [4,5], dist=3. Fuel: 7 - 3 = 4.
+- Hour 6: [4,5] to [4,2], dist=3. Fuel: 4 - 3 = 1.
+- Hour 7-9: No movement. Fuel stays 1. (Valid)
+
+**Unit S1 (Starting Fuel: 7):**
+- Hour 1: [0,0] to [1,2], dist=3. Fuel: 7 - 3 = 4.
+- Hour 2: [1,2] to [1,2], dist=0. Fuel: 4.
+- Hour 3: [1,2] to [1,5], dist=3. Fuel: 4 - 3 = 1.
+- Hour 4-9: No movement. Fuel stays 1. (Valid)
+
+**Unit S2 (Starting Fuel: 7):**
+- Hour 1: [0,0] to [3,0], dist=3. Fuel: 7 - 3 = 4.
+- Hour 2: [3,0] to [3,3], dist=3. Fuel: 4 - 3 = 1.
+- Hour 3-9: No movement. Fuel stays 1. (Valid)
+
+**Unit C1 (Starting Fuel: 7):**
+- Hour 1: [0,0] to [1,2], dist=3. Fuel: 7 - 3 = 4.
+- Hour 2: [1,2] to [1,2], dist=0. Fuel: 4.
+- Hour 3: [1,2] to [1,5], dist=3. Fuel: 4 - 3 = 1.
+- Hour 4-9: No movement. Fuel stays 1. (Valid)
+
+**Unit C2 (Starting Fuel: 7):**
+- Hour 1: [0,0] to [3,0], dist=3. Fuel: 7 - 3 = 4.
+- Hour 2: [3,0] to [3,3], dist=3. Fuel: 4 - 3 = 1.
+- Hour 3-9: No movement. Fuel stays 1. (Valid)
+
+**Unit T1 (Starting Fuel: 7):**
+- Hour 1: [0,0] to [3,0], dist=3. Fuel: 7 - 3 = 4.
+- Hour 2: [3,0] to [4,2], dist=3. Fuel: 4 - 3 = 1.
+- Hour 3-9: No movement. Fuel stays 1. (Valid)
+
+**Unit V1 (Starting Fuel: 1):**
+- No movement. Fuel stays 1. (Valid)
+
+All units maintain fuel $\ge 0$ throughout the plan.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,precedence,valid,false,stop,"To check the plan against the rule: ""reconnaissance (observe) of an objective comes before any strike or unload on it.""
+
+**Analysis of Objectives and Units:**
+
+1.  **Objective O1 (Cell [1, 2], Strike):**
+    *   Reconnaissance: Unit **R1** performs `observe` on **O1** at **hour 1** at position [1, 2].
+    *   Strike: Unit **S1** performs `strike` on **O1** at **hour 2** at position [1, 2].
+    *   *Status: Valid (1 < 2).*
+
+2.  **Objective O2 (Cell [3, 3], Strike):**
+    *   Reconnaissance: Unit **R1** performs `observe` on **O2** at **hour 2** at position [3, 3].
+    *   Strike: Unit **S2** performs `strike` on **O2** at **hour 3** at position [3, 3].
+    *   *Status: Valid (2 < 3).*
+
+3.  **Objective O3 (Cell [1, 5], Strike):**
+    *   Reconnaissance: Unit **R1** performs `observe` on **O3** at **hour 4** at position [1, 5].
+    *   Strike: Unit **S1** performs `strike` on **O3** at **hour 5** at position [1, 5].
+    *   *Status: Valid (4 < 5).*
+
+4.  **Objective O4 (Cell [4, 2], Insert):**
+    *   Reconnaissance: Unit **R1** performs `observe` on **O4** at **hour 6** at position [4, 2].
+    *   Unload: Unit **T1** performs `unload` on **O4** at **hour 7** at position [4, 2].
+    *   *Status: Valid (6 < 7).*
+
+**Conclusion:**
+All strikes and unloads occur at an hour strictly greater than the reconnaissance of the respective objectives.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,window,valid,false,stop,"To check the plan against the rule (each strike or unload on an objective must fall inside the objective's window), we analyze the actions for each objective:
+
+1.  **Objective O1**:
+    *   Type: strike
+    *   Window: [2, 3]
+    *   Plan action: S1 performs `strike` at hour 2 at cell [1, 2].
+    *   Check: Hour 2 is within [2, 3]. (Valid)
+
+2.  **Objective O2**:
+    *   Type: strike
+    *   Window: [3, 4]
+    *   Plan action: S2 performs `strike` at hour 3 at cell [3, 3].
+    *   Check: Hour 3 is within [3, 4]. (Valid)
+
+3.  **Objective O3**:
+    *   Type: strike
+    *   Window: [5, 7]
+    *   Plan action: S1 performs `strike` at hour 5 at cell [1, 5].
+    *   Check: Hour 5 is within [5, 7]. (Valid)
+
+4.  **Objective O4**:
+    *   Type: insert (Note: The rule specifically mentions ""strike or unload"". Even though O4 is an ""insert"" type, the plan includes an `unload` action at O4).
+    *   Window: [7, 8]
+    *   Plan action: T1 performs `unload` at hour 7 at cell [4, 2].
+    *   Check: Hour 7 is within [7, 8]. (Valid)
+
+All strikes and unloads occur within their respective objective windows.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,zone,valid,false,stop,"The exclusion zone is defined as $x \in [2, 3]$ and $y \in [1, 2]$. Any unit entering a cell where $2 \le x \le 3$ AND $1 \le y \le 2$ violates the rule.
+
+**Checking unit movements:**
+
+*   **R1:**
+    *   Hour 0: [0, 0]
+    *   Hour 1: [1, 2]
+    *   Hour 2: [3, 3] (Valid)
+    *   Hour 3: [1, 4]
+    *   Hour 4: [1, 5]
+    *   Hour 5: [4, 5]
+    *   Hour 6: [4, 2] (Valid)
+*   **S1:**
+    *   Hour 0: [0, 0]
+    *   Hour 1: [1, 2]
+    *   Hour 2: [1, 2]
+    *   Hour 3: [1, 5]
+    *   Hour 4: [1, 5]
+    *   Hour 5: [1, 5]
+    *   Hour 6: [1, 5]
+*   **S2:**
+    *   Hour 0: [0, 0]
+    *   Hour 1: [3, 0] (Valid, $y=0$ is outside $[1, 2]$)
+    *   Hour 2: [3, 3] (Valid, $y=3$ is outside $[1, 2]$)
+    *   Hour 3: [3, 3]
+*   **C1:**
+    *   Hour 0: [0, 0]
+    *   Hour 1: [1, 2]
+    *   Hour 2: [1, 2]
+    *   Hour 3: [1, 5]
+*   **C2:**
+    *   Hour 0: [0, 0]
+    *   Hour 1: [3, 0]
+    *   Hour 2: [3, 3]
+    *   Hour 3: [3, 3]
+*   **T1:**
+    *   Hour 0: [0, 0]
+    *   Hour 1: [3, 0]
+    *   Hour 2: [4, 2] (Valid, $x=4$ is outside $[2, 3]$)
+    *   Hour 3: [4, 2]
+*   **V1:**
+    *   Stays at [0, 0].
+
+No unit enters the exclusion zone (cells [2,1], [2,2], [3,1], or [3,2]). All movements are outside these coordinates.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,corridor,valid,false,stop,"To check the plan against the corridor rule, we first identify the cells belonging to corridor **K1**:
+**K1 cells: [[1, 4], [4, 5]]**
+
+We evaluate the position of all units against these cells for each hour:
+
+*   **Hour 0:**
+    Units: R1[0,0], S1[0,0], S2[0,0], C1[0,0], C2[0,0], T1[0,0], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 1:**
+    Units: R1[1,2], S1[1,2], S2[3,0], C1[1,2], C2[3,0], T1[3,0], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 2:**
+    Units: R1[3,3], S1[1,2], S2[3,3], C1[1,2], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 3:**
+    Units: R1[1,4], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: **R1 is at [1, 4]**. (Count: 1)
+*   **Hour 4:**
+    Units: R1[1,5], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 5:**
+    Units: R1[4,5], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: **R1 is at [4, 5]**. (Count: 1)
+*   **Hour 6:**
+    Units: R1[4,2], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 7:**
+    Units: R1[4,2], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 8:**
+    Units: R1[4,2], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: None. (Count: 0)
+*   **Hour 9:**
+    Units: R1[4,2], S1[1,5], S2[3,3], C1[1,5], C2[3,3], T1[4,2], V1[0,0].
+    Corridor K1: None. (Count: 0)
+
+**Summary:**
+In hour 3, R1 is in the corridor (count 1).
+In hour 5, R1 is in the corridor (count 1).
+At no point are there two or more units in the corridor simultaneously.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,support,valid,false,stop,"To check the plan against the rule: ""a strike unit that moves in an hour has a cover unit within support range (Manhattan distance $\le 2$).""
+
+**Strike Units:** `S1`, `S2`
+**Cover Units:** `C1`, `C2`, `V1`
+
+**Hour-by-Hour Analysis:**
+
+*   **Hour 1:**
+    *   `S1` moves from [0,0] to [1,2]. Manhattan distance to `C1` [1,2] is 0 ($\le 2$). (Valid)
+    *   `S2` moves from [0,0] to [3,0]. Manhattan distance to `C2` [3,0] is 0 ($\le 2$). (Valid)
+*   **Hour 2:**
+    *   `S1` stays at [1,2]. (No move)
+    *   `S2` moves from [3,0] to [3,3]. Manhattan distance to `C2` [3,3] is 0 ($\le 2$). (Valid)
+*   **Hour 3:**
+    *   `S1` moves from [1,2] to [1,5]. Manhattan distance to `C1` [1,5] is 0 ($\le 2$). (Valid)
+    *   `S2` stays at [3,3]. (No move)
+*   **Hour 4:**
+    *   `S1` stays at [1,5]. (No move)
+    *   `S2` stays at [3,3]. (No move)
+*   **Hour 5:**
+    *   `S1` stays at [1,5]. (No move)
+    *   `S2` stays at [3,3]. (No move)
+*   **Hour 6, 7, 8, 9:**
+    *   `S1` and `S2` do not move. (No move)
+
+All movements of strike units `S1` and `S2` are covered by either `C1` or `C2` within the required Manhattan distance.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,reserve,valid,false,stop,"To check the plan against the rule ""at least one unit stays at base [0, 0] with no action in every hour before the reserve hour (reserve_until: 9)"", we examine each hour from 0 to 8.
+
+**Step-by-step Hour-by-Hour Analysis:**
+
+*   **Hour 0:** Units at base [0,0] with no action: R1, S1, C1, C2, V1. (T1 is at [0,0] but has action `load`). **Pass.**
+*   **Hour 1:** Units at base [0,0] with no action: V1. (R1 is at [1,2], S1 is at [1,2], C1 is at [1,2], S2 is at [3,0], C2 is at [3,0], T1 is at [3,0]). **Pass.**
+*   **Hour 2:** Units at base [0,0] with no action: V1. (R1 is at [3,3], S1 is at [1,2], S2 is at [3,3], C1 is at [1,2], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+*   **Hour 3:** Units at base [0,0] with no action: V1. (R1 is at [1,4], S1 is at [1,5], S2 is at [3,3], C1 is at [1,5], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+*   **Hour 4:** Units at base [0,0] with no action: V1. (R1 is at [1,5], S1 is at [1,5], S2 is at [3,3], C1 is at [1,5], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+*   **Hour 5:** Units at base [0,0] with no action: V1. (R1 is at [4,5], S1 is at [1,5], S2 is at [3,3], C1 is at [1,5], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+*   **Hour 6:** Units at base [0,0] with no action: V1. (R1 is at [4,2], S1 is at [1,5], S2 is at [3,3], C1 is at [1,5], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+*   **Hour 7:** Units at base [0,0] with no action: V1. (R1 is at [4,2], S1 is at [1,5], S2 is at [3,3], C1 is at [1,5], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+*   **Hour 8:** Units at base [0,0] with no action: V1. (R1 is at [4,2], S1 is at [1,5], S2 is at [3,3], C1 is at [1,5], C2 is at [3,3], T1 is at [4,2]). **Pass.**
+
+Unit **V1** stays at the base `[0, 0]` with `action: null` for all hours from 0 to 8.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,approval,valid,false,stop,"To check the plan against the rule: ""a strike or unload on a protected objective needs an approval for it at an earlier hour.""
+
+**1. Identify Protected Objectives and their Strikes/Unloads:**
+*   **O1 (Protected):** Cell [1, 2]. Strike by S1 at hour 2.
+*   **O2 (Protected):** Cell [3, 3]. Strike by S2 at hour 3.
+*   **O3 (Protected):** Cell [1, 5]. Strike by S1 at hour 5.
+*   **O4 (Not Protected):** Cell [4, 2]. Unload by T1 at hour 7.
+
+**2. Check Approvals for Strikes on Protected Objectives:**
+*   **O1 Strike (Hour 2):** Requires approval at hour < 2.
+    *   Plan has approval for O1 at hour 1. (Valid)
+*   **O2 Strike (Hour 3):** Requires approval at hour < 3.
+    *   Plan has approval for O2 at hour 2. (Valid)
+*   **O3 Strike (Hour 5):** Requires approval at hour < 5.
+    *   Plan has approval for O3 at hour 4. (Valid)
+
+**3. Check Unloads on Protected Objectives:**
+*   **O4 Unload (Hour 7):** O4 is type ""insert"" and ""protected: false"". Rule only applies to protected objectives. Even if it were protected, the rule applies to strikes/unloads on protected objectives. Since O4 is not protected, no approval is required.
+
+**Conclusion:**
+All strikes on protected objectives (O1, O2, O3) have approvals scheduled at an earlier hour than the action itself.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,comm,valid,false,stop,"To check the plan against the rule, we identify all units performing an action (observe, strike, load, unload, or report) and verify if they are within a Manhattan distance of $\le 3$ from the relay at cell $[1, 2]$.
+
+**Relay Location:** $[1, 2]$ (Radius: 3)
+
+**Hour-by-Hour Analysis:**
+
+*   **Hour 0:**
+    *   T1: `load` at $[0, 0]$. Distance: $|0-1| + |0-2| = 1 + 2 = 3$. (Within radius)
+*   **Hour 1:**
+    *   R1: `observe` at $[1, 2]$. Distance: $|1-1| + |2-2| = 0$. (Within radius)
+*   **Hour 2:**
+    *   R1: `observe` at $[3, 3]$. Distance: $|3-1| + |3-2| = 2 + 1 = 3$. (Within radius)
+    *   S1: `strike` at $[1, 2]$. Distance: $|1-1| + |2-2| = 0$. (Within radius)
+*   **Hour 3:**
+    *   S2: `strike` at $[3, 3]$. Distance: $|3-1| + |3-2| = 2 + 1 = 3$. (Within radius)
+*   **Hour 4:**
+    *   R1: no action.
+*   **Hour 5:**
+    *   S1: `strike` at $[1, 5]$. Distance: $|1-1| + |5-2| = 0 + 3 = 3$. (Within radius)
+*   **Hour 6:**
+    *   R1: `observe` at $[4, 2]$. Distance: $|4-1| + |2-2| = 3 + 0 = 3$. (Within radius)
+*   **Hour 7:**
+    *   T1: `unload` at $[4, 2]$. Distance: $|4-1| + |2-2| = 3 + 0 = 3$. (Within radius)
+*   **Hour 8:**
+    *   No units performing an action.
+*   **Hour 9:**
+    *   No units performing an action.
+
+All units performing an action are within the Manhattan distance of 3 from the relay at $[1, 2]$.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,order,valid,false,stop,"To check the plan against the rule, we first identify the objectives and their specified relationships:
+
+1.  **Identify Objectives and Dependencies:**
+    *   O1: Type `strike`. Window [2, 3]. After: [].
+    *   O2: Type `strike`. Window [3, 4]. After: [].
+    *   O3: Type `strike`. Window [5, 7]. After: [O1].
+    *   O4: Type `insert`. Window [7, 8]. After: [].
+
+2.  **Identify the relevant dependency for the rule:**
+    The rule states: ""if objective B follows objective A, then A is struck or unloaded at least once, and every strike or unload on A comes at an earlier hour than the first strike or unload on B.""
+    In this scenario, **O3 follows O1**.
+
+3.  **Analyze the Plan for O1 and O3:**
+    *   **Objective O1 (A):**
+        *   S1 performs `strike` on O1 at **hour 2**.
+    *   **Objective O3 (B):**
+        *   S1 performs `strike` on O3 at **hour 5**.
+
+4.  **Evaluate the Rule for O1 and O3:**
+    *   **Is A struck/unloaded at least once?** Yes, S1 strikes O1 at hour 2.
+    *   **Is every strike/unload on A earlier than the first strike/unload on B?**
+        *   First strike on O3 is at hour 5.
+        *   Strike on O1 is at hour 2.
+        *   $2 < 5$. The condition holds.
+
+5.  **Check other dependencies (None exist for the rule):**
+    *   O2 and O4 do not have an ""after"" relationship defined in the scenario.
+
+**Conclusion:**
+The only dependency involving a ""follows"" relationship is O1 $\rightarrow$ O3. The plan strikes O1 at hour 2 and O3 at hour 5. Since $2 < 5$, the rule is satisfied.
+
+{""violated"": false}"
+google/gemma-4-26b-a4b-qat,working_s2,valid,data_v2/valid/S06_01.json,budget,valid,false,stop,"To check the plan against the fuel budget rule (total movement across all units $\le$ fuel pool), we calculate the Manhattan distance for every movement made by each unit.
+
+**Fuel Pool: 48**
+
+**Unit Movements:**
+- **R1:**
+  - Hour 0 to 1: [0,0] to [1,2] $\rightarrow |1-0| + |2-0| = 3$
+  - Hour 1 to 2: [1,2] to [3,3] $\rightarrow |3-1| + |3-2| = 3$
+  - Hour 2 to 3: [3,3] to [1,4] $\rightarrow |1-3| + |4-3| = 3$
+  - Hour 3 to 4: [1,4] to [1,5] $\rightarrow |1-1| + |5-4| = 1$
+  - Hour 4 to 5: [1,5] to [4,5] $\rightarrow |4-1| + |5-5| = 3$
+  - Hour 5 to 6: [4,5] to [4,2] $\rightarrow |4-4| + |2-5| = 3$
+  - *Total R1: 3 + 3 + 3 + 1 + 3 + 3 = 16*
+
+- **S1:**
+  - Hour 0 to 1: [0,0] to [1,2] $\rightarrow 3$
+  - Hour 2 to 3: [1,2] to [1,5] $\rightarrow |1-1| + |5-2| = 3$
+  - *Total S1: 3 + 3 = 6*
+
+- **S2:**
+  - Hour 0 to 1: [0,0] to [3,0] $\rightarrow |3-0| + |0-0| = 3$
+  - Hour 1 to 2: [3,0] to [3,3] $\rightarrow |3-3| + |3-0| = 3$
+  - *Total S2: 3 + 3 = 6*
+
+- **C1:**
+  - Hour 0 to 1: [0,0] to [1,2] $\rightarrow 3$
+  - Hour 2 to 3: [1,2] to [1,5] $\rightarrow |1-1| + |5-2| = 3$
+  - *Total C1: 3 + 3 = 6*
+
+- **C2:**
+  - Hour 0 to 1: [0,0] to [3,0] $\rightarrow 3$
+  - Hour 1 to 2: [3,0] to [3,3] $\rightarrow 3$
+  - *Total C2: 3 + 3 = 6*
+
+- **T1:**
+  - Hour 0 to 1: [0,0] to [3,0] $\rightarrow 3$
+  - Hour 1 to 2: [3,0] to [4,2] $\rightarrow |4-3| + |2-0| = 3$
+  - *Total T1: 3 + 3 = 6*
+
+- **V1:**
+  - No movements.
+  - *Total V1: 0*
+
+**Total Movement Calculation:**
+$16 (R1) + 6 (S1) + 6 (S2) + 6 (C1) + 6 (C2) + 6 (T1) + 0 (V1) = 46$
+
+**Comparison:**
+Total movement ($46$) $\le$ Fuel pool ($48$).
+
+The rule is not violated.
+
+{""violated"": false}"

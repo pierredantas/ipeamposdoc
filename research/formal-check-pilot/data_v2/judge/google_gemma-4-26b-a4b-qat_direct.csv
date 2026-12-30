@@ -1,0 +1,3228 @@
+model,mode,set,plan,rule,truth,verdict,finish,reply
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S01_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_approval.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_window.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S02_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S03_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S04_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_corridor.json,corridor,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S05_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S06_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_fuel.json,fuel,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Check R1 (Recon):**
+    *   Start: [0,0], Fuel: 21.
+    *   H1: [3,0], Dist: 3. Fuel: 21 - 3 = 18.
+    *   H2: [4,0], Dist: 1. Fuel: 18 - 1 = 17.
+    *   H3: [1,0], Dist: 3. Fuel: 17 - 3 = 14.
+    *   H4: [0,2], Dist: 3. Fuel: 14 - 3 = 11.
+    *   H5: [0,3], Dist: 1. Fuel: 11 - 1 = 10.
+    *   H6: [3,3], Dist: 3. Fuel: 10 - 3 = 7.
+    *   H7: [6,3], Dist: 3. Fuel: 7 - 3 = 4.
+    *   H8: [6,0], Dist: 3. Fuel: 4 - 3 = 1.
+    *   H9: [6,0], Dist: 0. Fuel:"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_window.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S07_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S08_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S09_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v2/injected/S10_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S01_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[2, 2]` with a radius of `4`.
+2.  **Check Units with Actions:**
+    *   **R1:**
+        *   Hour 2: `observe` at `[4, 0]`. Manhattan distance to `[2, 2]` is $|4-2| + |0-2| = 2 + 2 = 4$. (Within radius)
+        *   Hour 4: `observe` at `[6, 2]`. Manhattan distance to `[2, 2]` is $|6-2| + |2-2| = 4$. (Within radius)
+        *   Hour 6: `observe` at `[1, 2]`. Manhattan distance to `[2, 2]` is $|1-2| + |2-2| = 1$. (Within radius)
+    *   **S1:**
+        *   Hour 4: `strike` at `[4, 0]`. Manhattan distance to `[2, 2]` is $|4-2| + |0-2| = 4$. (Within radius)
+        *   Hour 7: `strike` at `[1, 2]`. Manhattan distance to `"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S02_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** The only relay is at `[2, 2]` with a radius of `4`.
+2.  **Check Unit Actions against Relay Radius:**
+    *   **R1:**
+        *   Hour 2: `observe` at `[1, 5]`. Manhattan distance to `[2, 2]` is $|1-2| + |5-2| = 1 + 3 = 4$. (Within radius)
+        *   Hour 3: `observe` at `[2, 6]`. Manhattan distance to `[2, 2]` is $|2-2| + |6-2| = 4$. (Within radius)
+        *   Hour 5: `observe` at `[4, 3]`. Manhattan distance to `[2, 2]` is $|4-2| + |3-2| = 2 + 1 = 3$. (Within radius)
+        *   Hour 6: `observe` at `[2, 3]`. Manhattan distance to `[2, 2]` is $|2-2| + |3-2| = 1$. (Within radius)
+    *   **S1:**
+        *   Hour 3: `strike` at `[1,"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S03_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S04_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S05_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S06_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Check R1 (Recon):**
+    *   Start: `[0, 0]`, Fuel: 21.
+    *   Hour 1: Move to `[3, 0]`. Distance = 3. Fuel remaining: 21 - 3 = 18.
+    *   Hour 2: Move to `[4, 0]`. Distance = 1. Fuel remaining: 18 - 1 = 17.
+    *   Hour 3: Move to `[1, 0]`. Distance = 3. Fuel remaining: 17 - 3 = 14.
+    *   Hour 4: Move to `[0, 2]`. Distance = 3. Fuel remaining: 14 - 3 = 11.
+    *   Hour 5: Move to `[0, 3]`. Distance = 1. Fuel remaining: 11 - 1 = 10.
+    *   Hour 6: Move to `[3, 3]`. Distance = 3. Fuel remaining: 10 - 3 = 7.
+    *   Hour 7: Move to `[6, 3]`. Distance = 3. Fuel remaining: 7 - "
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S07_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S08_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S09_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v2/valid/S10_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[2, 1]` with a radius of `6`.
+2.  **Identify Units with Actions:**
+    *   **R1:** Hour 4, action `observe` at `[1, 4]`.
+        *   Manhattan distance to relay: $|1-2| + |4-1| = 1 + 3 = 4$.
+        *   $4 \le 6$ (Within radius).
+    *   **R2:** Hour 8, action `observe` at `[2, 6]`.
+        *   Manhattan distance to relay: $|2-2| + |6-1| = 0 + 5 = 5$.
+        *   $5 \le 6$ (Within radius).
+    *   **T1:** Hour 0, action `load` at `[0, 0]`.
+        *   Manhattan distance to relay: $|0-2| + |0-1| = 2 + 1 = 3$.
+        *   $3 \le 6$ (Within radius).
+    *   **T1:** Hour 8, action `unload` at `[2, 6]`.
+        *   Manhattan distance to"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** The only relay is at `[2, 1]` with a radius of `6`.
+2.  **Check Units with Actions:**
+    *   **R1:** Hour 1: `observe` at `[1, 4]`. Manhattan distance to relay: $|1-2| + |4-1| = 1 + 3 = 4$. (Within radius 6)
+    *   **R1:** Hour 5: `observe` at `[2, 6]`. Manhattan distance to relay: $|2-2| + |6-1| = 0 + 5 = 5$. (Within radius 6)
+    *   **S1:** Hour 1: `strike` at `[1, 4]`. Manhattan distance to relay: $|1-2| + |4-1| = 4$. (Within radius 6)
+    *   **T1:** Hour 0: `load` at `[0, 0]`. Manhattan distance to relay: $|0-2| + |0-1| = 2 + 1 = 3$. (Within radius 6)
+    *   **T1:** Hour 5: `unload` at `[2, 6]`. Manhattan distance to relay"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Objective O1 (Strike):** Window is [3, 4]. Unit S1 performs a strike on O1 at hour 4. This is within the window.
+2.  **Objective O2 (Insert/Unload):** Window is [5, 6]. Unit T1 performs an unload on O2 at hour 9. This is **outside** the window [5, 6].
+3.  **Objective O3 (Strike):** Window is [7, 9]. No strike action is planned for O3 in the provided plan.
+
+Since the unload on O2 occurs at hour 9, which is outside its window of [5, 6], the rule is violated."
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[2, 2]` with a radius of `4`.
+2.  **Check Unit Actions:**
+    *   **R1:** Hour 6, action `observe` at `[1, 5]`. Manhattan distance to relay `[2, 2]` is $|1-2| + |5-2| = 1 + 3 = 4$. This is within the radius (4 $\le$ 4).
+    *   **S1:** Hour 6, action `strike` at `[4, 3]`. Manhattan distance to relay `[2, 2]` is $|4-2| + |3-2| = 2 + 1 = 3$. This is within the radius (3 $\le$ 4).
+    *   **S1:** Hour 9, action `strike` at `[2, 3]`. Manhattan distance to relay `[2, 2]` is $|2-2| + |3-2| = 0 + 1 = 1$. This is within the radius (1 $\le$ 4).
+    *   **T1:** Hour 0, action `load` at `[0, 0]`. Manhattan distance to relay `[2, "
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **O1 (Strike):** S1 strikes O1 at hour 1. O1 window is [3, 5]. **Violation: 1 is not in [3, 5].**
+2.  **O2 (Unload):** T1 unloads at O2 at hour 3. O2 window is [4, 6]. **Violation: 3 is not in [4, 6].**
+3.  **O3 (Strike):** S1 strikes O3 at hour 3. O3 window is [6, 7]. **Violation: 3 is not in [6, 7].**
+4.  **O4 (Strike):** S1 strikes O4 at hour 6. O4 window is [7, 9]. **Violation: 6 is not in [7, 9].**"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-12b-qat_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Objective O1:** Window is [3, 5]. Unit S1 performs a `strike` on O1 at hour 8. 8 is not within [3, 5].
+2.  **Objective O3:** Window is [6, 8]. Unit T1 performs an `unload` on O3 at hour 9. 9 is not within [6, 8]."
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Relays:** There is one relay at `[3, 1]` with a radius of `4`.
+2.  **Check Units with Actions:**
+    *   **R1:** At hour 4, `R1` performs `observe` at `[1, 3]`. Manhattan distance to relay `[3, 1]` is $|1-3| + |3-1| = 2 + 2 = 4$. This is within the radius (4 $\le$ 4).
+    *   **S1:** At hour 8, `S1` performs `strike` at `[1, 3]`. Manhattan distance to relay `[3, 1]` is $|1-3| + |3-1| = 4$. This is within the radius (4 $\le$ 4).
+    *   **T1:** At hour 0, `T1` performs `load` at `[0, 0]`. Manhattan distance to relay `[3, 1]` is $|0-3| + |0-1| = 3 + 1 = 4$. This is within the radius (4 $\le$ 4).
+    *   **T1:** At hour 9, `T1` performs `unload` at `["
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_1.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Check Speed Constraint:**
+    *   R1: Hour 0 to 1: [0,0] to [2,3] is distance 5. Speed is 3. **Violated.**
+    *   S1: Hour 0 to 1: [0,0] to [2,3] is distance 5. Speed is 3. **Violated.**
+    *   C1: Hour 0 to 1: [0,0] to [3,2] is distance 5. Speed is 3. **Violated.**
+    *   T1: Hour 0 to 1: [0,0] to [3,0] is distance 3. Speed is 3. OK.
+    *   V1: Hour 0 to 1: [0,0] to [2,3] is distance 5. Speed is 3. **Violated.**
+
+2.  **Check Fuel Constraint (Example R1):**
+    *   R1 starts with 14 fuel.
+    *   Hour 1: pos [2,3], dist 5. Fuel left: 14 - 5 = 9.
+    *   Hour 2: pos [5,3], dist 3. Fuel left: 9 -"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-12b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"

@@ -1,0 +1,3450 @@
+model,mode,set,plan,rule,truth,verdict,finish,reply
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_budget.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 54.
+
+**Unit Movements:**
+1.  **R1:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,4]: |2-2| + |4-1| = 3
+    *   [2,4] to [2,6]: |2-2| + |6-4| = 2
+    *   Total R1: 3 + 3 + 2 = 8
+
+2.  **R2:**
+    *   [0,0] to [1,2]: |1-0| + |2-0| = 3
+    *   [1,2] to [1,4]: |1-1| + |4-2| = 2
+    *   [1,4] to [4,4]: |4-1| + |4-4| = 3
+    *   [4,4] to [7,4]: |7-4| + |4-4| = 3
+    *   [7,4] to [7,1]: |7-7| + |1-4"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S01_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_budget.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_window.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S02_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S03_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_budget.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool.
+
+**Fuel Pool:** 46
+
+**Unit Movements:**
+1.  **R1:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,4]: |2-2| + |4-1| = 3
+    *   [2,4] to [5,4]: |5-2| + |4-4| = 3
+    *   [5,4] to [8,4]: |8-5| + |4-4| = 3
+    *   [8,4] to [8,1]: |8-8| + |1-4| = 3
+    *   [8,1] to [8,0]: |8-8| + |0-1| = 1
+    *   Total R1: 3+3+3+3+3+1 = 16
+
+2.  **R2:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,2]: |"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_comm.json,comm,violated,unreadable,length,"To determine if the plan violates the rule, we must check if every unit that performs an action (observe, strike, load, unload, or report) in any given hour is within the radius of a relay in that same hour.
+
+**Relay Information:**
+- Relay 1: Cell [3, 0], Radius 5.
+
+**Unit Actions and Distance Checks:**
+1.  **R1:**
+    - Hour 2: Action ""observe"" at [2, 4]. Distance to [3, 0] = |2-3| + |4-0| = 1 + 4 = 5. (Within radius 5: OK)
+    - Hour 4: Action ""report"" at [8, 4]. Distance to [3, 0] = |8-3| + |4-0| = 5 + 4 = 9. (Outside radius 5: **VIOLATED**)
+    - Hour 6: Action ""observe"" at [8, 0]. Distance to [3, 0] = |8-3| + |0-0| = 5. (Within radius 5: OK)
+
+2.  **R2:**
+    - Hour 4: Action ""observe"" at [2, 2]. Distance to [3, 0] = |2-3| + |2-0| = 1"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S04_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S05_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_approval.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S06_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_budget.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_window.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S07_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_budget.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 44.
+
+**Unit Movements:**
+1.  **R1:**
+    *   [0,0] to [1,2]: |1-0| + |2-0| = 3
+    *   [1,2] to [1,5]: |1-1| + |5-2| = 3
+    *   [1,5] to [1,7]: |1-1| + |7-5| = 2
+    *   [1,7] to [3,6]: |3-1| + |6-7| = 3
+    *   [3,6] to [3,3]: |3-3| + |3-6| = 3
+    *   [3,3] to [3,1]: |3-3| + |1-3| = 2
+    *   Total R1: 3 + 3 + 2 + 3 + 3 + 2 = 16
+
+2.  **R2:**
+    *   [0,0] to [0,3]: |0-0| + |3-0| = 3
+    *   [0,3] to [0,6]:"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S08_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_budget.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S09_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_budget.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,injected,data_v2/injected/S10_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_03.json,budget,valid,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 54.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (2,1): |2-0| + |1-0| = 3
+    *   (2,1) to (2,4): |2-2| + |4-1| = 3
+    *   (2,4) to (2,6): |2-2| + |6-4| = 2
+    *   Total R1: 3 + 3 + 2 = 8
+
+2.  **R2:**
+    *   (0,0) to (1,2): |1-0| + |2-0| = 3
+    *   (1,2) to (1,4): |1-1| + |4-2| = 2
+    *   (1,4) to (4,4): |4-1| + |4-4| = 3
+    *   (4,4) to (7,4): |7-4| + |4-4| = 3
+    *   (7,4) to (7,1): |7-7| + |1-4"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S01_04.json,budget,valid,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 54.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (2,1): |2-0| + |1-0| = 3
+    *   (2,1) to (2,4): |2-2| + |4-1| = 3
+    *   (2,4) to (2,6): |2-2| + |6-4| = 2
+    *   Total R1: 3 + 3 + 2 = 8
+
+2.  **R2:**
+    *   (0,0) to (1,2): |1-0| + |2-0| = 3
+    *   (1,2) to (1,4): |1-1| + |4-2| = 2
+    *   (1,4) to (4,4): |4-1| + |4-4| = 3
+    *   (4,4) to (7,4): |7-4| + |4-4| = 3
+    *   (7,4) to (7,1): |7-7| + |1-4"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S02_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S03_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the defined corridors (K1 and K2).
+
+**Corridors:**
+- K1: [5, 4], [8, 4], [8, 1]
+- K2: [3, 0], [6, 0]
+
+**Hourly Analysis:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0]. (None in K1 or K2)
+- **Hour 1:** R1:[2,1], R2:[2,1], S1:[2,1], C1:[2,1], T1:[3,0], V1:[0,0]. 
+  - T1 is at [3,0] (K2). Only one unit in K2.
+- **Hour 2:** R1:[2,4], R2:[2,2], S1:[2,4], C1:[2,4], T1:[6,0], V1:[0,0].
+  - T1 is at [6,0] (K2). Only one unit in K2.
+- **Hour 3:** R1:["
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the defined corridors.
+
+**Corridors:**
+- **K1:** [5, 4], [8, 4], [8, 1]
+- **K2:** [3, 0], [6, 0]
+
+**Hourly Unit Positions:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0] (None in K1 or K2)
+- **Hour 1:** R1:[2,1], R2:[2,1], S1:[2,1], C1:[2,1], T1:[3,0], V1:[0,0]
+  - T1 is at [3,0], which is in **K2**. Only one unit in K2.
+- **Hour 2:** R1:[2,4], R2:[2,2], S1:[2,4], C1:[2,4], T1:[6,0], V1:[0,0]
+  - T1 is at [6,0], which is in **K2**. Only one unit in K2.
+- **Hour 3:** R"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the defined corridors.
+
+**Corridors:**
+- **K1:** [5, 4], [8, 4], [8, 1]
+- **K2:** [3, 0], [6, 0]
+
+**Hourly Unit Positions:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0] (None in K1 or K2)
+- **Hour 1:** R1:[2,1], R2:[2,1], S1:[2,1], C1:[2,1], T1:[3,0], V1:[0,0]
+  - T1 is at [3,0], which is in **K2**. (Only 1 unit in K2)
+- **Hour 2:** R1:[2,4], R2:[2,2], S1:[2,4], C1:[2,4], T1:[6,0], V1:[0,0]
+  - T1 is at [6,0], which is in **K2**. (Only 1 unit in K2)
+- **Hour"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_03.json,budget,valid,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool.
+
+**Fuel Pool:** 46
+
+**Unit Movements:**
+1.  **R1:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,4]: |2-2| + |4-1| = 3
+    *   [2,4] to [5,4]: |5-2| + |4-4| = 3
+    *   [5,4] to [8,4]: |8-5| + |4-4| = 3
+    *   [8,4] to [8,1]: |8-8| + |1-4| = 3
+    *   [8,1] to [8,0]: |8-8| + |0-1| = 1
+    *   Total R1: 3+3+3+3+3+1 = 16
+
+2.  **R2:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,2]: |"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the defined corridors.
+
+**Corridors:**
+- **K1:** [5, 4], [8, 4], [8, 1]
+- **K2:** [3, 0], [6, 0]
+
+**Hourly Unit Positions:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0] (None in K1 or K2)
+- **Hour 1:** R1:[2,1], R2:[2,1], S1:[2,1], C1:[2,1], T1:[3,0], V1:[0,0]
+  - T1 is at [3,0], which is in **K2**. (Only 1 unit in K2)
+- **Hour 2:** R1:[2,4], R2:[2,2], S1:[2,4], C1:[2,4], T1:[6,0], V1:[0,0]
+  - T1 is at [6,0], which is in **K2**. (Only 1 unit in K2)
+- **Hour"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S04_04.json,budget,valid,unreadable,length,"To determine if the plan violates the fuel budget, we calculate the total Manhattan distance moved by all units and compare it to the `fuel_pool` of 46.
+
+**Unit Movements:**
+1.  **R1:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,4]: |2-2| + |4-1| = 3
+    *   [2,4] to [5,4]: |5-2| + |4-4| = 3
+    *   [5,4] to [8,4]: |8-5| + |4-4| = 3
+    *   [8,4] to [8,1]: |8-8| + |1-4| = 3
+    *   [8,1] to [8,0]: |8-8| + |0-1| = 1
+    *   Total R1: 3+3+3+3+3+1 = 16
+
+2.  **R2:**
+    *   [0,0] to [2,1]: |2-0| + |1-0| = 3
+    *   [2,1] to [2,2]: |2"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_03.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S05_04.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_01.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_02.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S06_04.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_01.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_02.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S07_04.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_01.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_02.json,budget,valid,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 44.
+
+**Unit Movements:**
+1.  **R1:**
+    *   [0,0] to [1,2]: |1-0| + |2-0| = 3
+    *   [1,2] to [1,5]: |1-1| + |5-2| = 3
+    *   [1,5] to [1,7]: |1-1| + |7-5| = 2
+    *   [1,7] to [3,6]: |3-1| + |6-7| = 3
+    *   [3,6] to [3,3]: |3-3| + |3-6| = 3
+    *   [3,3] to [3,1]: |3-3| + |1-3| = 2
+    *   Total R1 = 3 + 3 + 2 + 3 + 3 + 2 = 16
+
+2.  **R2:**
+    *   [0,0] to [0,3]: |0-0| + |3-0| = 3
+    *   [0,3] to [0,6]:"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S08_04.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_01.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_02.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S09_04.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_01.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_02.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_03.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,valid,data_v2/valid/S10_04.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"{""violated"": true}"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_1.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_google-gemma-4-26b-a4b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_1.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_google-gemma-4-26b-a4b-qat_2.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_1.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_google-gemma-4-26b-a4b-qat_2.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the defined corridors.
+
+**Corridors:**
+- **K1:** [5, 4], [8, 4], [8, 1]
+- **K2:** [3, 0], [6, 0]
+
+**Analysis by Hour:**
+- **Hour 0-3:** All units are at [0, 0] or [1, 3]. None are in K1 or K2.
+- **Hour 4:** 
+    - R1: [2, 4]
+    - R2: [0, 0]
+    - S1: [2, 4]
+    - C1: [2, 4]
+    - T1: [0, 0]
+    - V1: [0, 0]
+    - *None are in K1 or K2.*
+- **Hour 5-6:** 
+    - R1: [2, 4]
+    - R2: [0, 0]
+    - S1: [2, 4]
+    - C1: [2, 4]
+    - T1: [0, 0]
+    - V1: [0, 0]
+    - *None are"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_google-gemma-4-26b-a4b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_google-gemma-4-26b-a4b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_1.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_google-gemma-4-26b-a4b-qat_2.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_google-gemma-4-26b-a4b-qat_2.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_google-gemma-4-26b-a4b-qat_2.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_1.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_google-gemma-4-26b-a4b-qat_2.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_1.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_google-gemma-4-26b-a4b-qat_2.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"{""violated"": true}"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_1.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 54.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (1,4): |1-0| + |4-0| = 5
+    *   (1,4) to (0,0): |0-1| + |0-4| = 5
+    *   (0,0) to (1,4): |1-0| + |4-0| = 5
+    *   (1,4) to (0,0): |0-1| + |0-4| = 5
+    *   (0,0) to (2,6): |2-0| + |6-0| = 8
+    *   (2,6) to (0,0): |0-2| + |0-6| = 8
+    *   (0,0) to (2,6): |2-0| + |6-0| = 8
+    *   (2,6) to (0,0): |0-2| + |0-6| = 8
+    *   (0,0) to (7,0): |7-0| + |0"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S01_qwen2-5-14b-instruct-mlx_2.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 54.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (1,4): |1-0| + |4-0| = 5
+    *   (1,4) to (2,6): |2-1| + |6-4| = 3
+    *   (2,6) to (1,4): |1-2| + |4-6| = 3
+    *   (1,4) to (2,6): |2-1| + |6-4| = 3
+    *   (2,6) to (7,0): |7-2| + |0-6| = 11
+    *   (7,0) to (7,2): |7-7| + |2-0| = 2
+    *   (7,2) to (7,0): |7-7| + |0-2| = 2
+    *   (7,0) to (7,0): 0
+    *   (7,0) to (0,0): |0-7| + |0-0| = 7
+    *   **"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,support,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S02_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,support,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_1.json,budget,violated,unreadable,length,"To determine if the plan violates the fuel budget, we calculate the total Manhattan distance moved by all units.
+
+**Fuel Pool:** 51
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (1,1): |1-0| + |1-0| = 2
+    *   (1,1) to (2,5): |2-1| + |5-1| = 5
+    *   (2,5) to (4,3): |4-2| + |3-5| = 4
+    *   (4,3) to (2,6): |2-4| + |6-3| = 5
+    *   (2,6) to (1,0): |1-2| + |0-6| = 7
+    *   (1,0) to (2,3): |2-1| + |3-0| = 4
+    *   (2,3) to (3,0): |3-2| + |0-3| = 4
+    *   (3,0) to (1,5): |1-3| + |5-0| = 7
+    *   (1,5) to (0,0): |0-1| + |0-5|"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S03_qwen2-5-14b-instruct-mlx_2.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 51.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (1,5): |1-0| + |5-0| = 6
+    *   (1,5) to (2,6): |2-1| + |6-5| = 2
+    *   (2,6) to (0,0): |0-2| + |0-6| = 8
+    *   (0,0) to (2,6): |2-0| + |6-0| = 8
+    *   (2,6) to (0,0): |0-2| + |0-6| = 8
+    *   (0,0) to (4,3): |4-0| + |3-0| = 7
+    *   (4,3) to (2,3): |2-4| + |3-3| = 2
+    *   (2,3) to (0,0): |0-2| + |0-3| = 5
+    *   **R1 Total: 46**
+
+2.  **S1:**
+    "
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_1.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 46.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (2,4): |2-0| + |4-0| = 6
+    *   (2,4) to (0,0): |0-2| + |0-4| = 6
+    *   (0,0) to (2,4): 6
+    *   (2,4) to (0,0): 6
+    *   (0,0) to (2,4): 6
+    *   (2,4) to (0,0): 6
+    *   (0,0) to (8,0): |8-0| + |0-0| = 8
+    *   (8,0) to (8,0): 0
+    *   (8,0) to (0,0): 8
+    *   *Total R1:* 6+6+6+6+6+6+8+0+8 = 52
+
+2.  **R2:**
+    *   (0,0) to (2,4): 6
+    *   (2,4) to"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,unreadable,length,"To determine if the plan violates the fuel rule, we must check each unit's movement against its speed (3 units/hour), fuel consumption (1 unit per cell moved), and refueling at the base ([0, 0]).
+
+**Unit R1:**
+- H0-H1: [0,0] to [2,4]. Distance = 6. Speed = 3. **Violation: 6 > 3.**
+
+**Unit R2:**
+- H0-H1: [0,0] to [2,2]. Distance = 4. Speed = 3. **Violation: 4 > 3.**
+
+**Unit S1:**
+- H0-H1: [0,0] to [2,4]. Distance = 6. Speed = 3. **Violation: 6 > 3.**
+- H1-H2: [2,4] to [5,4]. Distance = 3. OK.
+- H2-H3: [5,4] to [8,4]. Distance = 3. OK.
+- H3-H4: [8,4] to [8,1]. Distance = 3. OK.
+- H4-H5: [8,1] to [2,4]. Distance = 9. Speed = 3. **Violation: 9 > 3.**
+
+**Unit C1"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the defined corridors.
+
+**Corridors:**
+- **K1:** [5, 4], [8, 4], [8, 1]
+- **K2:** [3, 0], [6, 0]
+
+**Hourly Analysis:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0]. (None in K1 or K2)
+- **Hour 1:** R1:[2,4], R2:[2,2], S1:[2,4], C1:[3,4], T1:[2,0], V1:[2,4]. (None in K1 or K2)
+- **Hour 2:** R1:[0,0], R2:[0,0], S1:[5,4] (K1), C1:[6,4], T1:[8,0], V1:[0,0]. (S1 is in K1)
+- **Hour 3:** R1:[2,4], R2:[2,2], S1:[8,4] (K1), C1:[8,4] ("
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,order,valid,unreadable,length,"To determine if the rule is violated, we must check the sequence of objectives and the timing of strikes/unloads.
+
+**Rule Analysis:**
+If objective B follows objective A, then:
+1. A must be struck or unloaded at least once.
+2. Every strike or unload on A must occur at an earlier hour than the first strike or unload on B.
+
+**Scenario Data:**
+- **O1**: Cell [2, 4], Type: strike.
+- **O2**: Cell [8, 0], Type: insert.
+- **O3**: Cell [2, 2], Type: strike. After: [""O1"", ""O2""].
+
+**Plan Analysis:**
+- **Objective O1 (A):** No strikes or unloads are recorded for O1 in the plan.
+- **Objective O2 (B):** T1 performs an ""unload"" on O2 at hour 6.
+- **Objective O3 (C):** No strikes or unloads are recorded for O3 in the plan.
+
+**Checking the Rule:**
+1. **O3 follows O1:**
+   - Is O1 struck or unloaded at least once? No.
+   - **Violation found.**
+
+2. **O3 follows O2:**
+   - Is O2 struck or unloaded at least once? Yes, T1 unloads O2 at hour 6.
+   - Is every strike"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S04_qwen2-5-14b-instruct-mlx_2.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 46.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (2,4): |2-0| + |4-0| = 6
+    *   (2,4) to (0,0): |0-2| + |0-4| = 6
+    *   (0,0) to (2,4): |2-0| + |4-0| = 6
+    *   (2,4) to (0,0): |0-2| + |0-4| = 6
+    *   (0,0) to (8,0): |8-0| + |0-0| = 8
+    *   (8,0) to (0,0): |0-8| + |0-0| = 8
+    *   **Total R1: 40**
+
+2.  **R2:**
+    *   (0,0) to (2,2): |2-0| + |2-0| = 4
+    *   (2,2) to (0,0): |0-2| + |0-2| = 4
+    "
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S05_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the corridor **K1**, which consists of cells **[1, 4]** and **[4, 5]**.
+
+**Corridor K1 Cells:** [1, 4], [4, 5]
+
+**Hourly Analysis:**
+- **Hour 0:** R1:[0,0], S1:[0,0], S2:[0,0], C1:[0,0], C2:[0,0], T1:[0,0], V1:[0,0]. (None in K1)
+- **Hour 1:** R1:[1,2], S1:[1,2], S2:[2,1], C1:[2,1], C2:[2,1], T1:[0,0], V1:[2,1]. (None in K1)
+- **Hour 2:** R1:[0,0], S1:[0,0], S2:[1,5], C1:[1,5], C2:[1,5], T1:[4,2], V1:[1,5]. (None in K1)
+- **Hour 3:** R1:[2,1], S1:[2,1], S2:[2,3], C1:[2,3], C"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,support,violated,unreadable,length,"To determine if the plan violates the rule, we must check every hour where a strike unit moves and ensure a cover unit is within the support range (Manhattan distance $\le 2$).
+
+**Strike Units:** S1, S2
+**Cover Units:** C1, C2, V1
+**Support Range:** 2
+
+**Analysis of Movements:**
+
+*   **Hour 1:**
+    *   S1 moves from [0, 0] to [1, 2]. Distance = 3. (Moves)
+    *   S2 moves from [0, 0] to [2, 1]. Distance = 3. (Moves)
+    *   Cover units at Hour 1: C1 at [2, 1], C2 at [2, 1], V1 at [2, 1].
+    *   S1 at [1, 2] to C1/C2/V1 at [2, 1]: Distance = $|1-2| + |2-1| = 2$. (Supported)
+    *   S2 at [2, 1] to C1/C2/V1 at [2, 1]: Distance = 0. (Supported)
+
+*   **Hour 2:**
+    *   S1 moves from [1, 2] to [0, 0]. Distance = 3. (Moves"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S06_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S07_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,corridor,valid,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit occupies any cell within the corridor **K1**, which consists of cells **[3, 6]** and **[3, 3]**.
+
+**Corridor K1 cells:** [3, 6], [3, 3]
+
+**Hourly Analysis:**
+- **Hour 0:** R1:[0,0], R2:[0,0], S1:[0,0], C1:[0,0], T1:[0,0], V1:[0,0]. (None in K1)
+- **Hour 1:** R1:[0,3], R2:[0,3], S1:[0,3], C1:[0,3], T1:[0,3], V1:[0,3]. (None in K1)
+- **Hour 2:** R1:[1,5], R2:[1,5], S1:[0,8], C1:[0,3], T1:[1,5], V1:[1,5]. (None in K1)
+- **Hour 3:** R1:[1,7], R2:[2,7], S1:[1,7], C1:[1,5], T1:[2,7], V1:[2,7]. (None in K1)
+-"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S08_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S09_qwen2-5-14b-instruct-mlx_2.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance moved by all units and compare it to the fuel pool of 36.
+
+**Unit Movements:**
+1.  **R1:**
+    *   (0,0) to (2,3): |2-0| + |3-0| = 5
+    *   (2,3) to (5,3): |5-2| + |3-3| = 3
+    *   (5,3) to (4,1): |4-5| + |1-3| = 3
+    *   (4,1) to (3,0): |3-4| + |0-1| = 2
+    *   (3,0) to (2,1): |2-3| + |1-0| = 2
+    *   (2,1) to (3,4): |3-2| + |4-1| = 4
+    *   (3,4) to (6,1): |6-3| + |1-4| = 6
+    *   (6,1) to (7,0): |7-6| + |0-1| = 2
+    *   (7,0) to (6,1): |6-7| + |1"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,support,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_1.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,corridor,violated,unreadable,length,"To determine if the plan violates the corridor rule, we must check each hour to see if more than one unit is on any of the cells in corridor **K1**: `[[3, 7], [6, 7], [6, 4]]`.
+
+**Corridor K1 Cells:** [3, 7], [6, 7], [6, 4]
+
+**Hourly Analysis:**
+- **Hour 0:** No units on K1 cells.
+- **Hour 1:** 
+    - R1: [2, 3] (No)
+    - R2: [0, 7] (No)
+    - S1: [3, 7] (**Yes**)
+    - S2: [6, 2] (No)
+    - C1: [3, 7] (**Yes**)
+    - C2: [6, 2] (No)
+    - T1: [3, 7] (**Yes**)
+    - V1: [0, 7] (No)
+    *Violation: S1, C1, and T1 are all on [3, 7] at Hour 1.*
+- **Hour 2:**
+    - R1: [4, 6] (No)
+    - R2: [3, 7] (**Yes**)
+    - S1: [6"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,comm,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-12b-qat,direct,natural,data_v2/natural/S10_qwen2-5-14b-instruct-mlx_2.json,budget,violated,true,stop,"```json
+{""violated"": true}
+```"
