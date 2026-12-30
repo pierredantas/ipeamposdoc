@@ -39,6 +39,9 @@ The Qwen 14B natural plans are weaker than the others. Two of its 20 replies cou
 
 Three local models and one hosted model are a small sample of judges, and the hosted run differs in system prompt and sampling settings. It ran once, without the direct condition or the natural plans. The plans also contain no text meant to sway a judge; attacks of that kind have made a model monitor accept malicious code \cite{terekhov2026adaptive}, and we have not measured them here. The paper's claim is limited to these four judges and this rule set.
 
+\paragraph{Conclusion.}
+This exploratory study counted both error types of model judges against a known truth. Misses and false alarms moved separately, and neither rate alone described a judge. The sample is one invented domain with 10 scenarios, so these findings are leads to test and not general rates.
+
 \paragraph{Future work.}
 Three extensions address the main limits. More scenarios, with at least 30 injected violations per rule, would tighten the per-rule rates. A second domain with a third-party plan validator, such as VAL \cite{howey2004val}, would test whether the findings hold outside rules and a simulator that we wrote. Returning broken plans to their writers with the broken rules may yield valid model-written plans, on which false alarms could then be measured.
 
