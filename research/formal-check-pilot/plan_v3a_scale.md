@@ -36,3 +36,7 @@ A trial on development seeds (20 checks per model and condition) took 3.5 and 25
 ## Limits
 
 Same invented domain and rule authors as round 1. Top-up scenarios are selected for admitting an edit. 40 valid plans are few.
+
+## Amendments
+
+- **2026-12-30, run moves to a cloud GPU server.** The author chose not to run on the laptop. The run uses one AWS EC2 `g6e.xlarge` server and these GGUF builds from the `lmstudio-community` repositories: `gemma-4-12B-it-QAT-GGUF` (Q4_0, same file size as the round 1 file), `gemma-4-26B-A4B-it-QAT-GGUF` (Q4_0) and `Qwen2.5-14B-Instruct-GGUF` (Q4_K_M). Round 1 used MLX 4-bit builds of Gemma 26B and Qwen, so those two differ from round 1 in format or quantization. The server runtime replaces LM Studio on macOS and is named in the run log with its version. Data, prompts, conditions, budgets, hypotheses and analysis do not change. 234 direct checks of Gemma 12B had run on the laptop; they are discarded and all 5,040 checks run on the server.
