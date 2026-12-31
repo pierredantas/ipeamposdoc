@@ -18,7 +18,7 @@ The pilot results are in Table~\ref{tab:pilot}.
 \section{Deviations from the protocol}
 The first run departed from its frozen protocol as follows.
 \begin{itemize}
-  \item The protocol asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, 3 for order, 4 for corridor, and 8 each for zone, support and window, because some scenarios admitted no edit that broke only that rule. Rule types with fewer than ten plans are reported as counts only, as the protocol requires.
+  \item The protocol asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, 3 for order, 4 for corridor, and 8 each for zone, support, and window, because some scenarios admitted no edit that broke only that rule. Rule types with fewer than ten plans are reported as counts only, as the protocol requires.
   \item The protocol described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
   \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The protocol allowed this outcome.
   \item The protocol says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
