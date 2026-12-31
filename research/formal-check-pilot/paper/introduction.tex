@@ -51,9 +51,9 @@ Figure~\ref{fig:design} places the study in a planning pipeline, a chain of auto
 \draw[arr] (ck.south) -- (cmp.north);
 \draw[arr] (sim) -- (cmp);
 \draw[arr] (cmp) -- (out);
-\node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution. Gap: both errors per rule, military-style plans, known truth}] {};
+\node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution}] {};
 \end{tikzpicture}
-\caption{Study design. A planner, a model that writes plans, proposes a plan, and a model judge checks it rule by rule. A simulator gives the truth for the same plan, and comparing the two counts misses and false alarms. Shaded boxes mark what this study adds. The study does not test the return of a rejected plan to the planner.}
+\caption{Study design. A planner, a model that writes plans, proposes a plan, and a model judge checks it rule by rule. A simulator gives the truth for the same plan, and comparing the two counts misses and false alarms. Shaded boxes, inside the dashed frame, mark what this study adds to fill the gap: both errors, rule by rule, on military-style plans with a known truth. The study does not test the return of a rejected plan to the planner.}
 \label{fig:design}
 \end{figure}
 
