@@ -13,7 +13,7 @@ Each scenario uses a $10 \times 10$ grid and 10 hourly steps. It holds three to 
 
 A plan lists, for every unit and hour, a position and at most one action (observe, strike, load, unload or report), plus a list of approvals with their hours. The simulator counts a plan as valid only when it can parse the plan, every action has an effect, no rule is broken, and every objective is completed.
 
-Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has unit tests in the repository. An AI coding assistant helped write the code, and the first author read and checked the simulator and the rule text.
+Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has automated tests in the repository. An AI coding assistant helped write the code, and the first author read and checked the simulator and the rule text.
 
 \input{tables/rules}
 
@@ -48,7 +48,7 @@ We built three sets, summarized in Table~\ref{tab:sets}.
 
 \subsection{Judges}
 
-We used three open-weight models that ran on a laptop, served through LM Studio, a program that runs models on a local computer. The models were Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. We call them Gemma 26B, Gemma 12B, and Qwen 14B. Each call had a context of 8,192 tokens, the units of text a model processes. Each model served as a writer and as a judge. Calls ran at temperature 0, which favors the most likely word at each step, with no separate allowance for hidden reasoning. We did not record the LM Studio version or the model file hashes for the first run.
+We used three open-weight models that ran on a laptop, served through LM Studio, a program that runs models on a local computer. The models were Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. We call them Gemma 26B, Gemma 12B, and Qwen 14B. Each call had a context of 8,192 tokens, the pieces of text a model processes. Each model served as a writer and as a judge. Calls ran at temperature 0, which favors the most likely word at each step, with no separate allowance for hidden reasoning. We did not record the LM Studio version or the model file hashes for the first run.
 
 \paragraph{Prompt and conditions.}
 Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the output budget. The direct condition has a budget of 300 output tokens. In the step-by-step condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The two conditions therefore differ in output budget and answer format, not only in the checking instruction. The verdict is the last JSON value in the reply.
@@ -68,7 +68,7 @@ After the local results were known, we added \texttt{claude-opus-5-6} (Opus 5.6 
 \subsection{Pilot}
 \label{sec:pilot}
 
-A pilot is a small trial run. Before the protocol was written, the same three local judges ran in both conditions on earlier plans from the same generator, with an older rule text (Supplement Table~S1). Those results chose the method and suggested the thresholds of H1 and H2, which have no other justification.
+Before the protocol was written, the same three local judges ran in both conditions on earlier plans from the same generator, with an older rule text (Supplement Table~S1). Those results chose the method and suggested the thresholds of H1 and H2, which have no other justification.
 
 \subsection{Analysis}
 

@@ -1,7 +1,7 @@
 \section{Introduction}
 \label{sec:intro}
 
-A military plan states what each military unit does, where and when, to reach a set of objectives. A military unit is a group that acts together, such as a transport unit that carries teams. It must respect rules, such as limits on capacity, fuel, timing, and access. A plan that satisfies every rule is valid. A plan that breaks one can waste resources or put units at risk, although it may look complete. Language models, programs that generate text in response to a prompt, now draft plans for operational tasks \cite{warbench2026}, so checking a plan before it is used is a practical need.
+A military plan states what each military unit does, where and when, to reach a set of objectives. A military unit is a group that acts together, such as a transport unit that carries teams. A plan must respect rules, such as limits on capacity, fuel, timing, and access. A plan that satisfies every rule is valid. A plan that breaks one can waste resources or put units at risk, although it may look complete. Language models, programs that generate text in response to a prompt, now draft plans for operational tasks \cite{warbench2026}, so checking a plan before it is used is a practical need.
 
 We study military-style plans. They use military roles, such as reconnaissance, strike, and transport units, but the scenarios, units, and places are invented, and they contain no doctrine (the approved principles and procedures of an armed force) or operational data. A scenario is one invented map with its units, objectives, and limits.
 
@@ -23,7 +23,7 @@ The study uses two further kinds of plan. An injected plan is a valid plan that 
   \item \textbf{H2.} A judge that checks step by step still rejects more than 5\% of valid plans.
   \item \textbf{H3.} At least 20\% of natural plans break a rule, so they contain errors for a judge to find.
 \end{itemize}
-An earlier pilot with the same three local judges suggested the method and both thresholds (Section~\ref{sec:pilot}), so the hypotheses are not blind predictions. A second run on new scenarios, planned after the first, repeats H1 and H2 with 30 injected violations per rule.
+An earlier pilot, a small trial run, with the same three local judges suggested the method and both thresholds (Section~\ref{sec:pilot}), so the hypotheses are not blind predictions. A second run on new scenarios, planned after the first, repeats H1 and H2 with 30 injected violations per rule.
 
 Figure~\ref{fig:design} shows how a model judge checks a military plan and what this study adds. In a planning pipeline, a chain of automated steps from a task to its execution, a planner, the model that writes a plan, sends it to such a judge.
 
