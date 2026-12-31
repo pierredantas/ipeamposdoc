@@ -1,12 +1,12 @@
 \begin{table}[!ht]
 \centering
 \small
-\caption{Pilot runs on earlier plans from the same generator, one rule per call. These runs chose the method and suggested the thresholds; they are not evidence for any hypothesis. In these runs an unreadable reply on a valid check did not count as a false alarm; counting it gives 120 for Gemma 12B direct and 75 for Qwen 14B working.}
+\caption{Pilot runs on earlier plans from the same generator, one rule per call. These runs chose the method and suggested the thresholds; they are not evidence for any hypothesis. In these runs an unreadable reply on a valid check did not count as a false alarm; counting it gives 120 for Gemma 12B direct and 75 for Qwen 14B step-by-step.}
 \label{tab:pilot}
 \begin{tabular}{lccc}
 \toprule
 Judge & Missed of 105, & False alarms of 240, & Valid plans rejected \\
- & direct / working & direct / working & of 20, working \\
+ & direct / step-by-step & direct / step-by-step & of 20, step-by-step \\
 \midrule
 Gemma 12B & 26 / 5 & 107 / 2 & 2 \\
 Gemma 26B & 26 / 4 & 103 / 12 & 10 \\

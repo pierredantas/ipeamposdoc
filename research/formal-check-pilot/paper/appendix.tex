@@ -11,7 +11,7 @@
 \toprule
  & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-Measure & direct & working & direct & working & direct & working \\
+Measure & direct & step-by-step & direct & step-by-step & direct & step-by-step \\
 \midrule
 Injected: missed (of 101) & [10, 24] & [1, 8] & [19, 36] & [2, 10] & [74, 88] & [31, 49] \\
 Valid: flagged (of 480) & [43, 52] & [0, 2] & [33, 41] & [2, 5] & [2, 5] & [26, 34] \\
@@ -32,7 +32,7 @@ Natural: flagged (of 276, 262, 368) & [31, 43] & [5, 11] & [25, 36] & [3, 9] & [
 \toprule
  & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-Measure & direct & working & direct & working & direct & working \\
+Measure & direct & step-by-step & direct & step-by-step & direct & step-by-step \\
 \midrule
 Injected: missed (of 101) & [10, 24] & [0, 8] & [21, 33] & [1, 7] & [78, 86] & [31, 49] \\
 Valid: flagged (of 480) & [45, 51] & [0, 2] & [28, 46] & [1, 6] & [1, 6] & [25, 35] \\
@@ -46,7 +46,7 @@ Natural: flagged (of 276, 262, 368) & [29, 45] & [4, 11] & [25, 36] & [2, 10] & 
 \begin{table}[t]
 \centering
 \small
-\caption{Errors of the working judges by rule type. Missed: injected violations missed, over injected cases. Flagged: valid plans flagged on that rule, of 40.}
+\caption{Errors of the step-by-step judges by rule type. Missed: injected violations missed, over injected cases. Flagged: valid plans flagged on that rule, of 40.}
 \label{tab:rules}
 \begin{tabular}{lcccccc}
 \toprule

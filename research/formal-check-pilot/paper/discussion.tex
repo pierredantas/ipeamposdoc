@@ -1,12 +1,12 @@
 \section{Discussion}
 \label{sec:discussion}
 
-A low rate of one error did not imply a low rate of the other. A judge that misses few violations can still reject many valid plans, and a judge that rejects few can miss many. Gemma 26B with working missed 4 of 101 injected violations and rejected 11 of 40 valid plans. Qwen 14B answering directly flagged 3\% of valid checks and missed 82\% of violations. Either rate alone would have described these judges wrongly.
+A low rate of one error did not imply a low rate of the other. A judge that misses few violations can still reject many valid plans, and a judge that rejects few can miss many. Gemma 26B with step-by-step checking missed 4 of 101 injected violations and rejected 11 of 40 valid plans. Qwen 14B answering directly flagged 3\% of valid checks and missed 82\% of violations. Either rate alone would have described these judges wrongly.
 
-The judges also differ in direction. Showing the working reduced false alarms for both Gemma judges and raised them for Qwen 14B, so an average across models would hide the effect. Whether the direction also depends on the rule set is untested.
+The judges also differ in direction. Step-by-step checking reduced false alarms for both Gemma judges and raised them for Qwen 14B, so an average across models would hide the effect. Whether the direction also depends on the rule set is untested.
 
 \paragraph{What a local judge loses.}
-On the checks it answered, the hosted judge made fewer errors than Gemma 12B with working, by margins these samples cannot resolve. In use, a pipeline also has to decide what to do with the checks it did not answer. If a blocked check holds the plan, 31 of 40 valid plans stop, and if it lets the plan pass, violations can pass with it. The filter chose which checks the hosted judge answered, so we cannot say whether a local judge gives up accuracy. The local judges answered every check, although some replies could not be read. The filter's behavior belongs to one provider at one time and may change, and a contract for defense use may set it differently. We measured neither possibility.
+On the checks it answered, the hosted judge made fewer errors than Gemma 12B with step-by-step checking, by margins these samples cannot resolve. In use, a pipeline also has to decide what to do with the checks it did not answer. If a blocked check holds the plan, 31 of 40 valid plans stop, and if it lets the plan pass, violations can pass with it. The filter chose which checks the hosted judge answered, so we cannot say whether a local judge gives up accuracy. The local judges answered every check, although some replies could not be read. The filter's behavior belongs to one provider at one time and may change, and a contract for defense use may set it differently. We measured neither possibility.
 
 \paragraph{What this means for a planning pipeline.}
 These results suggest five practices, for judges like the ones we tested.
@@ -17,7 +17,7 @@ These results suggest five practices, for judges like the ones we tested.
   \item \textbf{Count refusals as a third outcome.} A judge that will not answer needs a fallback, such as a second judge or a person, chosen before use.
   \item \textbf{Size the test to the claim.} No misses in 101 cases still leaves a 95\% interval that reaches 4\%.
 \end{itemize}
-None of the four judges should be the only check before a plan is used. Gemma 12B with working, which had the fewest errors of both kinds among the local judges on the injected and valid checks, still rejected 10\% of valid plans and missed 3\% of injected violations. In the second run it rejected 10\% again and missed 2\%.
+None of the four judges should be the only check before a plan is used. Gemma 12B with step-by-step checking, which had the fewest errors of both kinds among the local judges on the injected and valid checks, still rejected 10\% of valid plans and missed 3\% of injected violations. In the second run it rejected 10\% again and missed 2\%.
 
 The natural plans show that the three local writers produce plans that break rules: 57 of 58 break at least one. The valid set is built by a seeded generator and checked by the simulator, so its plans are cleaner than real planning output. A judge may reject more real plans than these rates suggest, but we have not measured that.
 
@@ -25,7 +25,7 @@ The natural plans show that the three local writers produce plans that break rul
 In this study a simulator is the referee, so the measured rates are only as sound as its agreement with the rule text. Our own case shows the risk: the order rule that the judges read covers a case that the simulator does not check, and we found it after the runs. A team that uses a simulation to score model judges needs to verify that the simulator and the written rules say the same thing, rule by rule, before it reads the error rates.
 
 \paragraph{What repeated.}
-On new scenarios, run under another program and, for two judges, other model builds, the working condition cut misses for all three judges, moved false alarms in the same directions as before, and still rejected valid plans. The counts by rule repeated only in part. A table from ten cases per rule is therefore a weak guide to where a judge fails, and a team should measure its own rules with more.
+On new scenarios, run under another program and, for two judges, other model builds, the step-by-step condition cut misses for all three judges, moved false alarms in the same directions as before, and still rejected valid plans. The counts by rule repeated only in part. A table from ten cases per rule is therefore a weak guide to where a judge fails, and a team should measure its own rules with more.
 
 \paragraph{Why a known truth is needed.}
 On these checks, the two agreement-based estimators did not meet our accuracy criterion (Section~\ref{sec:labelfree}). The two Gemma judges shared mistakes: answering directly, both flagged the same 139 valid checks, against 84 expected if they erred independently. This agrees with the finding that correlated errors make a consensus overstate its evidence \cite{hossain2026agreement}. A team should therefore measure a judge on checks with a known answer before relying on it. This result does not refute the estimator we borrowed. Its authors assume that most judges are right on most items, and their simulation used at least five judges per item \cite{zhang2026trust}. Our panels drew on three or four distinct models whose errors are not independent, one task and 10 scenarios.
@@ -46,7 +46,7 @@ Three local models and one hosted model are a small sample of judges, and the ho
 \section{Conclusion}
 \label{sec:conclusion}
 
-This exploratory study counted both error types of model judges against a known truth. With 30 violations per rule in the second run, judges that showed their working missed 23 to 35 points fewer violations than direct judges, yet still rejected 4, 12, and 37 of 40 valid plans. A judge should therefore be tested for both errors before its verdicts decide whether a plan is used. The sample is still one invented domain, so these findings are leads to test and not general rates.
+This exploratory study counted both error types of model judges against a known truth. With 30 violations per rule in the second run, judges that checked step by step missed 23 to 35 points fewer violations than direct judges, yet still rejected 4, 12, and 37 of 40 valid plans. A judge should therefore be tested for both errors before its verdicts decide whether a plan is used. The sample is still one invented domain, so these findings are leads to test and not general rates.
 
 \paragraph{Future work.}
 Three extensions address the main limits. Injected edits that valid plans also contain, and more independent valid plans, would remove two weaknesses of the present sets. A second domain with a third-party plan validator, such as VAL \cite{howey2004val}, would test whether the findings hold outside rules and a simulator that we wrote. Returning broken plans to their writers with the broken rules may yield valid model-written plans, on which false alarms could then be measured.

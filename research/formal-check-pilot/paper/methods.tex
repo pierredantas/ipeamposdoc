@@ -1,7 +1,7 @@
 \section{Methods}
 \label{sec:methods}
 
-We ask how often a model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without showing its working. The study is exploratory. None of the models under test writes a checker, and no person labels plans. Our protocol states the hypotheses, data sets, and analysis. We committed it and its code to version control before generating any test scenario; this order rests on our own record. We call it the frozen protocol: we left its original text unchanged and appended later changes as dated amendments. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
+We ask how often a model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without step-by-step checking. The study is exploratory. None of the models under test writes a checker, and no person labels plans. Our protocol states the hypotheses, data sets, and analysis. We committed it and its code to version control before generating any test scenario; this order rests on our own record. We call it the frozen protocol: we left its original text unchanged and appended later changes as dated amendments. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
 
 \subsection{Pilot}
 \label{sec:pilot}
@@ -33,7 +33,7 @@ Scenario: [JSON] \quad Plan: [JSON]
 
 The Manhattan distance is the number of horizontal plus vertical steps between two cells.
 
-In the working condition, the last instruction asks the judge to check the plan hour by hour, show its arithmetic briefly, and give the same JSON on the last line.
+In the step-by-step condition, the last instruction asks the judge to check the plan hour by hour, show its arithmetic briefly, and give the same JSON on the last line.
 
 \subsection{Data sets}
 
@@ -52,10 +52,10 @@ We built three sets, summarized in Table~\ref{tab:sets}.
 We used three open-weight models that run on a laptop, served through LM Studio, a program that runs models on a local computer. The models were Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. Each call had a context of 8,192 tokens, the units of text a model processes. Each model served as a writer and as a judge. Calls ran at temperature 0, which favors the most likely word at each step, with no separate allowance for hidden reasoning. We did not record the LM Studio version or the model file hashes for the first run.
 
 \paragraph{Prompt and conditions.}
-Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the output budget. The direct condition has a budget of 300 output tokens. In the working condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The working condition also differs from the direct condition in output budget and answer format. The verdict is the last JSON value in the reply.
+Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the output budget. The direct condition has a budget of 300 output tokens. In the step-by-step condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The step-by-step condition also differs from the direct condition in output budget and answer format. The verdict is the last JSON value in the reply.
 
 \paragraph{Controls added later.}
-After the direct and working results, we added a budget control, with new model calls: the working budget with the one-line answer and no step-by-step instruction. We also added, after the main runs, two sampled repeats of the working condition, which use temperature 0.7 with seeds 1 and 2. They run on a subset of 108 checks: the first three injected plans of each rule type (36) and the first valid plan of scenarios S01 to S06 (72). Each repeat is compared with the working run on the same checks.
+After the direct and step-by-step results, we added a budget control, with new model calls: the step-by-step budget with the one-line answer and no step-by-step instruction. We also added, after the main runs, two sampled repeats of the step-by-step condition, which use temperature 0.7 with seeds 1 and 2. They run on a subset of 108 checks: the first three injected plans of each rule type (36) and the first valid plan of scenarios S01 to S06 (72). Each repeat is compared with the step-by-step run on the same checks.
 
 \paragraph{Unreadable replies.}
 A reply cut off at the budget, or without a verdict, is recorded as unreadable and counted as wrong: as a miss on a violated check and as a false alarm on a valid one. We report these counts separately.
@@ -64,13 +64,13 @@ Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how 
 
 \subsection{Hosted judge}
 
-After the local results were known, we added \texttt{claude-opus-5-6} as a fourth judge, in the working condition only, on the 101 injected and 480 valid checks. We wrote and committed a dated amendment for this run before its first call. The judge received the same prompt text as the local judges. We reached it through the command line of Claude Code, a coding assistant, with no tools and a one-line system prompt that asks it to check plans against rules. Temperature and reply budget cannot be set there, so the two differ from the local setting. A safety filter is the provider's automatic screen that refuses some requests. A check that it stopped was recorded as blocked and was not retried, reworded or sent to another model. We report it as wrong, as for other unreadable replies, and we also report the rates on answered checks alone. An exploratory pilot had already shown this model 12 of the injected plans.
+After the local results were known, we added \texttt{claude-opus-5-6} as a fourth judge, in the step-by-step condition only, on the 101 injected and 480 valid checks. We wrote and committed a dated amendment for this run before its first call. The judge received the same prompt text as the local judges. We reached it through the command line of Claude Code, a coding assistant, with no tools and a one-line system prompt that asks it to check plans against rules. Temperature and reply budget cannot be set there, so the two differ from the local setting. A safety filter is the provider's automatic screen that refuses some requests. A check that it stopped was recorded as blocked and was not retried, reworded or sent to another model. We report it as wrong, as for other unreadable replies, and we also report the rates on answered checks alone. An exploratory pilot had already shown this model 12 of the injected plans.
 
 \subsection{Analysis}
 
 We report the miss rate on the injected set, the false-alarm rate on the valid and natural sets per check, and the share of valid plans with at least one false alarm. Each rate has a 95\% Wilson interval, a confidence interval for a share. Checks on one plan, and plans of one scenario, are not independent, so Section~\ref{sec:results} also reports intervals from resampled scenarios. Rule types with fewer than ten violations are reported as counts only.
 
-The study tests three hypotheses, fixed in advance. H1 and H2 are applied to each judge separately. H3 describes the natural set, so it is tested once. H1 says that showing the working reduces misses on the injected set by at least 15 percentage points. H2 says that the working judge rejects more than 5\% of the valid plans. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
+The study tests three hypotheses, fixed in advance. H1 and H2 are applied to each judge separately. H3 describes the natural set, so it is tested once. H1 says that step-by-step checking reduces misses on the injected set by at least 15 percentage points. H2 says that the step-by-step judge rejects more than 5\% of the valid plans. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
 
 \subsection{Analyses added after the run}
 
@@ -78,7 +78,7 @@ The following analyses were not in the frozen protocol. We added them after seei
 \begin{itemize}
   \item \textbf{Paired test.} Both conditions judged the same injected checks, so we compare them with an exact McNemar test, which uses only the checks on which the two conditions differ.
   \item \textbf{Plan gate.} A gate accepts a plan only when the judge flags none of its twelve rules. On natural plans we count the broken plans the gate accepts, and the broken plans where no flag falls on a broken rule. Injected plans have one check each, so the gate is not defined for them.
-  \item \textbf{Combinations.} For the injected and valid checks, which all three judges answered, we combine working verdicts: flag when either judge of a pair flags, when both flag, or when at least two of the three flag.
+  \item \textbf{Combinations.} For the injected and valid checks, which all three judges answered, we combine step-by-step verdicts: flag when either judge of a pair flags, when both flag, or when at least two of the three flag.
   \item \textbf{Rule types.} We count errors per rule type.
   \item \textbf{Second-run combinations.} We repeat the combinations on the second run.
   \item \textbf{Sensitivity checks.} After an internal review, we added sensitivity checks. They cover the scenario intervals of each miss drop, the drop with rules weighted equally, and the readable replies alone. They also cover the results without the comm rule, the tests against the budget control, and the natural plans under the order rule as written.
@@ -95,6 +95,6 @@ The first run departed from its frozen protocol: it produced 101 injected plans 
 
 After the results of the first run were known, we planned a second run to test two findings on new scenarios with more cases per rule. We froze its protocol and code before any of its scenarios existed. Its 30 main scenarios (seeds 4000 to 4029) supply cases for every rule, and we took 40 valid plans from them: two from each of the first ten and one from each of the other twenty. The run holds 360 injected plans, 30 per rule type, of which 41 contain a \texttt{report} action; no valid plan does. Where the main scenarios gave fewer than 30 for a rule, 26 top-up scenarios from seeds 5000 to 5199 supplied that rule only, so those cases are selected for admitting an edit. Table~\ref{tab:scale-rules} covers both kinds together. The three local judges ran both conditions with the same prompts, rule texts, context size, temperature, and reply budgets, 840 checks per judge and condition. The run has no natural plans, budget control or hosted judge.
 
-Two hypotheses, applied to each judge, repeat H1 and H2. E1 says that showing the working reduces misses by at least 15 percentage points. E2 says that the working judge rejects more than 5\% of valid plans.
+Two hypotheses, applied to each judge, repeat H1 and H2. E1 says that step-by-step checking reduces misses by at least 15 percentage points. E2 says that the step-by-step judge rejects more than 5\% of valid plans.
 
 A dated amendment moved the run from the laptop to a cloud server with one NVIDIA L40S graphics processor. We had run 234 direct checks of Gemma 12B on the laptop; we discarded them so that all 5,040 checks ran under one setup. The server ran llama.cpp (build 13810), another program that runs models, in place of LM Studio. Gemma 12B used a file of the same size as in the first run. Gemma 26B (Q4\_0 GGUF) and Qwen 14B (Q4\_K\_M GGUF) used other 4-bit builds (compressed model files) than the first run, so for those two the second run also changes the build.

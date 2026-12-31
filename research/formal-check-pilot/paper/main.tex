@@ -27,11 +27,11 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-\noindent\textbf{Purpose.} A model judge is a language model asked whether a plan breaks a rule. We measure its misses (accepted violations) and false alarms (wrongly reported violations), with and without showing its working before the verdict.
+\noindent\textbf{Purpose.} A model judge is a language model asked whether a plan breaks a rule. We measure its misses (accepted violations) and false alarms (wrongly reported violations), with and without step-by-step checking, an hour-by-hour check written before the verdict.
 
-\noindent\textbf{Methods.} In invented scenarios, military-style plans had to follow twelve rules, and a simulator program set the truth. Three models that we ran ourselves judged valid, rule-breaking, and model-written plans. One model run by its provider, the hosted judge, judged only with working shown. A second run used new scenarios.
+\noindent\textbf{Methods.} Military-style plans in invented scenarios had to follow twelve rules, and a simulator program set the truth. Three models that we ran ourselves judged valid, rule-breaking, and model-written plans. One model run by its provider, the hosted judge, used step-by-step checking only. A second run used new scenarios.
 
-\noindent\textbf{Results.} In both runs, judges that showed their working missed fewer violations than judges that answered at once. No judge was safe to use alone: each still rejected valid plans, and Qwen rejected nearly all. False alarms also depended on the model: showing the working reduced them for the two Gemma judges and raised them for Qwen. The hosted judge rarely erred on the checks it answered, but its provider's safety filter refused about one check in twelve. Agreement among judges did not reliably reveal their error rates.
+\noindent\textbf{Results.} In both runs, judges checking step by step missed fewer violations than judges answering at once. No judge was safe to use alone: each still rejected valid plans, and Qwen rejected nearly all. False alarms also depended on the model: step-by-step checking reduced them for the two Gemma judges and raised them for Qwen. The hosted judge rarely erred on the checks it answered, but its provider's safety filter refused about one check in twelve. Agreement among judges did not reliably reveal their error rates.
 
 \noindent\textbf{Conclusions.} A planning team should test a judge for both errors on its own rules, with known answers, and prepare for refused checks. One invented domain limits these results.
 \end{abstract}
