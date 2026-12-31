@@ -1,0 +1,26 @@
+\begin{table}[!ht]
+\centering
+\small
+\caption{Terms used in this paper.}
+\label{tab:terms}
+\begin{tabular}{@{}p{0.20\linewidth}p{0.74\linewidth}@{}}
+\toprule
+Term & Meaning \\
+\midrule
+Plan & What each unit does, where and when, to reach a set of objectives. \\
+Valid plan & A plan that satisfies every rule. \\
+Injected plan & A valid plan edited to break exactly one rule. \\
+Natural plan & A plan that a language model wrote. \\
+Scenario & One invented map with its units, objectives and limits. \\
+Simulator & A program of fixed rules that defines the truth for each check. \\
+Model judge & A language model asked whether a plan breaks a rule. \\
+Check, verdict & One question to a judge about one rule in one plan, and its answer. \\
+Miss & The judge accepts a plan on a rule that the plan breaks. \\
+False alarm & The judge reports a rule as broken when the plan satisfies it. \\
+Direct condition & The judge returns its verdict at once. \\
+Working condition & The judge checks the plan hour by hour and writes out its arithmetic before the verdict. \\
+Local judge & A model that runs on our own hardware. \\
+Hosted judge & A model that runs on its provider's servers. \\
+\bottomrule
+\end{tabular}
+\end{table}
