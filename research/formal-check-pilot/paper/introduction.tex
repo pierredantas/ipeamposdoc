@@ -25,35 +25,38 @@ The study uses two further kinds of plan. An injected plan is a valid plan that 
 \end{itemize}
 An earlier pilot with the same three local judges suggested the method and both thresholds (Section~\ref{sec:pilot}), so the hypotheses are not blind predictions. A second run on new scenarios, planned after the first, repeats H1 and H2 with 30 injected violations per rule.
 
-Figure~\ref{fig:design} places the study in a planning pipeline, a chain of automated steps from a task to its execution. A planner, the model that writes a plan, sends it to the checker, which accepts it or sends it back.
+Figure~\ref{fig:design} shows how a model judge checks a military plan and what this study adds. In a planning pipeline, a chain of automated steps from a task to its execution, a planner, the model that writes a plan, sends it to such a judge.
 
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}[
-  box/.style={draw, rounded corners, align=center, minimum height=11mm, text width=24mm, font=\small},
+  box/.style={draw, rounded corners, align=center, minimum height=16mm, text width=31mm, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
   ours/.style={box, very thick, fill=black!10},
-  pbox/.style={box, dashed},
   arr/.style={-{Stealth[length=2mm]}, thick},
-  fb/.style={-{Stealth[length=2mm]}, thick, dashed},
-  lab/.style={font=\footnotesize, fill=white, inner sep=1pt}]
-\node[box] (task) at (0,0) {Task and rules};
-\node[box] (pl) at (4.2,0) {Planner model\\proposes a plan};
-\node[box] (ck) at (8.4,0) {Checker: judge\\reads plan and rules};
-\node[box] (use) at (13.2,0) {Plan used\\by units};
-\node[ours] (sim) at (4.2,-3.2) {Simulator\\(ground truth)};
-\node[ours] (cmp) at (8.4,-3.2) {Compare verdict\\with truth};
-\node[ours] (out) at (12.6,-3.2) {Miss (violated)\\False alarm (valid)};
-\draw[arr] (task) -- (pl);
-\draw[arr] (pl) -- (ck);
-\draw[arr] (ck) -- node[lab, above] {accepted} (use);
-\draw[arr] (ck.north) -- ++(0,1.1) -| node[lab, above, pos=0.25] {rejected, sent back} (pl.north);
-\draw[arr] (pl.south) -- (sim.north);
-\draw[arr] (ck.south) -- (cmp.north);
+  head/.style={font=\small\bfseries, anchor=west}]
+\node[box] (rule) at (0,1.15) {\textbf{One planning rule}\\e.g., fuel: a unit moves at most 3 cells per hour};
+\node[box] (plan) at (0,-1.15) {\textbf{Military plan}\\e.g., a transport unit moves 5 cells in one hour};
+\node[box] (judge) at (4.2,0) {\textbf{Model judge (LLM)}\\answers at once, or checks step by step first};
+\node[box] (verdict) at (8.4,0) {\textbf{Verdict on the rule}\\``broken'' or ``respected''};
+\node[box] (use) at (12.6,0) {\textbf{Decision on the plan}\\rejected if any rule is ``broken''};
+\node[ours] (test) at (0,-4.3) {\textbf{Test plans}\\valid, injected, and natural};
+\node[ours] (sim) at (4.2,-4.3) {\textbf{Simulator}\\gives the correct answer: here, ``broken''};
+\node[ours] (cmp) at (8.4,-4.3) {\textbf{Compare}\\verdict and correct answer, rule by rule};
+\node[ours] (out) at (12.6,-4.3) {\textbf{Count errors}\\miss: a broken rule passes\\false alarm: a respected rule is flagged};
+\draw[arr] (rule.east) -- (judge);
+\draw[arr] (plan.east) -- (judge);
+\draw[arr] (judge) -- (verdict);
+\draw[arr] (verdict) -- (use);
+\draw[arr] (test) -- (plan);
+\draw[arr] (test) -- (sim);
 \draw[arr] (sim) -- (cmp);
+\draw[arr] (verdict) -- (cmp);
 \draw[arr] (cmp) -- (out);
-\node[draw, dashed, rounded corners, inner sep=6pt, fit=(sim) (cmp) (out), label={[font=\small]below:Our contribution}] {};
+\node[head] at (-1.75,2.65) {How a model judge checks a military plan};
+\node[draw, dashed, thick, rounded corners, inner sep=6pt, fit=(test) (sim) (cmp) (out)] (frame) {};
+\node[head] at ([yshift=-3.5mm]frame.south west) {Our contribution: measure how often the judge is wrong};
 \end{tikzpicture}
-\caption{Study design. A planner, a model that writes plans, proposes a plan, and a model judge checks it rule by rule. A simulator gives the truth for the same plan, and comparing the two counts misses and false alarms. Shaded boxes, inside the dashed frame, mark what this study adds to fill the gap: both errors, rule by rule, on military-style plans with a known truth. The study does not test the return of a rejected plan to the planner.}
+\caption{How a model judge checks a military plan, and what this study adds. Top: the judge reads one rule and one plan and returns a verdict, and the verdicts decide whether the plan is used. Bottom, shaded: we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
 \label{fig:design}
 \end{figure}
 
