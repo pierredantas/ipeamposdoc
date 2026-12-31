@@ -3,7 +3,7 @@
 
 In short, step-by-step checking reduced misses for all three local judges. It reduced false alarms for the two Gemma judges and raised them for Qwen. Even so, every judge rejected some valid plans.
 
-We ran three local judges, each in two conditions: direct and step-by-step. Every judge checked the same 101 injected plans and the same 480 valid checks, plus the natural plans of the other two writers. Table~\ref{tab:main} reports misses and false alarms; Table~\ref{tab:intervals} in the appendix gives their 95\% Wilson intervals. The counts are per rule check except where a row says plans.
+We ran three local judges, each in two conditions: direct and step-by-step. Every judge checked the same 101 injected plans and the same 480 valid checks, plus the natural plans of the other two writers. Table~\ref{tab:main} reports misses and false alarms; Table~\ref{tab:intervals} in the appendix gives their 95\% Wilson intervals. The counts are per check except where a row says plans.
 
 \input{tables/main_results}
 
@@ -15,7 +15,7 @@ Step-by-step checking reduced misses for every judge. In the direct condition, t
 
 \input{tables/drop}
 
-The effect on false alarms depended on the model. In the direct condition, Gemma 12B flagged 228 of 480 valid checks (48\%), Gemma 26B flagged 177 (37\%), and Qwen 14B flagged 14 (3\%). In the step-by-step condition, the figures were 4 (1\%), 15 (3\%), and 142 (30\%). Step-by-step checking therefore reduced misses for all three judges and increased false alarms for Qwen 14B.
+The effect on false alarms depended on the model. In the direct condition, Gemma 12B flagged 228 of 480 valid checks (48\%), Gemma 26B flagged 177 (37\%), and Qwen 14B flagged 14 (3\%). In the step-by-step condition, the figures were 4 (1\%), 15 (3\%), and 142 (30\%). Step-by-step checking therefore lowered false alarms for the two Gemma judges and raised them for Qwen 14B.
 
 Misses also fell on the plans that models wrote. On these natural plans, scored by the simulator, the direct judges missed 32 of 180 violated checks for Gemma 12B (18\%), 45 of 194 for Gemma 26B (23\%), and 94 of 112 for Qwen 14B (84\%). The step-by-step judges missed 3 (2\%), 2 (1\%), and 49 (44\%). Of the 58 natural plans, 57 contain at least one violation (98\%; 95\% CI 91 to 100).
 
@@ -81,7 +81,7 @@ The second run, on new scenarios, repeated the main findings. Table~\ref{tab:sca
 
 \input{tables/scale_results}
 
-E1 is not rejected for any judge: misses fell by 23, 23, and 35 points, and all three scenario intervals lie above 15 points (Table~\ref{tab:drop}). For Gemma 12B the point estimate was 13 in the first run, with an interval from 4 to 22 that ends just below the later value of 22.5. E2 is not rejected for any judge either: the step-by-step judges rejected 4, 12, and 37 of 40 valid plans. For Gemma 12B the scenario interval runs from 2 to 21\% and includes 5\%, so for that judge the second run does not show a rate above 5\% either.
+E1 is not rejected for any judge: misses fell by 23, 23, and 35 points, and all three scenario intervals lie above 15 points (Table~\ref{tab:drop}). For Gemma 12B the point estimate was 13 in the first run, with an interval from 4 to 22 that ends just below the second-run drop (22.5 points, shown rounded as 23). E2 is not rejected for any judge either: the step-by-step judges rejected 4, 12, and 37 of 40 valid plans. For Gemma 12B the scenario interval runs from 2 to 21\% and includes 5\%, so for that judge the second run does not show a rate above 5\% either.
 
 The direct Gemma replies were cut off at 300 tokens more often than in the first run, in 35 of 840 checks for Gemma 12B and 57 for Gemma 26B, and these count as wrong. With them left out, the direct miss rates are 21\% and 23\%, both drops stay above 18 points, and the direct judges flag 196 of 463 and 204 of 443 valid checks. In 32 of the 57 cut-off replies of Gemma 26B a verdict appears before the cut; counting it would give 88 misses instead of 99. With step-by-step checking, Qwen 14B also had 5 replies cut off. Without the comm rule, misses fell from 85 to 8 of 330, from 95 to 17, and from 265 to 163.
 

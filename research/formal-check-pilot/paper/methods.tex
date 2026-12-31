@@ -11,7 +11,7 @@ A scenario is a small grid with a base, objectives, and mobile units. Units obse
 
 Each scenario uses a $10 \times 10$ grid and 10 hourly steps. It holds three to six objectives, each of which calls for a strike or for delivering teams, with a time window, possible predecessors, and a protected flag. The units are one or two reconnaissance units, one or two strike units with as many cover units, one transport unit, and one reserve cover unit. A unit moves at most 3 cells per hour, and the support range is 2 cells.
 
-A plan lists, for every unit and hour, a position and at most one action (observe, strike, load, unload or report), plus a list of approvals with their hours. A plan is valid when the simulator can parse it, every action has an effect, no rule is broken, and every objective is completed.
+A plan lists, for every unit and hour, a position and at most one action (observe, strike, load, unload or report), plus a list of approvals with their hours. The simulator counts a plan as valid only when it can parse the plan, every action has an effect, no rule is broken, and every objective is completed.
 
 Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has unit tests in the repository. An AI coding assistant helped write the code, and the first author read and checked the simulator and the rule text.
 
@@ -48,10 +48,10 @@ We built three sets, summarized in Table~\ref{tab:sets}.
 
 \subsection{Judges}
 
-We used three open-weight models that run on a laptop, served through LM Studio, a program that runs models on a local computer. The models were Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. Each call had a context of 8,192 tokens, the units of text a model processes. Each model served as a writer and as a judge. Calls ran at temperature 0, which favors the most likely word at each step, with no separate allowance for hidden reasoning. We did not record the LM Studio version or the model file hashes for the first run.
+We used three open-weight models that ran on a laptop, served through LM Studio, a program that runs models on a local computer. The models were Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. We call them Gemma 26B, Gemma 12B, and Qwen 14B. Each call had a context of 8,192 tokens, the units of text a model processes. Each model served as a writer and as a judge. Calls ran at temperature 0, which favors the most likely word at each step, with no separate allowance for hidden reasoning. We did not record the LM Studio version or the model file hashes for the first run.
 
 \paragraph{Prompt and conditions.}
-Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the output budget. The direct condition has a budget of 300 output tokens. In the step-by-step condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The step-by-step condition also differs from the direct condition in output budget and answer format. The verdict is the last JSON value in the reply.
+Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the output budget. The direct condition has a budget of 300 output tokens. In the step-by-step condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The two conditions therefore differ in output budget and answer format, not only in the checking instruction. The verdict is the last JSON value in the reply.
 
 \paragraph{Controls added later.}
 After the direct and step-by-step results, we added a budget control, with new model calls: the step-by-step budget with the one-line answer and no step-by-step instruction. We also added, after the main runs, two sampled repeats of the step-by-step condition, which use temperature 0.7 with seeds 1 and 2. They run on a subset of 108 checks: the first three injected plans of each rule type (36) and the first valid plan of scenarios S01 to S06 (72). Each repeat is compared with the step-by-step run on the same checks.
@@ -63,12 +63,12 @@ Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how 
 
 \subsection{Hosted judge}
 
-After the local results were known, we added \texttt{claude-opus-5-6} as a fourth judge, in the step-by-step condition only, on the 101 injected and 480 valid checks. We wrote and committed a dated amendment for this run before its first call. The judge received the same prompt text as the local judges. We reached it through the command line of Claude Code, a coding assistant, with no tools and a one-line system prompt that asks it to check plans against rules. Temperature and reply budget cannot be set there, so the two differ from the local setting. A safety filter is the provider's automatic screen that refuses some requests. A check that it stopped was recorded as blocked and was not retried, reworded or sent to another model. We report it as wrong, as for other unreadable replies, and we also report the rates on answered checks alone. An exploratory pilot had already shown this model 12 of the injected plans.
+After the local results were known, we added \texttt{claude-opus-5-6} (Opus 5.6 in the tables) as a fourth judge, in the step-by-step condition only, on the 101 injected and 480 valid checks. We wrote and committed a dated amendment for this run before its first call. The judge received the same prompt text as the local judges. We reached it through the command line of Claude Code, a coding assistant, with no tools and a one-line system prompt that asks it to check plans against rules. Temperature and reply budget cannot be set there, so the two differ from the local setting. A safety filter is the provider's automatic screen that refuses some requests. A check that it stopped was recorded as blocked and was not retried, reworded or sent to another model. We report it as wrong, as for other unreadable replies, and we also report the rates on answered checks alone. An exploratory pilot had already shown this model 12 of the injected plans.
 
 \subsection{Pilot}
 \label{sec:pilot}
 
-A pilot is a small trial run. Before the protocol was written, the same three judges ran in both conditions on earlier plans from the same generator, with an older rule text (Supplement Table~S1). Those results chose the method and suggested the thresholds of H1 and H2, which have no other justification. An exploratory pilot also showed the hosted model 12 of the injected plans of the first run.
+A pilot is a small trial run. Before the protocol was written, the same three local judges ran in both conditions on earlier plans from the same generator, with an older rule text (Supplement Table~S1). Those results chose the method and suggested the thresholds of H1 and H2, which have no other justification.
 
 \subsection{Analysis}
 
@@ -76,7 +76,16 @@ We report the miss rate on the injected set, the false-alarm rate on the valid a
 
 The study tests three hypotheses, fixed in advance. H1 and H2 are applied to each judge separately. H3 describes the natural set, so it is tested once. H1 says that step-by-step checking reduces misses on the injected set by at least 15 percentage points. H2 says that the step-by-step judge rejects more than 5\% of the valid plans. H3 says that at least 20\% of the natural plans contain a violation, which tests whether the natural set has errors to catch. The analysis refuses to run if any check is missing or repeated. The natural-plan rates are reported only if H3 holds.
 
-\subsection{Analyses added after the run}
+\subsection{Second run}
+\label{sec:scale-methods}
+
+After the results of the first run were known, we planned a second run to test two findings on new scenarios with more cases per rule. We froze its protocol and code before any of its scenarios existed. Its 30 main scenarios (seeds 4000 to 4029) supply cases for every rule, and we took 40 valid plans from them: two from each of the first ten and one from each of the other twenty. The run holds 360 injected plans, 30 per rule type, of which 41 contain a \texttt{report} action; no valid plan does. Where the main scenarios gave fewer than 30 for a rule, 26 top-up scenarios from seeds 5000 to 5199 supplied that rule only, so those cases are selected for admitting an edit. Table~\ref{tab:scale-rules} covers both kinds together. The three local judges ran both conditions with the same prompts, rule texts, context size, temperature, and reply budgets, 840 checks per judge and condition. The run has no natural plans, budget control or hosted judge.
+
+Two hypotheses, applied to each judge, repeat H1 and H2. E1 says that step-by-step checking reduces misses by at least 15 percentage points. E2 says that the step-by-step judge rejects more than 5\% of valid plans.
+
+A dated amendment moved the run from the laptop to a cloud server with one NVIDIA L40S graphics processor. We had run 234 direct checks of Gemma 12B on the laptop; we discarded them so that all 5,040 checks ran under one setup. The server ran llama.cpp (build 13810), another program that runs models, in place of LM Studio. Gemma 12B used a file of the same size as in the first run. Gemma 26B (Q4\_0 GGUF) and Qwen 14B (Q4\_K\_M GGUF) used other 4-bit builds (compressed model files) than the first run, so for those two the second run also changes the build.
+
+\subsection{Analyses added after the runs}
 
 The following analyses were not in the frozen protocol. We added them after seeing the prespecified results, we report them as exploratory, and they use only the saved verdicts.
 \begin{itemize}
@@ -93,12 +102,3 @@ The following analyses were not in the frozen protocol. We added them after seei
 \subsection{Deviations from the protocol}
 
 The first run departed from its frozen protocol: it produced 101 injected plans instead of up to 120, built the valid plans with a seeded generator instead of a solver, lost two Qwen natural plans, and reports per-check rates before per-plan figures. It also added the budget control and the sampled repeats after the main results. Supplement Section~S2 gives the details.
-
-\subsection{Second run}
-\label{sec:scale-methods}
-
-After the results of the first run were known, we planned a second run to test two findings on new scenarios with more cases per rule. We froze its protocol and code before any of its scenarios existed. Its 30 main scenarios (seeds 4000 to 4029) supply cases for every rule, and we took 40 valid plans from them: two from each of the first ten and one from each of the other twenty. The run holds 360 injected plans, 30 per rule type, of which 41 contain a \texttt{report} action; no valid plan does. Where the main scenarios gave fewer than 30 for a rule, 26 top-up scenarios from seeds 5000 to 5199 supplied that rule only, so those cases are selected for admitting an edit. Table~\ref{tab:scale-rules} covers both kinds together. The three local judges ran both conditions with the same prompts, rule texts, context size, temperature, and reply budgets, 840 checks per judge and condition. The run has no natural plans, budget control or hosted judge.
-
-Two hypotheses, applied to each judge, repeat H1 and H2. E1 says that step-by-step checking reduces misses by at least 15 percentage points. E2 says that the step-by-step judge rejects more than 5\% of valid plans.
-
-A dated amendment moved the run from the laptop to a cloud server with one NVIDIA L40S graphics processor. We had run 234 direct checks of Gemma 12B on the laptop; we discarded them so that all 5,040 checks ran under one setup. The server ran llama.cpp (build 13810), another program that runs models, in place of LM Studio. Gemma 12B used a file of the same size as in the first run. Gemma 26B (Q4\_0 GGUF) and Qwen 14B (Q4\_K\_M GGUF) used other 4-bit builds (compressed model files) than the first run, so for those two the second run also changes the build.

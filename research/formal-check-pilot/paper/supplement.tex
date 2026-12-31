@@ -10,7 +10,7 @@
 \date{}
 \begin{document}
 \maketitle
-\noindent\textbf{Terms.} A model judge is a language model asked whether a plan breaks a rule. A check is one such question about one rule in one plan. A miss accepts a plan on a rule that it breaks; a false alarm reports a rule as broken when the plan satisfies it. In the direct condition a judge answers at once, and in the step-by-step condition it first checks the plan hour by hour. A valid plan satisfies every rule, an injected plan is a valid plan edited to break one rule, and a natural plan is one that a model wrote. A simulator, a program of fixed rules, sets the truth. The protocol, fixed before the test data existed, states the hypotheses and analysis. The article defines the rules and the three local models.
+\noindent\textbf{Terms.} A model judge is a language model asked whether a plan breaks a rule. A check is one such question about one rule in one plan. A miss is an answer that a rule is respected although the plan breaks it; a false alarm is an answer that a rule is broken although the plan respects it. In the direct condition a judge answers at once, and in the step-by-step condition it first checks the plan hour by hour. A valid plan satisfies every rule, an injected plan is a valid plan edited to break one rule, and a natural plan is one that a model wrote. A simulator, a program of fixed rules, sets the truth. The protocol, fixed before the test data existed, states the hypotheses and analysis. The article defines the rules and the three local models.
 
 \section{Pilot}
 The pilot results are in Table~\ref{tab:pilot}.
@@ -26,7 +26,7 @@ The first run departed from its frozen protocol as follows.
 \end{itemize}
 \section{Errors by scenario}
 Table~\ref{tab:scenarios} breaks down the first run by scenario.
-\begin{table}[t]
+\begin{table}[!ht]
 \centering
 \fontsize{8}{9.5}\selectfont
 \setlength{\tabcolsep}{4pt}
