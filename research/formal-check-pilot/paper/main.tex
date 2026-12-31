@@ -27,13 +27,13 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-\noindent\textbf{Purpose.} A model judge is a language model asked whether a plan breaks a rule. It answers at once, or first checks the plan hour by hour in writing (step-by-step checking). We measure both of its errors: missing a broken rule, and raising a false alarm on a respected one.
+\noindent\textbf{Purpose.} A plan states what each unit does, and when, to reach set objectives. Ours are simplified, military-style plans, not an official format. A model judge is a language model asked whether a plan breaks a rule. It answers at once, or first checks the plan in writing (step-by-step checking). We measure its misses of broken rules and its false alarms on respected ones.
 
-\noindent\textbf{Methods.} Military-style plans list hourly unit actions in invented scenarios with twelve rules, and a simulator program gave the correct answers. Two Gemma models and one Qwen model judged both ways. A model hosted by its provider judged step by step only. A second run used new scenarios.
+\noindent\textbf{Methods.} Plans list hourly unit actions in invented scenarios with twelve rules, and a simulator program gave the correct answers. Two Gemma models and Qwen judged both ways. A provider-hosted model judged step by step only. A second run used new scenarios.
 
 \noindent\textbf{Results.} In both runs, judges missed fewer broken rules when checking step by step. Still, no judge was safe to use alone: each rejected some valid plans, which break no rule, and Qwen rejected nearly all. Step-by-step checking reduced false alarms for Gemma and raised them for Qwen. The hosted judge rarely erred when it answered, but its provider's safety filter refused about one question in twelve. Agreement among judges did not reliably reveal their error rates.
 
-\noindent\textbf{Conclusions.} Before relying on a judge, planning teams should measure both errors on their own rules, with known answers, and prepare for refusals. One invented domain limits these results.
+\noindent\textbf{Conclusions.} Planning teams should measure both errors on their own rules, with known answers, and prepare for refusals. One invented domain limits these results.
 \end{abstract}
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
