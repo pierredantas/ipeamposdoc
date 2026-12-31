@@ -4,6 +4,7 @@ Usage: python3 v2/review_checks.py
 """
 import collections
 import csv
+import itertools
 import json
 import os
 import random
@@ -115,6 +116,15 @@ def relabel_order(rows):
     return out, changed
 
 
+def report_combinations(data):
+    """The first run's combinations of working judges, repeated on the second run."""
+    flags = {j: {k: flagged(r) for k, r in data[2, j, 'working'].items()} for j in JUDGES}
+    for a, b in itertools.combinations(JUDGES, 2):
+        for word, join in (('or', lambda x, y: x or y), ('and', lambda x, y: x and y)):
+            print(f'run 2 {a} {word} {b}:', gate_analysis.score({k: join(flags[a][k], flags[b][k]) for k in flags[a]}))
+    print('run 2 two of three:', gate_analysis.score({k: sum(flags[j][k] for j in JUDGES) >= 2 for k in flags['12B']}))
+
+
 def main():
     """Print every sensitivity analysis."""
     data = runs()
@@ -138,6 +148,7 @@ def main():
                 point, low, high = drop_interval(data[1, judge, 'budget'], data[1, judge, 'working'])
                 print(f'    drop {point:.1f} [{low:.1f}, {high:.1f}]')
     report_order(data)
+    report_combinations(data)
 
 
 def report_order(data):
