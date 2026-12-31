@@ -29,11 +29,11 @@
 \begin{abstract}
 \noindent\textbf{Purpose.} We measure how often model judges miss rule violations in plans and reject valid plans, and what a locally run judge loses against a hosted one.
 
-\noindent\textbf{Methods.} In an exploratory pilot with 10 invented scenarios and twelve rule types, a deterministic simulator set the truth. Three local models judged each rule, directly and after showing their working, and one hosted model judged with working.
+\noindent\textbf{Methods.} In an exploratory study with invented scenarios and twelve rule types, a deterministic simulator set the truth. Three local models judged each rule, directly and after showing their working, and one hosted model judged with working. A second, larger run on new scenarios tested two main findings.
 
-\noindent\textbf{Results.} Showing the working reduced misses on injected violations for the three local judges by 13 to 42 percentage points, and a budget control did not. False alarms fell for two judges and rose for one. The working local judges still rejected 4, 11 and 40 of 40 valid plans. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Of 58 model-written plans, 57 broke a rule. Agreement among judges could not replace the simulator.
+\noindent\textbf{Results.} In the first run, showing the working reduced misses on injected violations by 13 to 42 percentage points, and a budget control did not. In the second, with 30 violations per rule, the reduction was 23 to 35 points, and the working judges still rejected 4, 12 and 37 of 40 valid plans. False alarms fell for two judges and rose for one in both runs. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Agreement among judges could not replace the simulator.
 
-\noindent\textbf{Conclusions.} A miss rate alone would have favored judges that rejected good plans. Judges should be tested for both errors on the rules they will check, with refusals counted. These results cover one invented domain and need a larger study before operational use.
+\noindent\textbf{Conclusions.} Judges should be tested for both errors on the rules they will check, with refusals counted. These results cover one invented domain and need study on real rules before operational use.
 \end{abstract}
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
@@ -67,7 +67,7 @@ The first author holds a postdoctoral fellowship at the Instituto Militar de Eng
 
 \subsection*{Data availability}
 {\raggedright
-The scenarios, plans, code, judge replies and logs are available at \url{https://github.com/pierredantas/ipeamposdoc/tree/c454cc1/research/formal-check-pilot}. The label-free analysis is in the folder \path{research/trust-score/labelfree} of the same repository. We removed the provider's request identifiers from the hosted judge's refused replies.\par}
+The scenarios, plans, code, judge replies and logs are available at \url{https://github.com/pierredantas/ipeamposdoc/tree/63f6706/research/formal-check-pilot}. The label-free analysis is in the folder \path{research/trust-score/labelfree} of the same repository. We removed the provider's request identifiers from the hosted judge's refused replies.\par}
 
 \subsection*{Use of generative AI tools}
 Claude Code assisted with the study code, the analysis scripts, the literature search, and the drafting and revision of this text. An AI coder also read the abstracts of the military review (Appendix~\ref{app:studies}). The language models under test are described in Section~\ref{sec:methods}. The authors take responsibility for the content.

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{95\% intervals (in percent) for Table~\ref{tab:scale}: Wilson intervals, then percentile intervals from 10,000 resamples of scenarios.}
+\label{tab:scale-int}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Measure & direct & working & direct & working & direct & working \\
+\midrule
+Injected: missed (of 360), Wilson & [21, 29] & [1, 4] & [23, 32] & [3, 7] & [78, 86] & [42, 52] \\
+Injected: scenarios & [21, 29] & [1, 4] & [24, 31] & [3, 6] & [79, 85] & [42, 52] \\
+Valid: flagged (of 480), Wilson & [40, 49] & [0, 2] & [46, 55] & [2, 5] & [2, 6] & [15, 22] \\
+Valid: scenarios & [41, 48] & [0, 2] & [46, 55] & [1, 5] & [2, 5] & [15, 21] \\
+Valid: plans rejected (of 40), Wilson & [91, 100] & [4, 23] & [91, 100] & [18, 45] & [29, 58] & [80, 97] \\
+Valid: scenarios & [100, 100] & [2, 21] & [100, 100] & [17, 44] & [24, 61] & [84, 100] \\
+\bottomrule
+\end{tabular}
+\end{table}

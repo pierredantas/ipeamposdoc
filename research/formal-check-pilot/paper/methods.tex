@@ -64,3 +64,12 @@ The run departed from the frozen plan in four places. We report each one here so
   \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The plan allowed this outcome.
   \item The plan says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
 \end{itemize}
+
+\subsection{Scale run}
+\label{sec:scale-methods}
+
+After the results of the first run were known, we planned a second run to test two findings on new scenarios with more cases per rule. We froze the plan and its code before any of its scenarios existed. It uses 30 main scenarios (seeds 4000 to 4029), from which it takes 40 valid plans: two from each of the first ten and one from each of the other twenty. It holds 360 injected plans, 30 per rule type. Where the main scenarios gave fewer than 30 for a rule, 26 further scenarios from seeds 5000 to 5199 supplied that rule only, so those cases are selected for admitting an edit. Table~\ref{tab:scale-rules} covers both kinds together. The three local judges ran both conditions with the same prompts, rule texts, context size, temperature and reply budgets, 840 checks per judge and condition. The run has no natural plans, budget control or hosted judge.
+
+Two hypotheses, applied to each judge, repeat H1 and H2. E1 says that showing the working reduces misses by at least 15 percentage points. E2 says that the working judge rejects more than 5\% of valid plans.
+
+A dated amendment moved the run from the laptop to a cloud server with one NVIDIA L40S graphics processor, after 234 checks that we discarded. The server ran llama.cpp (build 13810) in place of LM Studio. Gemma 12B used the same model file as in the first run. Gemma 26B (Q4\_0 GGUF) and Qwen 14B (Q4\_K\_M GGUF) used other 4-bit builds than the first run, so for those two the second run also changes the build.
