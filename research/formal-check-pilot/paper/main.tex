@@ -27,13 +27,13 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-\noindent\textbf{Purpose.} A military plan states what each military unit, such as a transport unit, does, and when, to reach mission objectives. Ours are simplified and invented. A model judge is a language model asked whether a plan breaks a rule, such as a fuel limit. It answers at once, or first checks the plan in writing (step-by-step checking). We measure missed broken rules and false alarms on respected ones.
+\noindent\textbf{Purpose.} A military plan states what each military unit, such as a transport unit, does, and when, to reach mission objectives. Ours are invented. A model judge is a language model asked whether a plan breaks a rule, such as a fuel limit. It answers at once, or first checks in writing (step-by-step checking). We measure missed broken rules and false alarms, aiming to help planning teams decide how far to trust it.
 
-\noindent\textbf{Methods.} Plans list military units' hourly actions under twelve rules, and a simulator program gave the correct answers. Two Gemma models and Qwen judged both ways; a provider-hosted model, step by step only. A second run used new scenarios.
+\noindent\textbf{Methods.} Plans list military units' hourly actions under twelve rules, and a simulator program gave correct answers. Two Gemma models and Qwen judged both ways; a provider-hosted model, step by step only. A second run used new scenarios.
 
-\noindent\textbf{Results.} In both runs, judges missed fewer broken rules when checking step by step. Still, no judge was safe alone: each rejected some valid plans, which break no rule, and Qwen nearly all. Step-by-step checking reduced false alarms for Gemma and raised them for Qwen. The hosted judge rarely erred when it answered, but its provider's safety filter refused about one question in twelve. Agreement among judges did not reliably reveal their error rates.
+\noindent\textbf{Results.} In both runs, judges missed fewer broken rules when checking step by step. No judge was safe alone: each rejected some valid plans, which break no rule, and Qwen nearly all. Step-by-step checking reduced false alarms for Gemma and raised them for Qwen. The hosted judge rarely erred when it answered, but its provider's safety filter refused about one question in twelve. Agreement among judges did not reliably reveal their error rates.
 
-\noindent\textbf{Conclusions.} Military planning teams should measure both errors on their own rules and prepare for refusals. One invented domain limits these results.
+\noindent\textbf{Conclusions.} Teams should measure both errors on their own rules and prepare for refusals. One invented domain limits these results.
 \end{abstract}
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
