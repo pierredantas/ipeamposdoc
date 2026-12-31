@@ -13,7 +13,7 @@
 \usepackage{hyperref}
 \def\UrlBreaks{\do\/\do\.\do\-\do\_\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9}
 
-\title{What model judges miss and wrongly reject: a rule-by-rule exploratory study of model-written military-style plans}
+\title{Misses and false alarms of model judges checking rules on simulated military-style plans: an exploratory study}
 \author{Pierre Dantas\\
 \small Instituto Militar de Engenharia (IME), Rio de Janeiro, Brazil\\
 \small pierre.dantas@gmail.com (corresponding author)\\
@@ -27,13 +27,13 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-\noindent\textbf{Purpose.} We measure how often model judges miss rule violations in plans and reject valid plans, and what a locally run judge loses against a hosted one.
+\noindent\textbf{Purpose.} We measure how often model judges miss rule violations in plans and reject valid plans, with and without showing their working.
 
-\noindent\textbf{Methods.} In an exploratory study with invented scenarios and twelve rule types, a deterministic simulator set the truth. Three local models judged each rule, directly and after showing their working, and one hosted model judged with working. A second, larger run on new scenarios tested two main findings.
+\noindent\textbf{Methods.} In an exploratory study with invented scenarios and twelve rules, a deterministic simulator set the truth. Three local models judged injected and generated plans, and one hosted model judged with working. A second, larger run on new scenarios repeated the main comparisons.
 
-\noindent\textbf{Results.} In the first run, showing the working reduced misses on injected violations by 13 to 42 percentage points, and a budget control did not. In the second, with 30 violations per rule, the reduction was 23 to 35 points, and the working judges still rejected 4, 12 and 37 of 40 valid plans. False alarms fell for two judges and rose for one in both runs. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Agreement among judges could not replace the simulator.
+\noindent\textbf{Results.} In the first run, showing the working reduced misses on injected violations by 13 to 43 percentage points; one judge's drop was 9 points without cut-off replies. With 30 violations per rule, the second run found drops of 23 to 35 points, and working judges still rejected 4, 12 and 37 of 40 valid plans. False alarms fell for two judges and rose for one. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Agreement among judges could not replace the simulator.
 
-\noindent\textbf{Conclusions.} Judges should be tested for both errors on the rules they will check, with refusals counted. These results cover one invented domain and need study on real rules before operational use.
+\noindent\textbf{Conclusions.} Test judges for both errors on the rules they will check, and count refusals. These results cover one invented domain and need study on real rules before operational use.
 \end{abstract}
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
@@ -67,14 +67,15 @@ The first author holds a postdoctoral fellowship at the Instituto Militar de Eng
 
 \subsection*{Data availability}
 {\raggedright
-The scenarios, plans, code, judge replies and logs are available at \url{https://github.com/pierredantas/ipeamposdoc/tree/63f6706/research/formal-check-pilot}. The label-free analysis is in the folder \path{research/trust-score/labelfree} of the same repository. We removed the provider's request identifiers from the hosted judge's refused replies.\par}
+The scenarios, plans, code, judge replies and logs are available at \url{https://github.com/pierredantas/ipeamposdoc/tree/e38044e/research/formal-check-pilot}. The label-free analysis is in the folder \path{research/trust-score/labelfree} of the same repository. We removed the provider's request identifiers from the hosted judge's refused replies.\par}
 
 \subsection*{Use of generative AI tools}
-Claude Code assisted with the study code, the analysis scripts, the literature search, and the drafting and revision of this text. An AI coder also read the abstracts of the military review (Appendix~\ref{app:studies}). The language models under test are described in Section~\ref{sec:methods}. The authors take responsibility for the content.
+Claude Code assisted with the study code, the analysis scripts, the literature search, the drafting and revision of this text, and an internal review of a draft, which found the order-rule mismatch reported in Section~\ref{sec:methods}. The language models under test are described in Section~\ref{sec:methods}. The authors take responsibility for the content.
 
 \bibliographystyle{sagevancouver}
 \bibliography{references}
 
+\clearpage
 \appendix
 \input{appendix}
 
