@@ -10,16 +10,18 @@
 \date{}
 \begin{document}
 \maketitle
+\noindent\textbf{Terms.} A model judge is a language model asked whether a plan breaks a rule. A check is one such question about one rule in one plan. A miss accepts a plan on a rule that it breaks; a false alarm reports a rule as broken when the plan satisfies it. In the direct condition a judge answers at once, and in the working condition it first checks the plan hour by hour. A valid plan satisfies every rule, an injected plan is a valid plan edited to break one rule, and a natural plan is one that a model wrote. A simulator, a program of fixed rules, sets the truth. The protocol, fixed before the test data existed, states the hypotheses and analysis. The article defines the rules and the three local models.
+
 \section{Pilot}
 The pilot results are in Table~\ref{tab:pilot}.
 \input{tables/pilot}
-\section{Deviations from the study plan}
-The first run departed from its frozen plan as follows.
+\section{Deviations from the protocol}
+The first run departed from its frozen protocol as follows.
 \begin{itemize}
-  \item The plan asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, 3 for order, 4 for corridor, and 8 each for zone, support and window, because some scenarios admitted no edit that broke only that rule. Rule types with fewer than ten plans are reported as counts only, as the plan requires.
-  \item The plan described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
-  \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The plan allowed this outcome.
-  \item The plan says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
+  \item The protocol asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, 3 for order, 4 for corridor, and 8 each for zone, support and window, because some scenarios admitted no edit that broke only that rule. Rule types with fewer than ten plans are reported as counts only, as the protocol requires.
+  \item The protocol described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
+  \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The protocol allowed this outcome.
+  \item The protocol says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
   \item The budget control and the sampled repeats were added after the direct and working results, with new model calls.
 \end{itemize}
 \section{Errors by scenario}
@@ -28,7 +30,7 @@ Table~\ref{tab:scenarios} breaks down the first run by scenario.
 \centering
 \fontsize{8}{9.5}\selectfont
 \setlength{\tabcolsep}{4pt}
-\caption{Errors of the working judges by scenario. Cases: injected plans in the scenario. Missed: injected violations missed. Flagged: valid checks flagged, of 48. Plans: valid plans rejected, of 4. Exploratory: the breakdown was not in the frozen plan.}
+\caption{Errors of the working judges by scenario. Cases: injected plans in the scenario. Missed: injected violations missed. Flagged: valid checks flagged, of 48. Plans: valid plans rejected, of 4. Exploratory: the breakdown was not in the frozen protocol.}
 \label{tab:scenarios}
 \begin{tabular}{lrrrrrrrrrr}
 \toprule

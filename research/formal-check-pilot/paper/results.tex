@@ -56,7 +56,7 @@ Both false alarms of the hosted judge fall on the zone rule. In each, it counted
 \subsection{Error rates without labels}
 \label{sec:labelfree}
 
-A team without a simulator cannot count misses and false alarms. We asked whether agreement among the judges could replace the truth. It did not reach our pass mark on any panel, with either estimator. Table~\ref{tab:labelfree} shows the two panels of three local judges.
+A team without a simulator cannot count misses and false alarms. We asked whether agreement among the judges could replace the truth. It did not reach our pass mark, the accuracy criterion of Section~\ref{sec:methods}, on any panel, with either estimator. Table~\ref{tab:labelfree} shows the two panels of three local judges.
 
 \input{tables/label_free}
 
@@ -70,7 +70,7 @@ Errors concentrate in a few rules (Table~\ref{tab:rules}). All 4 false alarms of
 
 Replies that could not be read count as wrong. In the direct condition, Gemma 12B produced 4, 9 and 15 of them on the injected, valid and natural checks, and Gemma 26B produced 1, 3 and 5. In the working condition, Gemma 12B produced none, Gemma 26B one, and Qwen 14B 3, 5 and 1. All 9 cut-off replies of the direct Gemma 26B judge on injected, valid and natural checks open with a verdict; counting it would give 26 injected misses instead of 27.
 
-\subsection{Scale run on new scenarios}
+\subsection{Second run on new scenarios}
 \label{sec:scale-results}
 
 Table~\ref{tab:scale} reports the second run, and Table~\ref{tab:scale-int} in the appendix gives its intervals. Showing the working reduced misses from 89 to 8 of 360 for Gemma 12B, from 99 to 17 for Gemma 26B, and from 295 to 170 for Qwen 14B. On the same checks, the working condition alone caught 87, 89 and 139 violations, and the direct condition alone caught 6, 7 and 14 (all $p < 0.001$, exact McNemar). False alarms again fell for the Gemma judges and rose for Qwen 14B. The direct Gemma judges again rejected all 40 valid plans.

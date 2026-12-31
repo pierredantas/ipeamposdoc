@@ -27,13 +27,13 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-\noindent\textbf{Purpose.} We measure how often model judges miss rule violations in plans and reject valid plans, with and without showing their working, an hour-by-hour check before the verdict.
+\noindent\textbf{Purpose.} A model judge is a language model asked whether a plan breaks a rule. We measure its misses (accepted violations) and false alarms (wrongly reported violations), with and without showing its working before the verdict.
 
-\noindent\textbf{Methods.} In an exploratory study with invented scenarios and twelve rules, a deterministic simulator set the truth. Three local models judged injected, valid and model-written plans, and one hosted model judged with working. A second, larger run on new scenarios repeated the main comparisons.
+\noindent\textbf{Methods.} The military-style plans list hourly unit moves and actions in invented scenarios under twelve rules. A simulator program set the truth for each check of one plan against one rule. Three local models, run on our hardware, judged valid, rule-breaking and model-written plans. One model hosted by its provider judged with working. A second run used new scenarios.
 
-\noindent\textbf{Results.} In the first run, showing the working reduced misses on injected violations by 13 to 43 percentage points; one judge's drop was 9 points without cut-off replies. With 30 violations per rule, the second run found drops of 23 to 35 points, and working judges still rejected 4, 12 and 37 of 40 valid plans. False alarms fell for the two Gemma judges and rose for Qwen. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter chose 49 of 581 checks to block. Two agreement-based estimators missed our accuracy criterion.
+\noindent\textbf{Results.} Showing the working reduced misses by 13 to 43 percentage points in the first run (one judge's drop was 9 without cut-off replies) and 23 to 35 in the second, with 30 violations per rule. There, judges showing their working still rejected 4, 12 and 37 of 40 valid plans. False alarms fell for two Gemma judges and rose for Qwen. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Estimating error rates from judge agreement missed our accuracy criterion.
 
-\noindent\textbf{Conclusions.} Test judges for both errors on the rules they will check, and count refusals. One invented domain limits these results; real rules need study.
+\noindent\textbf{Conclusions.} Test model judges for both errors on intended rules, and count refusals. One invented domain limits these results.
 \end{abstract}
 
 \noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
