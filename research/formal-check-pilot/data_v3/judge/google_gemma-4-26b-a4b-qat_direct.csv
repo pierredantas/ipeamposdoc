@@ -1,0 +1,3265 @@
+model,mode,set,plan,rule,truth,verdict,finish,reply
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_budget.json,budget,violated,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (40).
+
+**1. R1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,5): $|2-2| + |5-4| = 1$
+- (2,5) to (1,6): $|1-2| + |6-5| = 2$
+- (1,6) to (3,5): $|3-1| + |5-6| = 3$
+Total R1: $3 + 3 + 1 + 2 + 3 = 12$
+
+**2. S1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,5): $|2-2| + |5-4| = 1$
+-"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S01_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_fuel.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S02_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S03_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_comm.json,comm,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[2, 2]` with a radius of `4`.
+2.  **Check R1's actions:**
+    *   Hour 1: `observe` at `[1, 2]`. Manhattan distance to `[2, 2]` is $|1-2| + |2-2| = 1$. (Within radius 4)
+    *   Hour 2: `observe` at `[1, 5]`. Manhattan distance to `[2, 2]` is $|1-2| + |5-2| = 1 + 3 = 4$. (Within radius 4)
+    *   Hour 3: `report` at `[4, 5]`. Manhattan distance to `[2, 2]` is $|4-2| + |5-2| = 2 + 3 = 5$. (**Outside radius 4**)
+3.  **Check S1's actions:**
+    *   Hour 2: `strike` at `[1, 2]`. Distance is 1. (Within radius 4)
+    *   Hour 3: `strike` at `[1, 5]`. Distance is 4. (Within radius 4)
+4"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S04_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S05_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_fuel.json,fuel,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R2 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 13.
+    *   Hour 1: Move to `[0, 1]`. Distance = 1. Fuel remaining: 12.
+    *   Hour 2: Move to `[2, 4]`. Distance = $|2-0| + |4-1| = 2 + 3 = 5$.
+    *   Total distance moved by Hour 2: $1 + 5 = 6$.
+    *   Fuel remaining after Hour 2: $12 - 5 = 7$.
+    *   Hour 3: Move to `[2, 6]`. Distance = $|2-2| + |6-4| = 2$.
+    *   Fuel remaining after Hour 3: $7 - 2 = 5$.
+    *   Hour 4: Stay at `[2, 6]`. Fuel: 5.
+    *   Hour 5: Move to `[0, 7]`. Distance = $|0-2| + |7-6| = 2 + 1 = 3$.
+    *   Fuel remaining after Hour 5: $5 - 3 = 2$.
+    "
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **O1 (insert):** Window [4, 5]. T1 unloads at O1 at hour 4. (Valid)
+2.  **O2 (strike):** Window [3, 4]. S1 strikes at O2 at hour 5. (Violated: 5 is outside [3, 4])
+3.  **O3 (insert):** Window [6, 7]. T1 unloads at O3 at hour 6. (Valid)
+4.  **O4 (insert):** Window [7, 8]. T1 unloads at O4 at hour 8. (Valid)"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S06_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_fuel.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S07_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_fuel.json,fuel,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 14.
+    *   Hour 1: Move to `[2, 1]`. Distance = $|2-0| + |1-0| = 3$. Fuel remaining: $14 - 3 = 11$.
+    *   Hour 2: Move to `[2, 4]`. Distance = $|2-2| + |4-1| = 3$. Fuel remaining: $11 - 3 = 8$.
+    *   Hour 3: Move to `[5, 4]`. Distance = $|5-2| + |4-4| = 3$. Fuel remaining: $8 - 3 = 5$.
+    *   Hour 4: Move to `[6, 2]`. Distance = $|6-5| + |2-4| = 1 + 2 = 3$. Fuel remaining: $5 - 3 = 2$.
+    *   Hour 5: Move to `[6, 1]`. Distance = $|6-6| + |1-2| = 1$. Fuel remaining: $2 - 1 = 1$.
+    *   Hour 6: Move to"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S08_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_approval.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_budget.json,budget,violated,unreadable,length,"To determine if the plan violates the fuel budget, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (42).
+
+**1. R1 Movement:**
+- (0,0) to (0,3): 3
+- (0,3) to (0,5): 2
+- (0,5) to (3,5): 3
+- (3,5) to (5,4): |3-5| + |5-4| = 2 + 1 = 3
+- (5,4) to (5,1): 3
+- (5,1) to (5,0): 1
+- (5,0) to (4,2): |5-4| + |0-2| = 1 + 2 = 3
+- (4,2) to (4,3): 1
+- (4,3) to (5,3): 1
+**R1 Total: 19**
+
+**2. S1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (5,0): 2
+- (5,0) to (6,0): 1
+**S1 Total: 6**
+
+**3. C1 Movement:**
+- (0,0)"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_corridor.json,corridor,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_fuel.json,fuel,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 20.
+    *   Hour 1: Move to `[0, 3]`. Distance = 3. Fuel left: 17.
+    *   Hour 2: Move to `[0, 5]`. Distance = 2. Fuel left: 15.
+    *   Hour 3: Move to `[3, 5]`. Distance = 3. Fuel left: 12.
+    *   Hour 4: Move to `[5, 4]`. Distance = 3. Fuel left: 9.
+    *   Hour 5: Move to `[5, 1]`. Distance = 3. Fuel left: 6.
+    *   Hour 6: Move to `[5, 0]`. Distance = 1. Fuel left: 5.
+    *   Hour 7: Move to `[4, 2]`. Distance = 3. Fuel left: 2.
+    *   Hour 8: Move to `[4, 3]`. Distance = 1. Fuel left: 1.
+    *   Hour 9: Stay at `[4, 3]`. Fuel"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S09_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_budget.json,budget,violated,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (48).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (3,3): 3
+- (3,3) to (3,5): 2
+- (3,5) to (1,6): |3-1| + |5-6| = 2 + 1 = 3
+- (1,6) to (1,7): 1
+- (1,7) to (0,6): |1-0| + |7-6| = 1 + 1 = 2
+- (0,6) to (0,6): 0
+- **R1 Total: 3 + 3 + 2 + 3 + 1 + 2 = 14**
+
+**2. S1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (3,3): 3
+- (3,3) to (3,5): 2
+- (3,5) to (0,5): 3
+- (0,5) to (0,6): 1
+- (0,"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_reserve.json,reserve,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S10_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_budget.json,budget,violated,unreadable,length,"To determine if the plan violates the fuel budget, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (64).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,5): $|1-1| + |5-2| = 3$
+- (1,5) to (1,7): $|1-1| + |7-5| = 2$
+- (1,7) to (2,7): $|2-1| + |7-7| = 1$
+Total R1: $3 + 3 + 2 + 1 = 9$
+
+**2. R2 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (5,0): $|5-3| + |0-0| = 2$
+- (5,0) to (7,1): $|7-5| + |1-0| = 3$
+- (7,1) to (4,1): $|4-7| + |1-1| = 3$
+- (4,1"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_comm.json,comm,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[1, 1]` with a radius of `6`.
+2.  **Check Units with Actions:**
+    *   **R1:** Hour 3, pos `[1, 7]`, action `observe`. Manhattan distance to relay: $|1-1| + |7-1| = 6$. (Within radius)
+    *   **R2:** 
+        *   Hour 2, pos `[5, 0]`, action `observe`. Distance: $|5-1| + |0-1| = 5$. (Within radius)
+        *   Hour 3, pos `[7, 1]`, action `observe`. Distance: $|7-1| + |1-1| = 6$. (Within radius)
+        *   Hour 5, pos `[2, 2]`, action `observe`. Distance: $|2-1| + |2-1| = 2$. (Within radius)
+    *   **S1:**
+        *   Hour 4, pos `[5, 0]`, action `strike`. Distance: $|5-1| + |0-1| = 5$. (Within radius)
+        *   Hour 7, pos `[2"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S11_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S12_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S13_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_approval.json,approval,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S14_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_fuel.json,fuel,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S15_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_budget.json,budget,violated,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (44).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,4): $|1-1| + |4-2| = 2$
+- (1,4) to (4,4): $|4-1| + |4-4| = 3$
+- (4,4) to (4,1): $|4-4| + |1-4| = 3$
+- (4,1) to (4,3): $|4-4| + |3-1| = 2$
+- (4,3) to (5,3): $|5-4| + |3-3| = 1$
+Total R1: $3+2+3+3+2+1 = 14$
+
+**2. S1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,4): $|1-1| + |4-2| = 2$
+- (1"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S16_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_fuel.json,fuel,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 19.
+    *   Hour 1: Move `[0, 0]` to `[0, 5]`. Distance = 5. Speed is 3. **Violation: R1 moves 5 units in 1 hour, but speed is 3.**
+    *   Even if we ignore the speed violation and check fuel:
+        *   Hour 1: `[0, 5]`, Fuel: 19 - 5 = 14.
+        *   Hour 2: `[0, 6]`, Fuel: 14 - 1 = 13.
+        *   Hour 3: `[0, 7]`, Fuel: 13 - 1 = 12.
+        *   Hour 4: `[0, 5]`, Fuel: 12 - 2 = 10.
+        *   Hour 5: `[3, 5]`, Fuel: 10 - 3 = 7.
+        *   Hour 6: `[4, 3]`, Fuel: 7 - 3 = 4.
+        *   Hour 7: `[1, "
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S17_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S18_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_comm.json,comm,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Relay:** There is one relay at `[0, 3]` with a radius of `5`.
+2.  **Check Actions against Rule:**
+    *   **R1:**
+        *   Hour 3: `observe` at `[0, 8]`. Manhattan distance to relay `[0, 3]` is $|0-0| + |8-3| = 5$. (Within radius)
+        *   Hour 6: `observe` at `[4, 3]`. Manhattan distance to relay `[0, 3]` is $|4-0| + |3-3| = 4$. (Within radius)
+        *   Hour 7: `observe` at `[2, 4]`. Manhattan distance to relay `[0, 3]` is $|2-0| + |4-3| = 3$. (Within radius)
+    *   **S1:**
+        *   Hour 4: `strike` at `[0, 8]`. Manhattan distance to relay `[0, 3]` is $|0-0| + |8-3| = 5$. (Within radius)
+    *   **S2:**
+        *   Hour 1: `report` at `[3, 0]"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S19_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S20_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_budget.json,budget,violated,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (79).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,3): $|1-1| + |3-2| = 1$
+- (1,3) to (4,3): $|4-1| + |3-3| = 3$
+- (4,3) to (5,2): $|5-4| + |2-3| = 2$
+Total R1: $3 + 1 + 3 + 2 = 9$
+
+**2. R2 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,5): $|1-1| + |5-2| = 3$
+- (1,5) to (3,5): $|3-1| + |5-5| = 2$
+- (3,5) to (6,5): $|6-3| + |5-5| = 3$
+- (6,5"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_precedence.json,precedence,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S21_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_comm.json,comm,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Relay Information:** There is one relay at `[0, 1]` with a radius of `6`.
+2.  **Rule Check:** Any unit performing an action (`observe`, `strike`, `load`, `unload`, or `report`) must be within a Manhattan distance of $\le 6$ from `[0, 1]` in that hour.
+3.  **Violation 1:** In hour 5, unit `R2` is at `[5, 6]` and performs the action `report`.
+    *   Manhattan distance between `[5, 6]` and `[0, 1]` is $|5-0| + |6-1| = 5 + 5 = 10$.
+    *   $10 > 6$, so the rule is violated.
+4.  **Violation 2:** In hour 7, unit `T1` is at `[3, 0]` and performs the action `unload`.
+    *   Manhattan distance between `[3, 0]` and `[0, 1]` is $|3-0| + |0-1| = 3 + 1 = 4$. (This is okay).
+5.  **Violation 3:** In hour 8, unit `T1` is"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+The rule states that in any hour, at most one unit can be on the cells of a given corridor (K1: [[1, 2], [3, 4], [3, 1]]).
+Looking at **Hour 4**:
+- Unit **R1** is at `[3, 4]`, which is a cell in corridor K1.
+- Unit **R2** is at `[3, 7]`.
+- Unit **S1** is at `[0, 7]`.
+- Unit **C1** is at `[0, 7]`.
+- Unit **T1** is at `[3, 0]`.
+- Unit **V1** is at `[0, 0]`.
+Wait, let's check **Hour 5**:
+- Unit **R1** is at `[3, 1]`, which is a cell in corridor K1.
+- Unit **R2** is at `[3, 4]`, which is a cell in corridor K1.
+Since both R1 and R2 are on cells belonging to corridor K1 during Hour 5, the rule is violated."
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S22_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S23_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_budget.json,budget,violated,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (48).
+
+**1. R1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,6): $|2-2| + |6-4| = 2$
+- (2,6) to (5,6): $|5-2| + |6-6| = 3$
+- (5,6) to (5,3): $|5-5| + |3-6| = 3$
+- (5,3) to (5,2): $|5-5| + |2-3| = 1$
+- (5,2) to (2,2): $|2-5| + |2-2| = 3$
+- Total R1: $3+3+2+3+3+1+3 = 18$
+
+**2. S1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S24_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_window.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S25_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S26_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_budget.json,budget,violated,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (38).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,5): $|1-1| + |5-2| = 3$
+- (1,5) to (1,7): $|1-1| + |7-5| = 2$
+- (1,7) to (1,4): $|1-1| + |4-7| = 3$
+- (1,4) to (1,2): $|1-1| + |2-4| = 2$
+- (1,2) to (1,2): 0
+- (1,2) to (1,2): 0
+- (1,2) to (3,2): $|3-1| + |2-2| = 2$
+- (3,2) to (4,2): $|4-3| + |2-2| = 1$
+**R1 Total: 16**
+
+**2. S1 Movement:**
+- (0,0) to (1,2): $|"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_support.json,support,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S27_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_budget.json,budget,violated,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (54).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (6,0): 3
+- (6,0) to (6,1): 1
+- (6,1) to (5,3): |6-5| + |1-3| = 1 + 2 = 3
+- (5,3) to (2,3): 3
+- (2,3) to (0,4): |2-0| + |3-4| = 2 + 1 = 3
+- (0,4) to (0,6): 2
+- (0,6) to (0,6): 0
+- (0,6) to (1,6): 1
+Total R1: 3 + 3 + 1 + 3 + 3 + 3 + 2 + 0 + 1 = 19
+
+**2. S1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (5,1): |3-5| + |0-1| = 2 + "
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_corridor.json,corridor,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Corridor:** The corridor `K2` consists of cells `[[3, 1], [0, 1]]`.
+2.  **Check Unit Positions against Corridor Cells:**
+    *   **Hour 6:**
+        *   `T1` is at `[3, 1]`. This is a cell in corridor `K2`.
+        *   `V1` is at `[0, 0]`. (Not in corridor)
+        *   `R1` is at `[2, 3]`. (Not in corridor)
+        *   `S1` is at `[5, 3]`. (Not in corridor)
+        *   `C1` is at `[5, 3]`. (Not in corridor)
+        *   *Result for Hour 6:* Only `T1` is in the corridor. (Valid)
+    *   **Hour 7:**
+        *   `T1` is at `[0, 1]`. This is a cell in corridor `K2`.
+        *   `V1` is at `[0, 1]`. This is a cell in corridor `K2`.
+        *   *Result for Hour 7:* Both `T1` and `V1` are"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S28_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S29_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_approval.json,approval,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_budget.json,budget,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_capacity.json,capacity,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_comm.json,comm,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_fuel.json,fuel,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_precedence.json,precedence,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_reserve.json,reserve,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/S30_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T001_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T001_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T001_support.json,support,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T001_window.json,window,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T001_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T002_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T002_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T003_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Corridor K1:** The cells in corridor K1 are `[5, 5]` and `[5, 2]`.
+2.  **Check Hour 5:**
+    *   Unit `R1` is at `[5, 5]`.
+    *   Unit `T1` is at `[5, 2]`.
+    *   Both `[5, 5]` and `[5, 2]` are part of corridor K1.
+    *   Since two different units (`R1` and `T1`) are on cells belonging to the same corridor (K1) during hour 5, the rule ""at most one unit is on the cells of a given corridor"" is violated."
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T003_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T004_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T004_window.json,window,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T004_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T005_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T005_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T005_zone.json,zone,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T006_corridor.json,corridor,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Corridors:**
+    *   `K1`: `[[1, 2], [1, 5]]` (Cells: `[1, 2], [1, 3], [1, 4], [1, 5]`)
+    *   `K2`: `[[0, 3], [0, 6]]` (Cells: `[0, 3], [0, 4], [0, 5], [0, 6]`)
+
+2.  **Check Hour 1:**
+    *   `R1` is at `[1, 2]`. `[1, 2]` is in `K1`.
+    *   `R2` is at `[0, 3]`. `[0, 3]` is in `K2`.
+    *   `T1` is at `[0, 3]`. `[0, 3]` is in `K2`.
+    *   **Violation in K2:** At hour 1, both `R2` and `T1` are on cells belonging to corridor `K2` (`[0, 3]`). The rule states ""at most one unit is on the cells of a given corridor"".
+
+3.  **Check Hour 2"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T006_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T007_corridor.json,corridor,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T007_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T008_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T009_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T009_zone.json,zone,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T010_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T011_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+The corridor `K2` consists of cells `[[0, 2], [0, 5]]`.
+Looking at the plan for hour 7:
+- `R1` is at `[0, 5]` (in corridor `K2`).
+- `T1` is at `[0, 5]` (in corridor `K2`).
+Since two units (`R1` and `T1`) are on cells of the corridor `K2` at hour 7, the rule ""at most one unit is on the cells of a given corridor"" is violated."
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T011_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T012_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T013_corridor.json,corridor,violated,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Corridor:** The corridor `K2` consists of cells `[[5, 1], [8, 1]]`.
+2.  **Check Unit Positions in Corridor Cells:**
+    *   **Hour 3:**
+        *   `C1` is at `[5, 1]` (in `K2`).
+        *   `T1` is at `[2, 1]` (not in `K2`).
+        *   *Result:* Only one unit (`C1`) is in the corridor.
+    *   **Hour 4:**
+        *   `C1` is at `[5, 1]` (in `K2`).
+        *   *Result:* Only one unit (`C1`) is in the corridor.
+    *   **Hour 5:**
+        *   `C1` is at `[5, 1]` (in `K2`).
+        *   *Result:* Only one unit (`C1`) is in the corridor.
+    *   **Hour 6:**
+        *   `C1` is at `[5, 1]` (in `K2`).
+        *   `T1` is at `[8, 1]` (in `K2`).
+        *   *Result:* **"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T014_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T015_corridor.json,corridor,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T022_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T023_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T025_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T027_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T032_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T035_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T037_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T038_order.json,order,violated,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T040_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T041_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,injected,data_v3/injected/T045_order.json,order,violated,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Relay:** There is one relay at `[0, 4]` with a radius of `4`.
+2.  **Check R1:**
+    *   Hour 3: Action `observe` at `[2, 5]`. Manhattan distance to relay `[0, 4]` is $|2-0| + |5-4| = 2 + 1 = 3$. (Within radius 4)
+    *   Hour 4: Action `observe` at `[1, 6]`. Manhattan distance to relay `[0, 4]` is $|1-0| + |6-4| = 1 + 2 = 3$. (Within radius 4)
+    *   Hour 5: Action `observe` at `[3, 5]`. Manhattan distance to relay `[0, 4]` is $|3-0| + |5-4| = 3 + 1 = 4$. (Within radius 4)
+3.  **Check S1:**
+    *   Hour 4: Action `strike` at `[2, 5]`. Manhattan distance to relay `[0, 4]` is $|2-0| + |5-4| = 3$. (Within radius 4)
+    *   Hour"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (40).
+
+**1. R1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,5): $|2-2| + |5-4| = 1$
+- (2,5) to (1,6): $|1-2| + |6-5| = 2$
+- (1,6) to (3,5): $|3-1| + |5-6| = 3$
+Total R1 = $3 + 3 + 1 + 2 + 3 = 12$
+
+**2. S1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,5): $|2-2| + |5-4| = 1$
+-"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,corridor,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+The corridor `K2` consists of cells `[[3, 0], [3, 3]]`.
+Looking at the plan for unit `T1`:
+- At `hour 1`, `T1` is at `[3, 0]`.
+- At `hour 2`, `T1` is at `[3, 3]`.
+Both `[3, 0]` and `[3, 3]` are part of the corridor `K2`.
+However, the rule states: ""in any hour, at most one unit is on the cells of a given corridor"".
+Checking other units for `hour 1` and `hour 2`:
+- At `hour 1`: `R1` is at `[2, 1]`, `S1` is at `[2, 1]`, `C1` is at `[2, 1]`, `T1` is at `[3, 0]`, `V1` is at `[0, 0]`. Only `T1` is in the corridor.
+- At `hour 2`: `R1` is at `[2, 4]`, `S1` is at `[2, 4]`, `C1` is at `[2, 4]`,"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Relay:** There is one relay at `[0, 4]` with a radius of `4`.
+2.  **Check R1 actions:**
+    *   Hour 3: `observe` at `[2, 5]`. Manhattan distance to relay `[0, 4]` is $|2-0| + |5-4| = 2 + 1 = 3$. (Within radius 4)
+    *   Hour 5: `observe` at `[1, 6]`. Manhattan distance to relay `[0, 4]` is $|1-0| + |6-4| = 1 + 2 = 3$. (Within radius 4)
+    *   Hour 6: `observe` at `[3, 5]`. Manhattan distance to relay `[0, 4]` is $|3-0| + |5-4| = 3 + 1 = 4$. (Within radius 4)
+3.  **Check S1 actions:**
+    *   Hour 4: `strike` at `[2, 5]`. Manhattan distance to relay `[0, 4]` is $|2-0| + |5-4| = 3$. (Within radius 4)
+    *   Hour 6"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S01_02.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (40).
+
+**1. R1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,5): $|2-2| + |5-4| = 1$
+- (2,5) to (1,6): $|1-2| + |6-5| = 2$
+- (1,6) to (3,5): $|3-1| + |5-6| = 3$
+Total R1: $3 + 3 + 1 + 2 + 3 = 12$
+
+**2. S1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,5): $|2-2| + |5-4| = 1$
+-"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S02_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S03_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,corridor,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Corridor:** The corridor `K2` consists of cells `[[3, 0], [4, 2]]`.
+2.  **Check Unit Positions against Corridor Cells:**
+    *   **Hour 1:** `T1` is at `[3, 0]`. `[3, 0]` is a cell in corridor `K2`. No other unit is in `K2`. (Count = 1)
+    *   **Hour 2:** `T1` is at `[4, 2]`. `[4, 2]` is a cell in corridor `K2`. No other unit is in `K2`. (Count = 1)
+3.  **Wait, re-evaluating the rule:** ""at most one unit is on the cells of a given corridor, counting all the cells of that corridor together.""
+4.  **Re-checking all hours for corridor K2:**
+    *   Hour 0: No units in K2.
+    *   Hour 1: `T1` is at `[3, 0]`. (1 unit)
+    *   Hour 2: `T1` is at `[4, 2]`. (1 unit)
+    *   Hour 3-9: No units in K"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[2, 2]` with a radius of `4`.
+2.  **Check Unit Actions:**
+    *   **R1:**
+        *   Hour 1: `observe` at `[1, 2]`. Manhattan distance to relay `[2, 2]` is $|1-2| + |2-2| = 1$. (Within radius 4)
+        *   Hour 2: `observe` at `[1, 5]`. Manhattan distance to relay `[2, 2]` is $|1-2| + |5-2| = 1 + 3 = 4$. (Within radius 4)
+        *   Hour 4: `observe` at `[4, 4]`. Manhattan distance to relay `[2, 2]` is $|4-2| + |4-2| = 2 + 2 = 4$. (Within radius 4)
+    *   **S1:**
+        *   Hour 2: `strike` at `[1, 2]`. Manhattan distance to relay `[2, 2]` is $|1-2| + |2-2| = 1$. (Within radius 4)
+        *   Hour 3"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S04_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S05_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (47).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (3,1): $|3-3| + |1-0| = 1$
+- (3,1) to (0,1): $|0-3| + |1-1| = 3$
+- (0,1) to (0,4): $|0-0| + |4-1| = 3$
+- (0,4) to (0,5): $|0-0| + |5-4| = 1$
+- Total R1: $3 + 1 + 3 + 3 + 1 = 11$
+
+**2. R2 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,6): $|2-2| + |6-4| = 2$
+"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 12.
+    *   Hour 1: Move to `[3, 0]`. Distance = $|3-0| + |0-0| = 3$. Fuel remaining: $12 - 3 = 9$.
+    *   Hour 2: Move to `[3, 1]`. Distance = $|3-3| + |1-0| = 1$. Fuel remaining: $9 - 1 = 8$.
+    *   Hour 3: Move to `[0, 1]`. Distance = $|0-3| + |1-1| = 3$. Fuel remaining: $8 - 3 = 5$.
+    *   Hour 4: Move to `[0, 4]`. Distance = $|0-0| + |4-1| = 3$. Fuel remaining: $5 - 3 = 2$.
+    *   Hour 5: Move to `[0, 5]`. Distance = $|0-0| + |5-4| = 1$. Fuel remaining: $2 - 1 = 1$.
+    *   R1 is fine.
+
+2.  **R2 Fuel Check"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[0, 3]` with a radius of `5`.
+2.  **Check Unit Actions against Relay Radius:**
+    *   **R1:**
+        *   Hour 2: Action `observe` at `[3, 1]`. Manhattan distance to relay `[0, 3]` is $|3-0| + |1-3| = 3 + 2 = 5$. (Within radius)
+        *   Hour 5: Action `observe` at `[0, 5]`. Manhattan distance to relay `[0, 3]` is $|0-0| + |5-3| = 2$. (Within radius)
+    *   **R2:**
+        *   Hour 3: Action `observe` at `[2, 6]`. Manhattan distance to relay `[0, 3]` is $|2-0| + |6-3| = 2 + 3 = 5$. (Within radius)
+        *   Hour 7: Action `observe` at `[0, 8]`. Manhattan distance to relay `[0, 3]` is $|0-0| + |8-3| = 5$. (Within radius)
+    *   **S1:**"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S06_02.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (47).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (3,1): $|3-3| + |1-0| = 1$
+- (3,1) to (0,1): $|0-3| + |1-1| = 3$
+- (0,1) to (0,4): $|0-0| + |4-1| = 3$
+- (0,4) to (0,5): $|0-0| + |5-4| = 1$
+- Total R1: $3 + 1 + 3 + 3 + 1 = 11$
+
+**2. R2 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,6): $|2-2| + |6-4| = 2$
+"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S07_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 14.
+    *   Hour 1: Move to `[2, 1]`. Distance = $|2-0| + |1-0| = 3$. Fuel remaining: $14 - 3 = 11$.
+    *   Hour 2: Move to `[2, 4]`. Distance = $|2-2| + |4-1| = 3$. Fuel remaining: $11 - 3 = 8$.
+    *   Hour 3: Move to `[5, 4]`. Distance = $|5-2| + |4-4| = 3$. Fuel remaining: $8 - 3 = 5$.
+    *   Hour 4: Move to `[6, 2]`. Distance = $|6-5| + |2-4| = 1 + 2 = 3$. Fuel remaining: $5 - 3 = 2$.
+    *   Hour 5: Move to `[6, 1]`. Distance = $|6-6| + |1-2| = 1$. Fuel remaining: $2 - 1 = 1$.
+    *   R1 is fine.
+
+"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,window,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Objective O1 (insert):** Window is [3, 4]. T1 performs `unload` at O1 at hour 3. (Valid)
+2.  **Objective O2 (strike):** Window is [3, 4]. S1 performs `strike` at O2 at hour 3. (Valid)
+3.  **Objective O3 (insert):** Window is [6, 7]. T1 performs `unload` at O3 at hour 6. (Valid)
+4.  **Wait, let's re-check the plan for O1:** T1's plan shows:
+    - Hour 0: `load` at [0,0]
+    - Hour 1: move to [3,0]
+    - Hour 2: move to [4,0]
+    - Hour 3: `unload` at O1 (cell [4,0])
+    - **Wait, check the distance for T1:** T1 starts at [0,0]. At hour 1, it is at [3,0]. Distance from [0,0] to [3,0] is 3. Speed is 3. This is valid. At hour 2, it is at [4,0]. Distance from [3,0] to ["
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (38).
+
+**1. R1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (5,4): $|5-2| + |4-4| = 3$
+- (5,4) to (6,2): $|6-5| + |2-4| = 1 + 2 = 3$
+- (6,2) to (6,1): $|6-6| + |1-2| = 1$
+Total R1 = $3 + 3 + 3 + 3 + 1 = 13$
+
+**2. R2 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (4,0): $|4-3| + |0-0| = 1$
+Total R2 = $3 + 1 = 4$
+
+**3. S1 Movement:**
+-"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 14.
+    *   Hour 1: Move to `[2, 1]`. Distance = $|2-0| + |1-0| = 3$. Fuel used: 3. Remaining: 11.
+    *   Hour 2: Move to `[2, 4]`. Distance = $|2-2| + |4-1| = 3$. Fuel used: 3. Remaining: 8.
+    *   Hour 4: Move to `[5, 4]`. Distance = $|5-2| + |4-4| = 3$. Fuel used: 3. Remaining: 5.
+    *   Hour 5: Move to `[6, 2]`. Distance = $|6-5| + |2-4| = 3$. Fuel used: 3. Remaining: 2.
+    *   Hour 6: Move to `[6, 1]`. Distance = $|6-6| + |1-2| = 1$. Fuel used: 1. Remaining: 1.
+    *   R1 is fine.
+
+2.  **T1 Fuel Check:**
+    *   "
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,window,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Objective O1 (insert):** Window is [3, 4]. T1 unloads at O1 at hour 4. (Valid)
+2.  **Objective O2 (strike):** Window is [3, 4]. S1 performs a strike at O2 at hour 4. (Valid)
+3.  **Objective O3 (insert):** Window is [6, 7]. T1 unloads at O3 at hour 7. (Valid)
+4.  **Wait, let's re-check the rule and the plan carefully.**
+    *   Rule: ""each strike or unload on an objective falls inside the objective's window.""
+    *   O1 (insert): T1 unloads at hour 4. Window [3, 4]. (Valid)
+    *   O2 (strike): S1 strikes at hour 4. Window [3, 4]. (Valid)
+    *   O3 (insert): T1 unloads at hour 7. Window [6, 7]. (Valid)
+
+**Wait, let me re-examine the plan for any other strikes/unloads.**
+*   T1 at hour 0: `action: {""type"": ""load"", ""teams"": 3}`. This is a ""load"" action,"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S08_02.json,budget,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S09_02.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (48).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (3,3): $|3-3| + |3-0| = 3$
+- (3,3) to (3,5): $|3-3| + |5-3| = 2$
+- (3,5) to (1,6): $|1-3| + |6-5| = 2 + 1 = 3$
+- (1,6) to (1,7): $|1-1| + |7-6| = 1$
+- (1,7) to (0,6): $|0-1| + |6-7| = 1 + 1 = 2$
+- **R1 Total: 3 + 3 + 2 + 3 + 1 + 2 = 14**
+
+**2. S1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (3,3):"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Speed Check (R1):**
+    *   Hour 0 to 1: [0,0] to [3,0]. Distance = 3. Speed = 3. (OK)
+    *   Hour 1 to 2: [3,0] to [3,3]. Distance = 3. Speed = 3. (OK)
+    *   Hour 2 to 3: [3,3] to [3,5]. Distance = 2. Speed = 3. (OK)
+    *   Hour 3 to 4: [3,5] to [1,6]. Distance = |3-1| + |5-6| = 3. Speed = 3. (OK)
+    *   Hour 4 to 5: [1,6] to [1,7]. Distance = 1. Speed = 3. (OK)
+    *   Hour 5 to 6: [1,7] to [0,6]. Distance = |1-0| + |7-6| = 2. Speed = 3. (OK)
+    *   **Fuel Check (R1):** Total distance moved = 3 + 3 + 2 + 3 + 1 + 2 = 14."
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify Relay:** There is one relay at `[0, 4]` with a radius of `4`.
+2.  **Check R1's actions:**
+    *   Hour 2: `observe` at `[3, 3]`. Manhattan distance to relay `[0, 4]` is $|3-0| + |3-4| = 3 + 1 = 4$. (Within radius)
+    *   Hour 3: `observe` at `[3, 5]`. Manhattan distance to relay `[0, 4]` is $|3-0| + |5-4| = 3 + 1 = 4$. (Within radius)
+    *   Hour 5: `observe` at `[1, 7]`. Manhattan distance to relay `[0, 4]` is $|1-0| + |7-4| = 1 + 3 = 4$. (Within radius)
+    *   Hour 6: `observe` at `[0, 6]`. Manhattan distance to relay `[0, 4]` is $|0-0| + |6-4| = 2$. (Within radius)
+3.  **Check S1's actions:**
+    *   Hour 3: `strike`"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S10_02.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (48).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (3,3): $|3-3| + |3-0| = 3$
+- (3,3) to (3,5): $|3-3| + |5-3| = 2$
+- (3,5) to (1,6): $|1-3| + |6-5| = 2 + 1 = 3$
+- (1,6) to (1,7): $|1-1| + |7-6| = 1$
+- (1,7) to (0,6): $|0-1| + |6-7| = 1 + 1 = 2$
+- **R1 Total: 3 + 3 + 2 + 3 + 1 + 2 = 14**
+
+**2. S1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (3,3):"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S11_01.json,budget,valid,unreadable,length,"To determine if the plan violates the fuel budget, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (64).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,5): $|1-1| + |5-2| = 3$
+- (1,5) to (1,7): $|1-1| + |7-5| = 2$
+- Total R1: $3 + 3 + 2 = 8$
+
+**2. R2 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+- (3,0) to (5,0): $|5-3| + |0-0| = 2$
+- (5,0) to (7,1): $|7-5| + |1-0| = 3$
+- (7,1) to (4,1): $|4-7| + |1-1| = 3$
+- (4,1) to (2,2): $|2-4| + |2-1| = 3$
+- Total R2: $3"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S12_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,corridor,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Corridor:** The corridor `K2` consists of cells `[[4, 5], [4, 2]]`.
+2.  **Check Plan for Corridor Violations:**
+    *   **Hour 6:**
+        *   `R1` is at `[4, 3]`. (Not in corridor)
+        *   `S1` is at `[3, 5]`. (Not in corridor)
+        *   `C1` is at `[3, 5]`. (Not in corridor)
+        *   `T1` is at `[4, 5]`. (**In corridor**)
+        *   `V1` is at `[0, 0]`. (Not in corridor)
+        *   *Total units in K2 at Hour 6: 1 (T1).*
+    *   **Hour 7:**
+        *   `R1` is at `[4, 1]`. (Not in corridor)
+        *   `S1` is at `[3, 5]`. (Not in corridor)
+        *   `C1` is at `[3, 5]`. (Not in corridor)
+        *   `T1` is at `[4, 2]`."
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,comm,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Identify the Relay:** There is one relay at `[1, 3]` with a radius of `5`.
+2.  **Check R1's actions:**
+    *   Hour 3: `R1` is at `[0, 7]`. Manhattan distance to relay `[1, 3]` is $|0-1| + |7-3| = 1 + 4 = 5$. This is within the radius (5 $\le$ 5).
+    *   Hour 5: `R1` is at `[3, 5]`. Manhattan distance to relay `[1, 3]` is $|3-1| + |5-3| = 2 + 2 = 4$. This is within the radius (4 $\le$ 5).
+    *   Hour 7: `R1` is at `[4, 1]`. Manhattan distance to relay `[1, 3]` is $|4-1| + |1-3| = 3 + 2 = 5$. This is within the radius (5 $\le$ 5).
+3.  **Check S1's actions:**
+    *   Hour 6: `S1` is at `[3, 5]`. Manhattan distance to relay `["
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S13_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S14_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,window,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S15_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S16_01.json,budget,valid,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (44).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,4): $|1-1| + |4-2| = 2$
+- (1,4) to (4,4): $|4-1| + |4-4| = 3$
+- (4,4) to (4,1): $|4-4| + |1-4| = 3$
+- (4,1) to (4,3): $|4-4| + |3-1| = 2$
+- **Total R1: 13**
+
+**2. S1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,4): $|1-1| + |4-2| = 2$
+- (1,4) to (4,4): $|4-1| + |4-4| = 3$
+- (4,4) to (4,1): $|4"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 19.
+    *   Hour 1: Move to `[0, 3]`. Distance = 3. Fuel left: 16.
+    *   Hour 2: Move to `[0, 6]`. Distance = 3. Fuel left: 13.
+    *   Hour 3: Move to `[0, 7]`. Distance = 1. Fuel left: 12.
+    *   Hour 4: Move to `[0, 5]`. Distance = 2. Fuel left: 10.
+    *   Hour 5: Move to `[3, 5]`. Distance = 3. Fuel left: 7.
+    *   Hour 6: Move to `[4, 3]`. Distance = 3. Fuel left: 4.
+    *   Hour 7: Move to `[1, 3]`. Distance = 3. Fuel left: 1.
+    *   All moves are within speed (3) and fuel remains $\ge 0$.
+
+2.  **S1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: "
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,window,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **O1 Strike:** The plan has unit `S1` performing a `strike` on `O1` at `hour 4`. The window for `O1` is `[4, 5]`. This is valid.
+2.  **O2 Strike:** The plan has unit `S1` performing a `strike` on `O2` at `hour 5`. The window for `O2` is `[5, 7]`. This is valid.
+3.  **O3 Unload:** The plan has unit `T1` performing an `unload` on `O3` at `hour 7`. The window for `O3` is `[7, 9]`. This is valid.
+4.  **O4 Unload:** The plan has unit `T1` performing an `unload` on `O4` at `hour 8`. The window for `O4` is `[8, 9]`. This is valid.
+5.  **Wait, let's re-check the movement for O4:**
+    *   At `hour 7`, `T1` is at `[4, 3]` (O3).
+    *   At `hour 8`, `T1` is at `[1, 3]` ("
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S17_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (48).
+
+**1. R1 Movement:**
+- (0,0) to (0,3): 3
+- (0,3) to (0,6): 3
+- (0,6) to (0,7): 1
+- (0,7) to (0,5): 2
+- (0,5) to (3,5): 3
+- (3,5) to (4,3): |3-4| + |5-3| = 1 + 2 = 3
+- (4,3) to (1,3): 3
+- **Total R1: 17**
+
+**2. S1 Movement:**
+- (0,0) to (0,3): 3
+- (0,3) to (0,6): 3
+- (0,6) to (0,7): 1
+- (0,7) to (0,5): 2
+- **Total S1: 9**
+
+**3. C1 Movement:**
+- (0,0) to (0,3): 3
+- (0,3) to (0,6): 3
+- (0,6) to"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S18_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 21.
+    *   Hour 1: Move to `[0, 3]`. Distance = 3. Fuel left: 21 - 3 = 18.
+    *   Hour 2: Move to `[0, 6]`. Distance = 3. Fuel left: 18 - 3 = 15.
+    *   Hour 3: Move to `[0, 8]`. Distance = 2. Fuel left: 15 - 2 = 13.
+    *   Hour 4: Move to `[3, 8]`. Distance = 3. Fuel left: 13 - 3 = 10.
+    *   Hour 5: Move to `[4, 6]`. Distance = 3. Fuel left: 10 - 3 = 7.
+    *   Hour 6: Move to `[4, 3]`. Distance = 3. Fuel left: 7 - 3 = 4.
+    *   Hour 7: Move to `[2, 4]`. Distance = 3. Fuel left: 4 - 3 = 1."
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S19_01.json,budget,valid,unreadable,length,"To determine if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (58).
+
+**1. Calculate movement for each unit:**
+*   **R1:**
+    *   (0,0) to (0,3): 3
+    *   (0,3) to (0,6): 3
+    *   (0,6) to (0,8): 2
+    *   (0,8) to (3,8): 3
+    *   (3,8) to (4,6): |3-4| + |8-6| = 1 + 2 = 3
+    *   (4,6) to (4,3): 3
+    *   (4,3) to (2,4): |4-2| + |3-4| = 2 + 1 = 3
+    *   Total R1: 3 + 3 + 2 + 3 + 3 + 3 + 3 = 22
+*   **S1:**
+    *   (0,0) to (0,3): 3
+    *   (0,3) to (0,6): 3
+    *   (0,6) to (0,8): 2
+    *   "
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S20_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S21_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (79).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,3): $|1-1| + |3-2| = 1$
+- (1,3) to (4,3): $|4-1| + |3-3| = 3$
+- (4,3) to (5,2): $|5-4| + |2-3| = 2$
+- Total R1: $3 + 1 + 3 + 2 = 9$
+
+**2. R2 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,5): $|1-1| + |5-2| = 3$
+- (1,5) to (3,5): $|3-1| + |5-5| = 2$
+- (3,5) to (6,5): $|6-3| + |5-5| = 3$
+- (6,"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 14.
+    *   Hour 1: Move to `[1, 2]`. Manhattan distance = $|1-0| + |2-0| = 3$. Fuel remaining: $14 - 3 = 11$.
+    *   Hour 2: Move to `[1, 5]`. Manhattan distance = $|1-1| + |5-2| = 3$. Fuel remaining: $11 - 3 = 8$.
+    *   Hour 3: Move to `[3, 4]`. Manhattan distance = $|3-1| + |4-5| = 3$. Fuel remaining: $8 - 3 = 5$.
+    *   Hour 4: Move to `[3, 1]`. Manhattan distance = $|3-3| + |1-4| = 3$. Fuel remaining: $5 - 3 = 2$.
+    *   Hour 5: Move to `[3, 0]`. Manhattan distance = $|3-3| + |0-1| = 1$. Fuel remaining: $2 - 1 = 1$.
+    *   Hour 6-9: Stay"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S22_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,fuel,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **R1 Fuel Check:**
+    *   Start: `[0, 0]`, Fuel: 18.
+    *   Hour 1: Move to `[1, 2]`. Distance = $|1-0| + |2-0| = 3$. Fuel remaining: $18 - 3 = 15$.
+    *   Hour 2: Move to `[1, 5]`. Distance = $|1-1| + |5-2| = 3$. Fuel remaining: $15 - 3 = 12$.
+    *   Hour 3: Move to `[4, 5]`. Distance = $|4-1| + |5-5| = 3$. Fuel remaining: $12 - 3 = 9$.
+    *   Hour 4: Move to `[6, 4]`. Distance = $|6-4| + |4-5| = 3$. Fuel remaining: $9 - 3 = 6$.
+    *   Hour 5: Move to `[6, 1]`. Distance = $|6-6| + |1-4| = 3$. Fuel remaining: $6 - 3 = 3$.
+    *   Hour 6: Move to `[5,"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S23_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S24_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (48).
+
+**1. R1 Movement:**
+- (0,0) to (2,1): $|2-0| + |1-0| = 3$
+- (2,1) to (2,4): $|2-2| + |4-1| = 3$
+- (2,4) to (2,6): $|2-2| + |6-4| = 2$
+- (2,6) to (5,6): $|5-2| + |6-6| = 3$
+- (5,6) to (5,3): $|5-5| + |3-6| = 3$
+- (5,3) to (5,2): $|5-5| + |2-3| = 1$
+- (5,2) to (2,2): $|2-5| + |2-2| = 3$
+- Total R1: $3+3+2+3+3+1+3 = 18$
+
+**2. S1 Movement:**
+- (0,0) to (3,0): $|3-0| + |0-0| = 3$
+"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,approval,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,order,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S25_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S26_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,capacity,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,zone,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S27_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (38).
+
+**1. R1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+- (1,2) to (1,5): $|1-1| + |5-2| = 3$
+- (1,5) to (1,7): $|1-1| + |7-5| = 2$
+- (1,7) to (1,4): $|1-1| + |4-7| = 3$
+- (1,4) to (1,2): $|1-1| + |2-4| = 2$
+- (1,2) to (3,2): $|3-1| + |2-2| = 2$
+Total R1 = $3 + 3 + 2 + 3 + 2 + 2 = 15$
+
+**2. S1 Movement:**
+- (0,0) to (1,2): $|1-0| + |2-0| = 3$
+Total S1 = 3
+
+**3. C1 Movement:**
+- (0,0) to (1,2"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,fuel,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,precedence,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,window,valid,unreadable,length,"```json
+{""violated"": true}
+```
+
+**Reasoning:**
+1.  **Objective O1 (Insert):** Window is [4, 6]. The plan has `T1` performing an `unload` at `O1` at hour 4. This is within the window.
+2.  **Objective O2 (Strike):** Window is [5, 6]. The plan has `S1` performing a `strike` at `O2` at hour 5. This is within the window.
+3.  **Objective O3 (Insert):** Window is [8, 9]. The plan has `T1` performing an `unload` at `O3` at hour 8. This is within the window.
+4.  **Wait, re-checking the rule and plan details:**
+    *   `O1` window: [4, 6]. `T1` unload at hour 4. (OK)
+    *   `O2` window: [5, 6]. `S1` strike at hour 5. (OK)
+    *   `O3` window: [8, 9]. `T1` unload at hour 8. (OK)
+    *   **Wait, let's check the ""after"" constraints for O3:** `O3` requires `O1` and `O2` to be completed"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,support,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S28_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the `fuel_pool` (54).
+
+**1. R1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (6,0): 3
+- (6,0) to (6,1): 1
+- (6,1) to (5,3): |6-5| + |1-3| = 1 + 2 = 3
+- (5,3) to (2,3): 3
+- (2,3) to (0,4): |2-0| + |3-4| = 2 + 1 = 3
+- (0,4) to (0,6): 2
+- **Total R1: 17**
+
+**2. S1 Movement:**
+- (0,0) to (3,0): 3
+- (3,0) to (5,1): |3-5| + |0-1| = 2 + 1 = 3
+- (5,1) to (5,3): 2
+- **Total S1: 8**
+
+**3. C1 Movement:**
+- (0,0) to (3,0): 3
+-"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,corridor,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S29_01.json,budget,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,capacity,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,fuel,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,precedence,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,window,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,zone,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,corridor,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,support,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,reserve,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,approval,valid,false,stop,"```json
+{""violated"": false}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,comm,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,order,valid,true,stop,"```json
+{""violated"": true}
+```"
+google/gemma-4-26b-a4b-qat,direct,valid,data_v3/valid/S30_01.json,budget,valid,unreadable,length,"To check if the plan violates the budget rule, we calculate the total Manhattan distance traveled by all units and compare it to the fuel pool (44).
+
+**Unit Movements and Distances:**
+1.  **R1:** (0,0) $\to$ (2,1) $\to$ (2,2).
+    *   Dist: $|2-0| + |1-0| = 3$
+    *   Dist: $|2-2| + |2-1| = 1$
+    *   Total R1: 4
+2.  **R2:** (0,0) $\to$ (3,0) $\to$ (3,2) $\to$ (0,2) $\to$ (0,5) $\to$ (0,7).
+    *   Dist: $|3-0| + |0-0| = 3$
+    *   Dist: $|3-3| + |2-0| = 2$
+    *   Dist: $|0-3| + |2-2| = 3$
+    *   Dist: $|0-0| + |5-2| = 3$
+    *   Dist: $|0-0| + |7-5| = 2$
+    *   Total R2: 13
+3.  **S1:** (0,"

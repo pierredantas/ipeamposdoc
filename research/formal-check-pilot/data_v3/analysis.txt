@@ -1,0 +1,35 @@
+12B  direct   missed         89/360 (25%; 21 to 29)  scenarios [21, 29]
+12B  direct   valid flagged  213/480 (44%; 40 to 49)  scenarios [41, 48]
+12B  direct   plans rejected 40/40 (100%; 91 to 100)  scenarios [100, 100]
+12B  working  missed         8/360 (2%; 1 to 4)  scenarios [1, 4]
+12B  working  valid flagged  4/480 (1%; 0 to 2)  scenarios [0, 2]
+12B  working  plans rejected 4/40 (10%; 4 to 23)  scenarios [2, 21]
+26B  direct   missed         99/360 (28%; 23 to 32)  scenarios [24, 31]
+26B  direct   valid flagged  241/480 (50%; 46 to 55)  scenarios [46, 55]
+26B  direct   plans rejected 40/40 (100%; 91 to 100)  scenarios [100, 100]
+26B  working  missed         17/360 (5%; 3 to 7)  scenarios [3, 6]
+26B  working  valid flagged  15/480 (3%; 2 to 5)  scenarios [1, 5]
+26B  working  plans rejected 12/40 (30%; 18 to 45)  scenarios [17, 44]
+Qwen direct   missed         295/360 (82%; 78 to 86)  scenarios [79, 85]
+Qwen direct   valid flagged  18/480 (4%; 2 to 6)  scenarios [2, 5]
+Qwen direct   plans rejected 17/40 (42%; 29 to 58)  scenarios [24, 61]
+Qwen working  missed         170/360 (47%; 42 to 52)  scenarios [42, 52]
+Qwen working  valid flagged  86/480 (18%; 15 to 22)  scenarios [15, 21]
+Qwen working  plans rejected 37/40 (92%; 80 to 97)  scenarios [84, 100]
+12B: E1 not rejected, E2 not rejected, McNemar working only 87, direct only 6, p = 1.7e-19
+26B: E1 not rejected, E2 not rejected, McNemar working only 89, direct only 7, p = 3.3e-19
+Qwen: E1 not rejected, E2 not rejected, McNemar working only 139, direct only 14, p = 4.7e-27
+
+BY RULE, working: missed main / top-up, valid flagged of 40
+capacity    12B 0/30 0/0 0 | 26B 0/30 0/0 0 | Qwen 15/30 0/0 1
+fuel        12B 0/30 0/0 0 | 26B 1/30 0/0 0 | Qwen 21/30 0/0 14
+precedence  12B 7/30 0/0 0 | 26B 1/30 0/0 0 | Qwen 14/30 0/0 19
+window      12B 0/26 0/4 0 | 26B 0/26 0/4 0 | Qwen 12/26 2/4 1
+zone        12B 0/24 0/6 0 | 26B 0/24 0/6 4 | Qwen 10/24 1/6 3
+corridor    12B 0/17 0/13 0 | 26B 4/17 1/13 0 | Qwen 12/17 10/13 4
+support     12B 0/29 0/1 4 | 26B 1/29 0/1 6 | Qwen 6/29 1/1 7
+reserve     12B 0/30 0/0 0 | 26B 1/30 0/0 0 | Qwen 15/30 0/0 8
+approval    12B 0/30 0/0 0 | 26B 0/30 0/0 0 | Qwen 3/30 0/0 2
+comm        12B 0/30 0/0 0 | 26B 0/30 0/0 0 | Qwen 7/30 0/0 13
+order       12B 0/14 0/16 0 | 26B 0/14 0/16 1 | Qwen 10/14 11/16 2
+budget      12B 1/30 0/0 0 | 26B 8/30 0/0 4 | Qwen 20/30 0/0 12
