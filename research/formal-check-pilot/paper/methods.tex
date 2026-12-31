@@ -1,24 +1,24 @@
 \section{Methods}
 \label{sec:methods}
 
-We ask how often a language model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without showing its working. The study is exploratory. No model writes a checker, and no person labels plans. We committed the study plan and its code before generating any test scenario; this order rests on our own record. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
+We ask how often a language model judge misses a rule violation in a plan, and how often it rejects a valid plan, with and without showing its working. The study is exploratory. None of the models under test writes a checker, and no person labels plans. We committed the study plan and its code before generating any test scenario; this order rests on our own record. Table~\ref{tab:sets} lists the three data sets, and the rest of this section describes how each was built.
 
 \subsection{Pilot}
 \label{sec:pilot}
 
-Before the study plan was written, the same three judges ran in both conditions on earlier plans from the same generator, with an older rule text (Table~\ref{tab:pilot}). Those results chose the method and suggested the thresholds of H1 and H2, which have no other justification. An exploratory pilot also showed the hosted model 12 of the injected plans of the first run.
-
-\input{tables/pilot}
+Before the study plan was written, the same three judges ran in both conditions on earlier plans from the same generator, with an older rule text (Supplement Table~S1). Those results chose the method and suggested the thresholds of H1 and H2, which have no other justification. An exploratory pilot also showed the hosted model 12 of the injected plans of the first run.
 
 \subsection{Scenarios and rules}
 
 A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A generator draws ten scenarios from a fixed seed and invents all names, units and places. No doctrine or operational data enters the scenarios.
 
-Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has unit tests in the repository. The same person wrote the rule text and the simulator.
+Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has unit tests in the repository. An AI coding assistant helped write the code, and the first author read and checked the simulator and the rule text.
 
 \input{tables/rules}
 
-An internal review after the runs found one mismatch. The order rule asks that the earlier objective be acted on whenever one objective follows another, but the simulator tests this only when the later objective is acted on. The injected and valid plans, where every objective is completed, are not affected. Section~\ref{sec:results} gives the natural-plan rates under both readings.
+Each scenario uses a $10 \times 10$ grid and 10 hourly steps. It holds three to six objectives, each of which calls for a strike or for delivering teams, with a time window, possible predecessors and a protected flag. The units are one or two reconnaissance units, one or two strike units with as many cover units, one transport unit and one reserve cover unit. A unit moves at most 3 cells per hour, and the support range is 2 cells. A plan lists, for every unit and hour, a position and at most one action (observe, strike, load, unload or report), plus a list of approvals with their hours. A plan is valid when the simulator can parse it, every action has an effect, no rule is broken and every objective is completed.
+
+A check after the runs found one mismatch. The order rule asks that the earlier objective be acted on whenever one objective follows another, but the simulator tests this only when the later objective is acted on. The injected and valid plans, where every objective is completed, are not affected. Section~\ref{sec:results} gives the natural-plan rates under both readings.
 
 As an example, the first fuel case edits one valid plan so that the transport unit stays on cell (2,1) at hour 2 instead of moving ahead. It then has to reach cell (2,6) at hour 3, a distance of 5 cells, while the speed limit is 3. The judge receives this prompt, with the scenario and the edited plan as JSON, and should answer that the rule is violated:
 
@@ -49,17 +49,13 @@ We built three sets, summarized in Table~\ref{tab:sets}.
 
 We used three open-weight models that run on a laptop, served through LM Studio with an 8,192-token context: Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. Each model served as a writer and as a judge. Calls ran at temperature 0 with no separate reasoning budget. We did not record the LM Studio version or the model file hashes for the first run.
 
-Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once, with a budget of 300 output tokens. In the working condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The working condition also differs from the direct condition in output budget and answer format. A budget control keeps the working budget and the one-line answer and drops only the step-by-step checking, so a difference from it isolates the checking. The verdict is the last JSON value in the reply. Two sampled repeats of the working condition use temperature 0.7 with seeds 1 and 2. They run on a subset of 108 checks: the first three injected plans of each rule type (36) and the first valid plan of scenarios S01 to S06 (72). Each repeat is compared with the working run on the same checks. A reply cut off at the budget, or without a verdict, is recorded as unreadable and counted as wrong: as a miss on a violated check and as a false alarm on a valid one. We report these counts separately.
+Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once, with a budget of 300 output tokens. In the working condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The working condition also differs from the direct condition in output budget and answer format. After the direct and working results, we added a budget control, with new model calls: the working budget with the one-line answer and no step-by-step instruction. The verdict is the last JSON value in the reply. We also added, after the main runs, two sampled repeats of the working condition, which use temperature 0.7 with seeds 1 and 2. They run on a subset of 108 checks: the first three injected plans of each rule type (36) and the first valid plan of scenarios S01 to S06 (72). Each repeat is compared with the working run on the same checks. A reply cut off at the budget, or without a verdict, is recorded as unreadable and counted as wrong: as a miss on a violated check and as a false alarm on a valid one. We report these counts separately.
 
 Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how many natural plans it did not write: 101 injected, 480 valid, and 456 or 480 natural. A check is recorded with its set, plan, rule, truth, verdict and reply.
 
 \subsection{Hosted judge}
 
 After the local results were known, we added \texttt{claude-opus-5-6} as a fourth judge, in the working condition only, on the 101 injected and 480 valid checks. We wrote and committed the plan for this run before its first call. The judge received the same prompt text as the local judges. We reached it through the Claude Code command line with no tools and a one-line system prompt that asks it to check plans against rules. Temperature and reply budget cannot be set there, so the two differ from the local setting. A check that the provider's safety filter stopped was recorded as blocked and was not retried, reworded or sent to another model. We report it as wrong, as for other unreadable replies, and we also report the rates on answered checks alone. An exploratory pilot had already shown this model 12 of the injected plans.
-
-\subsection{Reference check}
-
-As a formal reference, we encoded the twelve rules of the pilot's rule text as Z3 constraints and compared the result with the simulator on the 199 plans of the first run (101 injected, 40 valid and 58 natural). The two agreed on every plan. One person wrote both, so the agreement adds little independent evidence, and the reference does not enter the judge results.
 
 \subsection{Analysis}
 
@@ -75,6 +71,7 @@ The following analyses were not in the frozen plan. We added them after seeing t
   \item \textbf{Plan gate.} A gate accepts a plan only when the judge flags none of its twelve rules. On natural plans we count the broken plans the gate accepts, and the broken plans where no flag falls on a broken rule. Injected plans have one check each, so the gate is not defined for them.
   \item \textbf{Combinations.} For the injected and valid checks, which all three judges answered, we combine working verdicts: flag when either judge of a pair flags, when both flag, or when at least two of the three flag.
   \item \textbf{Rule types.} We count errors per rule type.
+  \item \textbf{Second-run combinations.} We repeat the combinations on the second run.
   \item \textbf{Sensitivity checks.} After an internal review, we added the scenario intervals of each miss drop, the drop with rules weighted equally, the readable replies alone, the results without the comm rule, the tests against the budget control, and the natural plans under the order rule as written.
   \item \textbf{Scenario intervals.} The Wilson intervals treat checks as independent, although they share ten scenarios. We resample the scenarios with replacement 10,000 times and report the 95\% percentile interval of each share in Table~\ref{tab:main}.
   \item \textbf{Error rates without labels.} We test whether the miss and false-alarm rates can be estimated from the judges alone, on the 581 injected and valid checks that all of them judged. The first estimator takes the majority of the other judges as the truth and skips a check on which they tie, following the disagreement-based estimator of Zhang et al.~\cite{zhang2026trust}. The second is the model of Dawid and Skene~\cite{dawid1979maximum}, fitted by expectation maximization from the vote shares, with a miss and a false-alarm rate per judge. Both assume that most judges are right on most checks, and Dawid-Skene also assumes that judges err independently. An unreadable verdict gives no vote and counts as wrong in every rate. A check the hosted judge refused is not scored for that judge. Before computing any estimate, and already knowing the true rates, we set a pass mark: every estimated rate within 5 points of the true one, and the true best judge ranked first on each error.
@@ -82,13 +79,7 @@ The following analyses were not in the frozen plan. We added them after seeing t
 
 \subsection{Deviations from the study plan}
 
-The run departed from the frozen plan in four places. We report each one here so that a reader can check it.
-\begin{itemize}
-  \item The plan asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, 3 for order, 4 for corridor, and 8 each for zone, support and window, because some scenarios admitted no edit that broke only that rule. Rule types with fewer than ten plans are reported as counts only, as the plan requires.
-  \item The plan described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
-  \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The plan allowed this outcome.
-  \item The plan says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
-\end{itemize}
+The first run departed from its frozen plan: it produced 101 injected plans instead of up to 120, built the valid plans with a seeded generator instead of a solver, lost two Qwen natural plans, and reports per-check rates before per-plan figures. It also added the budget control and the sampled repeats after the main results. Supplement Section~S2 gives the details.
 
 \subsection{Scale run}
 \label{sec:scale-methods}
@@ -97,6 +88,4 @@ After the results of the first run were known, we planned a second run to test t
 
 Two hypotheses, applied to each judge, repeat H1 and H2. E1 says that showing the working reduces misses by at least 15 percentage points. E2 says that the working judge rejects more than 5\% of valid plans.
 
-A dated amendment moved the run from the laptop to a cloud server with one NVIDIA L40S graphics processor. We had run 234 direct checks of Gemma 12B on the laptop; we discarded them so that all 5,040 checks ran under one setup. The server ran llama.cpp (build 13810) in place of LM Studio. Gemma 12B used the same model file as in the first run. Gemma 26B (Q4\_0 GGUF) and Qwen 14B (Q4\_K\_M GGUF) used other 4-bit builds than the first run, so for those two the second run also changes the build.
-
-A draft extension plan also proposed a second domain with a third-party validator, valid plans written by models, and 100 or more valid plans. None of these was run.
+A dated amendment moved the run from the laptop to a cloud server with one NVIDIA L40S graphics processor. We had run 234 direct checks of Gemma 12B on the laptop; we discarded them so that all 5,040 checks ran under one setup. The server ran llama.cpp (build 13810) in place of LM Studio. Gemma 12B used a file of the same size as in the first run. Gemma 26B (Q4\_0 GGUF) and Qwen 14B (Q4\_K\_M GGUF) used other 4-bit builds than the first run, so for those two the second run also changes the build.
