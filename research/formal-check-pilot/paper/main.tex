@@ -29,7 +29,7 @@
 \begin{abstract}
 \noindent\textbf{Purpose.} A model judge is a language model asked whether a plan breaks a rule. We measure its misses (accepted violations) and false alarms (wrongly reported violations), with and without showing its working before the verdict.
 
-\noindent\textbf{Methods.} The military-style plans list hourly unit moves and actions in invented scenarios under twelve rules. A simulator program set the truth for each check of one plan against one rule. Three local models, run on our hardware, judged valid, rule-breaking and model-written plans. One model hosted by its provider judged with working. A second run used new scenarios.
+\noindent\textbf{Methods.} The military-style plans list hourly unit moves and actions in invented scenarios under twelve rules. A simulator program set the truth for each check of one plan against one rule. Three local models, which we ran ourselves, judged valid, rule-breaking and model-written plans. One model hosted by its provider judged with working. A second run used new scenarios.
 
 \noindent\textbf{Results.} Showing the working reduced misses by 13 to 43 percentage points in the first run (one judge's drop was 9 without cut-off replies) and 23 to 35 in the second, with 30 violations per rule. There, judges showing their working still rejected 4, 12 and 37 of 40 valid plans. False alarms fell for two Gemma judges and rose for Qwen. The hosted judge gave 2 wrong verdicts on 532 checks, but a safety filter blocked 49 of 581. Estimating error rates from judge agreement missed our accuracy criterion.
 
