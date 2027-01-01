@@ -25,8 +25,8 @@ The study has four steps. First, a program builds synthetic scenarios. Second, w
 \draw[arr] (scen) -- (plans.west);
 \draw[arr] (plans.east |- judge) -- (judge);
 \draw[arr] (plans.east |- sim) -- (sim);
-\draw[arr] (judge.east) -| (count.north);
-\draw[arr] (sim.east) -| (count.south);
+\draw[arr] (judge.east) -- ++(4mm,0) |- ([yshift=3mm]count.west);
+\draw[arr] (sim.east) -- ++(4mm,0) |- ([yshift=-3mm]count.west);
 \end{tikzpicture}
 \caption{The four steps of the study, with the sizes of the first run. The three local judges check in both conditions, direct and step-by-step; Opus 5.6 checks step by step, on valid and injected plans only. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both. The second run (Section~\ref{sec:scale-methods}) repeats the steps on new scenarios with 360 injected and 40 valid plans, local judges only.}
 \label{fig:method}
