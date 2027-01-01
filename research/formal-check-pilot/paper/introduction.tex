@@ -36,7 +36,7 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
   head/.style={font=\small\bfseries, anchor=west}]
 \node[box] (rule) at (0,1.15) {\textbf{One planning rule}\\e.g., fuel: a unit moves at most 3 cells per hour};
 \node[box] (plan) at (0,-1.15) {\textbf{Military plan}\\e.g., a transport unit moves 5 cells in one hour};
-\node[box] (judge) at (4.2,0) {\textbf{Model judge (LLM)}\\answers at once, or checks step by step first};
+\node[box] (judge) at (4.2,0) {\textbf{Checker: model judge (LLM)}\\answers at once, or checks step by step first};
 \node[box] (verdict) at (8.4,0) {\textbf{Verdict on the rule}\\``broken'' or ``respected''};
 \node[box] (use) at (12.6,0) {\textbf{Decision on the plan}\\rejected if any rule is ``broken''};
 \node[ours] (test) at (0,-4.3) {\textbf{Test plans}\\valid, injected, and natural};
@@ -56,7 +56,7 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 \node[draw, dashed, thick, rounded corners, inner sep=6pt, fit=(test) (sim) (cmp) (out)] (frame) {};
 \node[head] at ([yshift=-3.5mm]frame.south west) {Our contribution: measure how often the judge is wrong};
 \end{tikzpicture}
-\caption{How a model judge checks a military plan, and what this study adds. Top: the judge reads one rule and one plan and returns a verdict, and the verdicts decide whether the plan is used. Bottom, shaded: we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
+\caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict, and the verdicts decide whether the plan is used. Bottom, shaded: we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
 \label{fig:design}
 \end{figure}
 
