@@ -24,6 +24,6 @@
 }
 \node[below] at (25,-7.5) {Drop in misses, percentage points};
 \end{tikzpicture}
-\caption{How much step-by-step checking lowered misses. Dot: drop from the direct to the step-by-step condition. Bar: 95\% interval from 10,000 resamples of scenarios. Diamond: drop with the twelve rule types weighted equally. The right column counts violations that only one of the two conditions caught ($p = 0.004$ for Gemma 12B in the first run, $p < 0.001$ otherwise; exact McNemar). Intervals and weighting were added after an internal review.}
+\caption{How much step-by-step checking lowered misses. Dot (\protect\tikz[baseline=-0.6ex]\protect\fill circle[radius=2.2pt];): drop from the direct to the step-by-step condition. Line (\protect\tikz[baseline=-0.6ex]\protect\draw[line width=0.8pt,|-|] (0,0) -- (6mm,0);): 95\% interval from 10,000 resamples of scenarios. Diamond (\protect\tikz[baseline=-0.6ex]\protect\draw[line width=0.6pt] (-2.6pt,0) -- (0,2.6pt) -- (2.6pt,0) -- (0,-2.6pt) -- cycle;): drop with the twelve rule types weighted equally; where the two drops are equal, the marks overlap. The right column counts violations that only one of the two conditions caught ($p = 0.004$ for Gemma 12B in the first run, $p < 0.001$ otherwise; exact McNemar). Intervals and weighting were added after an internal review.}
 \label{fig:drop}
 \end{figure}
