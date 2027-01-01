@@ -3,7 +3,7 @@
 \fontsize{8}{9.5}\selectfont
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.1}
-\caption{Misses and false alarms by judge and condition in both runs, as counts and shares. Each bar shows the share, from 0 to 100\%, and a shorter bar is better; a judge that rejects every valid plan is not useful even if it misses nothing. No judge reads its own plans, so the natural rows list one denominator per judge, in column order. A broken plan is accepted when the judge flags none of the twelve rules. Tables~\ref{tab:intervals} and~\ref{tab:scale-int} give 95\% intervals.}
+\caption{Misses and false alarms by judge and condition in both runs, as counts and shares. Lower is better, and Figure~\ref{fig:tradeoff} plots the main rows; a judge that rejects every valid plan is not useful even if it misses nothing. No judge reads its own plans, so the natural rows list one denominator per judge, in column order. A broken plan is accepted when the judge flags none of the twelve rules. Tables~\ref{tab:intervals} and~\ref{tab:scale-int} give 95\% intervals.}
 \label{tab:main}
 \begin{tabular}{lcccccc}
 \toprule
@@ -12,17 +12,17 @@
 Measure & direct & step-by-step & direct & step-by-step & direct & step-by-step \\
 \midrule
 \multicolumn{7}{l}{\emph{First run}} \\[2pt]
-Injected: missed (of 101) & \errcell{16 (16\%)}{16} & \errcell{3 (3\%)}{3} & \errcell{27 (27\%)}{27} & \errcell{4 (4\%)}{4} & \errcell{83 (82\%)}{82} & \errcell{40 (40\%)}{40} \\[9pt]
-Valid: flagged (of 480) & \errcell{228 (48\%)}{48} & \errcell{4 (1\%)}{1} & \errcell{177 (37\%)}{37} & \errcell{15 (3\%)}{3} & \errcell{14 (3\%)}{3} & \errcell{142 (30\%)}{30} \\[9pt]
-Valid: plans rejected (of 40) & \errcell{40 (100\%)}{100} & \errcell{4 (10\%)}{10} & \errcell{40 (100\%)}{100} & \errcell{11 (28\%)}{28} & \errcell{12 (30\%)}{30} & \errcell{40 (100\%)}{100} \\[9pt]
-Natural: missed (of 180, 194, 112) & \errcell{32 (18\%)}{18} & \errcell{3 (2\%)}{2} & \errcell{45 (23\%)}{23} & \errcell{2 (1\%)}{1} & \errcell{94 (84\%)}{84} & \errcell{49 (44\%)}{44} \\[9pt]
-Natural: flagged (of 276, 262, 368) & \errcell{102 (37\%)}{37} & \errcell{21 (8\%)}{8} & \errcell{80 (31\%)}{31} & \errcell{15 (6\%)}{6} & \errcell{12 (3\%)}{3} & \errcell{74 (20\%)}{20} \\[9pt]
-Natural: broken plans accepted (of 37, 38, 39) & \errcell{0 (0\%)}{0} & \errcell{0 (0\%)}{0} & \errcell{1 (3\%)}{3} & \errcell{0 (0\%)}{0} & \errcell{14 (36\%)}{36} & \errcell{1 (3\%)}{3} \\[9pt]
+Injected: missed (of 101) & 16 (16\%) & 3 (3\%) & 27 (27\%) & 4 (4\%) & 83 (82\%) & 40 (40\%) \\
+Valid: flagged (of 480) & 228 (48\%) & 4 (1\%) & 177 (37\%) & 15 (3\%) & 14 (3\%) & 142 (30\%) \\
+Valid: plans rejected (of 40) & 40 (100\%) & 4 (10\%) & 40 (100\%) & 11 (28\%) & 12 (30\%) & 40 (100\%) \\
+Natural: missed (of 180, 194, 112) & 32 (18\%) & 3 (2\%) & 45 (23\%) & 2 (1\%) & 94 (84\%) & 49 (44\%) \\
+Natural: flagged (of 276, 262, 368) & 102 (37\%) & 21 (8\%) & 80 (31\%) & 15 (6\%) & 12 (3\%) & 74 (20\%) \\
+Natural: broken plans accepted (of 37, 38, 39) & 0 (0\%) & 0 (0\%) & 1 (3\%) & 0 (0\%) & 14 (36\%) & 1 (3\%) \\
 \midrule
 \multicolumn{7}{l}{\emph{Second run}} \\[2pt]
-Injected: missed (of 360) & \errcell{89 (25\%)}{25} & \errcell{8 (2\%)}{2} & \errcell{99 (28\%)}{28} & \errcell{17 (5\%)}{5} & \errcell{295 (82\%)}{82} & \errcell{170 (47\%)}{47} \\[9pt]
-Valid: flagged (of 480) & \errcell{213 (44\%)}{44} & \errcell{4 (1\%)}{1} & \errcell{241 (50\%)}{50} & \errcell{15 (3\%)}{3} & \errcell{18 (4\%)}{4} & \errcell{86 (18\%)}{18} \\[9pt]
-Valid: plans rejected (of 40) & \errcell{40 (100\%)}{100} & \errcell{4 (10\%)}{10} & \errcell{40 (100\%)}{100} & \errcell{12 (30\%)}{30} & \errcell{17 (42\%)}{42} & \errcell{37 (92\%)}{92} \\[9pt]
+Injected: missed (of 360) & 89 (25\%) & 8 (2\%) & 99 (28\%) & 17 (5\%) & 295 (82\%) & 170 (47\%) \\
+Valid: flagged (of 480) & 213 (44\%) & 4 (1\%) & 241 (50\%) & 15 (3\%) & 18 (4\%) & 86 (18\%) \\
+Valid: plans rejected (of 40) & 40 (100\%) & 4 (10\%) & 40 (100\%) & 12 (30\%) & 17 (42\%) & 37 (92\%) \\
 \bottomrule
 \end{tabular}
 \end{table}
