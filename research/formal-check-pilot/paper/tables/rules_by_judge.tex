@@ -2,7 +2,7 @@
 \centering
 \fontsize{8}{9.5}\selectfont
 \setlength{\tabcolsep}{3pt}
-\caption{Errors of the step-by-step judges by rule type. Missed: injected violations missed, over injected cases. Flagged: valid plans flagged on that rule, of 40. Darker cells are better. Where top-up scenarios supplied cases in the second run, main and top-up scenarios are given apart.}
+\caption{Errors of the step-by-step judges by rule type. Missed: injected violations missed, over injected cases. Flagged: valid plans flagged on that rule, of 40. Each bar shows the share, from 0 to 100\%, and a shorter bar is better. Where top-up scenarios supplied cases in the second run, main and top-up scenarios are given apart.}
 \label{tab:rules}
 \begin{tabular}{lcccccc}
 \toprule
@@ -11,32 +11,32 @@
 Rule & missed & flagged & missed & flagged & missed & flagged \\
 \midrule
 \multicolumn{7}{l}{\emph{First run}} \\
-approval & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!40}0/10 & \cellcolor{black!39}1 \\
-budget & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!32}2/10 & \cellcolor{black!39}1 & \cellcolor{black!28}3/10 & \cellcolor{black!18}22 \\
-capacity & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!4}9/10 & \cellcolor{black!40}0 \\
-comm & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!24}4/10 & \cellcolor{black!26}14 \\
-corridor & \cellcolor{black!40}0/4 & \cellcolor{black!36}4 & \cellcolor{black!40}0/4 & \cellcolor{black!36}4 & \cellcolor{black!10}3/4 & \cellcolor{black!33}7 \\
-fuel & \cellcolor{black!36}1/10 & \cellcolor{black!40}0 & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!20}5/10 & \cellcolor{black!35}5 \\
-order & \cellcolor{black!40}0/3 & \cellcolor{black!40}0 & \cellcolor{black!40}0/3 & \cellcolor{black!39}1 & \cellcolor{black!27}1/3 & \cellcolor{black!39}1 \\
-precedence & \cellcolor{black!32}2/10 & \cellcolor{black!40}0 & \cellcolor{black!32}2/10 & \cellcolor{black!40}0 & \cellcolor{black!24}4/10 & \cellcolor{black!13}27 \\
-reserve & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!40}0/10 & \cellcolor{black!40}0 & \cellcolor{black!24}4/10 & \cellcolor{black!26}14 \\
-support & \cellcolor{black!40}0/8 & \cellcolor{black!40}0 & \cellcolor{black!40}0/8 & \cellcolor{black!35}5 & \cellcolor{black!40}0/8 & \cellcolor{black!13}27 \\
-window & \cellcolor{black!40}0/8 & \cellcolor{black!40}0 & \cellcolor{black!40}0/8 & \cellcolor{black!40}0 & \cellcolor{black!20}4/8 & \cellcolor{black!32}8 \\
-zone & \cellcolor{black!40}0/8 & \cellcolor{black!40}0 & \cellcolor{black!40}0/8 & \cellcolor{black!36}4 & \cellcolor{black!25}3/8 & \cellcolor{black!24}16 \\
+approval & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{1}~\errbar{7mm}{2} \\
+budget & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{2/10}~\errbar{7mm}{20} & \makebox[3mm][r]{1}~\errbar{7mm}{2} & \makebox[16mm][r]{3/10}~\errbar{7mm}{30} & \makebox[3mm][r]{22}~\errbar{7mm}{55} \\
+capacity & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{9/10}~\errbar{7mm}{90} & \makebox[3mm][r]{0}~\errbar{7mm}{0} \\
+comm & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{4/10}~\errbar{7mm}{40} & \makebox[3mm][r]{14}~\errbar{7mm}{35} \\
+corridor & \makebox[16mm][r]{0/4}~\errbar{7mm}{0} & \makebox[3mm][r]{4}~\errbar{7mm}{10} & \makebox[16mm][r]{0/4}~\errbar{7mm}{0} & \makebox[3mm][r]{4}~\errbar{7mm}{10} & \makebox[16mm][r]{3/4}~\errbar{7mm}{75} & \makebox[3mm][r]{7}~\errbar{7mm}{18} \\
+fuel & \makebox[16mm][r]{1/10}~\errbar{7mm}{10} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{5/10}~\errbar{7mm}{50} & \makebox[3mm][r]{5}~\errbar{7mm}{12} \\
+order & \makebox[16mm][r]{0/3}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/3}~\errbar{7mm}{0} & \makebox[3mm][r]{1}~\errbar{7mm}{2} & \makebox[16mm][r]{1/3}~\errbar{7mm}{33} & \makebox[3mm][r]{1}~\errbar{7mm}{2} \\
+precedence & \makebox[16mm][r]{2/10}~\errbar{7mm}{20} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{2/10}~\errbar{7mm}{20} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{4/10}~\errbar{7mm}{40} & \makebox[3mm][r]{27}~\errbar{7mm}{68} \\
+reserve & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/10}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{4/10}~\errbar{7mm}{40} & \makebox[3mm][r]{14}~\errbar{7mm}{35} \\
+support & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{5}~\errbar{7mm}{12} & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{27}~\errbar{7mm}{68} \\
+window & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{4/8}~\errbar{7mm}{50} & \makebox[3mm][r]{8}~\errbar{7mm}{20} \\
+zone & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/8}~\errbar{7mm}{0} & \makebox[3mm][r]{4}~\errbar{7mm}{10} & \makebox[16mm][r]{3/8}~\errbar{7mm}{38} & \makebox[3mm][r]{16}~\errbar{7mm}{40} \\
 \midrule
 \multicolumn{7}{l}{\emph{Second run}} \\
-approval & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!36}3/30 & \cellcolor{black!38}2 \\
-budget & \cellcolor{black!39}1/30 & \cellcolor{black!40}0 & \cellcolor{black!29}8/30 & \cellcolor{black!36}4 & \cellcolor{black!13}20/30 & \cellcolor{black!28}12 \\
-capacity & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!20}15/30 & \cellcolor{black!39}1 \\
-comm & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!31}7/30 & \cellcolor{black!27}13 \\
-corridor & \cellcolor{black!40}0/17, 0/13 & \cellcolor{black!40}0 & \cellcolor{black!33}4/17, 1/13 & \cellcolor{black!40}0 & \cellcolor{black!11}12/17, 10/13 & \cellcolor{black!36}4 \\
-fuel & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!39}1/30 & \cellcolor{black!40}0 & \cellcolor{black!12}21/30 & \cellcolor{black!26}14 \\
-order & \cellcolor{black!40}0/14, 0/16 & \cellcolor{black!40}0 & \cellcolor{black!40}0/14, 0/16 & \cellcolor{black!39}1 & \cellcolor{black!12}10/14, 11/16 & \cellcolor{black!38}2 \\
-precedence & \cellcolor{black!31}7/30 & \cellcolor{black!40}0 & \cellcolor{black!39}1/30 & \cellcolor{black!40}0 & \cellcolor{black!21}14/30 & \cellcolor{black!21}19 \\
-reserve & \cellcolor{black!40}0/30 & \cellcolor{black!40}0 & \cellcolor{black!39}1/30 & \cellcolor{black!40}0 & \cellcolor{black!20}15/30 & \cellcolor{black!32}8 \\
-support & \cellcolor{black!40}0/29, 0/1 & \cellcolor{black!36}4 & \cellcolor{black!39}1/29, 0/1 & \cellcolor{black!34}6 & \cellcolor{black!31}6/29, 1/1 & \cellcolor{black!33}7 \\
-window & \cellcolor{black!40}0/26, 0/4 & \cellcolor{black!40}0 & \cellcolor{black!40}0/26, 0/4 & \cellcolor{black!40}0 & \cellcolor{black!21}12/26, 2/4 & \cellcolor{black!39}1 \\
-zone & \cellcolor{black!40}0/24, 0/6 & \cellcolor{black!40}0 & \cellcolor{black!40}0/24, 0/6 & \cellcolor{black!36}4 & \cellcolor{black!25}10/24, 1/6 & \cellcolor{black!37}3 \\
+approval & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{3/30}~\errbar{7mm}{10} & \makebox[3mm][r]{2}~\errbar{7mm}{5} \\
+budget & \makebox[16mm][r]{1/30}~\errbar{7mm}{3} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{8/30}~\errbar{7mm}{27} & \makebox[3mm][r]{4}~\errbar{7mm}{10} & \makebox[16mm][r]{20/30}~\errbar{7mm}{67} & \makebox[3mm][r]{12}~\errbar{7mm}{30} \\
+capacity & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{15/30}~\errbar{7mm}{50} & \makebox[3mm][r]{1}~\errbar{7mm}{2} \\
+comm & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{7/30}~\errbar{7mm}{23} & \makebox[3mm][r]{13}~\errbar{7mm}{32} \\
+corridor & \makebox[16mm][r]{0/17, 0/13}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{4/17, 1/13}~\errbar{7mm}{17} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{12/17, 10/13}~\errbar{7mm}{73} & \makebox[3mm][r]{4}~\errbar{7mm}{10} \\
+fuel & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{1/30}~\errbar{7mm}{3} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{21/30}~\errbar{7mm}{70} & \makebox[3mm][r]{14}~\errbar{7mm}{35} \\
+order & \makebox[16mm][r]{0/14, 0/16}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/14, 0/16}~\errbar{7mm}{0} & \makebox[3mm][r]{1}~\errbar{7mm}{2} & \makebox[16mm][r]{10/14, 11/16}~\errbar{7mm}{70} & \makebox[3mm][r]{2}~\errbar{7mm}{5} \\
+precedence & \makebox[16mm][r]{7/30}~\errbar{7mm}{23} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{1/30}~\errbar{7mm}{3} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{14/30}~\errbar{7mm}{47} & \makebox[3mm][r]{19}~\errbar{7mm}{48} \\
+reserve & \makebox[16mm][r]{0/30}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{1/30}~\errbar{7mm}{3} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{15/30}~\errbar{7mm}{50} & \makebox[3mm][r]{8}~\errbar{7mm}{20} \\
+support & \makebox[16mm][r]{0/29, 0/1}~\errbar{7mm}{0} & \makebox[3mm][r]{4}~\errbar{7mm}{10} & \makebox[16mm][r]{1/29, 0/1}~\errbar{7mm}{3} & \makebox[3mm][r]{6}~\errbar{7mm}{15} & \makebox[16mm][r]{6/29, 1/1}~\errbar{7mm}{23} & \makebox[3mm][r]{7}~\errbar{7mm}{18} \\
+window & \makebox[16mm][r]{0/26, 0/4}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/26, 0/4}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{12/26, 2/4}~\errbar{7mm}{47} & \makebox[3mm][r]{1}~\errbar{7mm}{2} \\
+zone & \makebox[16mm][r]{0/24, 0/6}~\errbar{7mm}{0} & \makebox[3mm][r]{0}~\errbar{7mm}{0} & \makebox[16mm][r]{0/24, 0/6}~\errbar{7mm}{0} & \makebox[3mm][r]{4}~\errbar{7mm}{10} & \makebox[16mm][r]{10/24, 1/6}~\errbar{7mm}{37} & \makebox[3mm][r]{3}~\errbar{7mm}{8} \\
 \bottomrule
 \end{tabular}
 \end{table}

@@ -7,6 +7,10 @@
 \usetikzlibrary{arrows.meta,positioning,fit,shapes.geometric}
 \usepackage{booktabs}
 \setlength{\belowcaptionskip}{6pt}
+% Number over its error bar, aligned with the row label: #1 text, #2 share in percent.
+\newcommand{\errcell}[2]{\vtop{\hbox to 13mm{\hss#1\hss}\kern2pt\hbox{\errbar{13mm}{#2}}}}
+% Error bar for table cells: #1 is the width, #2 the share in percent.
+\newcommand{\errbar}[2]{{\color{black!70}\rule{\dimexpr(#1)*#2/100\relax}{4pt}}{\color{black!12}\rule{\dimexpr(#1)-(#1)*#2/100\relax}{4pt}}}
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{amsmath}
