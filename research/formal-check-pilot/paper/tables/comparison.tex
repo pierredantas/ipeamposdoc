@@ -1,0 +1,22 @@
+\begin{table}[!ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Design of this study beside the closest earlier ones. ``No'' means that we did not find it reported. Error rates are not compared, because tasks, data, and models differ.}
+\label{tab:compare}
+\par\medskip
+\begin{tabular}{>{\raggedright\arraybackslash}p{31mm}>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}p{13mm}>{\raggedright\arraybackslash}p{14mm}>{\raggedright\arraybackslash}p{24mm}}
+\toprule
+Study & What is judged & Errors reported & Rule by rule & Direct vs. steps & Correct answer from \\
+\midrule
+Valmeekam et al.~\cite{valmeekam2023selfcritiquing} & block-stacking plans & both, per plan & no & no & plan validator \\
+Stechly et al.~\cite{stechly2025selfverification} & puzzle and planning solutions & both, per solution & no & yes & program \\
+Zhang et al.~\cite{zhang2026travel} & travel plans & both (precision, recall) & no & yes & planted violations \\
+CompliBench~\cite{yang2026complibench} & service dialogues & both, per turn & no & no & planted violations \\
+WARBENCH~\cite{warbench2026} & military courses of action & false alarms, accuracy & no & no & human experts \\
+Solanki et al.~\cite{solanki2026policy} & mission commands & precision, recall per mission & no & no & mission success rules \\
+MA-Bench~\cite{lafuentemercado2026mabench} & mission analysis briefs & agreement, F1 & no & no & human experts \\
+\rowcolor{black!10} This study & military-style plans & both, per check and per plan & yes & yes & simulator or construction \\
+\bottomrule
+\end{tabular}
+\end{table}
