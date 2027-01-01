@@ -40,17 +40,7 @@ The study is exploratory. None of the models under test writes a checker, and no
 
 \subsection{Scenarios and rules}
 
-A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A \emph{generator}, a program that builds scenarios, draws ten of them for the first run from a fixed \emph{seed} (a number that makes the random choices repeatable) and invents all names, units, and places. No doctrine or operational data enters the scenarios.
-
-Each scenario uses a $10 \times 10$ grid and 10 hourly steps. It holds three to six objectives, each of which calls for a strike or for delivering teams, with a time window, possible predecessors, and a protected flag. The units are one or two reconnaissance units, one or two strike units with as many cover units, one transport unit, and one reserve cover unit. A unit moves at most 3 cells per hour, and the support range is 2 cells.
-
-A plan lists, for every unit and hour, a position and at most one action (observe, strike, load, unload or report), plus a list of approvals with their hours. The simulator counts a plan as valid only when it can parse the plan, every action has an effect, no rule is broken, and every objective is completed.
-
-Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has automated tests in the repository. An AI coding assistant helped write the code, and the first author read and checked the simulator and the rule text.
-
-\input{tables/rules}
-
-A check after the runs found one mismatch. The order rule asks that the earlier objective be acted on whenever one objective follows another, but the simulator tests this only when the later objective is acted on. The injected and valid plans, where every objective is completed, are not affected. Section~\ref{sec:results} gives the natural-plan rates under both readings.
+A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Figure~\ref{fig:scenario} shows one scenario on its grid, with the route of one unit before and after an edit that breaks a rule. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A \emph{generator}, a program that builds scenarios, draws ten of them for the first run from a fixed \emph{seed} (a number that makes the random choices repeatable) and invents all names, units, and places. No doctrine or operational data enters the scenarios.
 
 \begin{figure}[!ht]
 \centering
@@ -89,6 +79,16 @@ A check after the runs found one mismatch. The order rule asks that the earlier 
 \caption{Scenario S01 of the first run and its first fuel case. Only the transport unit's route is drawn; the scenario has five more units. Dots mark its position at the end of an hour. The speed limit is 3 cells per hour, so the dashed move breaks the rule.}
 \label{fig:scenario}
 \end{figure}
+
+Each scenario uses a $10 \times 10$ grid and 10 hourly steps. It holds three to six objectives, each of which calls for a strike or for delivering teams, with a time window, possible predecessors, and a protected flag. The units are one or two reconnaissance units, one or two strike units with as many cover units, one transport unit, and one reserve cover unit. A unit moves at most 3 cells per hour, and the support range is 2 cells.
+
+A plan lists, for every unit and hour, a position and at most one action (observe, strike, load, unload or report), plus a list of approvals with their hours. The simulator counts a plan as valid only when it can parse the plan, every action has an effect, no rule is broken, and every objective is completed.
+
+Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A deterministic simulator, a program of fixed rules written before any judge ran, reads a plan and reports which rules it breaks, and it defines the truth for every check. It rejects a plan it cannot parse, ignores actions that have no effect, and has automated tests in the repository. An AI coding assistant helped write the code, and the first author read and checked the simulator and the rule text.
+
+\input{tables/rules}
+
+A check after the runs found one mismatch. The order rule asks that the earlier objective be acted on whenever one objective follows another, but the simulator tests this only when the later objective is acted on. The injected and valid plans, where every objective is completed, are not affected. Section~\ref{sec:results} gives the natural-plan rates under both readings.
 
 As an example, the first fuel case edits one valid plan so that the transport unit stays on cell (2,1) at hour 2 instead of moving ahead. It then has to reach cell (2,6) at hour 3, a distance of 5 cells, while the speed limit is 3. The judge receives this prompt, with the scenario and the edited plan written in JSON, a structured text format, and should answer that the rule is violated (Figure~\ref{fig:scenario} maps this case):
 
