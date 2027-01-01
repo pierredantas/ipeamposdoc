@@ -1,15 +1,21 @@
-\begin{table}[t]
+\begin{table}[!ht]
 \centering
 \small
-\caption{Data sets. Checks per plan: 12 for valid and natural plans, 1 for injected plans. Judges check only natural plans written by the other two models.}
+\caption{The two runs. Each valid or natural plan gets 12 checks, one per rule; each injected plan gets one. Natural plans are judged only by the models that did not write them. Top-up scenarios supply cases for a rule that the main scenarios could not fill.}
 \label{tab:sets}
-\begin{tabular}{lrrl}
+\par\smallskip
+\begin{tabular}{lll}
 \toprule
-Set & Plans & Checks & Truth \\
+ & First run & Second run \\
 \midrule
-Valid & 40 & 480 & valid by construction \\
-Injected & 101 & 101 & one rule broken, verified by the simulator \\
-Natural & 58 & 456 or 480 per judge & set by the simulator \\
+Scenarios & 10 & 30 main and 26 top-up \\
+Valid plans (checks) & 40 (480) & 40 (480) \\
+Injected plans (checks) & 101 (101) & 360 (360), 30 per rule \\
+Natural plans (checks per judge) & 58 (456 or 480) & none \\
+Local judges & three, both conditions & three, both conditions \\
+Hosted judge & Opus 5.6, step by step & none \\
+Checks per local judge and condition & 1,037 or 1,061 & 840 \\
+Computer & laptop & cloud server \\
 \bottomrule
 \end{tabular}
 \end{table}

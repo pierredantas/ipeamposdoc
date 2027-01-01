@@ -3,7 +3,9 @@
 
 The study has four steps. First, a program builds synthetic scenarios. Second, we collect plans for them: some that satisfy every rule, some that we edit to break one rule, and some that language models write. Third, each judge reads one plan and one rule at a time and says whether the rule is broken. Fourth, we compare each answer with that of a simulator and count misses and false alarms. 
 
-We ran these steps twice. The \emph{first run} uses ten scenarios and all three kinds of plan, judged by three local models and one hosted model. We planned the \emph{second run} after seeing the first results. It asks whether two findings hold on 30 new scenarios: step-by-step checking misses fewer broken rules, and judges that use it still reject some valid plans. It has 360 edited plans, 30 per rule, and 40 valid plans. It has no plans written by models and uses the local judges only (Section~\ref{sec:scale-methods}). Figure~\ref{fig:method} shows the four steps with the sizes of the first run.
+We ran these steps twice. The \emph{first run} uses ten scenarios and all three kinds of plan, judged by three local models and one hosted model. We planned the \emph{second run} after seeing the first results. It asks whether two findings hold on 30 new scenarios: step-by-step checking misses fewer broken rules, and judges that use it still reject some valid plans. Table~\ref{tab:sets} compares the two runs, and Figure~\ref{fig:method} shows the four steps with the sizes of each. Section~\ref{sec:scale-methods} gives the details of the second run.
+
+\input{tables/data_sets}
 
 \begin{figure}[!ht]
 \centering
@@ -12,14 +14,14 @@ We ran these steps twice. The \emph{first run} uses ten scenarios and all three 
   truth/.style={box, fill=black!10},
   arr/.style={-{Stealth[length=2mm]}, thick},
   head/.style={font=\footnotesize\bfseries, align=center}]
-\node[head] at (0,3.45) {1. Build scenarios};
-\node[head] at (4.1,3.45) {2. Collect plans};
-\node[head] at (8.2,3.45) {3. Judge and simulate};
-\node[head] at (12.3,3.45) {4. Compare};
-\node[box] (scen) at (0,0) {A program builds \textbf{10 synthetic scenarios} from a fixed seed};
-\node[box] (valid) at (4.1,2.1) {\textbf{Valid}: 40 plans that break no rule\\(480 checks)};
-\node[box] (inj) at (4.1,0) {\textbf{Injected}: 101 plans edited to break one rule\\(101 checks)};
-\node[box] (nat) at (4.1,-2.1) {\textbf{Natural}: 58 plans written by three local models\\(12 checks each)};
+\node[head] at (0,3.7) {1. Build scenarios};
+\node[head] at (4.1,3.7) {2. Collect plans};
+\node[head] at (8.2,3.7) {3. Judge and simulate};
+\node[head] at (12.3,3.7) {4. Compare};
+\node[box] (scen) at (0,0) {A program builds \textbf{synthetic scenarios} from fixed seeds\\Run 1: 10\\Run 2: 30, plus 26 top-up};
+\node[box] (valid) at (4.1,2.3) {\textbf{Valid}: plans that break no rule\\Run 1: 40\\Run 2: 40};
+\node[box] (inj) at (4.1,0) {\textbf{Injected}: plans edited to break one rule\\Run 1: 101\\Run 2: 360};
+\node[box] (nat) at (4.1,-2.3) {\textbf{Natural}: plans written by three local models\\Run 1: 58\\Run 2: none};
 \node[draw, dashed, rounded corners, fit=(valid)(inj)(nat), inner sep=4pt] (plans) {};
 \node[box] (judge) at (8.2,1.4) {\textbf{Model judge}\\reads one plan and one rule: ``broken'' or ``respected''?};
 \node[truth] (sim) at (8.2,-1.4) {\textbf{Simulator}\\reads the same plan and gives the correct answer};
@@ -30,7 +32,7 @@ We ran these steps twice. The \emph{first run} uses ten scenarios and all three 
 \draw[arr] (judge.east) -- ++(4mm,0) |- ([yshift=3mm]count.west);
 \draw[arr] (sim.east) -- ++(4mm,0) |- ([yshift=-3mm]count.west);
 \end{tikzpicture}
-\caption{The four steps of the study, with the sizes of the first run. The three local judges check in both conditions, direct and step-by-step; Opus 5.6 checks step by step, on valid and injected plans only. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both.}
+\caption{The four steps of the study, with the number of scenarios and plans in each run. The three local judges check in both conditions, direct and step-by-step, in both runs; Opus 5.6 checks step by step, in the first run only, on valid and injected plans. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both.}
 \label{fig:method}
 \end{figure}
 
@@ -38,7 +40,7 @@ The study is exploratory. None of the models under test writes a checker, and no
 
 \subsection{Scenarios and rules}
 
-A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A \emph{generator}, a program that builds scenarios, draws ten of them from a fixed \emph{seed} (a number that makes the random choices repeatable) and invents all names, units, and places. No doctrine or operational data enters the scenarios.
+A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A \emph{generator}, a program that builds scenarios, draws ten of them for the first run from a fixed \emph{seed} (a number that makes the random choices repeatable) and invents all names, units, and places. No doctrine or operational data enters the scenarios.
 
 Each scenario uses a $10 \times 10$ grid and 10 hourly steps. It holds three to six objectives, each of which calls for a strike or for delivering teams, with a time window, possible predecessors, and a protected flag. The units are one or two reconnaissance units, one or two strike units with as many cover units, one transport unit, and one reserve cover unit. A unit moves at most 3 cells per hour, and the support range is 2 cells.
 
@@ -67,15 +69,13 @@ In the step-by-step condition, the last instruction asks the judge to check the 
 
 \subsection{Data sets}
 
-We built three sets, summarized in Table~\ref{tab:sets}.
+We built three sets; Table~\ref{tab:sets} gives their sizes. The descriptions below give the first run.
 
 \begin{itemize}
   \item \textbf{Valid.} For each scenario, the generator builds a plan that satisfies all twelve rules, then samples further valid plans under the same parameters. We keep the first four plans of each scenario, which gives 40 valid plans. The plans of one scenario share the assignment of units to objectives and differ mainly in timing. The generator also sets rule limits close to the first plan: each unit's fuel is its distance plus 1, the fuel pool is the total plus 2, and the exclusion zone and corridors lie next to or on that plan's paths. Each plan yields 12 checks, one per rule type, with the truth set to valid.
   \item \textbf{Injected.} For each scenario and rule type, we edit a valid plan so that exactly one rule is broken. The simulator must report that rule as the only violation, and the edit is kept only if it does. The scenarios produced 101 such plans, out of 120 possible, because some rule types had no admissible edit in some scenarios. Each injected plan yields one check, for the broken rule, with the truth set to violated. Table~\ref{tab:ruletext} lists the edit for each rule. These edits can leave traces other than the violation: no valid plan contains a \texttt{report} action, while 13 of the 101 injected plans do, among them every comm case.
   \item \textbf{Natural.} Three local models write plans for the ten scenarios, two plans per scenario and model. Each writer receives the scenario and the rule text and must return a JSON plan that follows a fixed schema. A \emph{writer} is a model in this role. Writers sample at temperature 0.7 with seeds 1 and 2; temperature sets how much the choice of words varies between calls. A reply the simulator cannot read is dropped and counted, without a retry. The simulator removes any action it ignores, such as a strike outside its objective, so that judge and simulator read the same plan. Each plan yields 12 checks, labeled by the simulator. A judge checks only the plans written by the other two models.
 \end{itemize}
-
-\input{tables/data_sets}
 
 \subsection{Judges}
 
