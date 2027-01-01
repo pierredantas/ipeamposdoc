@@ -36,7 +36,7 @@ A judge can be wrong in two ways. A \emph{miss} occurs when it answers that a ru
 \node[bad] at (2.4,-0.9) {\textbf{miss}};
 \node[cell] at (5.1,-0.9) {correct};
 \node[head] at (11.2,2.3) {(b) One valid plan};
-\node[lab] at (11.2,1.45) {12 verdicts, one per rule};
+\node[lab] at (11.2,1.45) {12 verdicts, one per rule,\\direct or step by step};
 \foreach \k in {0,...,11} {
   \ifnum\k=6 \node[rule, fill=black!25] (r\k) at (8.45+0.5*\k,0.3) {};
   \else \node[rule] (r\k) at (8.45+0.5*\k,0.3) {};
@@ -45,7 +45,7 @@ A judge can be wrong in two ways. A \emph{miss} occurs when it answers that a ru
 \draw[arr] (r6.south) -- (rej.north);
 \node[lab, anchor=west] at (11.55,-0.25) {one false alarm};
 \end{tikzpicture}
-\caption{The two errors of a judge. (a) A verdict is compared with the truth for one rule; the shaded cells are errors. (b) A valid plan receives one verdict for each of the twelve rules, and a single false alarm, the shaded square, is enough to reject it.}
+\caption{The two errors of a judge. (a) A verdict is compared with the truth for one rule; the shaded cells are errors. (b) A valid plan receives one verdict for each of the twelve rules, and a single false alarm, the shaded square, is enough to reject it. Step-by-step checking does not remove this risk: with it, every local judge still rejected some valid plans (Section~\ref{sec:results}).}
 \label{fig:errors}
 \end{figure}
 
