@@ -1,90 +1,74 @@
 \section{Results}
 \label{sec:results}
 
-In short, step-by-step checking reduced misses for all three local judges. It reduced false alarms for the two Gemma judges and raised them for Qwen. Even so, every judge rejected some valid plans.
+Step-by-step checking reduced misses for all three local judges in both runs. It reduced false alarms for the two Gemma judges and raised them for Qwen. Even so, every judge rejected some valid plans.
 
-We ran three local judges, each in two conditions: direct and step-by-step. Every judge checked the same 101 injected plans and the same 480 valid checks, plus the natural plans of the other two writers. Table~\ref{tab:main} reports misses and false alarms; Table~\ref{tab:intervals} in the appendix gives their 95\% Wilson intervals. The counts are per check except where a row says plans.
+\subsection{Misses and false alarms}
+\label{sec:scale-results}
+
+Table~\ref{tab:main} gives the error counts and Figure~\ref{fig:drop} the change between conditions.
 
 \input{tables/main_results}
 
-The natural plans came from three writers, with 20 plans each. Gemma 12B and Gemma 26B produced 20 usable plans each. Qwen 14B produced 18, because the simulator could not read two of its replies, which were dropped without retry. The simulator also ignores some actions, and we removed them before judging: one action for Gemma 12B, three for Gemma 26B, and 217 for Qwen 14B. Judge and simulator therefore read the same plan, but the Qwen plans differ more from what the writer produced.
+\input{figures/drop}
 
-\subsection{Misses and false alarms}
+The natural plans of the first run came from three writers, with 20 plans each. Qwen 14B produced 18 usable plans, because the simulator could not read two of its replies, which were dropped without retry. We also removed the actions that the simulator ignores before judging: one for Gemma 12B, three for Gemma 26B, and 217 for Qwen 14B. Judge and simulator therefore read the same plan, but the Qwen plans differ more from what the writer produced. Of the 58 natural plans, 57 contain at least one violation (98\%; 95\% CI 91 to 100).
 
-Step-by-step checking reduced misses for every judge. In the direct condition, the judges missed many injected violations: 16 of 101 for Gemma 12B (16\%; 95\% CI 10 to 24), 27 of 101 for Gemma 26B (27\%; 19 to 36), and 83 of 101 for Qwen 14B (82\%; 74 to 88). In the step-by-step condition, misses fell to 3 (3\%; 1 to 8), 4 (4\%; 2 to 10), and 40 (40\%; 31 to 49). On the same checks, the step-by-step condition caught 16 violations that the direct condition missed for Gemma 12B, against 3 in the other direction ($p = 0.004$, exact McNemar). The counts are 25 against 2 for Gemma 26B and 46 against 3 for Qwen 14B (both $p < 0.001$). These $p$ values treat plans as independent, although the plans share ten scenarios. Table~\ref{tab:drop} therefore gives each drop with an interval from resampled scenarios, and with every rule type weighted equally, since the first run has 3 order cases and 4 corridor cases. No correction for multiple comparisons was applied. Four of the 16 direct misses of Gemma 12B are replies cut off at 300 tokens. On the 97 checks where both of its replies are readable, misses fell from 12 to 3 (9 points; $p = 0.035$).
-
-\input{tables/drop}
-
-The effect on false alarms depended on the model. In the direct condition, Gemma 12B flagged 228 of 480 valid checks (48\%), Gemma 26B flagged 177 (37\%), and Qwen 14B flagged 14 (3\%). In the step-by-step condition, the figures were 4 (1\%), 15 (3\%), and 142 (30\%). Step-by-step checking therefore lowered false alarms for the two Gemma judges and raised them for Qwen 14B.
-
-Misses also fell on the plans that models wrote. On these natural plans, scored by the simulator, the direct judges missed 32 of 180 violated checks for Gemma 12B (18\%), 45 of 194 for Gemma 26B (23\%), and 94 of 112 for Qwen 14B (84\%). The step-by-step judges missed 3 (2\%), 2 (1\%), and 49 (44\%). Of the 58 natural plans, 57 contain at least one violation (98\%; 95\% CI 91 to 100).
-
-Reading the order rule exactly as written does not change this picture. The rule the judges read also requires the earlier objective to be acted on when the later one is not; the simulator does not check that case (Section~\ref{sec:methods}). Read as written, the rule turns order checks in 10 natural plans for Gemma 12B and Qwen 14B as judges, and 8 for Gemma 26B, from valid into violated. The step-by-step judges then flagged 14 of 266 valid checks for Gemma 12B (5\%), 10 of 254 for Gemma 26B (4\%), and 70 of 358 for Qwen 14B (20\%). They missed 6 of 190 (3\%), 5 of 202 (2\%), and 55 of 122 (45\%). The direct judges flagged 99 of 266, 73 of 254, and 12 of 358, and missed 40 of 190, 46 of 202, and 104 of 122. Injected and valid plans are not affected.
-
-Nor does leaving out the comm rule, whose edited plans carry a visible clue. Every injected comm violation adds a \texttt{report} action, and so do some reserve violations, while no valid plan has one (Section~\ref{sec:methods}). Without the comm rule, misses fell from 15 to 3 of 91 for Gemma 12B, from 27 to 4 for Gemma 26B, and from 73 to 36 for Qwen 14B.
+The $p$ values of Figure~\ref{fig:drop} treat plans as independent, although plans share scenarios; the scenario intervals do not. No correction for multiple comparisons was applied.
 
 \subsection{Prespecified hypotheses}
 
-In the first run, one judge fell short of H1, and H2 and H3 were not rejected. H1 predicted a drop in misses of at least 15 percentage points. The point estimate was 13 points for Gemma 12B, below the threshold, so H1 is rejected for that judge under the protocol's rule. Its interval, 4 to 22 points, includes the threshold, and with rules weighted equally the drop is 17 points. The drops were 23 points for Gemma 26B and 43 points for Qwen 14B, so H1 is not rejected for those two, and their intervals lie above 15 points.
+Table~\ref{tab:hyp} gives the outcomes, which follow the rules of each frozen protocol.
 
-H2 predicted that the step-by-step judge rejects more than 5\% of valid plans. The step-by-step judges rejected 4 of 40 valid plans for Gemma 12B (10\%; 4 to 23), 11 of 40 for Gemma 26B (28\%), and 40 of 40 for Qwen 14B, so H2 is not rejected for any judge. The test was weak: with 12 checks per plan, only a judge that flagged at most 2 of 40 plans could have rejected it. For Gemma 12B the scenario interval runs from 0 to 30\% (Table~\ref{tab:boot}), and all 4 of its rejected plans come from one scenario (Supplement Table~S2), so the data do not show that its rate exceeds 5\%. 
+\input{tables/hypotheses}
 
-H3 predicted that at least 20\% of natural plans contain a violation. With 57 of 58 plans affected, H3 is not rejected.
+Two outcomes need a caution. H1 is rejected for Gemma 12B because its point estimate falls below the threshold, although its interval includes it. H2 and E2 were weak tests: with 12 checks per plan, only a judge that flagged at most 2 of 40 plans could have rejected them. For Gemma 12B the scenario interval of the rejected share runs from 0 to 30\% in the first run and from 2 to 21\% in the second, so the data do not show that its rate exceeds 5\%. In the first run, all 4 of its rejected plans come from one scenario (Supplement Table~S2).
 
-\subsection{Budget control and sampled repeats}
+\subsection{Robustness checks}
 
-For two of the three judges, a longer reply limit alone did not explain the drop in misses. The budget control gave each judge the output budget of the step-by-step condition with the one-line answer, without the checking itself. Its replies had a median length of 19 characters, so the larger budget was never used, and the condition acts as a second direct prompt. It missed 11 of 101 injected violations for Gemma 12B (direct 16, step-by-step 3), 30 for Gemma 26B (direct 27, step-by-step 4), and 78 for Qwen 14B (direct 83, step-by-step 40). Misses under the control were well above those of the step-by-step condition for Gemma 26B and Qwen 14B, by 26 and 38 points, but not clearly so for Gemma 12B (8 points; scenario interval $-1$ to 16; $p = 0.057$, exact McNemar). A larger output budget alone therefore does not explain the drop for two judges. Because the control wrote short answers, it cannot separate the step-by-step instruction from the longer replies, and we attribute the drop to the step-by-step condition as a whole. The control flagged 223 of 480 valid checks for Gemma 12B (direct 228, step-by-step 4), 157 for Gemma 26B (direct 177, step-by-step 15), and 20 for Qwen 14B (direct 14, step-by-step 142).
+A larger reply limit alone did not explain the drop for two of the three judges (Table~\ref{tab:control}). The control's replies had a median length of 19 characters, so it never used the larger limit and acts as a second direct prompt. For Gemma 12B the gap is not clear ($p = 0.057$, exact McNemar). The control cannot separate the step-by-step instruction from the longer replies, and we attribute the drop to the step-by-step condition as a whole.
 
-Repeating the step-by-step run changed little for Gemma and more for Qwen. Sampled repeats of the step-by-step condition (temperature 0.7, seeds 1 and 2) ran on 108 checks, 36 injected and 72 valid. They agree with the original run on 105 and 107 checks for Gemma 12B, on 103 in both seeds for Gemma 26B, and on 70 and 75 for Qwen 14B. Injected misses in the subset change by at most two checks for each judge, and valid false alarms by at most three.
+\input{tables/control}
 
-\subsection{Whole plans}
+The drop holds when we leave out the comm rule or the unreadable replies (Tables~\ref{tab:sens} and~\ref{tab:unread}). Every injected comm violation adds a \texttt{report} action, and so do some reserve violations, while no valid plan has one (Section~\ref{sec:methods}). Some cut-off replies state a verdict before the cut. Counting it would give the direct Gemma 26B judge 26 injected misses instead of 27 in the first run, and 88 instead of 99 in the second. With cut-off replies left out in the second run, the direct Gemma judges flag 196 of 463 and 204 of 443 valid checks.
 
-Step-by-step judges stopped almost all broken plans, but they also stopped valid ones. A pipeline acts on plans, not on single checks. We therefore asked what a gate does when it accepts a plan only if the judge flags none of the twelve rules. The step-by-step judges accepted 0 of 37 broken natural plans for Gemma 12B, 0 of 38 for Gemma 26B, and 1 of 39 for Qwen 14B. Natural plans usually break several rules, so one detection is enough to stop them. A rejection can still be wrong in its reason: in 8 of the 38 broken plans that the step-by-step Qwen 14B judge rejected, none of its flags fell on a rule the plan broke. The low acceptance counts must also be read with Table~\ref{tab:main}. The direct Gemma judges let through 0 and 1 broken plans, and they rejected all 40 valid ones.
+\input{tables/sensitivity}
 
-\subsection{Combining judges}
+\input{tables/unreadable}
 
-No way of combining the judges removed both errors. Table~\ref{tab:combine} combines the step-by-step verdicts of the three judges. Flagging when either Gemma judge flags removed all misses on the 101 injected plans (95\% CI 0 to 4\%), and it rejected 11 valid plans, as Gemma 26B does alone. Requiring both Gemma judges to flag kept rejections at 4, as Gemma 12B does alone, and raised misses from 3 to 7. A majority of the three judges missed 2 violations and rejected 8 valid plans. Only one combination rejected 5\% of valid plans or fewer, the one that requires both Gemma 12B and Qwen 14B to flag, and it missed 42 of 101 violations. Against Gemma 26B alone, flagging when either Gemma judge flags is a gain with no added rejections; against Gemma 12B alone, it trades 3 fewer misses for 7 more rejected plans. No combination reached zero on both errors.
+The rule the judges read also requires the earlier objective to be acted on when the later one is not, and the simulator does not check that case. Reading the order rule as written does not change the picture (Table~\ref{tab:order}).
 
-We repeated the combinations on the second run. Flagging when either Gemma judge flags again removed all misses (0 of 360), but it rejected 15 of 40 valid plans against 12 for Gemma 26B alone, so the gain at no added rejections did not repeat. Requiring both Gemma judges to flag rejected no valid plan and missed 25 of 360 violations (7\%; 5 to 10). A majority of three missed 12 (3\%) and rejected 4 valid plans. Again no combination reached zero on both errors.
+\input{tables/order_rule}
+
+\subsection{Whole plans and combined judges}
+
+A pipeline acts on plans, not on single checks. Step-by-step judges stopped almost all broken natural plans, but they also rejected valid ones (Table~\ref{tab:main}). Natural plans usually break several rules, so one detection is enough to stop them. A rejection can still be wrong in its reason: in 8 of the 38 broken plans that the step-by-step Qwen 14B judge rejected, none of its flags fell on a rule the plan broke.
+
+No way of combining the step-by-step judges reached zero on both errors (Table~\ref{tab:combine}). In the first run, flagging when either Gemma judge flags removed all misses and rejected no more plans than Gemma 26B alone. That gain did not repeat in the second run.
 
 \input{tables/combinations}
 
 \subsection{Local and hosted judges}
 
-The hosted judge made few errors but refused some checks. Table~\ref{tab:hosted} compares the two local Gemma judges with the hosted judge. On the 532 checks it answered, the hosted judge missed none of 89 violations (95\% CI 0 to 4\%) and flagged 2 of 443 valid checks. It did not answer the other 49 of 581 (8\%; 6 to 11), all stopped by the provider's safety filter. The blocked checks included 12 of the 101 violated ones and 37 of the 480 valid ones, and 20 of the 49 were on the window rule. With blocked checks counted as wrong, the hosted judge missed 12 violations and rejected 31 of 40 valid plans, more than either Gemma judge. That count measures whether a judge is available for a check, not how well it judges. On those same 532 checks, Gemma 12B missed 3 of 89 violations, flagged 4 of 443 valid checks, and rejected 4 of 40 valid plans, against 0, 2 and 2 for the hosted judge. The samples are too small to separate the two, and the filter, not the study, chose the checks.
-
-\input{tables/hosted}
+The hosted judge made few errors but refused some checks (Table~\ref{tab:hosted}). The provider's safety filter stopped 49 of 581 checks (8\%; 95\% CI 6 to 11), 20 of them on the window rule. Counting them as wrong measures whether a judge is available for a check, not how well it judges. On the answered checks the samples are too small to separate the judges, and the filter, not the study, chose those checks.
 
 Both false alarms of the hosted judge fall on the zone rule. In each, it counted a cell that a unit crosses between two hourly positions as entering the zone. The simulator looks only at hourly positions, and the rule text does not say which reading holds. Gemma 26B with step-by-step checking read the rule the same way in all four of its zone false alarms, in each run. Without those flags it would reject 7 rather than 11 of 40 valid plans in the first run, and 10 rather than 12 in the second. These errors may therefore reflect our rule text more than the judges, although we still count them. We did not examine the cause of Qwen's zone flags.
+
+\input{tables/hosted}
 
 \subsection{Error rates without labels}
 \label{sec:labelfree}
 
-A team without a simulator cannot count misses and false alarms. We asked whether agreement among the judges could replace the truth. It was not a reliable substitute: it did not reach our pass mark, the accuracy criterion of Section~\ref{sec:methods}, on any panel, with either estimator. Table~\ref{tab:labelfree} shows the two panels of three local judges.
+A team without a simulator cannot count misses and false alarms, so we asked whether agreement among the judges could replace the truth. It was not a reliable substitute: no panel met the accuracy criterion of Section~\ref{sec:methods} with either estimator (Table~\ref{tab:labelfree}).
 
 \input{tables/label_free}
 
-With step-by-step checking, the majority estimator gave Gemma 12B a miss rate of 13.2\% against a true 3.0\%, and so ranked Gemma 26B first. Of the 9 misses it charged to Gemma 12B, 7 were valid checks that both other judges had flagged. It also had no label for 177 of the 581 checks, on which those two judges disagreed. In the direct condition the two Gemma judges share a habit of flagging valid checks. The estimator then reported their false-alarm rates as 32.4\% and 15.4\%, against true rates of 47.5\% and 36.9\%.
+With step-by-step checking, the majority estimator ranked Gemma 26B first, against the truth. Of the 9 misses it charged to Gemma 12B, 7 were valid checks that both other judges had flagged, and it had no label for 177 of the 581 checks. In the direct condition the two Gemma judges share a habit of flagging valid checks, which the estimator cannot see.
 
-Other panels failed too. The budget-control panel showed the same pattern as the direct one. Adding the hosted judge to the step-by-step panel brought every Dawid-Skene estimate within 5 points, but it ranked Gemma 12B first on misses, while the hosted judge had none on the checks it answered. None of the 27 panels that take one condition per local model passed. One came close: with Gemma 12B and 26B step-by-step and Qwen 14B direct, every majority estimate fell within 5 points, but the two Gemma judges tied on estimated misses (5.9\% each) while the true rates differ. Across their 162 estimates, the median absolute error was 5.3 points for the majority estimator and 6.4 for Dawid-Skene, and the largest were 55.9 and 46.4 points. A panel of all nine local configurations, in which each model appears three times, did worse still: it put the miss rate of Gemma 12B with step-by-step checking at 38.7\% (Dawid-Skene, 68.7\%).
+Other panels failed too. Adding the hosted judge to the step-by-step panel brought every Dawid-Skene estimate within 5 points, but it ranked Gemma 12B first on misses, while the hosted judge had none on the checks it answered. None of the 27 panels that take one condition per local model passed. Across their 162 estimates, the median absolute error was 5.3 points for the majority estimator and 6.4 for Dawid-Skene, and the largest were 55.9 and 46.4 points. A panel of all nine local configurations did worse still: it put the miss rate of Gemma 12B with step-by-step checking at 38.7\% (Dawid-Skene, 68.7\%).
 
 \subsection{Errors by rule type}
 
-Errors are uneven across rules (Table~\ref{tab:rules}). All 4 false alarms of Gemma 12B with step-by-step checking fall on the corridor rule. With step-by-step checking, Qwen 14B flagged 27 of 40 valid plans on precedence and 27 of 40 on support, and it missed 9 of 10 capacity violations. Each rule has at most ten injected cases, so these counts point to rules worth testing and do not rank them.
+Errors are uneven across rules, and the pattern only partly repeats between runs (Table~\ref{tab:rules}). The precedence misses of Gemma 12B returned in the second run, while its four false alarms moved from the corridor rule to the support rule. The first run has at most ten injected cases per rule, so its counts point to rules worth testing and do not rank them.
 
-Replies that could not be read count as wrong. In the direct condition, Gemma 12B produced 4, 9, and 15 of them on the injected, valid, and natural checks, and Gemma 26B produced 1, 3, and 5. In the step-by-step condition, Gemma 12B produced none, Gemma 26B one, and Qwen 14B 3, 5, and 1. All 9 cut-off replies of the direct Gemma 26B judge on injected, valid, and natural checks open with a verdict; counting it would give 26 injected misses instead of 27.
-
-\subsection{Second run on new scenarios}
-\label{sec:scale-results}
-
-The second run, on new scenarios, repeated the main findings. Table~\ref{tab:scale} reports it, and Table~\ref{tab:scale-int} in the appendix gives its intervals. Step-by-step checking reduced misses from 89 to 8 of 360 for Gemma 12B, from 99 to 17 for Gemma 26B, and from 295 to 170 for Qwen 14B. On the same checks, the step-by-step condition alone caught 87, 89, and 139 violations, and the direct condition alone caught 6, 7, and 14 (all $p < 0.001$, exact McNemar). False alarms again fell for the Gemma judges and rose for Qwen 14B. The direct Gemma judges again rejected all 40 valid plans.
-
-\input{tables/scale_results}
-
-E1 is not rejected for any judge: misses fell by 23, 23, and 35 points, and all three scenario intervals lie above 15 points (Table~\ref{tab:drop}). For Gemma 12B the point estimate was 13 in the first run, with an interval from 4 to 22 that ends just below the second-run drop (22.5 points, shown rounded as 23). E2 is not rejected for any judge either: the step-by-step judges rejected 4, 12, and 37 of 40 valid plans. For Gemma 12B the scenario interval runs from 2 to 21\% and includes 5\%, so for that judge the second run does not show a rate above 5\% either.
-
-The direct Gemma replies were cut off at 300 tokens more often than in the first run, in 35 of 840 checks for Gemma 12B and 57 for Gemma 26B, and these count as wrong. With them left out, the direct miss rates are 21\% and 23\%, both drops stay above 18 points, and the direct judges flag 196 of 463 and 204 of 443 valid checks. In 32 of the 57 cut-off replies of Gemma 26B a verdict appears before the cut; counting it would give 88 misses instead of 99. With step-by-step checking, Qwen 14B also had 5 replies cut off. Without the comm rule, misses fell from 85 to 8 of 330, from 95 to 17, and from 265 to 163.
-
-\input{tables/scale_rules}
-
-With 30 cases per rule, errors are again uneven (Table~\ref{tab:scale-rules}). Of the 8 violations that Gemma 12B missed with step-by-step checking, 7 are on the precedence rule. Of the 17 that Gemma 26B missed, 8 are on budget and 5 on corridor. Qwen 14B missed violations on all twelve rules, from 3 of 30 on approval to 22 of 30 on corridor. Some first-run patterns returned, such as the precedence misses of Gemma 12B. Others did not: the four false alarms of Gemma 12B moved from the corridor rule to the support rule.
+\input{tables/rules_by_judge}

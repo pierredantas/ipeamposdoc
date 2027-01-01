@@ -1,0 +1,18 @@
+\begin{table}[!ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Two checks on the step-by-step effect, first run. Budget control: the direct prompt with the reply limit of step-by-step checking; gap is its misses minus those of step-by-step checking, with a 95\% interval from resampled scenarios. Repeats: sampled step-by-step runs (temperature 0.7, seeds 1 and 2) on 108 checks.}
+\label{tab:control}
+\begin{tabular}{lrrrc}
+\toprule
+ & \multicolumn{3}{c}{Budget control} & Repeats that agree \\
+\cmidrule(lr){2-4}
+Judge & Missed (of 101) & Flagged (of 480) & Gap in points & seed 1, seed 2 (of 108) \\
+\midrule
+Gemma 12B & 11 & 223 & 8 ($-1$ to 16) & 105, 107 \\
+Gemma 26B & 30 & 157 & 26 (19 to 33) & 103, 103 \\
+Qwen 14B & 78 & 20 & 38 (26 to 46) & 70, 75 \\
+\bottomrule
+\end{tabular}
+\end{table}

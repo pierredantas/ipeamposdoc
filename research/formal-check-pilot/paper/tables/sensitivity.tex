@@ -1,0 +1,17 @@
+\begin{table}[!ht]
+\centering
+\small
+\caption{Misses on injected violations under other scoring choices, as direct $\rightarrow$ step-by-step. The comm rule is left out because its edited plans carry a visible clue.}
+\label{tab:sens}
+\begin{tabular}{llccc}
+\toprule
+Run & Scoring & Gemma 12B & Gemma 26B & Qwen 14B \\
+\midrule
+First & comm rule left out (of 91) & 15 $\rightarrow$ 3 & 27 $\rightarrow$ 4 & 73 $\rightarrow$ 36 \\
+First & both replies readable & 12 $\rightarrow$ 3 (of 97) & 26 $\rightarrow$ 4 (of 100) & 80 $\rightarrow$ 37 (of 98) \\
+\midrule
+Second & comm rule left out (of 330) & 85 $\rightarrow$ 8 & 95 $\rightarrow$ 17 & 265 $\rightarrow$ 163 \\
+Second & both replies readable & 71 $\rightarrow$ 8 (of 342) & 79 $\rightarrow$ 13 (of 340) & 292 $\rightarrow$ 167 (of 357) \\
+\bottomrule
+\end{tabular}
+\end{table}

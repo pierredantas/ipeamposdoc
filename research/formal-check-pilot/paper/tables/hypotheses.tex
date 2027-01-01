@@ -1,0 +1,19 @@
+\begin{table}[!ht]
+\centering
+\small
+\caption{Prespecified hypotheses and their outcomes. H1 to H3 belong to the first run, E1 and E2 to the second.}
+\label{tab:hyp}
+\begin{tabular}{lp{56mm}ccc}
+\toprule
+ & Prediction & Gemma 12B & Gemma 26B & Qwen 14B \\
+\midrule
+H1 & Step-by-step checking lowers misses by at least 15 points & \textbf{rejected} & not rejected & not rejected \\
+E1 & The same, on new scenarios & not rejected & not rejected & not rejected \\
+\midrule
+H2 & The step-by-step judge rejects more than 5\% of valid plans & not rejected & not rejected & not rejected \\
+E2 & The same, on new scenarios & not rejected & not rejected & not rejected \\
+\midrule
+H3 & At least 20\% of natural plans break a rule & \multicolumn{3}{c}{not rejected (57 of 58 plans)} \\
+\bottomrule
+\end{tabular}
+\end{table}

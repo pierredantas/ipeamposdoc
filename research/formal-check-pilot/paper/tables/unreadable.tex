@@ -1,0 +1,21 @@
+\begin{table}[!ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Replies that could not be read, all cut off at the reply limit. They count as wrong. The second run has no natural plans.}
+\label{tab:unread}
+\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{3}{c}{First run} & \multicolumn{2}{c}{Second run} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Judge, condition & injected & valid & natural & injected & valid \\
+\midrule
+Gemma 12B, direct & 4 & 9 & 15 & 18 & 17 \\
+Gemma 26B, direct & 1 & 3 & 5 & 20 & 37 \\
+Qwen 14B, direct & 0 & 0 & 0 & 0 & 0 \\
+Gemma 12B, step-by-step & 0 & 0 & 0 & 0 & 0 \\
+Gemma 26B, step-by-step & 0 & 0 & 1 & 0 & 0 \\
+Qwen 14B, step-by-step & 3 & 5 & 1 & 3 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}

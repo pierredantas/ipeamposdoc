@@ -1,24 +1,28 @@
-\begin{table}[t]
+\begin{table}[!ht]
 \centering
 \small
-\caption{Step-by-step judges alone and combined, on the 101 injected checks and the 40 valid plans (480 checks). Exploratory: the combinations were not in the frozen protocol.}
+\setlength{\tabcolsep}{4pt}
+\caption{Step-by-step judges alone and combined, on the injected checks and the 40 valid plans (480 checks) of each run. Exploratory: the combinations were not in the frozen protocols.}
 \label{tab:combine}
-\begin{tabular}{lrrr}
+\begin{tabular}{lrrrrrr}
 \toprule
-Flag a rule when & Missed (of 101) & Valid flagged (of 480) & Valid plans rejected (of 40) \\
+ & \multicolumn{3}{c}{First run} & \multicolumn{3}{c}{Second run} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Missed & Checks & Plans & Missed & Checks & Plans \\
+Flag a rule when & (of 101) & flagged & rejected & (of 360) & flagged & rejected \\
 \midrule
-Gemma 12B flags & 3 & 4 & 4 \\
-Gemma 26B flags & 4 & 15 & 11 \\
-Qwen 14B flags & 40 & 142 & 40 \\
+Gemma 12B flags & 3 & 4 & 4 & 8 & 4 & 4 \\
+Gemma 26B flags & 4 & 15 & 11 & 17 & 15 & 12 \\
+Qwen 14B flags & 40 & 142 & 40 & 170 & 86 & 37 \\
 \midrule
-12B or 26B flags & 0 & 15 & 11 \\
-12B and 26B flag & 7 & 4 & 4 \\
-12B or Qwen flags & 1 & 146 & 40 \\
-12B and Qwen flag & 42 & 0 & 0 \\
-26B or Qwen flags & 1 & 150 & 40 \\
-26B and Qwen flag & 43 & 7 & 7 \\
+12B or 26B flags & 0 & 15 & 11 & 0 & 19 & 15 \\
+12B and 26B flag & 7 & 4 & 4 & 25 & 0 & 0 \\
+12B or Qwen flags & 1 & 146 & 40 & 3 & 89 & 37 \\
+12B and Qwen flag & 42 & 0 & 0 & 175 & 1 & 1 \\
+26B or Qwen flags & 1 & 150 & 40 & 9 & 98 & 38 \\
+26B and Qwen flag & 43 & 7 & 7 & 178 & 3 & 3 \\
 \midrule
-At least two of three flag & 2 & 11 & 8 \\
+At least two of three flag & 2 & 11 & 8 & 12 & 4 & 4 \\
 \bottomrule
 \end{tabular}
 \end{table}

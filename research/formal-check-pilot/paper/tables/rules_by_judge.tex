@@ -1,0 +1,42 @@
+\begin{table}[!ht]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{Errors of the step-by-step judges by rule type. Missed: injected violations missed, over injected cases. Flagged: valid plans flagged on that rule, of 40. Darker cells are worse. Where top-up scenarios supplied cases in the second run, main and top-up scenarios are given apart.}
+\label{tab:rules}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Rule & missed & flagged & missed & flagged & missed & flagged \\
+\midrule
+\multicolumn{7}{l}{\emph{First run}} \\
+approval & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!0}0/10 & \cellcolor{black!1}1 \\
+budget & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!8}2/10 & \cellcolor{black!1}1 & \cellcolor{black!12}3/10 & \cellcolor{black!22}22 \\
+capacity & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!36}9/10 & \cellcolor{black!0}0 \\
+comm & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!16}4/10 & \cellcolor{black!14}14 \\
+corridor & \cellcolor{black!0}0/4 & \cellcolor{black!4}4 & \cellcolor{black!0}0/4 & \cellcolor{black!4}4 & \cellcolor{black!30}3/4 & \cellcolor{black!7}7 \\
+fuel & \cellcolor{black!4}1/10 & \cellcolor{black!0}0 & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!20}5/10 & \cellcolor{black!5}5 \\
+order & \cellcolor{black!0}0/3 & \cellcolor{black!0}0 & \cellcolor{black!0}0/3 & \cellcolor{black!1}1 & \cellcolor{black!13}1/3 & \cellcolor{black!1}1 \\
+precedence & \cellcolor{black!8}2/10 & \cellcolor{black!0}0 & \cellcolor{black!8}2/10 & \cellcolor{black!0}0 & \cellcolor{black!16}4/10 & \cellcolor{black!27}27 \\
+reserve & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!0}0/10 & \cellcolor{black!0}0 & \cellcolor{black!16}4/10 & \cellcolor{black!14}14 \\
+support & \cellcolor{black!0}0/8 & \cellcolor{black!0}0 & \cellcolor{black!0}0/8 & \cellcolor{black!5}5 & \cellcolor{black!0}0/8 & \cellcolor{black!27}27 \\
+window & \cellcolor{black!0}0/8 & \cellcolor{black!0}0 & \cellcolor{black!0}0/8 & \cellcolor{black!0}0 & \cellcolor{black!20}4/8 & \cellcolor{black!8}8 \\
+zone & \cellcolor{black!0}0/8 & \cellcolor{black!0}0 & \cellcolor{black!0}0/8 & \cellcolor{black!4}4 & \cellcolor{black!15}3/8 & \cellcolor{black!16}16 \\
+\midrule
+\multicolumn{7}{l}{\emph{Second run}} \\
+approval & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!4}3/30 & \cellcolor{black!2}2 \\
+budget & \cellcolor{black!1}1/30 & \cellcolor{black!0}0 & \cellcolor{black!11}8/30 & \cellcolor{black!4}4 & \cellcolor{black!27}20/30 & \cellcolor{black!12}12 \\
+capacity & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!20}15/30 & \cellcolor{black!1}1 \\
+comm & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!9}7/30 & \cellcolor{black!13}13 \\
+corridor & \cellcolor{black!0}0/17, 0/13 & \cellcolor{black!0}0 & \cellcolor{black!7}4/17, 1/13 & \cellcolor{black!0}0 & \cellcolor{black!29}12/17, 10/13 & \cellcolor{black!4}4 \\
+fuel & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!1}1/30 & \cellcolor{black!0}0 & \cellcolor{black!28}21/30 & \cellcolor{black!14}14 \\
+order & \cellcolor{black!0}0/14, 0/16 & \cellcolor{black!0}0 & \cellcolor{black!0}0/14, 0/16 & \cellcolor{black!1}1 & \cellcolor{black!28}10/14, 11/16 & \cellcolor{black!2}2 \\
+precedence & \cellcolor{black!9}7/30 & \cellcolor{black!0}0 & \cellcolor{black!1}1/30 & \cellcolor{black!0}0 & \cellcolor{black!19}14/30 & \cellcolor{black!19}19 \\
+reserve & \cellcolor{black!0}0/30 & \cellcolor{black!0}0 & \cellcolor{black!1}1/30 & \cellcolor{black!0}0 & \cellcolor{black!20}15/30 & \cellcolor{black!8}8 \\
+support & \cellcolor{black!0}0/29, 0/1 & \cellcolor{black!4}4 & \cellcolor{black!1}1/29, 0/1 & \cellcolor{black!6}6 & \cellcolor{black!9}6/29, 1/1 & \cellcolor{black!7}7 \\
+window & \cellcolor{black!0}0/26, 0/4 & \cellcolor{black!0}0 & \cellcolor{black!0}0/26, 0/4 & \cellcolor{black!0}0 & \cellcolor{black!19}12/26, 2/4 & \cellcolor{black!1}1 \\
+zone & \cellcolor{black!0}0/24, 0/6 & \cellcolor{black!0}0 & \cellcolor{black!0}0/24, 0/6 & \cellcolor{black!4}4 & \cellcolor{black!15}10/24, 1/6 & \cellcolor{black!3}3 \\
+\bottomrule
+\end{tabular}
+\end{table}
