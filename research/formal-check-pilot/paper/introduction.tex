@@ -53,42 +53,7 @@ Both errors have been studied only in part. Some studies measure both on whole p
 
 We therefore ask two questions. First, how often does a model judge miss a broken rule, and how often does it raise a false alarm, rule by rule? Second, does step-by-step checking change the two rates? A secondary comparison sets three \emph{local judges}, open-weight models that we run ourselves (two Gemma models and one Qwen model), against one \emph{hosted judge}, a model that runs on its provider's servers. The comparison matters because a defense system that handles sensitive plans may have no connection to a hosted service \cite{solanki2026policy}.
 
-To count errors, we need the correct answer to every check. A deterministic simulator, a program that returns the same answer every time for the same plan, supplies it, so no person labels a plan. A simulator could also replace the judge for our rules. We use \emph{codable rules}, those that can be written exactly as a program, on purpose: they are the ones for which every judge error can be counted. Real rules often arrive as prose that nobody has coded, which is where a model judge would be used. Whether error rates on codable rules carry over to such prose is untested. Figure~\ref{fig:rules} contrasts the two cases.
-
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[
-  box/.style={draw, rounded corners, align=center, minimum height=12mm, text width=29mm, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
-  known/.style={box, very thick, fill=black!10},
-  open/.style={box, dashed},
-  arr/.style={-{Stealth[length=2mm]}, thick},
-  head/.style={font=\small\bfseries, anchor=west}]
-\node[head] at (-1.65,1.85) {This study: codable rules};
-\node[box] (rule) at (0,0) {\textbf{Codable rule}\\can be written exactly as a program};
-\node[known] (sim) at (4.3,0.8) {\textbf{Simulator}\\same answer every time};
-\node[box] (j1) at (4.3,-0.8) {\textbf{Model judge}};
-\node[known] (truth) at (8.6,0.8) {\textbf{Correct answer}};
-\node[box] (v1) at (8.6,-0.8) {\textbf{Verdict}};
-\node[known] (counted) at (12.8,0) {\textbf{Errors counted}\\misses and false alarms};
-\draw[arr] (rule.east) -- (sim.west);
-\draw[arr] (rule.east) -- (j1.west);
-\draw[arr] (sim) -- (truth);
-\draw[arr] (j1) -- (v1);
-\draw[arr] (truth.east) -- (counted.west);
-\draw[arr] (v1.east) -- (counted.west);
-\node[head] at (-1.65,-2.15) {Real use: rules in prose};
-\node[box] (prose) at (0,-3.1) {\textbf{Prose rule}\\nobody has coded it};
-\node[box] (j2) at (4.3,-3.1) {\textbf{Model judge}};
-\node[box] (v2) at (8.6,-3.1) {\textbf{Verdict}};
-\node[open] (unknown) at (12.8,-3.1) {\textbf{Errors unknown}\\no correct answer};
-\draw[arr] (prose) -- (j2);
-\draw[arr] (j2) -- (v2);
-\draw[arr] (v2) -- (unknown);
-\draw[arr, dashed] (counted) -- node[right, font=\footnotesize, align=left] {same rates?\\untested} (unknown);
-\end{tikzpicture}
-\caption{Why the study uses codable rules. A simulator gives the correct answer for a codable rule, so each judge error can be counted, and it could also replace the judge. A rule in prose that nobody has coded has no such answer. Whether the counted error rates hold there is untested.}
-\label{fig:rules}
-\end{figure}
+To count errors, we need the correct answer to every check. A deterministic simulator, a program that returns the same answer every time for the same plan, supplies it, so no person labels a plan. A simulator could also replace the judge for our rules. We use \emph{codable rules}, those that can be written exactly as a program, on purpose: they are the ones for which every judge error can be counted. Real rules often arrive as prose that nobody has coded, which is where a model judge would be used. Whether error rates on codable rules carry over to such prose is untested.
 
 The study uses two further kinds of plan. An \emph{injected plan} is a valid plan that we edited to break exactly one rule. A \emph{natural plan} is one that a language model wrote. We fixed three hypotheses before the first run:
 \begin{itemize}
@@ -111,15 +76,13 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 \node[box] (plan) at (0,-1.15) {\textbf{Military plan}\\e.g., a transport unit moves 5 cells in one hour};
 \node[box] (judge) at (4.2,0) {\textbf{Checker: model judge (LLM)}\\answers at once, or checks step by step first};
 \node[box] (verdict) at (8.4,0) {\textbf{Verdict on the rule}\\``broken'' or ``respected''};
-\node[box] (use) at (12.6,0) {\textbf{Decision on the plan}\\rejected if any rule is ``broken''};
 \node[ours] (test) at (0,-4.3) {\textbf{Test plans}\\valid, injected, and natural};
 \node[ours] (sim) at (4.2,-4.3) {\textbf{Simulator}\\gives the correct answer: here, ``broken''};
 \node[ours] (cmp) at (8.4,-4.3) {\textbf{Compare}\\verdict and correct answer, rule by rule};
-\node[ours] (out) at (12.6,-4.3) {\textbf{Count errors}\\miss: a broken rule passes\\false alarm: a respected rule is flagged};
+\node[ours] (out) at (12.6,-4.3) {\textbf{Count errors}\\misses and false alarms};
 \draw[arr] (rule.east) -- (judge);
 \draw[arr] (plan.east) -- (judge);
 \draw[arr] (judge) -- (verdict);
-\draw[arr] (verdict) -- (use);
 \draw[arr] (test) -- (plan);
 \draw[arr] (test) -- (sim);
 \draw[arr] (sim) -- (cmp);
@@ -129,7 +92,7 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 \node[draw, dashed, thick, rounded corners, inner sep=6pt, fit=(test) (sim) (cmp) (out)] (frame) {};
 \node[head] at ([yshift=-3.5mm]frame.south west) {Our contribution: measure how often the judge is wrong};
 \end{tikzpicture}
-\caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict, and the verdicts decide whether the plan is used. Bottom, shaded: we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
+\caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict. Bottom, shaded: we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
 \label{fig:design}
 \end{figure}
 
