@@ -1,0 +1,202 @@
+% One-page poster. In Overleaf, open this file and recompile; it prints at any A size.
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=10mm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\heading}[1]{\par\vspace{7pt}{\large\bfseries #1}\par\vspace{1pt}\hrule height 0.8pt\vspace{5pt}}
+\newenvironment{points}{\begin{list}{\textbullet}{\setlength{\leftmargin}{9pt}\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}}}{\end{list}}
+
+\begin{document}
+\colorbox{black!85}{\begin{minipage}{\dimexpr\textwidth-2\fboxsep}
+\vspace{5pt}\centering\color{white}
+{\LARGE\bfseries Can a language model be trusted to check a military-style plan?}\\[5pt]
+{\large Misses and false alarms of model judges checking rules on simulated plans: an exploratory study}\\[4pt]
+Pierre Dantas \quad Ronaldo Ribeiro Goldschmidt \quad Instituto Militar de Engenharia (IME)\vspace{5pt}
+\end{minipage}}
+
+\vspace{8pt}
+\colorbox{black!10}{\begin{minipage}{\dimexpr\textwidth-2\fboxsep}
+\centering\large\vspace{3pt}
+Asking the judge to check step by step lowers the broken rules it misses.\\
+\textbf{No judge we tested should be the only check before a plan is used.}\vspace{3pt}
+\end{minipage}}
+
+\begin{minipage}[t]{0.47\textwidth}
+\heading{The problem}
+A \emph{military plan} states what each military unit does, where and when, to reach mission objectives. A \emph{model judge} is a language model asked whether a plan breaks a rule, such as a fuel limit. It can be wrong in two ways:
+\begin{points}
+\item \textbf{Miss:} the plan breaks the rule, and the judge says it is respected.
+\item \textbf{False alarm:} the plan respects the rule, and the judge says it is broken.
+\end{points}
+\vspace{3pt}
+In a search that was not systematic, we found no study that reports both errors rule by rule for a model judge of military-style plans against a known truth.
+
+\end{minipage}\hfill
+\begin{minipage}[t]{0.50\textwidth}
+\heading{What we did}
+\centering
+\begin{tikzpicture}[font=\footnotesize,
+  box/.style={draw, rounded corners, align=center, text width=76mm, inner sep=3.5pt},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (p) {\textbf{Synthetic plans, 12 rules}\\valid plans, plans edited to break one rule, plans written by models};
+\node[box, below=4mm of p] (j) {\textbf{Three local judges}\\Gemma 12B, Gemma 26B, Qwen 14B; direct or step by step};
+\node[box, fill=black!10, below=4mm of j] (s) {\textbf{Simulator}\\a program of fixed rules gives the correct answer};
+\node[box, below=4mm of s] (c) {\textbf{Count misses and false alarms}\\per check, per plan, per rule; then repeat on new scenarios};
+\draw[arr] (p) -- (j);
+\draw[arr] (j) -- (s);
+\draw[arr] (s) -- (c);
+\end{tikzpicture}\par\raggedright\vspace{3pt}
+\emph{Direct:} the judge answers at once. \emph{Step by step:} it first checks the plan hour by hour in writing. A hosted model was also tried in the first run.
+
+\end{minipage}
+
+\heading{Both errors at once}
+\centering
+\resizebox{0.58\linewidth}{!}{\begin{minipage}{155mm}\scriptsize
+\begin{tikzpicture}[x=0.56mm,y=0.47mm,font=\scriptsize,line width=0.5pt]
+\fill[black!8] (0,0) rectangle (15,15);
+\node[font=\tiny] at (7.5,11) {better};
+\draw[black!15] (0,0) grid[xstep=25,ystep=25] (100,90);
+\draw (0,90) -- (0,0) -- (100,0);
+\node[below] at (0,0) {0};
+\node[below] at (25,0) {25};
+\node[below] at (50,0) {50};
+\node[below] at (75,0) {75};
+\node[below] at (100,0) {100};
+\node[left] at (0,0) {0};
+\node[left] at (0,25) {25};
+\node[left] at (0,50) {50};
+\node[left] at (0,75) {75};
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (48,16) -- (1,3);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (37,27) -- (3,4);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (3,82) -- (30,40);
+\filldraw[fill=white] (48,16) circle[radius=2.4pt];
+\filldraw[fill=black] (1,3) circle[radius=2.4pt];
+\filldraw[fill=white] ([shift={(-2.2pt,-2.2pt)}]37,27) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=black] ([shift={(-2.2pt,-2.2pt)}]3,4) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=white] ([shift={(0,3pt)}]3,82) -- ([shift={(-2.8pt,-2pt)}]3,82) -- ([shift={(2.8pt,-2pt)}]3,82) -- cycle;
+\filldraw[fill=black] ([shift={(0,3pt)}]30,40) -- ([shift={(-2.8pt,-2pt)}]30,40) -- ([shift={(2.8pt,-2pt)}]30,40) -- cycle;
+\node[below=11pt] at (50,0) {False alarms: valid checks flagged (\%)};
+\node[rotate=90] at (-17,45) {Misses (\%)};
+\node[font=\small] at (50,100) {First run};
+\end{tikzpicture}\hfill
+\begin{tikzpicture}[x=0.56mm,y=0.47mm,font=\scriptsize,line width=0.5pt]
+\fill[black!8] (0,0) rectangle (15,15);
+\node[font=\tiny] at (7.5,11) {better};
+\draw[black!15] (0,0) grid[xstep=25,ystep=25] (100,90);
+\draw (0,90) -- (0,0) -- (100,0);
+\node[below] at (0,0) {0};
+\node[below] at (25,0) {25};
+\node[below] at (50,0) {50};
+\node[below] at (75,0) {75};
+\node[below] at (100,0) {100};
+\node[left] at (0,0) {0};
+\node[left] at (0,25) {25};
+\node[left] at (0,50) {50};
+\node[left] at (0,75) {75};
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (44,25) -- (1,2);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (50,28) -- (3,5);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (4,82) -- (18,47);
+\filldraw[fill=white] (44,25) circle[radius=2.4pt];
+\filldraw[fill=black] (1,2) circle[radius=2.4pt];
+\filldraw[fill=white] ([shift={(-2.2pt,-2.2pt)}]50,28) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=black] ([shift={(-2.2pt,-2.2pt)}]3,5) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=white] ([shift={(0,3pt)}]4,82) -- ([shift={(-2.8pt,-2pt)}]4,82) -- ([shift={(2.8pt,-2pt)}]4,82) -- cycle;
+\filldraw[fill=black] ([shift={(0,3pt)}]18,47) -- ([shift={(-2.8pt,-2pt)}]18,47) -- ([shift={(2.8pt,-2pt)}]18,47) -- cycle;
+\node[below=11pt] at (50,0) {False alarms: valid checks flagged (\%)};
+\node[rotate=90] at (-17,45) {Misses (\%)};
+\node[font=\small] at (50,100) {Second run};
+\end{tikzpicture}\\[2pt]
+\begin{tikzpicture}[x=0.56mm,y=0.47mm,font=\scriptsize,line width=0.5pt]
+\fill[black!8] (0,0) rectangle (15,15);
+\node[font=\tiny] at (7.5,11) {better};
+\draw[black!15] (0,0) grid[xstep=25,ystep=25] (100,90);
+\draw (0,90) -- (0,0) -- (100,0);
+\node[below] at (0,0) {0};
+\node[below] at (25,0) {25};
+\node[below] at (50,0) {50};
+\node[below] at (75,0) {75};
+\node[below] at (100,0) {100};
+\node[left] at (0,0) {0};
+\node[left] at (0,25) {25};
+\node[left] at (0,50) {50};
+\node[left] at (0,75) {75};
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (100,16) -- (10,3);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (100,27) -- (28,4);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (30,82) -- (100,40);
+\filldraw[fill=white] (100,16) circle[radius=2.4pt];
+\filldraw[fill=black] (10,3) circle[radius=2.4pt];
+\filldraw[fill=white] ([shift={(-2.2pt,-2.2pt)}]100,27) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=black] ([shift={(-2.2pt,-2.2pt)}]28,4) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=white] ([shift={(0,3pt)}]30,82) -- ([shift={(-2.8pt,-2pt)}]30,82) -- ([shift={(2.8pt,-2pt)}]30,82) -- cycle;
+\filldraw[fill=black] ([shift={(0,3pt)}]100,40) -- ([shift={(-2.8pt,-2pt)}]100,40) -- ([shift={(2.8pt,-2pt)}]100,40) -- cycle;
+\node[below=11pt] at (50,0) {False alarms: valid plans rejected (\%)};
+\node[rotate=90] at (-17,45) {Misses (\%)};
+\end{tikzpicture}\hfill
+\begin{tikzpicture}[x=0.56mm,y=0.47mm,font=\scriptsize,line width=0.5pt]
+\fill[black!8] (0,0) rectangle (15,15);
+\node[font=\tiny] at (7.5,11) {better};
+\draw[black!15] (0,0) grid[xstep=25,ystep=25] (100,90);
+\draw (0,90) -- (0,0) -- (100,0);
+\node[below] at (0,0) {0};
+\node[below] at (25,0) {25};
+\node[below] at (50,0) {50};
+\node[below] at (75,0) {75};
+\node[below] at (100,0) {100};
+\node[left] at (0,0) {0};
+\node[left] at (0,25) {25};
+\node[left] at (0,50) {50};
+\node[left] at (0,75) {75};
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (100,25) -- (10,2);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (100,28) -- (30,5);
+\draw[-{Stealth[length=5pt]},black!55,shorten >=3pt,shorten <=3pt] (42,82) -- (92,47);
+\filldraw[fill=white] (100,25) circle[radius=2.4pt];
+\filldraw[fill=black] (10,2) circle[radius=2.4pt];
+\filldraw[fill=white] ([shift={(-2.2pt,-2.2pt)}]100,28) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=black] ([shift={(-2.2pt,-2.2pt)}]30,5) rectangle ++(4.4pt,4.4pt);
+\filldraw[fill=white] ([shift={(0,3pt)}]42,82) -- ([shift={(-2.8pt,-2pt)}]42,82) -- ([shift={(2.8pt,-2pt)}]42,82) -- cycle;
+\filldraw[fill=black] ([shift={(0,3pt)}]92,47) -- ([shift={(-2.8pt,-2pt)}]92,47) -- ([shift={(2.8pt,-2pt)}]92,47) -- cycle;
+\node[below=11pt] at (50,0) {False alarms: valid plans rejected (\%)};
+\node[rotate=90] at (-17,45) {Misses (\%)};
+\end{tikzpicture}
+\end{minipage}}\par\vspace{3pt}
+{\footnotesize \tikz[line width=0.5pt]{\filldraw[fill=black] (0,0) circle[radius=2.4pt];}~Gemma 12B \quad \tikz[line width=0.5pt]{\filldraw[fill=black] ([shift={(-2.2pt,-2.2pt)}]0,0) rectangle ++(4.4pt,4.4pt);}~Gemma 26B \quad \tikz[line width=0.5pt]{\filldraw[fill=black] ([shift={(0,3pt)}]0,0) -- ([shift={(-2.8pt,-2pt)}]0,0) -- ([shift={(2.8pt,-2pt)}]0,0) -- cycle;}~Qwen 14B \quad Hollow: direct. Filled: step-by-step.}\par\vspace{3pt}
+\raggedright\footnotesize Each arrow goes from direct to step by step. The shaded corner is the goal. Top: false alarms per check. Bottom: valid plans rejected, where one false alarm among twelve rules is enough.
+
+\normalsize\par\vspace{-4pt}
+\begin{minipage}[t]{0.47\textwidth}
+\heading{What we found}
+\begin{points}
+\item Step by step lowered misses for all three local judges, in both runs.
+\item False alarms fell for the two Gemma judges and rose for Qwen.
+\item Every judge still rejected some valid plans.
+\item No combination of judges reached zero on both errors.
+\item Agreement among judges did not replace a known truth.
+\item The weak rules differ from judge to judge.
+\item The hosted judge made few errors but refused some checks.
+\end{points}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.50\textwidth}
+\heading{What this means for a planning team}
+\begin{points}
+\item Report both errors, per check and per plan.
+\item Test each rule the judge will check.
+\item Test a combination of judges before relying on it.
+\item Decide beforehand what happens when a judge refuses.
+\item Size the test to the claim: zero misses in a few cases is not zero risk.
+\end{points}
+
+\heading{Limits}
+\begin{points}
+\item One synthetic domain, simple edits, no real operational data.
+\item We wrote the rules ourselves; real planning constraints may be more ambiguous.
+\item The second run repeats the rules and authors, so it is not an independent test.
+\end{points}
+\end{minipage}
+\end{document}
