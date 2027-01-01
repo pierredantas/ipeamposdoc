@@ -161,6 +161,6 @@
 \node[font=\small] at (0,3.05) {Valid plans flagged, second run};
 \end{tikzpicture}\\[6pt]
 \footnotesize \tikz[baseline=-0.5ex]\draw[black,line width=0.9pt] (0,0) -- (8mm,0) node[pos=0.5,circle,fill=black,inner sep=1.4pt]{};~Gemma 12B \quad \tikz[baseline=-0.5ex]\draw[black!45,line width=1.6pt] (0,0) -- (8mm,0) node[pos=0.5,draw=black,fill=white,inner sep=1.7pt]{};~Gemma 26B \quad \tikz[baseline=-0.5ex]\draw[black,densely dashed,line width=0.7pt] (0,0) -- (8mm,0) node[pos=0.5,regular polygon,regular polygon sides=3,fill=black,inner sep=1pt]{};~Qwen 14B
-\caption{Errors of the step-by-step judges by rule type. The center is 0\% and the outer ring 100\%, so a smaller shape is better. Table~\ref{tab:rules} gives the counts; the first run has at most ten injected cases per rule.}
+\caption{Errors of the step-by-step judges by rule type. The center is 0\% and the outer ring 100\%, so a smaller shape is better. Solid line with dots (\markkx{}): Gemma 12B. Gray line with squares (\marklx{}): Gemma 26B. Dashed line with triangles (\markmx{}): Qwen 14B. Table~\ref{tab:rules} gives the counts; the first run has at most ten injected cases per rule.}
 \label{fig:radar}
 \end{figure}

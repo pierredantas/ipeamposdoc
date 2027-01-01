@@ -107,6 +107,6 @@
 \node[rotate=90] at (-17,45) {Misses (\%)};
 \end{tikzpicture}\\[4pt]
 \footnotesize \tikz[line width=0.5pt]{\filldraw[fill=black] (0,0) circle[radius=2.4pt];}~Gemma 12B \quad \tikz[line width=0.5pt]{\filldraw[fill=black] ([shift={(-2.2pt,-2.2pt)}]0,0) rectangle ++(4.4pt,4.4pt);}~Gemma 26B \quad \tikz[line width=0.5pt]{\filldraw[fill=black] ([shift={(0,3pt)}]0,0) -- ([shift={(-2.8pt,-2pt)}]0,0) -- ([shift={(2.8pt,-2pt)}]0,0) -- cycle;}~Qwen 14B \quad Hollow: direct. Filled: step-by-step.
-\caption{Both errors at once. Each arrow goes from the direct to the step-by-step condition of one judge, and the shaded corner is the goal: few misses and few false alarms. Top row: per check. Bottom row: per plan on the horizontal axis. Table~\ref{tab:main} gives the counts.}
+\caption{Both errors at once. Each arrow (\markfx{}) goes from the direct (hollow, \markgx{}) to the step-by-step (filled, \markhx{}) condition of one judge, and the shaded corner (\markix{}) is the goal: few misses and few false alarms. Top row: per check. Bottom row: per plan on the horizontal axis. Table~\ref{tab:main} gives the counts.}
 \label{fig:tradeoff}
 \end{figure}

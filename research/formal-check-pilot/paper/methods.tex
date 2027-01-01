@@ -76,7 +76,7 @@ A scenario is a small grid with a base, objectives, and mobile units. Units obse
 \draw[thick] (10.6,2) -- (11.4,2); \node[key] at (11.5,2) {transport unit, valid plan};
 \draw[very thick, dashed] (10.6,1) -- (11.4,1); \node[key, align=left] at (11.5,0.8) {edited plan: stays at (2,1) at hour 2,\\then moves 5 cells at hour 3};
 \end{tikzpicture}
-\caption{Scenario S01 of the first run and its first fuel case. Only the transport unit's route is drawn; the scenario has five more units. Dots mark its position at the end of an hour. The speed limit is 3 cells per hour, so the dashed move breaks the rule.}
+\caption{Scenario S01 of the first run and its first fuel case. Only the transport unit's route is drawn; the scenario has five more units. Dots (\markcx{}) mark its position at the end of an hour. The speed limit is 3 cells per hour, so the dashed move (\markdx{}) breaks the rule.}
 \label{fig:scenario}
 \end{figure}
 
@@ -158,7 +158,7 @@ Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how 
 \draw[arr] (reply.east) -- ++(3mm,0) |- (verdict.west);
 \draw[arr] (reply.east) -- ++(3mm,0) |- (bad.west);
 \end{tikzpicture}
-\caption{What happens to one check. The same check goes to a local judge separately in each condition. The dashed budget control was added after the first results. The sampled repeats, not drawn, run the step-by-step condition again at temperature 0.7.}
+\caption{What happens to one check. The same check goes to a local judge separately in each condition. The dashed budget control (\markex{}) was added after the first results. The sampled repeats, not drawn, run the step-by-step condition again at temperature 0.7.}
 \label{fig:check}
 \end{figure}
 

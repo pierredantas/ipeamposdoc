@@ -69,6 +69,6 @@
 \node[anchor=east] at (-3,-6.5) {Qwen 14B, direct};
 \end{tikzpicture}\\[3pt]
 \footnotesize \tikz{\filldraw[fill=black] (0,0) circle[radius=2.1pt];}~True rate \quad \tikz{\draw[line width=0.6pt] (0,0) circle[radius=2.8pt];}~Majority estimate \quad \tikz{\draw[line width=0.6pt] (0,0) +(-2.4pt,-2.4pt) -- +(2.4pt,2.4pt) +(-2.4pt,2.4pt) -- +(2.4pt,-2.4pt);}~Dawid-Skene estimate
-\caption{True error rates and the rates estimated without labels, on the 581 injected and valid checks. An estimate is good when its mark sits on the dot. Exploratory: the analysis was not in the frozen protocol. Table~\ref{tab:labelfree} gives the values.}
+\caption{True error rates and the rates estimated without labels, on the 581 injected and valid checks. Dot (\markhx{}): true rate. Circle (\markgx{}): majority estimate. Cross (\markjx{}): Dawid-Skene estimate. An estimate is good when its mark sits on the dot. Exploratory: the analysis was not in the frozen protocol. Table~\ref{tab:labelfree} gives the values.}
 \label{fig:labelfree}
 \end{figure}

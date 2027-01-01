@@ -45,7 +45,7 @@ A judge can be wrong in two ways. A \emph{miss} occurs when it answers that a ru
 \draw[arr] (r6.south) -- (rej.north);
 \node[lab, anchor=west] at (11.55,-0.25) {one false alarm};
 \end{tikzpicture}
-\caption{The two errors of a judge. (a) A verdict is compared with the truth for one rule; the shaded cells are errors. (b) A valid plan receives one verdict for each of the twelve rules, and a single false alarm, the shaded square, is enough to reject it. Step-by-step checking does not remove this risk: with it, every local judge still rejected some valid plans (Section~\ref{sec:results}).}
+\caption{The two errors of a judge. (a) A verdict is compared with the truth for one rule; the shaded cells (\markax{}) are errors. (b) A valid plan receives one verdict for each of the twelve rules, and a single false alarm, the shaded square (\markax{}), is enough to reject it. Step-by-step checking does not remove this risk: with it, every local judge still rejected some valid plans (Section~\ref{sec:results}).}
 \label{fig:errors}
 \end{figure}
 
@@ -94,7 +94,7 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 \node[draw, dashed, thick, rounded corners, inner sep=6pt, fit=(test) (sim) (cmp) (out)] (frame) {};
 \node[head] at ([yshift=-3.5mm]frame.south west) {Our contribution: measure how often the judge is wrong};
 \end{tikzpicture}
-\caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict. Bottom, shaded: we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
+\caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict. Bottom, shaded (\markbx{}): we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
 \label{fig:design}
 \end{figure}
 
