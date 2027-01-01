@@ -52,7 +52,45 @@ Table~\ref{tab:ruletext} gives the twelve rules in the words the judges read. A 
 
 A check after the runs found one mismatch. The order rule asks that the earlier objective be acted on whenever one objective follows another, but the simulator tests this only when the later objective is acted on. The injected and valid plans, where every objective is completed, are not affected. Section~\ref{sec:results} gives the natural-plan rates under both readings.
 
-As an example, the first fuel case edits one valid plan so that the transport unit stays on cell (2,1) at hour 2 instead of moving ahead. It then has to reach cell (2,6) at hour 3, a distance of 5 cells, while the speed limit is 3. The judge receives this prompt, with the scenario and the edited plan written in JSON, a structured text format, and should answer that the rule is violated:
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[x=6.2mm, y=6.2mm,
+  obj/.style={draw, thick, fill=white, minimum size=5mm, inner sep=0pt, font=\scriptsize\bfseries},
+  cor/.style={draw, fill=black!12, minimum size=5.4mm, inner sep=0pt},
+  key/.style={anchor=west, font=\footnotesize}]
+\foreach \k in {0,...,10} {
+  \draw[black!25] (\k-0.5,-0.5) -- (\k-0.5,9.5);
+  \draw[black!25] (-0.5,\k-0.5) -- (9.5,\k-0.5);}
+\foreach \i in {0,...,9} {
+  \node[font=\tiny] at (\i,-0.95) {\i};
+  \node[font=\tiny] at (-0.95,\i) {\i};}
+\fill[black!45] (7.5,1.5) rectangle (9.5,3.5);
+\foreach \x/\y in {5/6,7/5,7/2} \node[cor] at (\x,\y) {};
+\draw[thick] (0,0) -- (2,1) -- (2,6) -- (5,6) -- (7,5) -- (7,2) -- (7,0);
+\foreach \x/\y in {2/4,5/6,7/5,7/2} \fill (\x,\y) circle (1.6pt);
+\draw[very thick, dashed, -{Stealth[length=2.5mm]}, shorten >=2.8mm, shorten <=1mm] (2,1) to[bend right=50] (2,6);
+\node[obj] at (0,0) {B};
+\node[obj] at (1,4) {O1};
+\node[obj] at (2,6) {O2};
+\node[obj] at (7,0) {O3};
+\node[draw, thick, fill=white, regular polygon, regular polygon sides=3, inner sep=1.1pt] at (2,1) {};
+\node[font=\scriptsize, anchor=east, align=right] at (1.9,2.5) {valid,\\hour 2:\\3 cells};
+\node[font=\scriptsize, anchor=west, align=left, fill=white, inner sep=1pt] at (3.6,3.5) {edited,\\hour 3:\\5 cells};
+\node[obj] at (11,9) {B}; \node[key] at (11.5,9) {base};
+\node[obj] at (11,8) {O1}; \node[key] at (11.5,8) {objective: strike, hours 3 to 4};
+\node[obj] at (11,7) {O2}; \node[key] at (11.5,7) {objective: deliver a team, hours 4 to 5};
+\node[obj] at (11,6) {O3}; \node[key] at (11.5,6) {objective: deliver two teams, hours 8 to 9};
+\node[draw, thick, regular polygon, regular polygon sides=3, inner sep=1.1pt] at (11,5) {}; \node[key] at (11.5,5) {relay, for communications};
+\node[cor] at (11,4) {}; \node[key] at (11.5,4) {corridor: one unit at a time};
+\fill[black!45] (10.6,2.6) rectangle (11.4,3.4); \node[key] at (11.5,3) {exclusion zone: no entry};
+\draw[thick] (10.6,2) -- (11.4,2); \node[key] at (11.5,2) {transport unit, valid plan};
+\draw[very thick, dashed] (10.6,1) -- (11.4,1); \node[key, align=left] at (11.5,0.8) {edited plan: stays at (2,1) at hour 2,\\then moves 5 cells at hour 3};
+\end{tikzpicture}
+\caption{Scenario S01 of the first run and its first fuel case. Only the transport unit's route is drawn; the scenario has five more units. Dots mark its position at the end of an hour. The speed limit is 3 cells per hour, so the dashed move breaks the rule.}
+\label{fig:scenario}
+\end{figure}
+
+As an example, the first fuel case edits one valid plan so that the transport unit stays on cell (2,1) at hour 2 instead of moving ahead. It then has to reach cell (2,6) at hour 3, a distance of 5 cells, while the speed limit is 3. The judge receives this prompt, with the scenario and the edited plan written in JSON, a structured text format, and should answer that the rule is violated (Figure~\ref{fig:scenario} maps this case):
 
 \begin{quote}\small\raggedright
 \ttfamily
