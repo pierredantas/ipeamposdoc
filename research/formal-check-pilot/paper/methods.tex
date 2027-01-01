@@ -120,7 +120,7 @@ We built three sets; Table~\ref{tab:sets} gives their sizes. The descriptions be
 We used three open-weight models that ran on a laptop, served through LM Studio, a program that runs models on a local computer. The models were Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B. We call them Gemma 26B, Gemma 12B, and Qwen 14B. Each call had a context of 8,192 tokens, the pieces of text a model processes. Each model served as a writer and as a judge. Calls ran at temperature 0, which favors the most likely word at each step, with no separate allowance for hidden reasoning. We did not record the LM Studio version or the model file hashes for the first run.
 
 \paragraph{Prompt and conditions.}
-Each judge receives one check at a time. The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the \emph{output budget}. The direct condition has a budget of 300 output tokens. In the step-by-step condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The two conditions therefore differ in output budget and answer format, not only in the checking instruction. The verdict is the last JSON value in the reply.
+Each judge receives one check at a time (Figure~\ref{fig:check}). The prompt holds the rule name and text, the scenario and the plan as JSON, and an instruction to answer with \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. The prompt does not say which set the plan comes from or who wrote it. In the direct condition the judge answers at once. The limit on reply length in tokens is the \emph{output budget}. The direct condition has a budget of 300 output tokens. In the step-by-step condition the judge checks the plan hour by hour, shows its arithmetic briefly, and gives its answer on the last line, with a budget of 3,000 output tokens. The two conditions therefore differ in output budget and answer format, not only in the checking instruction. The verdict is the last JSON value in the reply.
 
 \paragraph{Controls added later.}
 After the direct and step-by-step results, we added a \emph{budget control}, with new model calls: the step-by-step budget with the one-line answer and no step-by-step instruction. We also added, after the main runs, two \emph{sampled repeats} of the step-by-step condition, which use temperature 0.7 with seeds 1 and 2. They run on a subset of 108 checks: the first three injected plans of each rule type (36) and the first valid plan of scenarios S01 to S06 (72). Each repeat is compared with the step-by-step run on the same checks.
@@ -129,6 +129,36 @@ After the direct and step-by-step results, we added a \emph{budget control}, wit
 A reply cut off at the budget, or without a verdict, is recorded as \emph{unreadable} and counted as wrong: as a miss on a violated check and as a false alarm on a valid one. We report these counts separately.
 
 Each judge therefore runs 1,037 or 1,061 checks per condition, depending on how many natural plans it did not write: 101 injected, 480 valid, and 456 or 480 natural. A check is recorded with its set, plan, rule, truth, verdict, and reply.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, text width=29mm, minimum height=14mm, inner sep=3pt, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  later/.style={box, dashed},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (prompt) at (0,0) {\textbf{One check}\\rule name and text, scenario, plan, and answer format};
+\node[box] (direct) at (4.2,1.9) {\textbf{Direct}\\answers at once\\300 output tokens};
+\node[box] (step) at (4.2,0) {\textbf{Step-by-step}\\checks hour by hour, then answers\\3,000 output tokens};
+\node[later] (budget) at (4.2,-1.9) {\textbf{Budget control}\\answers in one line\\3,000 output tokens};
+\node[box] (reply) at (8.4,0) {\textbf{Reply}\\the verdict is its last JSON value};
+\node[box] (verdict) at (12.3,1.15) {\textbf{``broken'' or ``respected''}\\compared with the simulator};
+\node[box, fill=black!10] (bad) at (12.3,-1.15) {\textbf{Unreadable}\\cut off or no verdict: counted as wrong};
+\coordinate (a) at (2,0);
+\coordinate (b) at (6.4,0);
+\draw[thick] (prompt.east) -- (a);
+\draw[arr] (a) |- (direct.west);
+\draw[arr] (a) -- (step.west);
+\draw[arr, dashed] (a) |- (budget.west);
+\draw[thick] (direct.east) -| (b);
+\draw[thick] (step.east) -- (b);
+\draw[thick, dashed] (budget.east) -| (b);
+\draw[arr] (b) -- (reply.west);
+\draw[arr] (reply.east) -- ++(3mm,0) |- (verdict.west);
+\draw[arr] (reply.east) -- ++(3mm,0) |- (bad.west);
+\end{tikzpicture}
+\caption{What happens to one check. The same check goes to a local judge separately in each condition. The dashed budget control was added after the first results. The sampled repeats, not drawn, run the step-by-step condition again at temperature 0.7.}
+\label{fig:check}
+\end{figure}
 
 \subsection{Hosted judge}
 
