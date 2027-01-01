@@ -4,7 +4,7 @@
 \usepackage[margin=2.5cm]{geometry}
 \usepackage[table]{xcolor}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning,fit,shapes.geometric,backgrounds}
+\usetikzlibrary{arrows.meta,positioning,fit,shapes.geometric}
 \usepackage{booktabs}
 \usepackage{placeins}
 % Each figure's own marks, repeated inside its caption.
@@ -20,9 +20,6 @@
 \DeclareRobustCommand{\markjx}{\tikz[baseline=-0.6ex]{\draw[line width=0.6pt] (-2.4pt,-2.4pt) -- (2.4pt,2.4pt) (-2.4pt,2.4pt) -- (2.4pt,-2.4pt);}}
 \DeclareRobustCommand{\marknx}{\tikz[baseline=-0.6ex]{\draw[line width=0.8pt,|-|] (0,0) -- (6mm,0);}}
 \DeclareRobustCommand{\markox}{\tikz[baseline=-0.6ex]{\draw[line width=0.6pt] (-2.6pt,0) -- (0,2.6pt) -- (2.6pt,0) -- (0,-2.6pt) -- cycle;}}
-\DeclareRobustCommand{\markpx}{\tikz[baseline=-0.6ex]{\filldraw[draw=black,line width=0.6pt,fill=white] circle[radius=1.6mm];}}
-\DeclareRobustCommand{\markqx}{\tikz[baseline=-0.6ex]{\fill[fill=black!65] circle[radius=1.6mm];}}
-\DeclareRobustCommand{\markrx}{\tikz[baseline=-0.6ex]{\fill[black!25] circle[radius=0.35mm];}}
 \setlength{\belowcaptionskip}{6pt}
 \usepackage{longtable}
 \usepackage{array}
