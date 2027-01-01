@@ -55,7 +55,7 @@ The hosted judge made few errors but refused some checks. Table~\ref{tab:hosted}
 
 \input{tables/hosted}
 
-Both false alarms of the hosted judge fall on the zone rule. In each, it counted a cell that a unit crosses between two hourly positions as entering the zone. The simulator looks only at hourly positions, and the rule text does not say which reading holds. These two errors may therefore reflect our rule text more than the judge.
+Both false alarms of the hosted judge fall on the zone rule. In each, it counted a cell that a unit crosses between two hourly positions as entering the zone. The simulator looks only at hourly positions, and the rule text does not say which reading holds. Gemma 26B with step-by-step checking read the rule the same way in all four of its zone false alarms, in each run. Without those flags it would reject 7 rather than 11 of 40 valid plans in the first run, and 10 rather than 12 in the second. These errors may therefore reflect our rule text more than the judges, although we still count them. We did not examine the cause of Qwen's zone flags.
 
 \subsection{Error rates without labels}
 \label{sec:labelfree}
@@ -70,7 +70,7 @@ Other panels failed too. The budget-control panel showed the same pattern as the
 
 \subsection{Errors by rule type}
 
-Errors concentrate in a few rules (Table~\ref{tab:rules}). All 4 false alarms of Gemma 12B with step-by-step checking fall on the corridor rule. With step-by-step checking, Qwen 14B flagged 27 of 40 valid plans on precedence and 27 of 40 on support, and it missed 9 of 10 capacity violations. Each rule has at most ten injected cases, so these counts point to rules worth testing and do not rank them.
+Errors are uneven across rules (Table~\ref{tab:rules}). All 4 false alarms of Gemma 12B with step-by-step checking fall on the corridor rule. With step-by-step checking, Qwen 14B flagged 27 of 40 valid plans on precedence and 27 of 40 on support, and it missed 9 of 10 capacity violations. Each rule has at most ten injected cases, so these counts point to rules worth testing and do not rank them.
 
 Replies that could not be read count as wrong. In the direct condition, Gemma 12B produced 4, 9, and 15 of them on the injected, valid, and natural checks, and Gemma 26B produced 1, 3, and 5. In the step-by-step condition, Gemma 12B produced none, Gemma 26B one, and Qwen 14B 3, 5, and 1. All 9 cut-off replies of the direct Gemma 26B judge on injected, valid, and natural checks open with a verdict; counting it would give 26 injected misses instead of 27.
 

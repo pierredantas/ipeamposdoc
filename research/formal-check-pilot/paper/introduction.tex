@@ -61,7 +61,7 @@ The study uses two further kinds of plan. An \emph{injected plan} is a valid pla
   \item \textbf{H2.} A judge that checks step by step still rejects more than 5\% of valid plans.
   \item \textbf{H3.} At least 20\% of natural plans break a rule, so they contain errors for a judge to find.
 \end{itemize}
-An earlier \emph{pilot}, a small trial run, with the same three local judges suggested the method and both thresholds (Section~\ref{sec:pilot}), so the hypotheses are not blind predictions. A second run on new scenarios, planned after the first, repeats H1 and H2 with 30 injected violations per rule.
+An earlier \emph{pilot}, a small trial run, with the same three local judges suggested the method and both thresholds (Section~\ref{sec:pilot}), so the hypotheses are not blind predictions. For H3, six trial plans written before the protocol was frozen had all broken a rule. A second run on new scenarios, planned after the first, repeats H1 and H2 with 30 injected violations per rule.
 
 Figure~\ref{fig:design} shows how a model judge checks a military plan and what this study adds. In a \emph{planning pipeline}, a chain of automated steps from a task to its execution, a \emph{planner}, the model that writes a plan, sends it to such a judge.
 
@@ -99,7 +99,7 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 
 The paper makes three contributions.
 \begin{enumerate}
-  \item \textbf{Both error rates, rule by rule, for three local judges.} A simulator labels every check, so misses and false alarms can be counted without human labels (Sections~\ref{sec:methods} and~\ref{sec:results}).
+  \item \textbf{Both error rates for three local judges, with counts by rule for step-by-step checking.} A simulator labels every check, so misses and false alarms can be counted without human labels (Sections~\ref{sec:methods} and~\ref{sec:results}).
   \item \textbf{The effect of step-by-step checking.} It reduced misses for all three local judges in both runs, while false alarms fell for the two Gemma judges and rose for Qwen, consistent with work showing that step-by-step verification can move the two errors in different directions \cite{stechly2025selfverification}.
   \item \textbf{The effect on whole plans.} Even with step-by-step checking, every local judge rejected some valid plans, from 4 of 40 to all 40. Combining judges, for example by rejecting a plan when either of two reports a broken rule, never brought both errors to zero.
 \end{enumerate}

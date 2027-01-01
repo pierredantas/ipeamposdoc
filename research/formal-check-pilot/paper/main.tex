@@ -31,7 +31,7 @@
 
 \noindent\textbf{Methods.} Plans list military units' hourly actions under twelve rules, and a simulator program gave correct answers. Two Gemma models and Qwen judged both ways; a provider-hosted model, step by step only. A second run used new scenarios.
 
-\noindent\textbf{Results.} In both runs, judges missed fewer broken rules when checking step by step. No judge was safe alone: each rejected some valid plans, which break no rule, and Qwen nearly all. Step-by-step checking reduced false alarms for Gemma and raised them for Qwen. The hosted judge rarely erred when it answered, but its provider's safety filter refused about one question in twelve. Agreement among judges did not reliably reveal their error rates.
+\noindent\textbf{Results.} In both runs, judges missed fewer broken rules when checking step by step. Each local judge rejected some valid plans, which break no rule, and step-by-step Qwen nearly all. Step-by-step checking reduced false alarms for Gemma and raised them for Qwen. The hosted judge rarely erred when it answered, but its provider's safety filter refused about one question in twelve. Agreement among judges did not reliably reveal their error rates.
 
 \noindent\textbf{Conclusions.} Teams should measure both errors on their own rules and prepare for refusals. One synthetic domain limits these results.
 \end{abstract}
