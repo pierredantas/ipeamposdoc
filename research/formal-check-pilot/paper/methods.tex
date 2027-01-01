@@ -1,7 +1,36 @@
 \section{Methods}
 \label{sec:methods}
 
-The study has four steps. First, a program builds synthetic scenarios. Second, we collect plans for them: some that satisfy every rule, some that we edit to break one rule, and some that language models write. Third, each judge reads one plan and one rule at a time and says whether the rule is broken. Fourth, we compare each answer with that of a simulator and count misses and false alarms.
+The study has four steps. First, a program builds synthetic scenarios. Second, we collect plans for them: some that satisfy every rule, some that we edit to break one rule, and some that language models write. Third, each judge reads one plan and one rule at a time and says whether the rule is broken. Fourth, we compare each answer with that of a simulator and count misses and false alarms. Figure~\ref{fig:method} shows the four steps with the sizes of the first run.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, text width=29mm, minimum height=17mm, inner sep=3pt, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  truth/.style={box, fill=black!10},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  head/.style={font=\footnotesize\bfseries, align=center}]
+\node[head] at (0,3.45) {1. Build scenarios};
+\node[head] at (4.1,3.45) {2. Collect plans};
+\node[head] at (8.2,3.45) {3. Judge and simulate};
+\node[head] at (12.3,3.45) {4. Compare};
+\node[box] (scen) at (0,0) {A program builds \textbf{10 synthetic scenarios} from a fixed seed};
+\node[box] (valid) at (4.1,2.1) {\textbf{Valid}: 40 plans that break no rule\\(480 checks)};
+\node[box] (inj) at (4.1,0) {\textbf{Injected}: 101 plans edited to break one rule\\(101 checks)};
+\node[box] (nat) at (4.1,-2.1) {\textbf{Natural}: 58 plans written by three local models\\(12 checks each)};
+\node[draw, dashed, rounded corners, fit=(valid)(inj)(nat), inner sep=4pt] (plans) {};
+\node[box] (judge) at (8.2,1.4) {\textbf{Model judge}\\reads one plan and one rule: ``broken'' or ``respected''?};
+\node[truth] (sim) at (8.2,-1.4) {\textbf{Simulator}\\reads the same plan and gives the correct answer};
+\node[box] (count) at (12.3,0) {\textbf{Count errors}\\\emph{miss}: a broken rule passes\\\emph{false alarm}: a respected rule is flagged};
+\draw[arr] (scen) -- (plans.west);
+\draw[arr] (plans.east |- judge) -- (judge);
+\draw[arr] (plans.east |- sim) -- (sim);
+\draw[arr] (judge.east) -| (count.north);
+\draw[arr] (sim.east) -| (count.south);
+\end{tikzpicture}
+\caption{The four steps of the study, with the sizes of the first run. The three local judges check in both conditions, direct and step-by-step; Opus 5.6 checks step by step, on valid and injected plans only. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both. The second run (Section~\ref{sec:scale-methods}) repeats the steps on new scenarios with 360 injected and 40 valid plans, local judges only.}
+\label{fig:method}
+\end{figure}
 
 The study is exploratory. None of the models under test writes a checker, and no person labels plans. Our protocol states the hypotheses, data sets, and analysis. We committed it and its code to version control before generating any test scenario; this order rests on our own record. We call it the \emph{frozen protocol}: we left its original text unchanged and appended later changes as dated amendments.
 
