@@ -1,7 +1,9 @@
 \section{Methods}
 \label{sec:methods}
 
-The study has four steps. First, a program builds synthetic scenarios. Second, we collect plans for them: some that satisfy every rule, some that we edit to break one rule, and some that language models write. Third, each judge reads one plan and one rule at a time and says whether the rule is broken. Fourth, we compare each answer with that of a simulator and count misses and false alarms. Figure~\ref{fig:method} shows the four steps with the sizes of the first run.
+The study has four steps. First, a program builds synthetic scenarios. Second, we collect plans for them: some that satisfy every rule, some that we edit to break one rule, and some that language models write. Third, each judge reads one plan and one rule at a time and says whether the rule is broken. Fourth, we compare each answer with that of a simulator and count misses and false alarms. 
+
+We ran these steps twice. The \emph{first run} uses ten scenarios and all three kinds of plan, judged by three local models and one hosted model. We planned the \emph{second run} after seeing the first results. It asks whether two findings hold on new scenarios: step-by-step checking misses fewer broken rules, and judges that use it still reject some valid plans. It has 360 edited plans, 30 per rule, and 40 valid plans. It has no plans written by models and uses the local judges only (Section~\ref{sec:scale-methods}). Figure~\ref{fig:method} shows the four steps with the sizes of the first run.
 
 \begin{figure}[!ht]
 \centering
@@ -28,7 +30,7 @@ The study has four steps. First, a program builds synthetic scenarios. Second, w
 \draw[arr] (judge.east) -- ++(4mm,0) |- ([yshift=3mm]count.west);
 \draw[arr] (sim.east) -- ++(4mm,0) |- ([yshift=-3mm]count.west);
 \end{tikzpicture}
-\caption{The four steps of the study, with the sizes of the first run. The three local judges check in both conditions, direct and step-by-step; Opus 5.6 checks step by step, on valid and injected plans only. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both. The second run (Section~\ref{sec:scale-methods}) repeats the steps on new scenarios with 360 injected and 40 valid plans, local judges only.}
+\caption{The four steps of the study, with the sizes of the first run. The three local judges check in both conditions, direct and step-by-step; Opus 5.6 checks step by step, on valid and injected plans only. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both.}
 \label{fig:method}
 \end{figure}
 
