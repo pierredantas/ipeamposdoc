@@ -40,7 +40,7 @@ The study is exploratory. None of the models under test writes a checker, and no
 
 \subsection{Scenarios and rules}
 
-A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Figure~\ref{fig:scenario} shows one scenario on its grid, with the route of one unit before and after an edit that breaks a rule. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A \emph{generator}, a program that builds scenarios, draws ten of them for the first run from a fixed \emph{seed} (a number that makes the random choices repeatable) and invents all names, units, and places. No doctrine or operational data enters the scenarios.
+A scenario is a small grid with a base, objectives, and mobile units. Units observe objectives, strike them, or carry and unload teams to them. Figure~\ref{fig:scenario} shows one scenario on its grid, with the route of one unit before and after an edit that breaks a rule. Each scenario sets a fuel pool, a time window for each objective, an exclusion zone, corridors, relay positions, and a support range. A \emph{generator}, a program that builds scenarios, draws ten of them for the first run from a fixed \emph{seed} (a number that makes the random choices repeatable) and invents all names, units, and places. No doctrine or operational data enters the scenarios. We designed this scenario format for the study; it follows no published benchmark or military doctrine. We chose a small grid and rules that a program can check, so that every verdict has a known correct answer.
 
 \begin{figure}[!ht]
 \centering
