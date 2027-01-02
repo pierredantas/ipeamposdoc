@@ -1,0 +1,118 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{placeins}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thesection}{S\arabic{section}}
+\title{Supplement: Misses and false alarms of model judges checking rules on simulated military-style plans}
+\author{Pierre Dantas \and Ronaldo Ribeiro Goldschmidt}
+\date{}
+\begin{document}
+\maketitle
+\noindent\textbf{Terms.} A model judge is a language model asked whether a plan breaks a rule. A check is one such question about one rule in one plan. A miss is an answer that a rule is respected although the plan breaks it; a false alarm is an answer that a rule is broken although the plan respects it. In the direct condition a judge answers at once, and in the step-by-step condition it first checks the plan hour by hour. A valid plan satisfies every rule, an injected plan is a valid plan edited to break one rule, and a natural plan is one that a model wrote. A simulator, a program of fixed rules, sets the truth. The protocol, fixed before the test data existed, states the hypotheses and analysis. The article defines the rules and the three local models.
+
+\section{Pilot}
+The pilot results are in Table~\ref{tab:pilot}.
+\input{tables/pilot}
+\section{Deviations from the protocol}
+The first run departed from its frozen protocol as follows.
+\begin{itemize}
+  \item The protocol asked for up to 120 injected plans, 10 per rule type. The injection step produced 101: 10 each for seven rule types, 3 for order, 4 for corridor, and 8 each for zone, support, and window, because some scenarios admitted no edit that broke only that rule. Rule types with fewer than ten plans are reported as counts only, as the protocol requires.
+  \item The protocol described the valid plans as solver-built. The generator builds them with a seeded procedure and then checks them with the simulator. No solver is involved.
+  \item Qwen 2.5 14B produced two natural plans that the simulator could not read. It therefore has 18 usable natural plans, against 20 for each of the other writers. The protocol allowed this outcome.
+  \item The protocol says per-plan figures lead. The results report per-check rates first, and the share of valid plans with a false alarm is reported alongside them.
+  \item The budget control and the sampled repeats were added after the direct and step-by-step results, with new model calls.
+\end{itemize}
+\section{Errors by scenario}
+Table~\ref{tab:scenarios} breaks down the first run by scenario.
+\begin{table}[!ht]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{4pt}
+\caption{Errors of the step-by-step judges by scenario. Cases: injected plans in the scenario. Missed: injected violations missed. Flagged: valid checks flagged, of 48. Plans: valid plans rejected, of 4. Exploratory: the breakdown was not in the frozen protocol.}
+\label{tab:scenarios}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+ & & \multicolumn{3}{c}{Gemma 12B} & \multicolumn{3}{c}{Gemma 26B} & \multicolumn{3}{c}{Qwen 14B} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Scenario & Cases & Missed & Flagged & Plans & Missed & Flagged & Plans & Missed & Flagged & Plans \\
+\midrule
+S01 & 10 & 0 & 0 & 0 & 1 & 1 & 1 & 7 & 12 & 4 \\
+S02 & 11 & 0 & 0 & 0 & 0 & 0 & 0 & 2 & 21 & 4 \\
+S03 & 10 & 0 & 4 & 4 & 1 & 8 & 4 & 4 & 15 & 4 \\
+S04 & 9 & 0 & 0 & 0 & 0 & 2 & 2 & 3 & 17 & 4 \\
+S05 & 10 & 1 & 0 & 0 & 0 & 0 & 0 & 5 & 9 & 4 \\
+S06 & 11 & 0 & 0 & 0 & 0 & 2 & 2 & 6 & 9 & 4 \\
+S07 & 10 & 2 & 0 & 0 & 1 & 2 & 2 & 3 & 10 & 4 \\
+S08 & 10 & 0 & 0 & 0 & 1 & 0 & 0 & 4 & 18 & 4 \\
+S09 & 11 & 0 & 0 & 0 & 0 & 0 & 0 & 4 & 13 & 4 \\
+S10 & 9 & 0 & 0 & 0 & 0 & 0 & 0 & 2 & 18 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+\section{Full result tables}
+Shares are in Tables~\ref{tab:main} and following.
+
+\input{concise/main_results}
+\input{tables/control}
+\input{tables/sensitivity}
+\input{tables/unreadable}
+\input{concise/order_rule}
+\input{tables/combinations}
+\input{tables/hosted}
+\input{tables/label_free}
+\input{tables/rules_by_judge}
+
+\begin{table}[!ht]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{95\% Wilson intervals (in percent) for every share in Table~\ref{tab:main}. Each interval uses the count and the denominator in the row label. The intervals treat every check as independent, although the 12 checks of one plan are correlated, so they are probably too narrow.}
+\label{tab:intervals}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Measure & direct & step-by-step & direct & step-by-step & direct & step-by-step \\
+\midrule
+Injected: missed (of 101) & [10, 24] & [1, 8] & [19, 36] & [2, 10] & [74, 88] & [31, 49] \\
+Valid: flagged (of 480) & [43, 52] & [0, 2] & [33, 41] & [2, 5] & [2, 5] & [26, 34] \\
+Valid: plans rejected (of 40) & [91, 100] & [4, 23] & [91, 100] & [16, 43] & [18, 45] & [91, 100] \\
+Natural: missed (of 180, 194, 112) & [13, 24] & [1, 5] & [18, 30] & [0, 4] & [76, 90] & [35, 53] \\
+Natural: flagged (of 276, 262, 368) & [31, 43] & [5, 11] & [25, 36] & [3, 9] & [2, 6] & [16, 25] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{95\% percentile intervals (in percent) for the shares of Table~\ref{tab:main}, from 10,000 resamples of the 10 scenarios. A share of 100\% gives [100, 100] because every resample repeats it; that does not mean the rate is known exactly. With 10 scenarios these intervals are themselves rough. Exploratory: the analysis was not in the frozen protocol.}
+\label{tab:boot}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Measure & direct & step-by-step & direct & step-by-step & direct & step-by-step \\
+\midrule
+Injected: missed (of 101) & [10, 24] & [0, 8] & [21, 33] & [1, 7] & [78, 86] & [31, 49] \\
+Valid: flagged (of 480) & [45, 51] & [0, 2] & [28, 46] & [1, 6] & [1, 6] & [25, 35] \\
+Valid: plans rejected (of 40) & [100, 100] & [0, 30] & [100, 100] & [10, 50] & [8, 57] & [100, 100] \\
+Natural: missed (of 180, 194, 112) & [12, 24] & [0, 4] & [19, 28] & [0, 2] & [77, 89] & [33, 56] \\
+Natural: flagged (of 276, 262, 368) & [29, 45] & [4, 11] & [25, 36] & [2, 10] & [2, 5] & [17, 24] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{tables/scale_intervals}
+
+\end{document}

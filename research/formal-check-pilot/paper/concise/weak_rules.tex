@@ -1,0 +1,20 @@
+\begin{table}[!ht]
+\centering
+\small
+\caption{The weak rules of each step-by-step judge: the two rules with the highest share of errors, plus ties. A single name means that the judge erred on that rule only. Supplement Table~S11 gives the counts for all twelve rules.}
+\label{tab:weak}
+\begin{tabular}{llll}
+\toprule
+Judge & Run & Violations missed most on & Valid plans wrongly flagged most on \\
+\midrule
+Gemma 12B & first & precedence, fuel & corridor \\
+ & second & precedence, budget & support \\
+\midrule
+Gemma 26B & first & budget, precedence & support, corridor, zone \\
+ & second & budget, corridor & support, budget, zone \\
+\midrule
+Qwen 14B & first & capacity, corridor & precedence, support \\
+ & second & corridor, fuel, order & precedence, fuel \\
+\bottomrule
+\end{tabular}
+\end{table}

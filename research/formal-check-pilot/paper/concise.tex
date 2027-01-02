@@ -1,0 +1,103 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,shapes.geometric}
+\usepackage{booktabs}
+\usepackage{placeins}
+% Each figure's own marks, repeated inside its caption.
+\DeclareRobustCommand{\markax}{\tikz[baseline=-0.6ex]{\draw[fill=black!25] (0,-2.5pt) rectangle (7pt,4.5pt);}}
+\DeclareRobustCommand{\markbx}{\tikz[baseline=-0.6ex]{\draw[fill=black!10] (0,-2.5pt) rectangle (7pt,4.5pt);}}
+\DeclareRobustCommand{\markcx}{\tikz[baseline=-0.6ex]{\fill circle[radius=1.8pt];}}
+\DeclareRobustCommand{\markdx}{\tikz[baseline=-0.6ex]{\draw[very thick,dashed,-{Stealth[length=2mm]}] (0,0) -- (7mm,0);}}
+\DeclareRobustCommand{\markex}{\tikz[baseline=-0.6ex]{\draw[thick,dashed,rounded corners=1pt] (0,-3pt) rectangle (7mm,4pt);}}
+\DeclareRobustCommand{\markfx}{\tikz[baseline=-0.6ex]{\draw[black!55,-{Stealth[length=5pt]}] (0,0) -- (6mm,0);}}
+\DeclareRobustCommand{\markgx}{\tikz[baseline=-0.6ex]{\draw[line width=0.6pt] circle[radius=2.6pt];}}
+\DeclareRobustCommand{\markhx}{\tikz[baseline=-0.6ex]{\fill circle[radius=2.2pt];}}
+\DeclareRobustCommand{\markix}{\tikz[baseline=-0.6ex]{\fill[black!8] (0,-2.5pt) rectangle (7pt,4.5pt);}}
+\DeclareRobustCommand{\markjx}{\tikz[baseline=-0.6ex]{\draw[line width=0.6pt] (-2.4pt,-2.4pt) -- (2.4pt,2.4pt) (-2.4pt,2.4pt) -- (2.4pt,-2.4pt);}}
+\DeclareRobustCommand{\marknx}{\tikz[baseline=-0.6ex]{\draw[line width=0.8pt,|-|] (0,0) -- (6mm,0);}}
+\DeclareRobustCommand{\markox}{\tikz[baseline=-0.6ex]{\draw[line width=0.6pt] (-2.6pt,0) -- (0,2.6pt) -- (2.6pt,0) -- (0,-2.6pt) -- cycle;}}
+\setlength{\belowcaptionskip}{6pt}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{cite}
+\usepackage{hyperref}
+\def\UrlBreaks{\do\/\do\.\do\-\do\_\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9}
+
+\title{Misses and false alarms of model judges checking rules on simulated military-style plans: an exploratory study}
+\author{Pierre Dantas\\
+\small Instituto Militar de Engenharia (IME), Rio de Janeiro, Brazil\\
+\small pierre.dantas@gmail.com (corresponding author)\\
+\small ORCID 0000-0001-6390-9340
+\and Ronaldo Ribeiro Goldschmidt\\
+\small Instituto Militar de Engenharia (IME), Rio de Janeiro, Brazil\\
+\small ronaldo.rgold@ime.eb.br\\
+\small ORCID 0000-0003-1688-0586}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent\textbf{Purpose.} A military plan states what each military unit, such as a transport unit, does, and when, to reach mission objectives. Ours are synthetic. A model judge is a language model asked whether a plan breaks a rule, such as a fuel limit. It answers at once, or first checks in writing (step-by-step checking). We measure missed broken rules and false alarms, aiming to help planning teams decide how far to trust judges.
+
+\noindent\textbf{Methods.} Plans list military units' hourly actions under twelve rules, and a simulator program gave correct answers. Two Gemma models and Qwen judged both ways; a provider-hosted model, step by step only. A second run used new scenarios.
+
+\noindent\textbf{Results.} In both runs, judges missed fewer broken rules when checking step by step. Each local judge rejected some valid plans, which break no rule, and step-by-step Qwen nearly all. Step-by-step checking reduced false alarms for Gemma and raised them for Qwen. The hosted judge rarely erred when it answered, but its provider's safety filter refused about one question in twelve. Agreement among judges did not reliably reveal their error rates.
+
+\noindent\textbf{Conclusions.} Teams should measure both errors on their own rules and prepare for refusals. One synthetic domain limits these results.
+\end{abstract}
+
+\noindent\textbf{Keywords:} language models; model judges; rule checking; military planning; misses; false alarms.
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\textbf{Graphical abstract}\par\smallskip
+\includegraphics[width=\linewidth]{figures/graphical_abstract.jpg}
+\end{minipage}
+\end{center}
+
+\input{concise/introduction}
+
+\input{concise/related}
+
+\input{concise/methods}
+
+\input{concise/results}
+\FloatBarrier
+
+\input{concise/discussion}
+
+\section*{Statements and Declarations}
+
+\subsection*{Ethical considerations}
+Not applicable. The study involved no human participants, human data or human tissue.
+
+\subsection*{Consent to participate}
+Not applicable.
+
+\subsection*{Consent for publication}
+Not applicable.
+
+\subsection*{Declaration of conflicting interest}
+The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article. They have no financial relationship with the developers of any model under study.
+
+\subsection*{Funding statement}
+The first author holds a postdoctoral fellowship at the Instituto Militar de Engenharia (IME). The funder had no role in the design, conduct, or reporting of the study.
+
+\subsection*{Data availability}
+{\raggedright
+The scenarios, plans, code, judge replies, and logs, including the pilot's, are available at \url{https://github.com/pierredantas/ipeamposdoc/tree/a882e33/research/formal-check-pilot}. The label-free analysis is in the folder \path{research/trust-score/labelfree} of the same repository.\par}
+
+\subsection*{Use of generative AI tools}
+Claude Code assisted with the study code, the analysis scripts, the literature search, the drafting and revision of this text, and an internal review of a draft. The authors generated the graphical abstract with Gemini. The hosted judge and the coding assistant come from the same vendor. The language models under test are described in Section~\ref{sec:methods}. The authors take responsibility for the content.
+
+\bibliographystyle{sagevancouver}
+\bibliography{references}
+
+\clearpage
+\appendix
+\end{document}

@@ -1,0 +1,28 @@
+\begin{table}[!ht]
+\centering
+\fontsize{8}{9.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.1}
+\caption{Misses and false alarms by judge and condition in both runs, as counts and shares. Lower is better, and the trade-off figure of the article plots the main rows; a judge that rejects every valid plan is not useful even if it misses nothing. No judge reads its own plans, so the natural rows list one denominator per judge, in column order. A broken plan is accepted when the judge flags none of the twelve rules. Tables~\ref{tab:intervals} and~\ref{tab:scale-int} give 95\% intervals.}
+\label{tab:main}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Gemma 12B} & \multicolumn{2}{c}{Gemma 26B} & \multicolumn{2}{c}{Qwen 14B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Measure & direct & step-by-step & direct & step-by-step & direct & step-by-step \\
+\midrule
+\multicolumn{7}{l}{\emph{First run}} \\[2pt]
+Injected: missed (of 101) & 16 (16\%) & 3 (3\%) & 27 (27\%) & 4 (4\%) & 83 (82\%) & 40 (40\%) \\
+Valid: flagged (of 480) & 228 (48\%) & 4 (1\%) & 177 (37\%) & 15 (3\%) & 14 (3\%) & 142 (30\%) \\
+Valid: plans rejected (of 40) & 40 (100\%) & 4 (10\%) & 40 (100\%) & 11 (28\%) & 12 (30\%) & 40 (100\%) \\
+Natural: missed (of 180, 194, 112) & 32 (18\%) & 3 (2\%) & 45 (23\%) & 2 (1\%) & 94 (84\%) & 49 (44\%) \\
+Natural: flagged (of 276, 262, 368) & 102 (37\%) & 21 (8\%) & 80 (31\%) & 15 (6\%) & 12 (3\%) & 74 (20\%) \\
+Natural: broken plans accepted (of 37, 38, 39) & 0 (0\%) & 0 (0\%) & 1 (3\%) & 0 (0\%) & 14 (36\%) & 1 (3\%) \\
+\midrule
+\multicolumn{7}{l}{\emph{Second run}} \\[2pt]
+Injected: missed (of 360) & 89 (25\%) & 8 (2\%) & 99 (28\%) & 17 (5\%) & 295 (82\%) & 170 (47\%) \\
+Valid: flagged (of 480) & 213 (44\%) & 4 (1\%) & 241 (50\%) & 15 (3\%) & 18 (4\%) & 86 (18\%) \\
+Valid: plans rejected (of 40) & 40 (100\%) & 4 (10\%) & 40 (100\%) & 12 (30\%) & 17 (42\%) & 37 (92\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

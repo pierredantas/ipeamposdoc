@@ -1,0 +1,47 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Read both errors together.}
+A low rate of one error did not imply a low rate of the other. Gemma 26B with step-by-step checking missed 4 of 101 injected violations and rejected 11 of 40 valid plans, and Qwen 14B answering directly flagged 3\% of valid checks and missed 82\% of violations. Step-by-step checking moved false alarms in opposite directions, so an average across models would hide the effect.
+
+\paragraph{What a local judge loses.}
+On the checks it answered, the hosted judge made fewer errors than Gemma 12B with step-by-step checking, but these samples cannot confirm the difference. A pipeline also has to decide what to do with blocked checks: if a blocked check holds the plan, 31 of 40 valid plans stop, and if it lets the plan pass, violations can pass with it. The filter chose which checks were answered, so we cannot say whether a local judge gives up accuracy, and the filter's behavior may change.
+
+\paragraph{What this means for a planning pipeline.}
+\begin{itemize}
+  \item \textbf{Report misses and false alarms together, per check and per plan.} A false-alarm rate of 3\% per check became 11 of 40 valid plans rejected for Gemma 26B.
+  \item \textbf{Test each rule the judge will check.} The weak rules differed by judge.
+  \item \textbf{Test a combination before relying on it.} No combination reached zero on both errors.
+  \item \textbf{Count refusals as a third outcome} and choose a fallback before use.
+  \item \textbf{Size the test to the claim.} No misses in 101 cases still leaves a 95\% interval that reaches 4\%.
+\end{itemize}
+None of the four judges should be the only check before a plan is used. Gemma 12B with step-by-step checking, the local judge with the fewest errors of both kinds, still rejected 10\% of valid plans in each run and missed 3\% and 2\% of injected violations. The valid plans are also cleaner than real planning output, so a judge may reject more real plans than these rates suggest.
+
+\paragraph{Meaning for modeling and simulation.}
+The measured rates are only as sound as the simulator's agreement with the rule text, and our order rule shows the risk. A team should verify that agreement rule by rule before reading error rates. In the terms of simulation practice \cite{sargent2010verification}, our rates are validation evidence for one use of four judges on one rule set, not an accreditation, the official certification that a model or simulation is acceptable for a purpose~\cite{balci1998vva}.
+
+\paragraph{What repeated, and why a known truth is needed.}
+On new scenarios and other builds, step-by-step checking again cut misses, moved false alarms in the same directions, and still rejected valid plans, while counts by rule repeated only in part. Estimates from agreement among judges did not meet our criterion. The two Gemma judges, answering directly, both flagged the same 139 valid checks, against 84 expected if they erred independently, in line with work on shared errors \cite{hossain2026agreement}. The result does not refute the borrowed method, whose authors assume that most judges are right on most items and simulated at least five judges per item \cite{zhang2026trust}.
+
+\paragraph{Comparison with earlier studies.}
+Table~\ref{tab:compare} sets this study beside the closest ones. Several of them report both errors, and two compare direct with step-by-step answers, so neither point is new on its own. What we did not find elsewhere is both errors rule by rule, which we report for step-by-step checking, for a judge of military-style plans, against a correct answer that no judge or rater sets. This detail has a practical use: errors were uneven across rules, and the weak rules differed by judge, which one score per plan or mission would hide. Like Stechly et al.~\cite{stechly2025selfverification}, we find that step-by-step checking does not move false alarms the same way in every case. Other studies are stronger where we are weak. WARBENCH and MA-Bench compare judges with military experts~\cite{warbench2026,lafuentemercado2026mabench}, whereas our rules and plans have had no expert review.
+
+\input{tables/comparison}
+
+\paragraph{Limits.}
+\begin{itemize}
+  \item \textbf{One synthetic domain.} We wrote the rules and the units, and no expert reviewed them. Rules were chosen so that a simulator could check them; real constraints may be more ambiguous, and the results do not transfer to operational planning.
+  \item \textbf{Data sets.} The plans of one scenario are near copies (88\% of unit-hours shared in the first run). The injected edits are simple and of uncontrolled difficulty. Zero misses in 30 cases still leaves a 95\% interval that reaches 11\%.
+  \item \textbf{Replication.} The second run was planned after the first, kept its rules and authors, and changed the serving program and two model builds, so it is not an independent test.
+  \item \textbf{Shared truth.} A misreading shared by the rule text and the simulator goes unnoticed. The zone rule does not say whether a cell crossed between two hours counts.
+  \item \textbf{Variance.} Each local judge ran once per condition. In sampled repeats, Gemma verdicts matched 95 to 99\% of the time and Qwen's 65 to 69\%. Prompt variation was not tested.
+  \item \textbf{Writers and judges.} Qwen's natural plans lost two replies and 217 ignored actions; even without Qwen, 39 of 40 Gemma plans break a rule. Four judges are a small sample, and attacks that sway a judge \cite{terekhov2026adaptive} were not tested.
+\end{itemize}
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Judges that checked a plan step by step missed fewer violations than judges that answered at once. They still rejected some valid plans, and one rejected nearly all. A judge should be tested for both errors before its verdicts decide whether a plan is used. The evidence comes from one synthetic domain.
+
+\paragraph{Future work.}
+Next steps are injected edits that valid plans also contain, more independent valid plans, a new domain with a third-party validator such as VAL \cite{howey2004val}, rules drawn from doctrine, and a human baseline. Returning flagged rules to the planner is a further step that depends on the error rates measured here \cite{zhou2026formaljudge,lee2025veriplan}.

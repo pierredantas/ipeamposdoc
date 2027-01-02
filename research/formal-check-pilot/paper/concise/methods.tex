@@ -1,0 +1,153 @@
+\section{Methods}
+\label{sec:methods}
+
+A program builds synthetic scenarios; we collect plans for them; each judge reads one plan and one rule at a time; and we compare its verdict with that of a simulator. We ran these steps twice (Table~\ref{tab:sets}, Figure~\ref{fig:method}). We planned the \emph{second run} after seeing the results of the first. The study is exploratory. We committed the protocol and code to version control before generating any test scenario, and appended later changes as dated amendments; this order rests on our own record.
+
+\input{tables/data_sets}
+
+\begin{figure}[!ht]
+\centering
+\scalebox{0.88}{%
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, text width=37mm, minimum height=11mm, inner sep=2pt, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  truth/.style={box, fill=black!10},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  head/.style={font=\footnotesize\bfseries, align=center}]
+\node[head] at (0,2.75) {1. Build scenarios};
+\node[head] at (4.5,2.75) {2. Collect plans};
+\node[head] at (9.0,2.75) {3. Judge and simulate};
+\node[head] at (13.4,2.75) {4. Compare};
+\node[box] (scen) at (0,0) {A program builds \textbf{synthetic scenarios} from fixed seeds\\Run 1: 10\\Run 2: 30 + 26 top-up};
+\node[box] (valid) at (4.5,1.7) {\textbf{Valid}: plans that break no rule\\Run 1: 40; run 2: 40};
+\node[box] (inj) at (4.5,0) {\textbf{Injected}: plans edited to break one rule\\Run 1: 101; run 2: 360};
+\node[box] (nat) at (4.5,-1.7) {\textbf{Natural}: plans written by three local models\\Run 1: 58; run 2: none};
+\node[draw, dashed, rounded corners, fit=(valid)(inj)(nat), inner sep=4pt] (plans) {};
+\node[box] (judge) at (9.0,1.05) {\textbf{Model judge}\\reads one plan and one rule: ``broken'' or ``respected''?};
+\node[truth] (sim) at (9.0,-1.05) {\textbf{Simulator}\\reads the same plan and gives the correct answer};
+\node[box] (count) at (13.4,0) {\textbf{Count errors}\\\emph{miss}: a broken rule passes\\\emph{false alarm}: a respected rule is flagged};
+\draw[arr] (scen) -- (plans.west);
+\draw[arr] (plans.east |- judge) -- (judge);
+\draw[arr] (plans.east |- sim) -- (sim);
+\draw[arr] (judge.east) -- ++(4mm,0) |- ([yshift=3mm]count.west);
+\draw[arr] (sim.east) -- ++(4mm,0) |- ([yshift=-3mm]count.west);
+\end{tikzpicture}}
+\caption{The four steps of the study, with the number of scenarios and plans in each run. The three local judges check in both conditions, direct and step-by-step, in both runs; Opus 5.6 checks step by step, in the first run only, on valid and injected plans. Injected plans measure misses, valid plans measure false alarms, and natural plans measure both.}
+\label{fig:method}
+\end{figure}
+
+\subsection{Scenarios and rules}
+
+A scenario is a $10 \times 10$ grid with 10 hourly steps. It holds three to six objectives, each calling for a strike or for delivering teams, with a time window, possible predecessors, and a protected flag. The units are one or two reconnaissance units, one or two strike units with as many cover units, one transport unit, and one reserve cover unit. A unit moves at most 3 cells per hour, and the support range is 2 cells. Each scenario also sets a fuel pool, an exclusion zone, corridors, and relay positions. A generator draws the scenarios from fixed seeds and invents all names. The format is our own design. Figure~\ref{fig:scenario} shows one scenario.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[x=6.2mm, y=6.2mm,
+  obj/.style={draw, thick, fill=white, minimum size=5mm, inner sep=0pt, font=\scriptsize\bfseries},
+  cor/.style={draw, fill=black!12, minimum size=5.4mm, inner sep=0pt},
+  key/.style={anchor=west, font=\footnotesize}]
+\foreach \k in {0,...,10} {
+  \draw[black!25] (\k-0.5,-0.5) -- (\k-0.5,9.5);
+  \draw[black!25] (-0.5,\k-0.5) -- (9.5,\k-0.5);}
+\foreach \i in {0,...,9} {
+  \node[font=\tiny] at (\i,-0.95) {\i};
+  \node[font=\tiny] at (-0.95,\i) {\i};}
+\fill[black!45] (7.5,1.5) rectangle (9.5,3.5);
+\foreach \x/\y in {5/6,7/5,7/2} \node[cor] at (\x,\y) {};
+\draw[thick] (0,0) -- (2,1) -- (2,6) -- (5,6) -- (7,5) -- (7,2) -- (7,0);
+\foreach \x/\y in {2/4,5/6,7/5,7/2} \fill (\x,\y) circle (1.6pt);
+\draw[very thick, dashed, -{Stealth[length=2.5mm]}, shorten >=2.8mm, shorten <=1mm] (2,1) to[bend right=50] (2,6);
+\node[obj] at (0,0) {B};
+\node[obj] at (1,4) {O1};
+\node[obj] at (2,6) {O2};
+\node[obj] at (7,0) {O3};
+\node[draw, thick, fill=white, regular polygon, regular polygon sides=3, inner sep=1.1pt] at (2,1) {};
+\node[font=\scriptsize, anchor=east, align=right] at (1.9,2.5) {valid,\\hour 2:\\3 cells};
+\node[font=\scriptsize, anchor=west, align=left, fill=white, inner sep=1pt] at (3.6,3.5) {edited,\\hour 3:\\5 cells};
+\node[obj] at (11,9) {B}; \node[key] at (11.5,9) {base};
+\node[obj] at (11,8) {O1}; \node[key] at (11.5,8) {objective: strike, hours 3 to 4};
+\node[obj] at (11,7) {O2}; \node[key] at (11.5,7) {objective: deliver a team, hours 4 to 5};
+\node[obj] at (11,6) {O3}; \node[key] at (11.5,6) {objective: deliver two teams, hours 8 to 9};
+\node[draw, thick, regular polygon, regular polygon sides=3, inner sep=1.1pt] at (11,5) {}; \node[key] at (11.5,5) {relay, for communications};
+\node[cor] at (11,4) {}; \node[key] at (11.5,4) {corridor: one unit at a time};
+\fill[black!45] (10.6,2.6) rectangle (11.4,3.4); \node[key] at (11.5,3) {exclusion zone: no entry};
+\draw[thick] (10.6,2) -- (11.4,2); \node[key] at (11.5,2) {transport unit, valid plan};
+\draw[very thick, dashed] (10.6,1) -- (11.4,1); \node[key, align=left] at (11.5,0.8) {edited plan: stays at (2,1) at hour 2,\\then moves 5 cells at hour 3};
+\end{tikzpicture}
+\caption{Scenario S01 of the first run and its first fuel case. Only the transport unit's route is drawn; the scenario has five more units. Dots (\markcx{}) mark its position at the end of an hour. The speed limit is 3 cells per hour, so the dashed move (\markdx{}) breaks the rule.}
+\label{fig:scenario}
+\end{figure}
+
+A plan lists, for every unit and hour, a position and at most one action, plus a list of approvals. It is valid when the simulator can parse it, every action has an effect, no rule is broken, and every objective is completed. Table~\ref{tab:ruletext} gives the twelve rules as the judges read them. The simulator, written before any judge ran, defines the truth. An AI coding assistant helped write it, and the first author read and checked the code and the rule text.
+
+\input{tables/rules}
+
+After the runs we found one mismatch: the order rule as written also covers a later objective that is not acted on, which the simulator does not test. Injected and valid plans are not affected. A second encoding of the rules in Z3, a solver for logical formulas, agreed with the simulator on every plan of the first run; no person reviewed it, and it has the same gap.
+
+\subsection{Data sets}
+
+\begin{itemize}
+  \item \textbf{Valid.} Four plans per scenario, 40 in all, each with 12 checks. The plans of one scenario differ mainly in timing, and the generator sets rule limits close to the first plan.
+  \item \textbf{Injected.} For each scenario and rule, an edit breaks that rule only, as confirmed by the simulator, giving 101 of a possible 120 plans with one check each. Some edits leave other traces: no valid plan has a \texttt{report} action, while 13 injected plans do, and valid plans share other regularities.
+  \item \textbf{Natural.} The three local models each wrote two plans per scenario, at temperature 0.7, from the rule text. Unreadable plans were dropped, actions that the simulator ignores were removed, and a judge checked only plans from the other two models.
+\end{itemize}
+
+\subsection{Judges}
+\label{sec:judges}
+
+\begin{sloppypar}
+Three open-weight models, Gemma 4 26B (\texttt{gemma-4-26b-a4b-qat}), Gemma 4 12B (\texttt{gemma-4-12b-qat}), and Qwen 2.5 14B, ran on a laptop under LM Studio with a context of 8,192 tokens and temperature 0. We call them Gemma 26B, Gemma 12B, and Qwen 14B. The prompt holds the rule name and text, the scenario and plan as JSON, and an instruction to answer \texttt{\{"violated": true\}} or \texttt{\{"violated": false\}}. It does not reveal which set the plan comes from. The direct condition allows 300 output tokens. The step-by-step condition asks the judge to check hour by hour and show its arithmetic, and allows 3,000, so the conditions differ in output budget as well as instruction. A reply cut off or without a verdict is \emph{unreadable} and counted as wrong. Figure~\ref{fig:check} follows one check.
+\end{sloppypar}
+
+\begin{figure}[!ht]
+\centering
+\scalebox{0.88}{%
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, text width=29mm, minimum height=11mm, inner sep=2pt, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  later/.style={box, dashed},
+  mid/.style={text width=50mm},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (prompt) at (0,0) {\textbf{One check}\\rule name and text, scenario, plan, and answer format};
+\node[box, mid] (direct) at (5.0,1.5) {\textbf{Direct}\\answers at once\\300 output tokens};
+\node[box, mid] (step) at (5.0,0) {\textbf{Step-by-step}\\checks hour by hour, then answers\\3,000 output tokens};
+\node[later, mid] (budget) at (5.0,-1.5) {\textbf{Budget control}\\answers in one line\\3,000 output tokens};
+\node[box] (reply) at (9.95,0) {\textbf{Reply}\\the verdict is its last JSON value};
+\node[box] (verdict) at (13.6,0.9) {\textbf{``broken'' or ``respected''}\\compared with the simulator};
+\node[box, fill=black!10] (bad) at (13.6,-0.9) {\textbf{Unreadable}\\cut off or no verdict: counted as wrong};
+\coordinate (a) at (2,0);
+\coordinate (b) at (7.85,0);
+\draw[thick] (prompt.east) -- (a);
+\draw[arr] (a) |- (direct.west);
+\draw[arr] (a) -- (step.west);
+\draw[arr, dashed] (a) |- (budget.west);
+\draw[thick] (direct.east) -| (b);
+\draw[thick] (step.east) -- (b);
+\draw[thick, dashed] (budget.east) -| (b);
+\draw[arr] (b) -- (reply.west);
+\draw[arr] (reply.east) -- ++(3mm,0) |- (verdict.west);
+\draw[arr] (reply.east) -- ++(3mm,0) |- (bad.west);
+\end{tikzpicture}}
+\caption{What happens to one check. The same check goes to a local judge separately in each condition. The dashed budget control (\markex{}) was added after the first results. The sampled repeats, not drawn, run the step-by-step condition again at temperature 0.7.}
+\label{fig:check}
+\end{figure}
+
+After the main results we added a \emph{budget control} (the step-by-step budget with the direct instruction) and two \emph{sampled repeats} of step-by-step checking at temperature 0.7 on 108 checks.
+
+\paragraph{Hosted judge.}
+After the local results were known, and under a dated amendment, we added \texttt{claude-opus-5-6} (Opus 5.6) in the step-by-step condition on the 101 injected and 480 valid checks, through the command line of Claude Code with no tools. Temperature and reply budget could not be set. A check that the provider's \emph{safety filter} refused was recorded as \emph{blocked}, was not retried or reworded, and counts as wrong; we also report rates on answered checks. An exploratory pilot had shown this model 12 of the injected plans.
+
+\paragraph{Pilot.}
+\label{sec:pilot}
+Before the protocol, the same local judges ran on earlier plans with an older rule text (Supplement Table~S1). Those results chose the method and suggested the thresholds of H1 and H2.
+
+\subsection{Analysis}
+
+We report misses on injected plans, false alarms on valid and natural plans per check, and the share of valid plans with at least one false alarm, each with a 95\% Wilson interval. Checks on one plan and plans of one scenario are not independent, so we also resample scenarios 10,000 times. H1 and H2 apply to each judge; H3 is tested once, and natural-plan rates are reported only if it holds.
+
+\subsection{Second run}
+\label{sec:scale-methods}
+
+We froze its protocol and code before its scenarios existed. It has 30 main scenarios and 26 top-up scenarios that supply cases for rules still short, 40 valid plans, and 360 injected plans, 30 per rule, with no natural plans, budget control, or hosted judge. Hypotheses E1 and E2 repeat H1 and H2. By amendment, the run moved to a cloud server with one NVIDIA L40S processor under llama.cpp (build 13810). Gemma 26B and Qwen 14B used other 4-bit builds than in the first run.
+
+\subsection{Exploratory analyses and deviations}
+
+After seeing the prespecified results we added, from saved verdicts: an exact McNemar test between conditions; a \emph{plan gate} that accepts a natural plan only when the judge flags none of its rules; combinations of step-by-step judges; counts by rule; sensitivity checks and scenario intervals; and \emph{label-free estimation}. The last estimates error rates on 581 checks without the truth, by the majority of the other judges~\cite{zhang2026trust} or by the model of Dawid and Skene~\cite{dawid1979maximum}, which assumes independent errors. We set its pass mark beforehand: every estimated rate within 5 points of the true one, and the best judge ranked first on each error. Supplement Section~S2 lists the departures from the protocol.

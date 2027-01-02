@@ -1,0 +1,97 @@
+\section{Introduction}
+\label{sec:intro}
+
+A \emph{military plan} states what each military unit, a group that acts together, does, where and when, to reach a set of objectives. A plan must respect rules, such as limits on fuel, timing, and access. A plan that satisfies every rule is \emph{valid}, and one that breaks a rule can waste resources or put units at risk. Language models, programs that generate text in response to a prompt, now draft plans for operational tasks, such as a \emph{course of action}, a proposed way of carrying out a mission \cite{warbench2026,goecks2024coagpt}. We study military-style plans. They use military roles, but the scenarios, units, and places are synthetic, and they contain no doctrine or operational data. A \emph{scenario} is one synthetic map with its units, objectives, and limits.
+
+A \emph{checker} reads a plan and reports whether it breaks a rule. It can be a \emph{simulator}, which steps through the plan under fixed rules \cite{rana2023sayplan}; a \emph{plan validator}, which tests whether the actions can be carried out and reach the goal \cite{howey2004val}; or a \emph{model judge}, a second language model that reads the rules and the plan \cite{zheng2023judging,gu2026survey}. This paper is about model judges. A judge receives the scenario, the plan, and one rule, and answers whether the plan breaks it. We call this question a \emph{check} and the answer a \emph{verdict}. In the \emph{direct condition} the judge returns the verdict at once. In the \emph{step-by-step condition} it first goes through the plan hour by hour and writes out its arithmetic.
+
+A judge can be wrong in two ways. A \emph{miss} occurs when it answers that a rule is respected although the plan breaks it. A \emph{false alarm} occurs when it answers that a rule is broken although the plan respects it. A plan is \emph{rejected} when the judge reports at least one broken rule, so a single false alarm rejects a valid plan (Figure~\ref{fig:errors}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  cell/.style={draw, align=center, minimum width=27mm, minimum height=12mm, font=\footnotesize},
+  bad/.style={cell, fill=black!25},
+  rule/.style={draw, minimum size=5mm, inner sep=0pt},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  head/.style={font=\small\bfseries},
+  lab/.style={font=\footnotesize, align=center}]
+\node[head] at (3.75,2.3) {(a) One check};
+\node[lab] at (2.4,1.45) {Judge answers\\``respected''};
+\node[lab] at (5.1,1.45) {Judge answers\\``broken''};
+\node[lab, anchor=east] at (0.95,0.3) {Plan respects\\the rule};
+\node[lab, anchor=east] at (0.95,-0.9) {Plan breaks\\the rule};
+\node[cell] at (2.4,0.3) {correct};
+\node[bad] at (5.1,0.3) {\textbf{false alarm}};
+\node[bad] at (2.4,-0.9) {\textbf{miss}};
+\node[cell] at (5.1,-0.9) {correct};
+\node[head] at (11.2,2.3) {(b) One valid plan};
+\node[lab] at (11.2,1.45) {12 verdicts, one per rule,\\direct or step by step};
+\foreach \k in {0,...,11} {
+  \ifnum\k=6 \node[rule, fill=black!25] (r\k) at (8.45+0.5*\k,0.3) {};
+  \else \node[rule] (r\k) at (8.45+0.5*\k,0.3) {};
+  \fi}
+\node[draw, thick, rounded corners, font=\footnotesize, inner sep=5pt] (rej) at (11.45,-0.9) {\textbf{plan rejected}};
+\draw[arr] (r6.south) -- (rej.north);
+\node[lab, anchor=west] at (11.55,-0.25) {one false alarm};
+\end{tikzpicture}
+\caption{The two errors of a judge. (a) A verdict is compared with the truth for one rule; the shaded cells (\markax{}) are errors. (b) A valid plan receives one verdict for each of the twelve rules, and a single false alarm, the shaded square (\markax{}), is enough to reject it. Step-by-step checking does not remove this risk: with it, every local judge still rejected some valid plans (Section~\ref{sec:results}).}
+\label{fig:errors}
+\end{figure}
+
+Both errors have been studied only in part. Some studies measure both on whole plans, outside military settings \cite{valmeekam2023selfcritiquing,stechly2025selfverification}. WARBENCH validates model judges of courses of action against human experts on 27 scenarios and reports accuracy and false-positive rate, but states no miss rate \cite{warbench2026}. In a search that was not systematic, we found no study that reports both errors rule by rule for a model judge of military-style plans against a \emph{known truth}, a correct answer fixed independently of the judge.
+
+We therefore ask how often a model judge misses a broken rule or raises a false alarm, rule by rule, and whether step-by-step checking changes the two rates. A secondary comparison sets three \emph{local judges}, open-weight models that we run ourselves, against one \emph{hosted judge} that runs on its provider's servers, because a defense system may have no connection to a hosted service \cite{solanki2026policy}.
+
+We treat the judge as an automated assessor inside a simulation workflow. Simulation practice asks its models to pass \emph{verification} (the program is correct) and \emph{validation} (the model is accurate enough for its use) \cite{sargent2010verification}. Validating a judge requires correct answers, which a \emph{test oracle} provides \cite{barr2015oracle}. Ours is a deterministic simulator, so no person labels a plan. It works only for \emph{codable rules}, those that a program can express exactly, and for those it could replace the judge. We chose such rules because they let us count every error. Whether the error rates carry over to rules that exist only as prose is untested.
+
+An \emph{injected plan} is a valid plan edited to break exactly one rule, and a \emph{natural plan} is one that a language model wrote. We fixed three hypotheses before the first run:
+\begin{itemize}
+  \item \textbf{H1.} Step-by-step checking reduces misses on injected plans by at least 15 percentage points.
+  \item \textbf{H2.} A judge that checks step by step still rejects more than 5\% of valid plans.
+  \item \textbf{H3.} At least 20\% of natural plans break a rule.
+\end{itemize}
+A \emph{pilot} with the same three local judges suggested the method and the first two thresholds (Section~\ref{sec:pilot}), so the hypotheses are not blind predictions. A second run on new scenarios repeats H1 and H2 with 30 injected violations per rule.
+
+Figure~\ref{fig:design} shows how a model judge checks a plan and what this study adds. Table~\ref{tab:terms} collects the main terms.
+
+\begin{figure}[t]
+\centering
+\scalebox{0.86}{%
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, minimum height=11mm, inner sep=2pt, text width=31mm, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  ours/.style={box, very thick, fill=black!10},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  head/.style={font=\small\bfseries, anchor=west}]
+\node[box] (rule) at (0,0.9) {\textbf{One planning rule}\\e.g., fuel: a unit moves at most 3 cells per hour};
+\node[box] (plan) at (0,-0.9) {\textbf{Military plan}\\e.g., a transport unit moves 5 cells in one hour};
+\node[box] (judge) at (4.2,0) {\textbf{Checker: model judge (LLM)}\\answers at once, or checks step by step first};
+\node[box] (verdict) at (8.4,0) {\textbf{Verdict on the rule}\\``broken'' or ``respected''};
+\node[ours] (test) at (0,-3.05) {\textbf{Test plans}\\valid, injected, and natural};
+\node[ours] (sim) at (4.2,-3.05) {\textbf{Simulator}\\gives the correct answer: here, ``broken''};
+\node[ours] (cmp) at (8.4,-3.05) {\textbf{Compare}\\verdict and correct answer, rule by rule};
+\node[ours] (out) at (12.6,-3.05) {\textbf{Count errors}\\misses and false alarms};
+\draw[arr] (rule.east) -- (judge);
+\draw[arr] (plan.east) -- (judge);
+\draw[arr] (judge) -- (verdict);
+\draw[arr] (test) -- (plan);
+\draw[arr] (test) -- (sim);
+\draw[arr] (sim) -- (cmp);
+\draw[arr] (verdict) -- (cmp);
+\draw[arr] (cmp) -- (out);
+\node[head] at (-1.75,1.95) {How a model judge checks a military plan};
+\node[draw, dashed, thick, rounded corners, inner sep=4pt, fit=(test) (sim) (cmp) (out)] (frame) {};
+\node[head] at ([yshift=-2.8mm]frame.south west) {Our contribution: measure how often the judge is wrong};
+\end{tikzpicture}}
+\caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict. Bottom, shaded (\markbx{}): we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
+\label{fig:design}
+\end{figure}
+
+The paper makes three contributions.
+\begin{enumerate}
+  \item \textbf{Both error rates for three local judges, with counts by rule for step-by-step checking}, labeled by a simulator.
+  \item \textbf{The effect of step-by-step checking.} It reduced misses for all three local judges in both runs, while false alarms fell for the two Gemma judges and rose for Qwen.
+  \item \textbf{The effect on whole plans.} With step-by-step checking, every local judge still rejected some valid plans, from 4 of 40 to all 40.
+\end{enumerate}
+
+\input{tables/terms}

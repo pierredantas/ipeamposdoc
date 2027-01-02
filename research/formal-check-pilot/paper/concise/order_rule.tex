@@ -1,0 +1,18 @@
+\begin{table}[!ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Natural plans rescored with the order rule read exactly as the judges read it (the Methods section of the article). Turned: valid order checks that become violated. Injected and valid plans do not change.}
+\label{tab:order}
+\begin{tabular}{lrcccc}
+\toprule
+ & & \multicolumn{2}{c}{Direct} & \multicolumn{2}{c}{Step-by-step} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Judge & Turned & Missed & Flagged & Missed & Flagged \\
+\midrule
+Gemma 12B & 10 & 40/190 & 99/266 & 6/190 & 14/266 \\
+Gemma 26B & 8 & 46/202 & 73/254 & 5/202 & 10/254 \\
+Qwen 14B & 10 & 104/122 & 12/358 & 55/122 & 70/358 \\
+\bottomrule
+\end{tabular}
+\end{table}

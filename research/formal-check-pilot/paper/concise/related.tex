@@ -1,0 +1,14 @@
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Military plans and their judges.}
+Studies that ask language models to draft mission plans for uncrewed aerial vehicle fleets are recent \cite{ogbonoko2026}. Some check the output against written rules, in a simulation, with a second model, or with a person; one example is a monitor that tests each action of a software agent while it runs \cite{kekatos2026}. Three studies come closest to ours. WARBENCH compares five model judges with human experts on 27 scenarios; with expert checklists, the judges marked a compliant decision as a violation at most 7.7\% of the time, and the study reports no miss rate and no result per rule \cite{warbench2026}. Solanki et al.\ use a model judge to validate mission commands; their scores describe how ten missions turned out, not whether the judge was right about each rule \cite{solanki2026policy}. MA-Bench's judge grades mission analysis briefs and agreed with four expert planners on 78\% of the items with a majority view \cite{lafuentemercado2026mabench}.
+
+\paragraph{Errors of model judges.}
+Model judges are often tested for agreement with human raters and for bias from position or length \cite{zheng2023judging,gu2026survey}. Step-by-step reasoning improves model answers on some tasks \cite{wei2022chain}. The closest study of its effect on verification is by Stechly et al.~\cite{stechly2025selfverification}: a program scores GPT-4's verdicts on whole solutions to puzzles and planning problems, and step-by-step reasoning moved the two errors differently across tasks. In a block-stacking task, a GPT-4 verifier accepted 38 of 45 invalid plans and rejected 1 of 55 valid ones, judging the last plan of a loop that stops when the verifier accepts \cite{valmeekam2023selfcritiquing}. Other studies plant violations in travel plans \cite{zhang2026travel} or dialogues \cite{yang2026complibench}. In code review, asking for explanations and fixes made judges reject more correct programs \cite{jin2026codereviewers}.
+
+\paragraph{Formal checks and label-free estimates.}
+Another line of work turns rules into programs that check them exactly \cite{lee2025veriplan,zhou2026formaljudge,su2026nsvif,howey2004val}. Alamdari et al.\ score model auditors against answers computed by rules, without separating misses from false alarms \cite{alamdari2026formal}. We measure the judge that such checks would replace or support. Without correct answers, error rates can be estimated from how often raters agree \cite{dawid1979maximum,zhang2026trust}, although judges tend to err on the same items \cite{hossain2026agreement}. We test two such estimates against known answers.
+
+\paragraph{What is missing.}
+We found no study that reports misses and false alarms rule by rule for a model judge of military-style plans against a truth fixed by a simulator or by construction. Our search was not systematic.
