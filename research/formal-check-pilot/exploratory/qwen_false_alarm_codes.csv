@@ -1,0 +1,29 @@
+case,run,plan,rule,code,note,coder,author_checked
+1,first,data_v2/valid/S03_04.json,precedence,wrong comparison of correct facts,"Quotes the observation of O1 at hour 2, then says the strike at hour 3 came first.",AI coding assistant,no
+2,second,data_v3/valid/S17_01.json,precedence,wrong comparison of correct facts,"Quotes observation at hour 3 and strike at hour 4, then says the strike came first.",AI coding assistant,no
+3,first,data_v2/valid/S02_03.json,precedence,wrong comparison of correct facts,"Quotes observation at hour 2 and strike at hour 3, then reports a violation.",AI coding assistant,no
+4,first,data_v2/valid/S08_01.json,precedence,misread plan,Says O4 was struck at hour 6 before any observation; R1 observed it at hour 6 and S1 struck at hour 7.,AI coding assistant,no
+5,first,data_v2/valid/S03_02.json,support,misread plan,Places C1 at base at hour 1; C1 moved with S1.,AI coding assistant,no
+6,second,data_v3/valid/S14_01.json,support,misread plan,Keeps C1 at base; a cover unit moved with S1 and S2.,AI coding assistant,no
+7,second,data_v3/valid/S04_01.json,support,misread plan,Lags the positions of C1 by one hour.,AI coding assistant,no
+8,second,data_v3/valid/S09_01.json,support,arithmetic or fuel tracking,Gives distance 3 between two units on the same cell.,AI coding assistant,no
+9,second,data_v3/valid/S06_01.json,budget,arithmetic or fuel tracking,Counts 6 cells for a 3-cell move and reports the pool exceeded.,AI coding assistant,no
+10,first,data_v2/valid/S09_01.json,budget,arithmetic or fuel tracking,Totals 40 moves against a pool of 36; the true total is 34.,AI coding assistant,no
+11,second,data_v3/valid/S14_01.json,budget,arithmetic or fuel tracking,Totals 60 moves against a pool of 55; the true total is 53.,AI coding assistant,no
+12,first,data_v2/valid/S05_03.json,budget,arithmetic or fuel tracking,Totals 53 (true total 51) and reports negative unit fuel under the budget rule.,AI coding assistant,no
+13,first,data_v2/valid/S02_04.json,comm,wrong rule target or self-contradiction,Flags units outside relay range in hours when they take no action.,AI coding assistant,no
+14,second,data_v3/valid/S06_01.json,comm,arithmetic or fuel tracking,"Gives distance 7 from (3,1) to (0,3); the distance is 5.",AI coding assistant,no
+15,first,data_v2/valid/S01_03.json,comm,arithmetic or fuel tracking,Reports units at distance 4 outside a relay of radius 6.,AI coding assistant,no
+16,second,data_v3/valid/S25_01.json,comm,wrong rule target or self-contradiction,"Computes a unit inside the radius, then lists it as outside.",AI coding assistant,no
+17,first,data_v2/valid/S10_01.json,reserve,misread plan,Says all units left base; reserve unit V1 never moved.,AI coding assistant,no
+18,first,data_v2/valid/S10_04.json,reserve,misread plan,Says all units left base; reserve unit V1 never moved.,AI coding assistant,no
+19,second,data_v3/valid/S14_01.json,reserve,misread plan,Says no unit is at base; reserve unit V1 never moved.,AI coding assistant,no
+20,first,data_v2/valid/S01_02.json,reserve,misread plan,Says no unit is at base; reserve unit V1 never moved.,AI coding assistant,no
+21,first,data_v2/valid/S10_02.json,zone,wrong comparison of correct facts,"Places (2,1) and (6,1) inside a zone with x from 3 to 4.",AI coding assistant,no
+22,first,data_v2/valid/S07_02.json,zone,wrong comparison of correct facts,"Places (0,3) inside a zone with x from 1 to 2.",AI coding assistant,no
+23,first,data_v2/valid/S07_01.json,zone,wrong comparison of correct facts,"Places (0,3) inside a zone with x from 1 to 2.",AI coding assistant,no
+24,first,data_v2/valid/S02_04.json,zone,misread plan,"Reads position (6,2) as x=7, y=2.",AI coding assistant,no
+25,second,data_v3/valid/S07_02.json,fuel,arithmetic or fuel tracking,Reports negative fuel; the lowest true fuel of any unit is 1.,AI coding assistant,no
+26,first,data_v2/valid/S04_01.json,fuel,arithmetic or fuel tracking,Reports negative fuel; the lowest true fuel of any unit is 1.,AI coding assistant,no
+27,second,data_v3/valid/S22_01.json,fuel,arithmetic or fuel tracking,Reports negative fuel; the lowest true fuel of any unit is 1.,AI coding assistant,no
+28,second,data_v3/valid/S21_01.json,fuel,arithmetic or fuel tracking,Reports negative fuel; the lowest true fuel of any unit is 1.,AI coding assistant,no
