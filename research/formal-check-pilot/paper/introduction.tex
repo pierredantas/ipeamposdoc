@@ -69,19 +69,20 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 
 \begin{figure}[t]
 \centering
+\scalebox{0.86}{%
 \begin{tikzpicture}[
-  box/.style={draw, rounded corners, align=center, minimum height=16mm, text width=31mm, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  box/.style={draw, rounded corners, align=center, minimum height=11mm, inner sep=2pt, text width=31mm, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
   ours/.style={box, very thick, fill=black!10},
   arr/.style={-{Stealth[length=2mm]}, thick},
   head/.style={font=\small\bfseries, anchor=west}]
-\node[box] (rule) at (0,1.15) {\textbf{One planning rule}\\e.g., fuel: a unit moves at most 3 cells per hour};
-\node[box] (plan) at (0,-1.15) {\textbf{Military plan}\\e.g., a transport unit moves 5 cells in one hour};
+\node[box] (rule) at (0,0.9) {\textbf{One planning rule}\\e.g., fuel: a unit moves at most 3 cells per hour};
+\node[box] (plan) at (0,-0.9) {\textbf{Military plan}\\e.g., a transport unit moves 5 cells in one hour};
 \node[box] (judge) at (4.2,0) {\textbf{Checker: model judge (LLM)}\\answers at once, or checks step by step first};
 \node[box] (verdict) at (8.4,0) {\textbf{Verdict on the rule}\\``broken'' or ``respected''};
-\node[ours] (test) at (0,-4.3) {\textbf{Test plans}\\valid, injected, and natural};
-\node[ours] (sim) at (4.2,-4.3) {\textbf{Simulator}\\gives the correct answer: here, ``broken''};
-\node[ours] (cmp) at (8.4,-4.3) {\textbf{Compare}\\verdict and correct answer, rule by rule};
-\node[ours] (out) at (12.6,-4.3) {\textbf{Count errors}\\misses and false alarms};
+\node[ours] (test) at (0,-3.05) {\textbf{Test plans}\\valid, injected, and natural};
+\node[ours] (sim) at (4.2,-3.05) {\textbf{Simulator}\\gives the correct answer: here, ``broken''};
+\node[ours] (cmp) at (8.4,-3.05) {\textbf{Compare}\\verdict and correct answer, rule by rule};
+\node[ours] (out) at (12.6,-3.05) {\textbf{Count errors}\\misses and false alarms};
 \draw[arr] (rule.east) -- (judge);
 \draw[arr] (plan.east) -- (judge);
 \draw[arr] (judge) -- (verdict);
@@ -90,10 +91,10 @@ Figure~\ref{fig:design} shows how a model judge checks a military plan and what 
 \draw[arr] (sim) -- (cmp);
 \draw[arr] (verdict) -- (cmp);
 \draw[arr] (cmp) -- (out);
-\node[head] at (-1.75,2.65) {How a model judge checks a military plan};
-\node[draw, dashed, thick, rounded corners, inner sep=6pt, fit=(test) (sim) (cmp) (out)] (frame) {};
-\node[head] at ([yshift=-3.5mm]frame.south west) {Our contribution: measure how often the judge is wrong};
-\end{tikzpicture}
+\node[head] at (-1.75,1.95) {How a model judge checks a military plan};
+\node[draw, dashed, thick, rounded corners, inner sep=4pt, fit=(test) (sim) (cmp) (out)] (frame) {};
+\node[head] at ([yshift=-2.8mm]frame.south west) {Our contribution: measure how often the judge is wrong};
+\end{tikzpicture}}
 \caption{How a model judge checks a military plan, and what this study adds. Top: the checker, here a model judge, reads one rule and one plan and returns a verdict. Bottom, shaded (\markbx{}): we collect test plans, get the correct answer for each from a simulator, compare each verdict with it, and count misses and false alarms, rule by rule. The example is the first fuel case of Section~\ref{sec:methods}.}
 \label{fig:design}
 \end{figure}
