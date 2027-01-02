@@ -4,6 +4,9 @@
 \paragraph{Read both errors together.}
 A low rate of one error did not imply a low rate of the other. Gemma 26B with step-by-step checking missed 4 of 101 injected violations and rejected 11 of 40 valid plans, and Qwen 14B answering directly flagged 3\% of valid checks and missed 82\% of violations. Step-by-step checking moved false alarms in opposite directions, so an average across models would hide the effect.
 
+\paragraph{How Qwen's false alarms arise.}
+In an exploratory reading added after the analyses above, we compared 28 of Qwen's 221 step-by-step false alarms on valid checks with their plans, four at random for each of seven rules that hold 194 of them. An AI coding assistant classified them, and no author has checked the codes yet. All 28 rested on an error in the judge's own working: wrong arithmetic or fuel tracking (11), misread plan data (9), a wrong comparison of correct facts (6), and a wrong rule target or self-contradiction (2). The sample is small, and we did not read the Gemma replies, so it does not explain why the judges differ.
+
 \paragraph{What a local judge loses.}
 On the checks it answered, the hosted judge made fewer errors than Gemma 12B with step-by-step checking, but these samples cannot confirm the difference. A pipeline also has to decide what to do with blocked checks: if a blocked check holds the plan, 31 of 40 valid plans stop, and if it lets the plan pass, violations can pass with it. The filter chose which checks were answered, so we cannot say whether a local judge gives up accuracy, and the filter's behavior may change.
 
